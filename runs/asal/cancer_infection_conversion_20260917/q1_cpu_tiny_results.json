@@ -1,0 +1,56 @@
+{
+  "config": "configs/asal/target_cancer_infection_conversion_narrative.yaml",
+  "profile": "cpu_tiny",
+  "seeds": [
+    11,
+    21,
+    31
+  ],
+  "rows": [
+    {
+      "requested_seed": 11,
+      "run_dir": "runs/asal/20260917-144650",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.5460691899623591,
+      "actual_component_sequence": [
+        0.051,
+        0.194,
+        0.582,
+        0.988
+      ],
+      "failure_reasons": []
+    },
+    {
+      "requested_seed": 21,
+      "run_dir": "runs/asal/20260917-144750",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.9101446421927001,
+      "actual_component_sequence": [
+        0.049,
+        0.152,
+        0.518,
+        0.77
+      ],
+      "failure_reasons": []
+    },
+    {
+      "requested_seed": 31,
+      "run_dir": "runs/asal/20260917-144849",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.7234283583712915,
+      "actual_component_sequence": [
+        0.038,
+        0.193,
+        0.516,
+        0.786
+      ],
+      "failure_reasons": []
+    }
+  ],
+  "n_valid": 3,
+  "n_accepted": 3,
+  "n_total": 3
+}

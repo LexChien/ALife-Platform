@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "genome_id": "g-e814aec71404bae6",
+  "substrate": "lenia",
+  "generation": 34,
+  "theta": [
+    0.010099152839965701,
+    0.005,
+    0.09010027801334244,
+    0.3728752320445451,
+    0.10659338154034813
+  ],
+  "traits": {
+    "warmth": 0.4885722668897581,
+    "empathy": 0.5728655526264925,
+    "curiosity": 0.7417196129489186,
+    "verbosity": 0.42871301627361963,
+    "formality": 0.5355764413863409,
+    "playfulness": 0.572785380835407,
+    "stability": 0.7789626472217014
+  },
+  "parents": [
+    "g-6aa3d587dabfaada",
+    "g-dfebc8fbd6d500a9"
+  ],
+  "fitness": 0.0,
+  "created_at": "2026-10-01T22:18:02.706868+00:00",
+  "meta": {
+    "op": "mutate"
+  }
+}

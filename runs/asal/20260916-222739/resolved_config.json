@@ -1,0 +1,136 @@
+{
+  "runtime_profile": {
+    "device": "cpu",
+    "precision": "fp32",
+    "backend": "local"
+  },
+  "tracking": {
+    "enabled": false
+  },
+  "prompt": "a microscopy image of a biological cell, phase contrast",
+  "foundation_model": {
+    "name": "morphology_judge_stub",
+    "params": {}
+  },
+  "substrate": {
+    "name": "boids",
+    "params": {
+      "num_boids": 100,
+      "width": 128,
+      "height": 128,
+      "keep_largest_component": false,
+      "narrative_controller": {
+        "enabled": true,
+        "seed_mode": "center_cluster",
+        "seed_spread": 4.0,
+        "initial_speed_scale": 0.16,
+        "split_axis": "horizontal",
+        "base_center_pull": 0.01,
+        "base_velocity_damping": 0.04,
+        "phases": [
+          {
+            "name": "birth",
+            "separation_scale": 0.25,
+            "alignment_scale": 1.08,
+            "cohesion_scale": 2.05,
+            "center_pull": 0.085,
+            "global_pull": 0.1,
+            "damping": 0.26
+          },
+          {
+            "name": "split",
+            "separation_scale": 0.78,
+            "alignment_scale": 1.0,
+            "cohesion_scale": 0.86,
+            "center_pull": 0.003,
+            "split_push": 0.11,
+            "cohort_pull": 0.095,
+            "cohort_locality": true,
+            "cohort_global_pull": 0.085,
+            "cross_cohort_repulsion": 0.3,
+            "split_offset": 28.0,
+            "damping": 0.03
+          },
+          {
+            "name": "fusion",
+            "separation_scale": 0.16,
+            "alignment_scale": 1.05,
+            "cohesion_scale": 1.95,
+            "center_pull": 0.095,
+            "global_pull": 0.12,
+            "damping": 0.28
+          }
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "steps": 48,
+    "substeps": 1
+  },
+  "search": {
+    "iters": 2,
+    "pop": 4,
+    "keep": 4,
+    "sigma": 0.1,
+    "seed": 51,
+    "theta_low": [
+      0.0,
+      0.0,
+      0.0,
+      18.0,
+      1.0
+    ],
+    "theta_high": [
+      2.0,
+      2.0,
+      2.0,
+      128.0,
+      6.5
+    ]
+  },
+  "narrative": {
+    "enabled": true,
+    "weight": 0.8,
+    "semantic_weight": 0.2,
+    "phases": [
+      {
+        "name": "birth",
+        "frame_range": [
+          0,
+          15
+        ],
+        "target_components": 1,
+        "weight": 0.3
+      },
+      {
+        "name": "split",
+        "frame_range": [
+          16,
+          31
+        ],
+        "target_components": 2,
+        "weight": 0.4
+      },
+      {
+        "name": "fusion",
+        "frame_range": [
+          32,
+          47
+        ],
+        "target_components": 1,
+        "weight": 0.3
+      }
+    ],
+    "acceptance": {
+      "min_sustain_ratio": 0.25,
+      "min_consecutive_ratio": 0.25,
+      "min_consecutive_frames": 2,
+      "max_fragment_fraction": 0.35,
+      "max_centroid_jump_fraction": 0.2,
+      "min_mass_retention": 0.6,
+      "min_total_score": 0.5
+    }
+  },
+  "_active_profile": "cpu_tiny"
+}

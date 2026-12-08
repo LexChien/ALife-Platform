@@ -1,0 +1,52 @@
+{
+  "mode": "asal_target",
+  "prompt": "cancer cell progression narrative: initiation of a single transformed cell, uncontrolled proliferation into two masses, invasive outward spread, then distant metastatic colonization",
+  "best_score": 0.8553878904420158,
+  "best_theta": [
+    0.9908855960983781,
+    0.0,
+    0.9521332167461818,
+    121.5661856302864,
+    5.6947244590232025
+  ],
+  "num_frames": 64,
+  "seed": 11,
+  "foundation_model": "morphology_judge_stub",
+  "substrate": "boids",
+  "morphology_judge": null,
+  "morphology_weight": 0.0,
+  "search_iters": 2,
+  "search_pop": 4,
+  "search_keep": 4,
+  "gif": "best.gif",
+  "mp4": "best.mp4",
+  "mp4_error": null,
+  "raw_trajectory": "trajectory.npz",
+  "resolved_config": "resolved_config.json",
+  "simulation_states": "simulation_states.npz",
+  "substrate_stats": "substrate_stats.json",
+  "substrate_final_stats": {
+    "avg_speed": 5.0
+  },
+  "scores": "scores.json",
+  "replay_manifest": "replay_manifest.json",
+  "replay_matches": true,
+  "score_components": {
+    "semantic": 0.7344295216863059,
+    "morphology": null,
+    "narrative": 0.8856274826309432
+  },
+  "narrative_enabled": true,
+  "narrative_summary": "narrative_summary.json",
+  "trajectory_stats": "trajectory_morphology.json",
+  "narrative_keyframes": {
+    "initiation": "phase_keyframes/phase1_initiation.png",
+    "proliferation": "phase_keyframes/phase2_proliferation.png",
+    "invasion": "phase_keyframes/phase3_invasion.png",
+    "metastasis": "phase_keyframes/phase4_metastasis.png"
+  },
+  "narrative_score": 0.8856274826309432,
+  "narrative_phase_order_valid": true,
+  "narrative_accepted": true,
+  "narrative_failure_reasons": []
+}

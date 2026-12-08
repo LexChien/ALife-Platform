@@ -1,0 +1,122 @@
+{
+ "whole_run": {
+  "samples": 12187,
+  "cpu_mean_all": 97.8,
+  "cpu_mean_per_core": [
+   96.7,
+   98.1,
+   98.2,
+   98.2,
+   97.7,
+   97.6
+  ],
+  "cpu_max_per_core": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "gpu_mean": 76.9,
+  "gpu_max": 101,
+  "gpu_ge90_frac": 0.371,
+  "ram_max_mb": 5425,
+  "swap_max_mb": 1268,
+  "tj_max_c": 67.687,
+  "gpu_temp_max_c": 66.843,
+  "cpu_temp_max_c": 67.687,
+  "vdd_in_mean_mw": 16711,
+  "vdd_in_max_mw": 20535
+ },
+ "fullload_v2": {
+  "samples": 60,
+  "cpu_mean_all": 99.0,
+  "cpu_mean_per_core": [
+   98.4,
+   99.5,
+   99.7,
+   99.5,
+   99.2,
+   97.8
+  ],
+  "cpu_max_per_core": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "gpu_mean": 90.0,
+  "gpu_max": 99,
+  "gpu_ge90_frac": 0.85,
+  "ram_max_mb": 4758,
+  "swap_max_mb": 1258,
+  "tj_max_c": 67.156,
+  "gpu_temp_max_c": 66.187,
+  "cpu_temp_max_c": 67.031,
+  "vdd_in_mean_mw": 19340,
+  "vdd_in_max_mw": 20261
+ },
+ "m4": {
+  "samples": 3790,
+  "cpu_mean_all": 99.6,
+  "cpu_mean_per_core": [
+   99.0,
+   99.6,
+   99.6,
+   99.5,
+   99.8,
+   99.9
+  ],
+  "cpu_max_per_core": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "gpu_mean": 98.5,
+  "gpu_max": 101,
+  "gpu_ge90_frac": 0.994,
+  "ram_max_mb": 5032,
+  "swap_max_mb": 1268,
+  "tj_max_c": 67.343,
+  "gpu_temp_max_c": 66.687,
+  "cpu_temp_max_c": 67.343,
+  "vdd_in_mean_mw": 15977,
+  "vdd_in_max_mw": 17732
+ },
+ "m6": {
+  "samples": 8142,
+  "cpu_mean_all": 96.9,
+  "cpu_mean_per_core": [
+   95.6,
+   97.4,
+   97.6,
+   97.7,
+   96.7,
+   96.6
+  ],
+  "cpu_max_per_core": [
+   100,
+   100,
+   100,
+   100,
+   100,
+   100
+  ],
+  "gpu_mean": 67.9,
+  "gpu_max": 99,
+  "gpu_ge90_frac": 0.085,
+  "ram_max_mb": 5425,
+  "swap_max_mb": 1267,
+  "tj_max_c": 67.687,
+  "gpu_temp_max_c": 66.843,
+  "cpu_temp_max_c": 67.687,
+  "vdd_in_mean_mw": 17114,
+  "vdd_in_max_mw": 20535
+ }
+}

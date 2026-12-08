@@ -1,0 +1,44 @@
+{
+ "stages": {
+  "min_validation": {
+   "frac": 1.0,
+   "note": "done in 104 s",
+   "updated": "2026-11-23 02:53:53"
+  },
+  "fullload_v2": {
+   "frac": 1.0,
+   "note": "done in 58 s",
+   "updated": "2026-11-23 02:54:51"
+  },
+  "FULLLOAD_V2": {
+   "frac": 0.9969,
+   "note": "t=6480s",
+   "updated": "2026-11-23 02:54:51"
+  },
+  "dt_validation": {
+   "frac": 1.0,
+   "note": "done in 9 s",
+   "updated": "2026-11-23 02:55:00"
+  },
+  "M4": {
+   "frac": 0.3333,
+   "note": "generation 4/12, not_ready=0",
+   "updated": "2026-11-23 03:34:01"
+  },
+  "m4": {
+   "frac": 0.0,
+   "note": "started",
+   "updated": "2026-11-23 03:09:51"
+  },
+  "m5_cpu": {
+   "frac": 0.0781,
+   "note": "15/192 founder trees (depth 5)",
+   "updated": "2026-11-23 03:34:01"
+  }
+ },
+ "errors": [
+  "2026-11-23 03:09:51 M4 attempt 1 stopped by Andreeva at generation 2: one lineage (slot 435) kept a 3.3% minicell after a failed Min readout (no oscillation in the 220 s window, argmin fallback at the pole) and died. Root cause fixed in cell/experiments.py (re-simulate non-oscillating cells with a longer window, up to 3 retries); M4 and M5 restarted. Attempt-1 data kept in attempt1_m4_minicell_death/."
+ ],
+ "cpu": "15/192 founder trees (depth 5)",
+ "current": "M4"
+}

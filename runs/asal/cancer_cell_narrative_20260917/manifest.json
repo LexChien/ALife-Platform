@@ -1,0 +1,176 @@
+{
+  "title": "Cancer cell progression narrative (visual metaphor)",
+  "disclaimer_zh": "這是 ASAL 視覺敘事隱喻，不是真實癌症病理／醫學模型。",
+  "disclaimer_en": "Visual narrative metaphor only; not a biomedical cancer model.",
+  "story_arc": [
+    {
+      "phase": "initiation",
+      "components": 1,
+      "meaning_zh": "轉化起始：單一異常細胞團出現"
+    },
+    {
+      "phase": "proliferation",
+      "components": 2,
+      "meaning_zh": "失控增殖：分裂成兩個可分開的團塊"
+    },
+    {
+      "phase": "invasion",
+      "components": 2,
+      "meaning_zh": "侵襲擴散：兩團拉開、移動更激烈"
+    },
+    {
+      "phase": "metastasis",
+      "components": 2,
+      "meaning_zh": "遠處定植：兩團距離更大，像原發灶＋遠處灶"
+    }
+  ],
+  "config": "configs/asal/target_cancer_cell_narrative.yaml",
+  "profile": "cpu_tiny",
+  "aggregate": {
+    "n_valid": 2,
+    "n_accepted": 2,
+    "n_total": 2
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "run_dir": "runs/asal/20260917-125836",
+      "accepted": true,
+      "phase_order_valid": true,
+      "sequence": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "narrative_score": 0.8856274826309432,
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_cell_narrative_20260917/seed_11/best.gif",
+        "best.png": "runs/asal/cancer_cell_narrative_20260917/seed_11/best.png",
+        "best.mp4": "runs/asal/cancer_cell_narrative_20260917/seed_11/best.mp4"
+      },
+      "keyframes": {
+        "phase1_initiation.png": "runs/asal/cancer_cell_narrative_20260917/seed_11/phase_keyframes/phase1_initiation.png",
+        "phase2_proliferation.png": "runs/asal/cancer_cell_narrative_20260917/seed_11/phase_keyframes/phase2_proliferation.png",
+        "phase3_invasion.png": "runs/asal/cancer_cell_narrative_20260917/seed_11/phase_keyframes/phase3_invasion.png",
+        "phase4_metastasis.png": "runs/asal/cancer_cell_narrative_20260917/seed_11/phase_keyframes/phase4_metastasis.png"
+      },
+      "phases": [
+        {
+          "name": "initiation",
+          "frame_index": 0,
+          "frame_range": [
+            0,
+            15
+          ],
+          "target_components": 1,
+          "accepted": true,
+          "score": 0.7672478170955882
+        },
+        {
+          "name": "proliferation",
+          "frame_index": 30,
+          "frame_range": [
+            16,
+            31
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.881107351155865
+        },
+        {
+          "name": "invasion",
+          "frame_index": 44,
+          "frame_range": [
+            32,
+            47
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.9518345679306401
+        },
+        {
+          "name": "metastasis",
+          "frame_index": 58,
+          "frame_range": [
+            48,
+            63
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.9195482875296238
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "run_dir": "runs/asal/20260917-125916",
+      "accepted": true,
+      "phase_order_valid": true,
+      "sequence": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "narrative_score": 0.8794246596212268,
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_cell_narrative_20260917/seed_21/best.gif",
+        "best.png": "runs/asal/cancer_cell_narrative_20260917/seed_21/best.png",
+        "best.mp4": "runs/asal/cancer_cell_narrative_20260917/seed_21/best.mp4"
+      },
+      "keyframes": {
+        "phase1_initiation.png": "runs/asal/cancer_cell_narrative_20260917/seed_21/phase_keyframes/phase1_initiation.png",
+        "phase2_proliferation.png": "runs/asal/cancer_cell_narrative_20260917/seed_21/phase_keyframes/phase2_proliferation.png",
+        "phase3_invasion.png": "runs/asal/cancer_cell_narrative_20260917/seed_21/phase_keyframes/phase3_invasion.png",
+        "phase4_metastasis.png": "runs/asal/cancer_cell_narrative_20260917/seed_21/phase_keyframes/phase4_metastasis.png"
+      },
+      "phases": [
+        {
+          "name": "initiation",
+          "frame_index": 0,
+          "frame_range": [
+            0,
+            15
+          ],
+          "target_components": 1,
+          "accepted": true,
+          "score": 0.7578232709099265
+        },
+        {
+          "name": "proliferation",
+          "frame_index": 31,
+          "frame_range": [
+            16,
+            31
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.8714622264867091
+        },
+        {
+          "name": "invasion",
+          "frame_index": 43,
+          "frame_range": [
+            32,
+            47
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.9318794401512591
+        },
+        {
+          "name": "metastasis",
+          "frame_index": 62,
+          "frame_range": [
+            48,
+            63
+          ],
+          "target_components": 2,
+          "accepted": true,
+          "score": 0.9338059098216562
+        }
+      ]
+    }
+  ]
+}

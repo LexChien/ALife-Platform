@@ -1,0 +1,17 @@
+{
+  "components": {
+    "semantic": 0.7326341104711622,
+    "morphology": null,
+    "narrative": 0.8340953380282303
+  },
+  "weights": {
+    "semantic": 0.2,
+    "morphology": 0.0,
+    "narrative": 0.8
+  },
+  "combined": 0.8138030925168167,
+  "search_best_score": 0.8138030925168167,
+  "search_replay_delta": 0.0,
+  "search_replay_matches": true,
+  "absolute_tolerance": 1e-07
+}

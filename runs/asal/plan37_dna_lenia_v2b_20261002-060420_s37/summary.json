@@ -1,0 +1,464 @@
+{
+  "experiment": "plan37_dna_lenia",
+  "fitness_kind": "v2",
+  "clip_eval": null,
+  "args": {
+    "generations": 30,
+    "population": 16,
+    "size": 64,
+    "steps": 300,
+    "fitness": "v2",
+    "clip_weight": 0.0,
+    "clip_eval": false,
+    "tag": "_v2b",
+    "seed": 37,
+    "eval_seeds": "0,1,2"
+  },
+  "elapsed_s": 41.0,
+  "founder": {
+    "schema_version": "1.0",
+    "genome_id": "g-2e9a8f07f31b6e7e",
+    "substrate": "lenia",
+    "generation": 0,
+    "theta": [
+      0.15,
+      0.035,
+      0.1,
+      0.15,
+      0.5
+    ],
+    "traits": {
+      "warmth": 0.6,
+      "empathy": 0.6,
+      "curiosity": 0.5,
+      "verbosity": 0.4,
+      "formality": 0.5,
+      "playfulness": 0.3,
+      "stability": 0.7
+    },
+    "parents": [],
+    "fitness": 1.3269202912747489,
+    "created_at": "2026-10-01T22:04:20.459428+00:00",
+    "meta": {
+      "origin": "lenia_default_theta"
+    }
+  },
+  "best": {
+    "schema_version": "1.0",
+    "genome_id": "g-304a099ae254bfe6",
+    "substrate": "lenia",
+    "generation": 42,
+    "theta": [
+      0.022694124183212254,
+      0.005,
+      0.05,
+      0.3183238729372073,
+      0.5730963028442955
+    ],
+    "traits": {
+      "warmth": 0.7542957428537467,
+      "empathy": 0.4439962055018197,
+      "curiosity": 0.40636947418790176,
+      "verbosity": 0.6172740339608292,
+      "formality": 0.29104443499733074,
+      "playfulness": 0.3209997248642109,
+      "stability": 0.7692490446638411
+    },
+    "parents": [
+      "g-f4b3adab271cb893"
+    ],
+    "fitness": 1.5760978981017277,
+    "created_at": "2026-10-01T22:05:00.732046+00:00",
+    "meta": {
+      "op": "mutate"
+    }
+  },
+  "history": [
+    {
+      "generation": 0,
+      "best_fitness": 1.3636094979590503,
+      "best_genome": "g-2788b80aba88eaba",
+      "mean_fitness": 0.5771729873653304
+    },
+    {
+      "generation": 1,
+      "best_fitness": 1.425898591674897,
+      "best_genome": "g-eb0600cdec9e7bfe",
+      "mean_fitness": 0.9862689785697698
+    },
+    {
+      "generation": 2,
+      "best_fitness": 1.453983736976092,
+      "best_genome": "g-16059aba1d1da0ec",
+      "mean_fitness": 0.7618736815511606
+    },
+    {
+      "generation": 3,
+      "best_fitness": 1.453983736976092,
+      "best_genome": "g-16059aba1d1da0ec",
+      "mean_fitness": 0.7578009962308255
+    },
+    {
+      "generation": 4,
+      "best_fitness": 1.490800315776114,
+      "best_genome": "g-b4848ac3b47020aa",
+      "mean_fitness": 0.67260115406031
+    },
+    {
+      "generation": 5,
+      "best_fitness": 1.490800315776114,
+      "best_genome": "g-b4848ac3b47020aa",
+      "mean_fitness": 0.8890734434476307
+    },
+    {
+      "generation": 6,
+      "best_fitness": 1.490800315776114,
+      "best_genome": "g-b4848ac3b47020aa",
+      "mean_fitness": 0.9634985294313887
+    },
+    {
+      "generation": 7,
+      "best_fitness": 1.490800315776114,
+      "best_genome": "g-b4848ac3b47020aa",
+      "mean_fitness": 0.8840858998274682
+    },
+    {
+      "generation": 8,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.1251967179005613
+    },
+    {
+      "generation": 9,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.1101028853596808
+    },
+    {
+      "generation": 10,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.3265715471837967
+    },
+    {
+      "generation": 11,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 0.925977528318006
+    },
+    {
+      "generation": 12,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.1435112118484496
+    },
+    {
+      "generation": 13,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 0.9202141880628655
+    },
+    {
+      "generation": 14,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.2393185231764532
+    },
+    {
+      "generation": 15,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.1073427979691663
+    },
+    {
+      "generation": 16,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.2311738339644982
+    },
+    {
+      "generation": 17,
+      "best_fitness": 1.528947019046744,
+      "best_genome": "g-6b6544174a6d7d20",
+      "mean_fitness": 1.1315320257497692
+    },
+    {
+      "generation": 18,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.202135949822245
+    },
+    {
+      "generation": 19,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.2331254728213263
+    },
+    {
+      "generation": 20,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.302739819872227
+    },
+    {
+      "generation": 21,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 0.922109987223319
+    },
+    {
+      "generation": 22,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.202912029329567
+    },
+    {
+      "generation": 23,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.1154721967519843
+    },
+    {
+      "generation": 24,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.0312740341168767
+    },
+    {
+      "generation": 25,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.195806698086857
+    },
+    {
+      "generation": 26,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.1444139389905645
+    },
+    {
+      "generation": 27,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 0.9542868263408224
+    },
+    {
+      "generation": 28,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.026943783692802
+    },
+    {
+      "generation": 29,
+      "best_fitness": 1.5308964697904708,
+      "best_genome": "g-2bb088695ffb0157",
+      "mean_fitness": 1.1961214178163457
+    },
+    {
+      "generation": 30,
+      "best_fitness": 1.5760978981017277,
+      "best_genome": "g-304a099ae254bfe6",
+      "mean_fitness": 0.9950248854250755
+    }
+  ],
+  "held_out_seed99": {
+    "founder": {
+      "score": 1.303313804247926,
+      "per_seed": [
+        {
+          "score": 1.3400215550871606,
+          "alive": 1.0,
+          "stability": 0.993867822669696,
+          "localization": 0.01893891800488275,
+          "transformation": 0.9900790596216178,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.227294921875,
+          "m_components": 50,
+          "m_largest_share": 0.034724175536257715,
+          "m_contrast": 0.15520583470863072,
+          "m_mean": 0.218196834443031,
+          "seed": 99
+        },
+        {
+          "score": 1.2883216695945263,
+          "alive": 1.0,
+          "stability": 0.9935588647706585,
+          "localization": 0.016220805488872114,
+          "transformation": 0.9772846014223345,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.224609375,
+          "m_components": 47,
+          "m_largest_share": 0.02945054046206568,
+          "m_contrast": 0.13211605469902796,
+          "m_mean": 0.21772667235758353,
+          "seed": 123
+        },
+        {
+          "score": 1.2815981880620908,
+          "alive": 1.0,
+          "stability": 0.9917191438684346,
+          "localization": 0.019780799902923675,
+          "transformation": 0.9762241315116635,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.22412109375,
+          "m_components": 47,
+          "m_largest_share": 0.03585051168246698,
+          "m_contrast": 0.1263689673905231,
+          "m_mean": 0.21800850419428058,
+          "seed": 777
+        }
+      ]
+    },
+    "best": {
+      "score": 1.4594784005265264,
+      "per_seed": [
+        {
+          "score": 1.402401815457961,
+          "alive": 1.0,
+          "stability": 0.9921831411851726,
+          "localization": 0.09665046049345538,
+          "transformation": 0.868142105620968,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.074462890625,
+          "m_components": 11,
+          "m_largest_share": 0.11356290481388216,
+          "m_contrast": 0.1100748189659285,
+          "m_mean": 0.0723753699360869,
+          "seed": 99
+        },
+        {
+          "score": 1.548367898888751,
+          "alive": 1.0,
+          "stability": 0.9870638823946082,
+          "localization": 0.10791583816753203,
+          "transformation": 0.9553146475317557,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.06982421875,
+          "m_components": 9,
+          "m_largest_share": 0.12543225684852757,
+          "m_contrast": 0.17641429816185342,
+          "m_mean": 0.06604732897925863,
+          "seed": 123
+        },
+        {
+          "score": 1.4276654872328671,
+          "alive": 1.0,
+          "stability": 0.9952088988543792,
+          "localization": 0.09413908876838213,
+          "transformation": 0.928298178656111,
+          "dynamics": 1.0,
+          "fill_penalty": 0.0,
+          "m_area": 0.072021484375,
+          "m_components": 10,
+          "m_largest_share": 0.10998109172712299,
+          "m_contrast": 0.12313016438857013,
+          "m_mean": 0.06963136608610201,
+          "seed": 777
+        }
+      ]
+    }
+  },
+  "frames": {
+    "founder": {
+      "seed0": {
+        "final_mean_activity": 0.21754074572927404,
+        "area": 0.227783203125,
+        "components": 49,
+        "largest_share": 0.025208087488032858,
+        "contrast": 0.1613389774795569,
+        "mean": 0.21754074572927404
+      },
+      "seed99": {
+        "final_mean_activity": 0.218196834443031,
+        "area": 0.227294921875,
+        "components": 50,
+        "largest_share": 0.034724175536257715,
+        "contrast": 0.15520583470863072,
+        "mean": 0.218196834443031
+      },
+      "seed123": {
+        "final_mean_activity": 0.21772667235758353,
+        "area": 0.224609375,
+        "components": 47,
+        "largest_share": 0.02945054046206568,
+        "contrast": 0.13211605469902796,
+        "mean": 0.21772667235758353
+      },
+      "seed777": {
+        "final_mean_activity": 0.21800850419428058,
+        "area": 0.22412109375,
+        "components": 47,
+        "largest_share": 0.03585051168246698,
+        "contrast": 0.1263689673905231,
+        "mean": 0.21800850419428058
+      }
+    },
+    "best": {
+      "seed0": {
+        "final_mean_activity": 0.06671156995368395,
+        "area": 0.070068359375,
+        "components": 9,
+        "largest_share": 0.12050166522119289,
+        "contrast": 0.1671120112928313,
+        "mean": 0.06671156995368395
+      },
+      "seed99": {
+        "final_mean_activity": 0.0723753699360869,
+        "area": 0.074462890625,
+        "components": 11,
+        "largest_share": 0.11356290481388216,
+        "contrast": 0.1100748189659285,
+        "mean": 0.0723753699360869
+      },
+      "seed123": {
+        "final_mean_activity": 0.06604732897925863,
+        "area": 0.06982421875,
+        "components": 9,
+        "largest_share": 0.12543225684852757,
+        "contrast": 0.17641429816185342,
+        "mean": 0.06604732897925863
+      },
+      "seed777": {
+        "final_mean_activity": 0.06963136608610201,
+        "area": 0.072021484375,
+        "components": 10,
+        "largest_share": 0.10998109172712299,
+        "contrast": 0.12313016438857013,
+        "mean": 0.06963136608610201
+      }
+    }
+  },
+  "best_expression": {
+    "genome_id": "g-304a099ae254bfe6",
+    "generation": 42,
+    "tone": "warm, casual, serious",
+    "guidance": [
+      "Keep the configured identity stable under pressure."
+    ],
+    "temperature": 0.478,
+    "max_tokens": 254,
+    "voice": {
+      "rate": 0.98,
+      "pitch": 1.063
+    },
+    "avatar": {
+      "hue": 79
+    },
+    "traits": {
+      "warmth": 0.7542957428537467,
+      "empathy": 0.4439962055018197,
+      "curiosity": 0.40636947418790176,
+      "verbosity": 0.6172740339608292,
+      "formality": 0.29104443499733074,
+      "playfulness": 0.3209997248642109,
+      "stability": 0.7692490446638411
+    }
+  },
+  "lineage_records": 436,
+  "best_ancestry_depth": 52
+}

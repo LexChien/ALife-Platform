@@ -1,0 +1,55 @@
+{
+  "mode": "asal_target",
+  "prompt": "a microscopy image of a biological cell, phase contrast",
+  "best_score": 0.8139706487166454,
+  "best_theta": [
+    0.19869862254260137,
+    0.7369154309275338,
+    0.045,
+    25.26188720619912,
+    0.013283121257473694
+  ],
+  "num_frames": 90,
+  "seed": 51,
+  "foundation_model": "morphology_judge_stub",
+  "substrate": "controlled_cells",
+  "morphology_judge": null,
+  "morphology_weight": 0.0,
+  "search_iters": 1,
+  "search_pop": 2,
+  "search_keep": 2,
+  "gif": "best.gif",
+  "mp4": "best.mp4",
+  "mp4_error": null,
+  "raw_trajectory": "trajectory.npz",
+  "resolved_config": "resolved_config.json",
+  "simulation_states": "simulation_states.npz",
+  "substrate_stats": "substrate_stats.json",
+  "substrate_final_stats": {
+    "particle_count": 120,
+    "raster_mass": 120.00000000000004,
+    "mean_speed": 0.738528846073644,
+    "control": "explicit_phase_external_potential",
+    "autonomous_reproduction": false
+  },
+  "scores": "scores.json",
+  "replay_manifest": "replay_manifest.json",
+  "replay_matches": true,
+  "score_components": {
+    "semantic": 0.7325207424301555,
+    "morphology": null,
+    "narrative": 0.8343331252882678
+  },
+  "narrative_enabled": true,
+  "narrative_summary": "narrative_summary.json",
+  "trajectory_stats": "trajectory_morphology.json",
+  "narrative_keyframes": {
+    "birth": "phase_keyframes/phase1_birth.png",
+    "split": "phase_keyframes/phase2_split.png",
+    "fusion": "phase_keyframes/phase3_fusion.png"
+  },
+  "narrative_score": 0.8343331252882678,
+  "narrative_phase_order_valid": true,
+  "narrative_accepted": true,
+  "narrative_failure_reasons": []
+}

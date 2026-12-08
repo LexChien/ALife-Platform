@@ -1,0 +1,261 @@
+{
+ "pos": "a single isolated glowing microorganism on a black background",
+ "neg": "a repeating texture pattern covering the whole image",
+ "steps": 300,
+ "note": "real OpenCLIP ViT-B-32 laion2b; independent of selection for v1/v2c",
+ "results": {
+  "founder_default_theta": {
+   "clip_diff_mean": -0.0852,
+   "clip_per_seed": [
+    -0.0938,
+    -0.0913,
+    -0.0727,
+    -0.0829
+   ],
+   "area_per_seed": [
+    0.228,
+    0.227,
+    0.225,
+    0.224
+   ],
+   "components_per_seed": [
+    49,
+    50,
+    47,
+    47
+   ]
+  },
+  "plan37_dna_lenia_20261002-052004": {
+   "fitness_kind": "morphology heuristic on real Lenia (not CLIP)",
+   "theta": [
+    0.198,
+    0.2198,
+    0.1714,
+    0.1126,
+    0.5236
+   ],
+   "clip_diff_mean": -0.0916,
+   "clip_per_seed": [
+    -0.0875,
+    -0.0926,
+    -0.0929,
+    -0.0932
+   ],
+   "area_per_seed": [
+    0.469,
+    0.47,
+    0.469,
+    0.47
+   ],
+   "components_per_seed": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "plan37_dna_lenia_20261002-054631": {
+   "fitness_kind": "morphology heuristic on real Lenia (not CLIP)",
+   "theta": [
+    0.2625,
+    0.1588,
+    0.2,
+    0.1054,
+    0.4337
+   ],
+   "clip_diff_mean": -0.1016,
+   "clip_per_seed": [
+    -0.0972,
+    -0.1039,
+    -0.1053,
+    -0.1001
+   ],
+   "area_per_seed": [
+    0.471,
+    0.471,
+    0.47,
+    0.472
+   ],
+   "components_per_seed": [
+    10,
+    10,
+    9,
+    10
+   ]
+  },
+  "plan37_dna_lenia_20261002-054639": {
+   "fitness_kind": "morphology heuristic on real Lenia (not CLIP)",
+   "theta": [
+    0.2593,
+    0.1904,
+    0.2,
+    0.1049,
+    0.4963
+   ],
+   "clip_diff_mean": -0.1049,
+   "clip_per_seed": [
+    -0.1073,
+    -0.1067,
+    -0.1035,
+    -0.1023
+   ],
+   "area_per_seed": [
+    0.491,
+    0.492,
+    0.492,
+    0.493
+   ],
+   "components_per_seed": [
+    9,
+    8,
+    7,
+    7
+   ]
+  },
+  "plan37_dna_lenia_20261002-054646": {
+   "fitness_kind": "morphology heuristic on real Lenia (not CLIP)",
+   "theta": [
+    0.242,
+    0.1706,
+    0.1767,
+    0.1057,
+    0.5246
+   ],
+   "clip_diff_mean": -0.0982,
+   "clip_per_seed": [
+    -0.0955,
+    -0.0979,
+    -0.0972,
+    -0.102
+   ],
+   "area_per_seed": [
+    0.468,
+    0.469,
+    0.465,
+    0.467
+   ],
+   "components_per_seed": [
+    10,
+    12,
+    10,
+    10
+   ]
+  },
+  "plan37_dna_lenia_v2c_20261002-061613_s1": {
+   "fitness_kind": "v2",
+   "theta": [
+    0.1511,
+    0.0185,
+    0.05,
+    0.1751,
+    0.437
+   ],
+   "clip_diff_mean": 0.0328,
+   "clip_per_seed": [
+    0.079,
+    0.0275,
+    0.0328,
+    -0.0083
+   ],
+   "area_per_seed": [
+    0.112,
+    0.012,
+    0.011,
+    0.0
+   ],
+   "components_per_seed": [
+    2,
+    1,
+    1,
+    0
+   ]
+  },
+  "plan37_dna_lenia_v2c_20261002-061613_s2": {
+   "fitness_kind": "v2",
+   "theta": [
+    0.1448,
+    0.0177,
+    0.05,
+    0.4,
+    0.2147
+   ],
+   "clip_diff_mean": -0.0454,
+   "clip_per_seed": [
+    -0.0505,
+    -0.0161,
+    -0.0566,
+    -0.0584
+   ],
+   "area_per_seed": [
+    0.219,
+    0.214,
+    0.219,
+    0.211
+   ],
+   "components_per_seed": [
+    4,
+    5,
+    4,
+    6
+   ]
+  },
+  "plan37_dna_lenia_v2c_20261002-061613_s3": {
+   "fitness_kind": "v2",
+   "theta": [
+    0.6371,
+    0.1768,
+    0.0708,
+    0.096,
+    0.9214
+   ],
+   "clip_diff_mean": 0.0339,
+   "clip_per_seed": [
+    0.041,
+    0.0318,
+    0.0197,
+    0.0433
+   ],
+   "area_per_seed": [
+    0.031,
+    0.031,
+    0.033,
+    0.032
+   ],
+   "components_per_seed": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "plan37_dna_lenia_v2c_20261002-061613_s37": {
+   "fitness_kind": "v2",
+   "theta": [
+    0.7543,
+    0.2735,
+    0.0739,
+    0.1145,
+    0.7833
+   ],
+   "clip_diff_mean": 0.0143,
+   "clip_per_seed": [
+    0.0129,
+    0.0142,
+    0.0201,
+    0.01
+   ],
+   "area_per_seed": [
+    0.028,
+    0.028,
+    0.019,
+    0.027
+   ],
+   "components_per_seed": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

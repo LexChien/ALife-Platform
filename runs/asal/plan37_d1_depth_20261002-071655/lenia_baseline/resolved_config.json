@@ -1,0 +1,46 @@
+{
+  "runtime_profile": {
+    "device": "cpu",
+    "precision": "fp32",
+    "backend": "local"
+  },
+  "tracking": {
+    "enabled": false
+  },
+  "prompt": "a biological cell",
+  "foundation_model": {
+    "name": "morphology_judge_stub",
+    "params": {}
+  },
+  "substrate": {
+    "name": "lenia",
+    "params": {
+      "size": 64
+    }
+  },
+  "runtime": {
+    "steps": 100,
+    "substeps": 1
+  },
+  "search": {
+    "seed": 11,
+    "iters": 2,
+    "pop": 4,
+    "keep": 4,
+    "sigma": 0.005,
+    "theta_low": [
+      0.12,
+      0.025,
+      0.05,
+      0.12,
+      0.4
+    ],
+    "theta_high": [
+      0.2,
+      0.055,
+      0.1,
+      0.2,
+      0.7
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "title": "Tonight first important AI ALife evolution test",
+  "title_zh": "今晚第一段重要 AI 人工生命演化測試",
+  "created_at": "2026-09-20T20:50:00+08:00",
+  "config": "configs/asal/target_cancer_infection_conversion_narrative.yaml",
+  "profile": "cpu_tiny",
+  "narrative_phases": [
+    "healthy_tissue",
+    "malignant_seeding",
+    "contact_conversion",
+    "tissue_takeover"
+  ],
+  "legend": {
+    "blue_cyan": "normal tissue",
+    "orange_red": "malignant / converted"
+  },
+  "disclaimer_zh": "視覺隱喻，非臨床／非真實病毒感染模型",
+  "disclaimer_en": "Visual metaphor only; not a clinical or viral-infection model",
+  "n_total": 3,
+  "n_accepted": 3,
+  "n_valid": 3,
+  "seeds": [
+    {
+      "seed": 11,
+      "accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.5460691899623591,
+      "malignant_fractions": [
+        0.051,
+        0.194,
+        0.582,
+        0.988
+      ],
+      "source_run": "runs/asal/20260920-204647",
+      "artifacts": {
+        "best.gif": "runs/asal/evolution_test_tonight_20260920/seed_11/best.gif",
+        "best.mp4": "runs/asal/evolution_test_tonight_20260920/seed_11/best.mp4",
+        "best.png": "runs/asal/evolution_test_tonight_20260920/seed_11/best.png",
+        "summary.json": "runs/asal/evolution_test_tonight_20260920/seed_11/summary.json",
+        "narrative_summary.json": "runs/asal/evolution_test_tonight_20260920/seed_11/narrative_summary.json",
+        "trajectory_stats.json": null
+      },
+      "keyframes": {
+        "phase1_healthy_tissue": "runs/asal/evolution_test_tonight_20260920/seed_11/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding": "runs/asal/evolution_test_tonight_20260920/seed_11/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion": "runs/asal/evolution_test_tonight_20260920/seed_11/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover": "runs/asal/evolution_test_tonight_20260920/seed_11/phase_keyframes/phase4_tissue_takeover.png"
+      },
+      "bytes": {
+        "best.gif": 102154,
+        "best.mp4": 44444,
+        "best.png": 4307
+      }
+    },
+    {
+      "seed": 21,
+      "accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.9101446421927001,
+      "malignant_fractions": [
+        0.049,
+        0.152,
+        0.518,
+        0.77
+      ],
+      "source_run": "runs/asal/20260920-204748",
+      "artifacts": {
+        "best.gif": "runs/asal/evolution_test_tonight_20260920/seed_21/best.gif",
+        "best.mp4": "runs/asal/evolution_test_tonight_20260920/seed_21/best.mp4",
+        "best.png": "runs/asal/evolution_test_tonight_20260920/seed_21/best.png",
+        "summary.json": "runs/asal/evolution_test_tonight_20260920/seed_21/summary.json",
+        "narrative_summary.json": "runs/asal/evolution_test_tonight_20260920/seed_21/narrative_summary.json",
+        "trajectory_stats.json": null
+      },
+      "keyframes": {
+        "phase1_healthy_tissue": "runs/asal/evolution_test_tonight_20260920/seed_21/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding": "runs/asal/evolution_test_tonight_20260920/seed_21/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion": "runs/asal/evolution_test_tonight_20260920/seed_21/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover": "runs/asal/evolution_test_tonight_20260920/seed_21/phase_keyframes/phase4_tissue_takeover.png"
+      },
+      "bytes": {
+        "best.gif": 83493,
+        "best.mp4": 23160,
+        "best.png": 3451
+      }
+    },
+    {
+      "seed": 31,
+      "accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.7234283583712915,
+      "malignant_fractions": [
+        0.038,
+        0.193,
+        0.516,
+        0.786
+      ],
+      "source_run": "runs/asal/20260920-204847",
+      "artifacts": {
+        "best.gif": "runs/asal/evolution_test_tonight_20260920/seed_31/best.gif",
+        "best.mp4": "runs/asal/evolution_test_tonight_20260920/seed_31/best.mp4",
+        "best.png": "runs/asal/evolution_test_tonight_20260920/seed_31/best.png",
+        "summary.json": "runs/asal/evolution_test_tonight_20260920/seed_31/summary.json",
+        "narrative_summary.json": "runs/asal/evolution_test_tonight_20260920/seed_31/narrative_summary.json",
+        "trajectory_stats.json": null
+      },
+      "keyframes": {
+        "phase1_healthy_tissue": "runs/asal/evolution_test_tonight_20260920/seed_31/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding": "runs/asal/evolution_test_tonight_20260920/seed_31/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion": "runs/asal/evolution_test_tonight_20260920/seed_31/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover": "runs/asal/evolution_test_tonight_20260920/seed_31/phase_keyframes/phase4_tissue_takeover.png"
+      },
+      "bytes": {
+        "best.gif": 74706,
+        "best.mp4": 11455,
+        "best.png": 1589
+      }
+    }
+  ]
+}

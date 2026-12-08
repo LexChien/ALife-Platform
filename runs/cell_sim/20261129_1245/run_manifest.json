@@ -1,0 +1,67 @@
+{
+ "created": "2026-11-29 12:45:31",
+ "argv": [
+  "tools/run_cell_m4_m7.py",
+  "--run",
+  "runs/cell_sim/20261129_1245",
+  "--stages",
+  "min_validation,fullload_v2,dt_validation,m4,p8,p7"
+ ],
+ "stages": [
+  "min_validation",
+  "fullload_v2",
+  "dt_validation",
+  "m4",
+  "p8",
+  "p7"
+ ],
+ "frozen_params": {
+  "file": "run_params.json",
+  "sha256": "8162482072421bd124ae7f9550882aae3e01177ebfcf64f660035934efc60bda",
+  "bytes": 17396,
+  "source": "cell/params/syn3a_core.json"
+ },
+ "git_head": "60c10b3bbad6177aed73c2b730ff50c8a65b0962",
+ "git_dirty_paths": [
+  " M cell/experiments.py",
+  " M cell/gpu.py",
+  " M cell/heredity.py",
+  " M cell/metabolism.py",
+  " M cell/min_system.py",
+  " M cell/params.py",
+  " M cell/params/syn3a_core.json",
+  " M cell/population.py",
+  " M cell/report.py",
+  " M dna/store.py",
+  " M tools/run_cell_m4_m7.py"
+ ],
+ "code_sha256": {
+  "cell/__init__.py": "d2d8323c63fff5650618ad9ca025da9fed1485067252a83d8fb7fa6380c5272c",
+  "cell/calibrate.py": "d28e1b66985b1a58406512b06784402221e30b02bf008e68a139eb5ec7ba27bd",
+  "cell/division.py": "328dc107fdeaeeb64322e3414c4894fb7ca4fd9efe30d7e7c3b5423ab9da3e5c",
+  "cell/dna_link.py": "1b6a78ddb0a7496686df256d75d1d2086baa045555609ae4ca9bd7c2f0ff3b79",
+  "cell/driver.py": "e0e50e28e681662d517d515838e48d6611919176969693f34ef811099b59769d",
+  "cell/ensemble.py": "b7379002ad5fa577a3519cf795b30dbc245edba55a058b32bf4bf79a5af9dd1d",
+  "cell/experiments.py": "c0c564dacfef5c46abea6b17cce7667993467471f0655f1672fa6bc133fd130e",
+  "cell/expression_tx_tl.py": "19e98674d2caf0a356f4258baeb06512ec3f66b8cf8b7baffc93a40e7176702e",
+  "cell/genome_map.py": "81f5c3e7ba5bc8765f4946e994aca5412fff105877f26f63b24bfc2dcaf5d049",
+  "cell/gpu.py": "76557c64d325a7d305b127ec27cf8ddd4f2c46b011aae07b0e7ca918ed7efa72",
+  "cell/heredity.py": "651940c58c2f224e8d3953a98673b08f6cb4e4ad58fbb9de782ab3cd92619e59",
+  "cell/membrane.py": "cb7c0885748bb8c1fa9608ec092a8fc25882d1098e3784df4afb2ca45b8bb32d",
+  "cell/metabolism.py": "4b521d6ee0a0c90250fb8f7c8ae06c3fe4790f0516f0b543323725a4644a7694",
+  "cell/min_system.py": "081ed1875ea2d10d6fc55adf84ade0838fd6b5cf84d8c3c676e34f2f736b41f3",
+  "cell/params.py": "bd452dacc5e31fb25afed0d80826df7934bd8560b1ebe59ebc4ed0612f3462f6",
+  "cell/population.py": "a51fbe2aee10177ac3668e53283e6a91a47194064e09dde495478ae071d82c5d",
+  "cell/replication.py": "f5c99d2680f5464ba3eefd5fbbf29b92ff1da1494569640bf8e4d9077ac06d95",
+  "cell/report.py": "b88411aadcf1223175eac5d6076f3fa0a8bf28809188eaf31663996fdcfded05",
+  "cell/state.py": "d7a540abe0461707b9d1010e29082ce5bbc2ceebf9b94c1f0ed0fba1fe418816",
+  "dna/__init__.py": "51ccdaf980e70e8a5da62a344c125babd07f063042c948f6285773654b51025a",
+  "dna/evolution.py": "9d59e3649af00851d63c93ce7e08b6b21d97b26673448bee55a99a99906ff6c7",
+  "dna/expression.py": "9c080a071976e2bdeac7246c69a8b97b7eb7b7345bf7ca3ffee2de17f9135bf9",
+  "dna/genome.py": "d371297549aa993e904adb826e2ab6b063fa0be20802ff487fcc09a9f46deabd",
+  "dna/lenia_fitness.py": "359e086d8176675095f9f1187b88ffb64bfeb34815b9d0f537013cd5bec6e3bc",
+  "dna/store.py": "7b12e43348e81ab8fa1f1302a8409603168ad24d63a9b8ef25c058934b40829b",
+  "tools/run_cell_m4_m7.py": "089f0e5c38b316c7fb458f5a9908551d63fd04e2e94581333a489e56c9fb8035",
+  "tools/cell_sim_supervisor.sh": "528816534c081f48dbf48068ea39e260d201f3eed767041dc7b571cd40cb1417"
+ }
+}

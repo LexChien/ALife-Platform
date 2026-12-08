@@ -1,0 +1,244 @@
+{
+  "schema_version": "2.0",
+  "total_score": 0.81987603189163,
+  "accepted": true,
+  "failure_reasons": [],
+  "acceptance": {
+    "min_sustain_ratio": 0.25,
+    "min_consecutive_ratio": 0.25,
+    "min_consecutive_frames": 2,
+    "max_fragment_fraction": 0.35,
+    "max_centroid_jump_fraction": 0.2,
+    "min_mass_retention": 0.6,
+    "min_total_score": 0.5
+  },
+  "phase_order_valid": true,
+  "expected_component_sequence": [
+    1,
+    2,
+    1
+  ],
+  "actual_component_sequence": [
+    1,
+    2,
+    1
+  ],
+  "phases": [
+    {
+      "name": "birth",
+      "frame_index": 4,
+      "frame_range": [
+        0,
+        29
+      ],
+      "target_components": 1,
+      "score": 0.7667990291819853,
+      "sustain_ratio": 1.0,
+      "qualified_sustain_ratio": 1.0,
+      "longest_target_run": 30,
+      "longest_qualified_run": 30,
+      "required_consecutive_frames": 8,
+      "fragment_fraction": 0.0,
+      "accepted": true,
+      "failure_reasons": [],
+      "stats": {
+        "num_components": 1,
+        "dominant_num_components": 1,
+        "largest_area": 351.0,
+        "second_area": 0.0,
+        "dominant_mass_ratio": 1.0,
+        "largest_centroid": [
+          61.623931884765625,
+          61.18803405761719
+        ],
+        "second_centroid": null,
+        "centroid_distance": null,
+        "foreground_fraction": 0.02142333984375,
+        "raw_foreground_area": 351.0,
+        "raw_foreground_fraction": 0.02142333984375,
+        "filtered_foreground_area": 351.0,
+        "discarded_foreground_area": 0.0,
+        "discarded_fragment_fraction": 0.0,
+        "largest_radius": 7.520522459087575,
+        "largest_circularity_proxy": 1.9754280610272126,
+        "dominant_component_threshold": 105.3,
+        "dominant_components": [
+          {
+            "area": 351.0,
+            "centroid": [
+              61.623931884765625,
+              61.18803405761719
+            ],
+            "radius": 7.520522459087575,
+            "circularity_proxy": 1.9754280610272126
+          }
+        ],
+        "components": [
+          {
+            "area": 351.0,
+            "centroid": [
+              61.623931884765625,
+              61.18803405761719
+            ],
+            "radius": 7.520522459087575,
+            "circularity_proxy": 1.9754280610272126
+          }
+        ]
+      }
+    },
+    {
+      "name": "split",
+      "frame_index": 40,
+      "frame_range": [
+        30,
+        59
+      ],
+      "target_components": 2,
+      "score": 0.8688545420513628,
+      "sustain_ratio": 0.8666666666666667,
+      "qualified_sustain_ratio": 0.8666666666666667,
+      "longest_target_run": 26,
+      "longest_qualified_run": 26,
+      "required_consecutive_frames": 8,
+      "fragment_fraction": 0.0,
+      "accepted": true,
+      "failure_reasons": [],
+      "stats": {
+        "num_components": 2,
+        "dominant_num_components": 2,
+        "largest_area": 356.0,
+        "second_area": 350.0,
+        "dominant_mass_ratio": 0.5042492917847026,
+        "largest_centroid": [
+          107.07865142822266,
+          61.308990478515625
+        ],
+        "second_centroid": [
+          32.099998474121094,
+          62.97999954223633
+        ],
+        "centroid_distance": 74.99727108437106,
+        "foreground_fraction": 0.0430908203125,
+        "raw_foreground_area": 706.0,
+        "raw_foreground_fraction": 0.0430908203125,
+        "filtered_foreground_area": 706.0,
+        "discarded_foreground_area": 0.0,
+        "discarded_fragment_fraction": 0.0,
+        "largest_radius": 7.637100623909619,
+        "largest_circularity_proxy": 1.9428671252565006,
+        "dominant_component_threshold": 106.8,
+        "dominant_components": [
+          {
+            "area": 356.0,
+            "centroid": [
+              107.07865142822266,
+              61.308990478515625
+            ],
+            "radius": 7.637100623909619,
+            "circularity_proxy": 1.9428671252565006
+          },
+          {
+            "area": 350.0,
+            "centroid": [
+              32.099998474121094,
+              62.97999954223633
+            ],
+            "radius": 8.193091427071204,
+            "circularity_proxy": 1.6596731544900365
+          }
+        ],
+        "components": [
+          {
+            "area": 356.0,
+            "centroid": [
+              107.07865142822266,
+              61.308990478515625
+            ],
+            "radius": 7.637100623909619,
+            "circularity_proxy": 1.9428671252565006
+          },
+          {
+            "area": 350.0,
+            "centroid": [
+              32.099998474121094,
+              62.97999954223633
+            ],
+            "radius": 8.193091427071204,
+            "circularity_proxy": 1.6596731544900365
+          }
+        ]
+      }
+    },
+    {
+      "name": "fusion",
+      "frame_index": 67,
+      "frame_range": [
+        60,
+        89
+      ],
+      "target_components": 1,
+      "score": 0.807648354388298,
+      "sustain_ratio": 0.7666666666666667,
+      "qualified_sustain_ratio": 0.7666666666666667,
+      "longest_target_run": 23,
+      "longest_qualified_run": 23,
+      "required_consecutive_frames": 8,
+      "fragment_fraction": 0.0,
+      "accepted": true,
+      "failure_reasons": [],
+      "stats": {
+        "num_components": 1,
+        "dominant_num_components": 1,
+        "largest_area": 393.0,
+        "second_area": 0.0,
+        "dominant_mass_ratio": 1.0,
+        "largest_centroid": [
+          63.17811584472656,
+          66.05597686767578
+        ],
+        "second_centroid": null,
+        "centroid_distance": null,
+        "foreground_fraction": 0.02398681640625,
+        "raw_foreground_area": 393.0,
+        "raw_foreground_fraction": 0.02398681640625,
+        "filtered_foreground_area": 393.0,
+        "discarded_foreground_area": 0.0,
+        "discarded_fragment_fraction": 0.0,
+        "largest_radius": 9.826781940775264,
+        "largest_circularity_proxy": 1.29544816334133,
+        "dominant_component_threshold": 117.89999999999999,
+        "dominant_components": [
+          {
+            "area": 393.0,
+            "centroid": [
+              63.17811584472656,
+              66.05597686767578
+            ],
+            "radius": 9.826781940775264,
+            "circularity_proxy": 1.29544816334133
+          }
+        ],
+        "components": [
+          {
+            "area": 393.0,
+            "centroid": [
+              63.17811584472656,
+              66.05597686767578
+            ],
+            "radius": 9.826781940775264,
+            "circularity_proxy": 1.29544816334133
+          }
+        ]
+      }
+    }
+  ],
+  "continuity_score": 1.0,
+  "continuity": {
+    "score": 1.0,
+    "accepted": true,
+    "events": [],
+    "max_centroid_jump": 16.968903996320634,
+    "max_allowed_jump": 25.6,
+    "minimum_mass_retention": 0.6853582554517134
+  }
+}

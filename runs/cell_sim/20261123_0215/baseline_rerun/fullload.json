@@ -1,0 +1,44 @@
+{
+  "wall_time_s": 282.0290536698885,
+  "cpu": {
+    "processes": 6,
+    "n_runs": 900,
+    "wall_time_s": 282.0200046938844,
+    "cells_divided": 900,
+    "doubling_time_median_s": 6304.0,
+    "doubling_time_min_s": 6208.0,
+    "doubling_time_max_s": 6410.0
+  },
+  "gpu": [
+    {
+      "error": "AcceleratorError(\"CUDA error: out of memory\\nSearch for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect"
+    },
+    {
+      "device": "cuda",
+      "cuda_used": true,
+      "batch": 16384,
+      "steps_simulated": 6442,
+      "sim_time_s": 6442.0,
+      "wall_time_s": 72.17528511490673,
+      "cells_divided": 16384,
+      "doubling_time_median_s": 6306.0,
+      "doubling_time_min_s": 6158.0,
+      "doubling_time_max_s": 6442.0,
+      "max_closure_error": 0.0
+    },
+    {
+      "device": "cuda",
+      "cuda_used": true,
+      "batch": 16384,
+      "steps_simulated": 6462,
+      "sim_time_s": 6462.0,
+      "wall_time_s": 72.6973679587245,
+      "cells_divided": 16384,
+      "doubling_time_median_s": 6306.0,
+      "doubling_time_min_s": 6172.0,
+      "doubling_time_max_s": 6462.0,
+      "max_closure_error": 0.0
+    }
+  ],
+  "total_cells_simulated": 50052
+}

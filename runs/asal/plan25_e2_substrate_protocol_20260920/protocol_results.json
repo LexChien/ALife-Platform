@@ -1,0 +1,78 @@
+{
+  "schema_version": "plan25-e2-1",
+  "created_at": "2026-09-20T14:25:15+08:00",
+  "purpose": "Frozen multi-seed NCA/Lenia protocol for Plan 25 E2",
+  "limits": [
+    "NCA uses Distill-style local perception with untrained random weights unless weights_path set",
+    "Lenia uses FFT ring kernel + Gaussian growth; default patch is not a curated persistent species",
+    "Matched tiny search budget; not a claim of biological cell quality"
+  ],
+  "n_ok": 4,
+  "n_total": 4,
+  "rows": [
+    {
+      "config": "configs/asal/nca_baseline.yaml",
+      "profile": null,
+      "seed": 11,
+      "run_dir": "runs/asal/20260920-142509",
+      "elapsed_sec": 2.762423515319824,
+      "best_score": 0.6892799132130027,
+      "substrate": "nca",
+      "gif": "runs/asal/20260920-142509/best.gif",
+      "png": "runs/asal/20260920-142509/best.png",
+      "num_frames": 64,
+      "narrative_accepted": null,
+      "label": "nca",
+      "ok": true,
+      "error": null
+    },
+    {
+      "config": "configs/asal/nca_baseline.yaml",
+      "profile": null,
+      "seed": 21,
+      "run_dir": "runs/asal/20260920-142512",
+      "elapsed_sec": 2.5211524963378906,
+      "best_score": 0.6865388148118132,
+      "substrate": "nca",
+      "gif": "runs/asal/20260920-142512/best.gif",
+      "png": "runs/asal/20260920-142512/best.png",
+      "num_frames": 64,
+      "narrative_accepted": null,
+      "label": "nca",
+      "ok": true,
+      "error": null
+    },
+    {
+      "config": "configs/asal/lenia_baseline.yaml",
+      "profile": null,
+      "seed": 11,
+      "run_dir": "runs/asal/20260920-142514",
+      "elapsed_sec": 0.6059780120849609,
+      "best_score": 0.7356461717667626,
+      "substrate": "lenia",
+      "gif": "runs/asal/20260920-142514/best.gif",
+      "png": "runs/asal/20260920-142514/best.png",
+      "num_frames": 64,
+      "narrative_accepted": null,
+      "label": "lenia",
+      "ok": true,
+      "error": null
+    },
+    {
+      "config": "configs/asal/lenia_baseline.yaml",
+      "profile": null,
+      "seed": 21,
+      "run_dir": "runs/asal/20260920-142515",
+      "elapsed_sec": 0.6128685474395752,
+      "best_score": 0.7164443724143539,
+      "substrate": "lenia",
+      "gif": "runs/asal/20260920-142515/best.gif",
+      "png": "runs/asal/20260920-142515/best.png",
+      "num_frames": 64,
+      "narrative_accepted": null,
+      "label": "lenia",
+      "ok": true,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "runtime_profile": {
+    "device": "cpu",
+    "precision": "fp32",
+    "backend": "local"
+  },
+  "tracking": {
+    "enabled": false
+  },
+  "prompt": "a biological cell",
+  "foundation_model": {
+    "name": "morphology_judge_stub",
+    "params": {}
+  },
+  "substrate": {
+    "name": "nca",
+    "params": {
+      "size": 64,
+      "channels": 8,
+      "hidden": 12,
+      "rule_seed": 0
+    }
+  },
+  "runtime": {
+    "steps": 64,
+    "substeps": 1
+  },
+  "search": {
+    "seed": 11,
+    "iters": 2,
+    "pop": 4,
+    "keep": 4,
+    "sigma": 0.01,
+    "theta_low": [
+      0.1,
+      0.04,
+      0.002,
+      0.005,
+      0.75
+    ],
+    "theta_high": [
+      0.2,
+      0.08,
+      0.01,
+      0.03,
+      1.0
+    ]
+  }
+}

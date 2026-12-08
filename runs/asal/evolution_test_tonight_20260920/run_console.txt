@@ -1,0 +1,11 @@
+Q1_RUN profile=cpu_tiny seed=11
+[asal/evo] gen=2 best=0.5417
+Q1_DONE seed=11 valid=True accepted=True score=0.5460691899623591 seq=[0.051, 0.194, 0.582, 0.988] dir=runs/asal/20260920-204647
+Q1_RUN profile=cpu_tiny seed=21
+[asal/evo] gen=2 best=0.8332
+Q1_DONE seed=21 valid=True accepted=True score=0.9101446421927001 seq=[0.049, 0.152, 0.518, 0.77] dir=runs/asal/20260920-204748
+Q1_RUN profile=cpu_tiny seed=31
+[asal/evo] gen=2 best=0.6992
+Q1_DONE seed=31 valid=True accepted=True score=0.7234283583712915 seq=[0.038, 0.193, 0.516, 0.786] dir=runs/asal/20260920-204847
+Q1_RESULTS runs/asal/evolution_test_tonight_20260920/q1_cpu_tiny_results.json
+EXIT:0

@@ -1,0 +1,46 @@
+{
+  "samples": 99,
+  "cpu_cores": 6,
+  "cpu_load_mean_pct_per_core": [
+    66.8,
+    68.0,
+    66.9,
+    65.9,
+    71.7,
+    72.3
+  ],
+  "cpu_load_max_pct_per_core": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "cpu_load_mean_pct_all": 68.6,
+  "cpu_freq_mean_mhz_per_core": [
+    1567,
+    1585,
+    1591,
+    1585,
+    1321,
+    1321
+  ],
+  "cpu_freq_max_mhz_per_core": [
+    1728,
+    1728,
+    1728,
+    1728,
+    1728,
+    1728
+  ],
+  "gpu_gr3d_mean_pct": 28.1,
+  "gpu_gr3d_max_pct": 86.0,
+  "ram_used_max_mb": 4311.0,
+  "ram_total_mb": 7620.0,
+  "swap_used_max_mb": 919.0,
+  "tj_max_c": 56.218,
+  "gpu_temp_max_c": 54.031,
+  "vdd_in_mean_mw": 8520,
+  "vdd_in_max_mw": 10214.0
+}

@@ -1,0 +1,50 @@
+{
+  "mode": "asal_target",
+  "prompt": "a biological cell",
+  "best_score": 0.6957166187958604,
+  "best_theta": [
+    0.17299644702208186,
+    0.044349442874759,
+    0.00915123336228065,
+    0.02642885617682074,
+    0.7912716543988068
+  ],
+  "num_frames": 100,
+  "seed": 11,
+  "foundation_model": "morphology_judge_stub",
+  "substrate": "nca",
+  "morphology_judge": null,
+  "morphology_weight": 0.0,
+  "search_iters": 2,
+  "search_pop": 4,
+  "search_keep": 4,
+  "gif": "best.gif",
+  "mp4": "best.mp4",
+  "mp4_error": null,
+  "raw_trajectory": "trajectory.npz",
+  "resolved_config": "resolved_config.json",
+  "simulation_states": "simulation_states.npz",
+  "substrate_stats": "substrate_stats.json",
+  "substrate_final_stats": {
+    "mean_cell_mass": 0.023135196417570114,
+    "active_cells": 821,
+    "rule": "local_sobel_mlp_with_diffusion_growth_prior",
+    "weights_loaded": false
+  },
+  "scores": "scores.json",
+  "replay_manifest": "replay_manifest.json",
+  "replay_matches": true,
+  "score_components": {
+    "semantic": 0.6957166187958604,
+    "morphology": null,
+    "narrative": null
+  },
+  "narrative_enabled": false,
+  "narrative_summary": null,
+  "trajectory_stats": null,
+  "narrative_keyframes": {},
+  "narrative_score": null,
+  "narrative_phase_order_valid": null,
+  "narrative_accepted": null,
+  "narrative_failure_reasons": []
+}

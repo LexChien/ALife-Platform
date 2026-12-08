@@ -1,0 +1,4 @@
+2026-11-23 02:52:09 attempt 1
+2026-11-23 03:09:51 supervisor and orchestrator stopped by Andreeva (PIDs 163251,163256 and its CPU pool) for the M4 root-cause fix; restarting
+2026-11-23 03:09:51 attempt 1
+2026-11-23 03:36:24 supervisor+orchestrator+CPU pool stopped by Andreeva (PIDs 164776 164780 164786 164787 164798-164802): root cause found — adenylate (ATP+ADP) pool is halved at every division and never re-made, so lineages slow down every generation (M4 gen0/1/2 = 6420/9240/11760 s). Run superseded; see log/2026-11-23/.

@@ -1,0 +1,116 @@
+{
+  "title": "Cancer multicohort progression 1→2→3→4",
+  "disclaimer_zh": "視覺敘事隱喻，非醫學模型；boids 多 cohort 控制器。",
+  "config": "configs/asal/target_cancer_cell_multicohort_narrative.yaml",
+  "story_arc": [
+    "initiation(1)",
+    "proliferation(2)",
+    "colony_expansion(3)",
+    "metastasis(4)"
+  ],
+  "aggregate": {
+    "n_valid": 2,
+    "n_accepted": 2,
+    "n_total": 2
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "run_dir": "runs/asal/20260917-132026",
+      "accepted": true,
+      "sequence": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "narrative_score": 0.8654298251859185,
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_cell_multicohort_20260917/seed_11/best.gif",
+        "best.png": "runs/asal/cancer_cell_multicohort_20260917/seed_11/best.png",
+        "best.mp4": "runs/asal/cancer_cell_multicohort_20260917/seed_11/best.mp4"
+      },
+      "keyframes": {
+        "phase1_initiation.png": "runs/asal/cancer_cell_multicohort_20260917/seed_11/phase_keyframes/phase1_initiation.png",
+        "phase2_proliferation.png": "runs/asal/cancer_cell_multicohort_20260917/seed_11/phase_keyframes/phase2_proliferation.png",
+        "phase3_colony_expansion.png": "runs/asal/cancer_cell_multicohort_20260917/seed_11/phase_keyframes/phase3_colony_expansion.png",
+        "phase4_metastasis.png": "runs/asal/cancer_cell_multicohort_20260917/seed_11/phase_keyframes/phase4_metastasis.png"
+      },
+      "phases": [
+        {
+          "name": "initiation",
+          "target": 1,
+          "accepted": true,
+          "score": 0.7670683019301471
+        },
+        {
+          "name": "proliferation",
+          "target": 2,
+          "accepted": true,
+          "score": 0.8696881935929021
+        },
+        {
+          "name": "colony_expansion",
+          "target": 3,
+          "accepted": true,
+          "score": 0.8941012976883236
+        },
+        {
+          "name": "metastasis",
+          "target": 4,
+          "accepted": true,
+          "score": 0.9035626399319424
+        }
+      ]
+    },
+    {
+      "seed": 21,
+      "run_dir": "runs/asal/20260917-132106",
+      "accepted": true,
+      "sequence": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "narrative_score": 0.8510730044022009,
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_cell_multicohort_20260917/seed_21/best.gif",
+        "best.png": "runs/asal/cancer_cell_multicohort_20260917/seed_21/best.png",
+        "best.mp4": "runs/asal/cancer_cell_multicohort_20260917/seed_21/best.mp4"
+      },
+      "keyframes": {
+        "phase1_initiation.png": "runs/asal/cancer_cell_multicohort_20260917/seed_21/phase_keyframes/phase1_initiation.png",
+        "phase2_proliferation.png": "runs/asal/cancer_cell_multicohort_20260917/seed_21/phase_keyframes/phase2_proliferation.png",
+        "phase3_colony_expansion.png": "runs/asal/cancer_cell_multicohort_20260917/seed_21/phase_keyframes/phase3_colony_expansion.png",
+        "phase4_metastasis.png": "runs/asal/cancer_cell_multicohort_20260917/seed_21/phase_keyframes/phase4_metastasis.png"
+      },
+      "phases": [
+        {
+          "name": "initiation",
+          "target": 1,
+          "accepted": true,
+          "score": 0.75
+        },
+        {
+          "name": "proliferation",
+          "target": 2,
+          "accepted": true,
+          "score": 0.8504573170731707
+        },
+        {
+          "name": "colony_expansion",
+          "target": 3,
+          "accepted": true,
+          "score": 0.8786872948752557
+        },
+        {
+          "name": "metastasis",
+          "target": 4,
+          "accepted": true,
+          "score": 0.8959561713836477
+        }
+      ]
+    }
+  ]
+}

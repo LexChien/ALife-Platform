@@ -1,0 +1,2796 @@
+{
+  "rows": [
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed11",
+      "seed": 11,
+      "elapsed_seconds": 20.66964755905792,
+      "accepted": true,
+      "narrative_score": 0.8279090735205153,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8333333333333334,
+          "longest_qualified_run": 25,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8333333333333334,
+          "longest_qualified_run": 25,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8333333333333334,
+            "longest_consecutive": 25
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.8333333333333334,
+            "longest_consecutive": 25
+          }
+        ],
+        "minimum_mass_retention": 0.6845425867507886,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 17.815354476048643,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6845425867507886
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8145126958777333,
+        "recorded_score": 0.8145126958777333,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed21",
+      "seed": 21,
+      "elapsed_seconds": 20.255290282075293,
+      "accepted": false,
+      "narrative_score": 0.7922849730682964,
+      "failure_reasons": [
+        "continuity:body_mass_loss"
+      ],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.5906040268456376,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 0.9843400447427294,
+        "accepted": false,
+        "events": [
+          {
+            "frame_index": 70,
+            "reason": "body_mass_loss",
+            "retained_ratio": 0.5906040268456376
+          }
+        ],
+        "max_centroid_jump": 12.60518079242382,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.5906040268456376
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.7871782782974602,
+        "recorded_score": 0.7871782782974602,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": false,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed31",
+      "seed": 31,
+      "elapsed_seconds": 23.142828640993685,
+      "accepted": true,
+      "narrative_score": 0.8290062782430927,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": false,
+            "coverage": 0.8,
+            "longest_consecutive": 10
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 26
+          }
+        ],
+        "minimum_mass_retention": 0.7099236641221374,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 14.630799384435683,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.7099236641221374
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8148310313856918,
+        "recorded_score": 0.8148310313856918,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed41",
+      "seed": 41,
+      "elapsed_seconds": 23.144181789946742,
+      "accepted": true,
+      "narrative_score": 0.8180970299024766,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9333333333333333,
+          "longest_qualified_run": 28,
+          "fragment_fraction": 0.018181818181818188,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8333333333333334,
+            "longest_consecutive": 18
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          }
+        ],
+        "minimum_mass_retention": 0.653179190751445,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 15.973703885818372,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.653179190751445
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8053002245425025,
+        "recorded_score": 0.8053002245425025,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed51",
+      "seed": 51,
+      "elapsed_seconds": 22.87791628402192,
+      "accepted": true,
+      "narrative_score": 0.8197531854976602,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8333333333333334,
+          "longest_qualified_run": 19,
+          "fragment_fraction": 0.021810250817884458,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": false,
+            "coverage": 0.6666666666666666,
+            "longest_consecutive": 8
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 26
+          }
+        ],
+        "minimum_mass_retention": 0.6753022452504318,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 14.11457325285754,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6753022452504318
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8080427859730674,
+        "recorded_score": 0.8080427859730674,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed61",
+      "seed": 61,
+      "elapsed_seconds": 21.46455740300007,
+      "accepted": true,
+      "narrative_score": 0.8186500767964326,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 16,
+          "fragment_fraction": 0.034682080924855474,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 16
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.6812749003984063,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 11.323564761229015,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6812749003984063
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.808403592370318,
+        "recorded_score": 0.808403592370318,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed71",
+      "seed": 71,
+      "elapsed_seconds": 21.939580083009787,
+      "accepted": true,
+      "narrative_score": 0.8195143757454875,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9333333333333333,
+          "longest_qualified_run": 28,
+          "fragment_fraction": 0.03438113948919452,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": false,
+            "coverage": 0.8333333333333334,
+            "longest_consecutive": 10
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.8,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.6333333333333333,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 15.466850462281377,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6333333333333333
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8091117804357253,
+        "recorded_score": 0.8091117804357253,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed81",
+      "seed": 81,
+      "elapsed_seconds": 19.613052653963678,
+      "accepted": true,
+      "narrative_score": 0.8106182701655581,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.6810035842293907,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.190349568935783,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6810035842293907
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8012431621478194,
+        "recorded_score": 0.8012431621478194,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed91",
+      "seed": 91,
+      "elapsed_seconds": 20.663590582902543,
+      "accepted": true,
+      "narrative_score": 0.8146076501005509,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 26
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.6195652173913043,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 17.658589866517787,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6195652173913043
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8043901295026274,
+        "recorded_score": 0.8043901295026274,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed101",
+      "seed": 101,
+      "elapsed_seconds": 21.505980181973428,
+      "accepted": true,
+      "narrative_score": 0.81987603189163,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 26
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.6853582554517134,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 16.968903996320634,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6853582554517134
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.80935660174799,
+        "recorded_score": 0.80935660174799,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed111",
+      "seed": 111,
+      "elapsed_seconds": 22.881688616005704,
+      "accepted": true,
+      "narrative_score": 0.8151422004556477,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 19,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": false,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 10
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          }
+        ],
+        "minimum_mass_retention": 0.6304985337243402,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 16.161768218205,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6304985337243402
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8044707276826264,
+        "recorded_score": 0.8044707276826264,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/boids_baseline_seed121",
+      "seed": 121,
+      "elapsed_seconds": 19.739951783092692,
+      "accepted": true,
+      "narrative_score": 0.8154953548878354,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": false,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.6611842105263158,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.769590675129615,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6611842105263158
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.804617948676807,
+        "recorded_score": 0.804617948676807,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "avg_speed": 3.0,
+        "malignant_fraction": 0.0,
+        "normal_fraction": 1.0,
+        "conversion_events": 0,
+        "infection_enabled": false
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed11",
+      "seed": 11,
+      "elapsed_seconds": 4.691808552015573,
+      "accepted": true,
+      "narrative_score": 0.8349451443761757,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.9240506329113924,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.330156550233475,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9240506329113924
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8143844945580928,
+        "recorded_score": 0.8143844945580928,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7187089184272765,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed21",
+      "seed": 21,
+      "elapsed_seconds": 4.756285742041655,
+      "accepted": true,
+      "narrative_score": 0.8363521538734466,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.924,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.375167930601648,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.924
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8153718996170791,
+        "recorded_score": 0.8153718996170791,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.6923429120180631,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed31",
+      "seed": 31,
+      "elapsed_seconds": 4.829924481920898,
+      "accepted": true,
+      "narrative_score": 0.8379442971738157,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.8666666666666667,
+            "longest_consecutive": 26
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.930628272251309,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.597962931986787,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.930628272251309
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8163992530944273,
+        "recorded_score": 0.8163992530944273,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7988073157499689,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed41",
+      "seed": 41,
+      "elapsed_seconds": 4.719077551970258,
+      "accepted": true,
+      "narrative_score": 0.8340953380282303,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7,
+          "longest_qualified_run": 21,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7,
+            "longest_consecutive": 21
+          }
+        ],
+        "minimum_mass_retention": 0.9165487977369166,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.14932158087822,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9165487977369166
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8138030925168167,
+        "recorded_score": 0.8138030925168167,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7963017570835959,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed51",
+      "seed": 51,
+      "elapsed_seconds": 4.7427817499265075,
+      "accepted": true,
+      "narrative_score": 0.8343331252882678,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.9220430107526881,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.260511874192845,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9220430107526881
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8139706487166454,
+        "recorded_score": 0.8139706487166454,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.738528846073644,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed61",
+      "seed": 61,
+      "elapsed_seconds": 4.79159547900781,
+      "accepted": true,
+      "narrative_score": 0.8391298350335683,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.9393173198482933,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.980960702460981,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9393173198482933
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8172916701464874,
+        "recorded_score": 0.8172916701464874,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7855547836298372,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed71",
+      "seed": 71,
+      "elapsed_seconds": 4.802685756003484,
+      "accepted": true,
+      "narrative_score": 0.8362722188538002,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.9314868804664723,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.525463300126795,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9314868804664723
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8152719265498012,
+        "recorded_score": 0.8152719265498012,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.8797711939589241,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed81",
+      "seed": 81,
+      "elapsed_seconds": 4.738300872035325,
+      "accepted": true,
+      "narrative_score": 0.835593783751396,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.9415584415584416,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.503711816785598,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9415584415584416
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8148288048804961,
+        "recorded_score": 0.8148288048804961,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.7031548106437643,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed91",
+      "seed": 91,
+      "elapsed_seconds": 4.80649050406646,
+      "accepted": true,
+      "narrative_score": 0.8375336976534571,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.927536231884058,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.706267036775383,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.927536231884058
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8161631313522464,
+        "recorded_score": 0.8161631313522464,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.8357055954353659,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed101",
+      "seed": 101,
+      "elapsed_seconds": 4.82872322795447,
+      "accepted": true,
+      "narrative_score": 0.8365471062252214,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.9298245614035088,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.739227775887066,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9298245614035088
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8155098998588659,
+        "recorded_score": 0.8155098998588659,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.739810129201485,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed111",
+      "seed": 111,
+      "elapsed_seconds": 4.792913528042845,
+      "accepted": true,
+      "narrative_score": 0.8354904754898582,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7333333333333333,
+            "longest_consecutive": 22
+          }
+        ],
+        "minimum_mass_retention": 0.9344262295081968,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.272935523518179,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9344262295081968
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8147676159446426,
+        "recorded_score": 0.8147676159446426,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.5906800759898332,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/asal/plan37_d1_depth_20261002-071655/controlled_cells_seed121",
+      "seed": 121,
+      "elapsed_seconds": 4.8610523419920355,
+      "accepted": true,
+      "narrative_score": 0.8371052735582325,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "strict_clean_gate": {
+        "accepted": true,
+        "phases": [
+          {
+            "name": "birth",
+            "accepted": true,
+            "coverage": 1.0,
+            "longest_consecutive": 30
+          },
+          {
+            "name": "split",
+            "accepted": true,
+            "coverage": 0.9,
+            "longest_consecutive": 27
+          },
+          {
+            "name": "fusion",
+            "accepted": true,
+            "coverage": 0.7666666666666667,
+            "longest_consecutive": 23
+          }
+        ],
+        "minimum_mass_retention": 0.9329758713136729,
+        "policy": {
+          "min_phase_coverage": 0.65,
+          "min_consecutive_ratio": 0.5,
+          "max_fragment_fraction": 0.1,
+          "min_mass_retention": 0.8
+        }
+      },
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.619948878689504,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9329758713136729
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8158910593470539,
+        "recorded_score": 0.8158910593470539,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": true,
+        "frame_count": 90,
+        "fps": 8.0,
+        "duration_seconds": 11.25,
+        "contact_sheet": "decoded_video_contact_sheet.png"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.6682248264415229,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    }
+  ]
+}

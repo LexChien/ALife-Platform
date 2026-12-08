@@ -1,0 +1,142 @@
+{
+  "created": "2026-09-17",
+  "purpose": "cell-feel review package; primary data under runs/asal",
+  "profile": "cpu_tiny",
+  "config": "configs/asal/target_cell_fusion_narrative.yaml",
+  "aggregate": {
+    "n_valid": 3,
+    "n_accepted": 3,
+    "n_total": 3
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "run_dir": "runs/asal/20260917-021843",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "actual_component_sequence": [
+        1,
+        2,
+        1
+      ],
+      "narrative_score": 0.8298682264690165,
+      "artifacts": {
+        "best.gif": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_11/best.gif",
+          "bytes": 38076,
+          "source_run": "runs/asal/20260917-021843"
+        },
+        "best.png": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_11/best.png",
+          "bytes": 1506,
+          "source_run": "runs/asal/20260917-021843"
+        },
+        "best.mp4": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_11/best.mp4",
+          "bytes": 6928,
+          "source_run": "runs/asal/20260917-021843"
+        },
+        "phase_keyframes": {
+          "phase1_birth.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_11/phase_keyframes/phase1_birth.png",
+            "bytes": 2144
+          },
+          "phase2_split.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_11/phase_keyframes/phase2_split.png",
+            "bytes": 4556
+          },
+          "phase3_fusion.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_11/phase_keyframes/phase3_fusion.png",
+            "bytes": 2574
+          }
+        }
+      }
+    },
+    {
+      "seed": 21,
+      "run_dir": "runs/asal/20260917-021912",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "actual_component_sequence": [
+        1,
+        2,
+        1
+      ],
+      "narrative_score": 0.8197558437703502,
+      "artifacts": {
+        "best.gif": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_21/best.gif",
+          "bytes": 32939,
+          "source_run": "runs/asal/20260917-021912"
+        },
+        "best.png": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_21/best.png",
+          "bytes": 931,
+          "source_run": "runs/asal/20260917-021912"
+        },
+        "best.mp4": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_21/best.mp4",
+          "bytes": 9192,
+          "source_run": "runs/asal/20260917-021912"
+        },
+        "phase_keyframes": {
+          "phase1_birth.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_21/phase_keyframes/phase1_birth.png",
+            "bytes": 1919
+          },
+          "phase2_split.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_21/phase_keyframes/phase2_split.png",
+            "bytes": 4579
+          },
+          "phase3_fusion.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_21/phase_keyframes/phase3_fusion.png",
+            "bytes": 1834
+          }
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "run_dir": "runs/asal/20260917-021941",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "actual_component_sequence": [
+        1,
+        2,
+        1
+      ],
+      "narrative_score": 0.8235785554684227,
+      "artifacts": {
+        "best.gif": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_31/best.gif",
+          "bytes": 37970,
+          "source_run": "runs/asal/20260917-021941"
+        },
+        "best.png": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_31/best.png",
+          "bytes": 1427,
+          "source_run": "runs/asal/20260917-021941"
+        },
+        "best.mp4": {
+          "path": "runs/asal/cell_feel_review_20260917/seed_31/best.mp4",
+          "bytes": 11563,
+          "source_run": "runs/asal/20260917-021941"
+        },
+        "phase_keyframes": {
+          "phase1_birth.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_31/phase_keyframes/phase1_birth.png",
+            "bytes": 1905
+          },
+          "phase2_split.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_31/phase_keyframes/phase2_split.png",
+            "bytes": 4850
+          },
+          "phase3_fusion.png": {
+            "path": "runs/asal/cell_feel_review_20260917/seed_31/phase_keyframes/phase3_fusion.png",
+            "bytes": 2728
+          }
+        }
+      }
+    }
+  ]
+}

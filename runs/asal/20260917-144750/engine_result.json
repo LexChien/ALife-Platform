@@ -1,0 +1,58 @@
+{
+  "mode": "asal_target",
+  "prompt": "malignant contact-conversion of normal tissue: healthy field, malignant seeding, neighbor conversion, tissue takeover (visual metaphor; not viral infection biology)",
+  "best_score": 0.833237242751364,
+  "best_theta": [
+    1.8528426770730417,
+    1.7454993139391173,
+    2.0,
+    101.37689643628687,
+    3.163804474140945
+  ],
+  "num_frames": 64,
+  "seed": 21,
+  "foundation_model": "morphology_judge_stub",
+  "substrate": "boids",
+  "morphology_judge": null,
+  "morphology_weight": 0.0,
+  "search_iters": 2,
+  "search_pop": 4,
+  "search_keep": 4,
+  "gif": "best.gif",
+  "mp4": "best.mp4",
+  "mp4_error": null,
+  "raw_trajectory": "trajectory.npz",
+  "resolved_config": "resolved_config.json",
+  "simulation_states": "simulation_states.npz",
+  "substrate_stats": "substrate_stats.json",
+  "substrate_final_stats": {
+    "avg_speed": 3.5,
+    "malignant_fraction": 1.0,
+    "normal_fraction": 0.0,
+    "conversion_events": 152,
+    "infection_enabled": true
+  },
+  "scores": "scores.json",
+  "replay_manifest": "replay_manifest.json",
+  "replay_matches": true,
+  "score_components": {
+    "semantic": 0.5256076449860195,
+    "morphology": null,
+    "narrative": 0.9101446421927001
+  },
+  "narrative_enabled": true,
+  "narrative_summary": "narrative_summary.json",
+  "trajectory_stats": "trajectory_morphology.json",
+  "narrative_keyframes": {
+    "healthy_tissue": "phase_keyframes/phase1_healthy_tissue.png",
+    "malignant_seeding": "phase_keyframes/phase2_malignant_seeding.png",
+    "contact_conversion": "phase_keyframes/phase3_contact_conversion.png",
+    "tissue_takeover": "phase_keyframes/phase4_tissue_takeover.png"
+  },
+  "narrative_score": 0.9101446421927001,
+  "narrative_phase_order_valid": true,
+  "narrative_accepted": false,
+  "narrative_failure_reasons": [
+    "continuity:body_mass_loss"
+  ]
+}

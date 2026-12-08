@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "system": "asal",
+  "mode": "asal_target",
+  "config_path": "configs/asal/target_cancer_infection_conversion_narrative.yaml",
+  "run_dir": "runs/asal/20260917-144534",
+  "started_at": "2026-09-17T14:45:34+08:00",
+  "completed_at": "2026-09-17T14:46:33+08:00",
+  "run_elapsed_seconds": 59.0,
+  "artifacts": {
+    "image": "best.png",
+    "gif": "best.gif",
+    "mp4": "best.mp4",
+    "narrative_summary": "narrative_summary.json",
+    "trajectory_stats": "trajectory_morphology.json",
+    "raw_trajectory": "trajectory.npz",
+    "resolved_config": "resolved_config.json",
+    "scores": "scores.json",
+    "replay_manifest": "replay_manifest.json"
+  },
+  "metrics": {
+    "best_score": 0.5512365720184151,
+    "num_frames": 64,
+    "search_iters": 2,
+    "search_pop": 4,
+    "search_keep": 4,
+    "replay_matches": true,
+    "narrative_accepted": true,
+    "q1_elapsed_sec": 59.05265998840332,
+    "q1_requested_seed": 21,
+    "q1_profile": "cpu_tiny"
+  },
+  "details": {
+    "prompt": "malignant contact-conversion of normal tissue: healthy field, malignant seeding, neighbor conversion, tissue takeover (visual metaphor; not viral infection biology)",
+    "best_theta": [
+      0.13543429528694076,
+      0.664942124464493,
+      1.4287120584871233,
+      52.03278817117407,
+      4.110340280895268
+    ],
+    "foundation_model": "morphology_judge_stub",
+    "substrate": "boids",
+    "runtime": {
+      "device_request": "cpu",
+      "resolved_device": "cpu",
+      "precision": "fp32",
+      "backend": "local"
+    },
+    "active_profile": "cpu_tiny",
+    "narrative_enabled": true,
+    "narrative_keyframes": {
+      "healthy_tissue": "phase_keyframes/phase1_healthy_tissue.png",
+      "malignant_seeding": "phase_keyframes/phase2_malignant_seeding.png",
+      "contact_conversion": "phase_keyframes/phase3_contact_conversion.png",
+      "tissue_takeover": "phase_keyframes/phase4_tissue_takeover.png"
+    },
+    "narrative_score": 0.5430386839667096,
+    "narrative_phase_order_valid": true,
+    "narrative_failure_reasons": [],
+    "seed": 21,
+    "score_components": {
+      "semantic": 0.584028124225237,
+      "morphology": null,
+      "narrative": 0.5430386839667096
+    },
+    "mp4_error": null
+  }
+}

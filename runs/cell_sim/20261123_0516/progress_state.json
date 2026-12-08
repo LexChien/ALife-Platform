@@ -1,0 +1,77 @@
+{
+ "stages": {
+  "min_validation": {
+   "frac": 1.0,
+   "note": "done in 99 s",
+   "updated": "2026-11-23 05:17:53"
+  },
+  "fullload_v2": {
+   "frac": 1.0,
+   "note": "done in 59 s",
+   "updated": "2026-11-23 05:18:52"
+  },
+  "FULLLOAD_V2": {
+   "frac": 1.0,
+   "note": "t=6600s",
+   "updated": "2026-11-23 05:18:52"
+  },
+  "m5_cpu": {
+   "frac": 1.0,
+   "note": "192/192 founder trees (depth 5)",
+   "updated": "2026-11-23 06:27:25"
+  },
+  "dt_validation": {
+   "frac": 1.0,
+   "note": "done in 9 s",
+   "updated": "2026-11-23 05:19:01"
+  },
+  "m4": {
+   "frac": 1.0,
+   "note": "done in 3816 s",
+   "updated": "2026-11-23 06:22:37"
+  },
+  "M4": {
+   "frac": 1.0,
+   "note": "generation 12/12, not_ready=0",
+   "updated": "2026-11-23 06:22:37"
+  },
+  "p8": {
+   "frac": 1.0,
+   "note": "done in 23 s",
+   "updated": "2026-11-23 06:23:01"
+  },
+  "P8": {
+   "frac": 1.0,
+   "note": "t=9600/9600s",
+   "updated": "2026-11-23 06:23:01"
+  },
+  "p7": {
+   "frac": 1.0,
+   "note": "done in 32 s",
+   "updated": "2026-11-23 06:23:33"
+  },
+  "P7": {
+   "frac": 1.0,
+   "note": "t=38200/38200s",
+   "updated": "2026-11-23 06:23:33"
+  },
+  "m6": {
+   "frac": 1.0,
+   "note": "done in 8195 s",
+   "updated": "2026-11-23 08:40:08"
+  },
+  "M6": {
+   "frac": 1.0,
+   "note": "evolved_mu0: min generations 20.0/20",
+   "updated": "2026-11-23 08:40:08"
+  },
+  "report": {
+   "frac": 1.0,
+   "note": "gates.json written; run `python -m cell.report <run> --verify` for M7",
+   "updated": "2026-11-23 08:40:40"
+  }
+ },
+ "errors": [],
+ "cpu": "cpu finished at 2026-11-23 08:40:37",
+ "current": "report"
+}

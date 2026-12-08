@@ -1,0 +1,52 @@
+{
+ "stages": {
+  "min_validation": {
+   "frac": 1.0,
+   "note": "done in 79 s",
+   "updated": "2026-11-29 09:42:55"
+  },
+  "fullload_v2": {
+   "frac": 1.0,
+   "note": "done in 60 s",
+   "updated": "2026-11-29 09:43:55"
+  },
+  "m5_cpu": {
+   "frac": 1.0,
+   "note": "192/192 founder trees (depth 5)",
+   "updated": "2026-11-29 10:51:24"
+  },
+  "dt_validation": {
+   "frac": 1.0,
+   "note": "done in 10 s",
+   "updated": "2026-11-29 09:44:05"
+  },
+  "m4": {
+   "frac": 1.0,
+   "note": "done in 6971 s",
+   "updated": "2026-11-29 11:40:16"
+  },
+  "p8": {
+   "frac": 1.0,
+   "note": "done in 39 s",
+   "updated": "2026-11-29 11:40:55"
+  },
+  "p7": {
+   "frac": 1.0,
+   "note": "done in 54 s",
+   "updated": "2026-11-29 11:41:49"
+  },
+  "m6": {
+   "frac": 0.0,
+   "note": "SKIPPED in this run (--stages); not run, not passed",
+   "updated": "2026-11-29 11:41:49"
+  },
+  "report": {
+   "frac": 1.0,
+   "note": "gates.json written; run `python -m cell.report <run> --verify` for M7",
+   "updated": "2026-11-29 11:42:42"
+  }
+ },
+ "errors": [],
+ "cpu": "cpu finished at 2026-11-29 11:42:35",
+ "current": "report"
+}

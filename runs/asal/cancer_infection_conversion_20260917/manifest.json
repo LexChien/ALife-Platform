@@ -1,0 +1,96 @@
+{
+  "title": "Malignant contact-conversion of normal tissue",
+  "disclaimer_zh": "視覺敘事：惡性細胞經接觸轉化鄰近正常細胞。不是病毒感染，也不是臨床病理模型。",
+  "disclaimer_en": "Visual metaphor of contact conversion / microenvironmental takeover. Not viral infection biology; not a clinical model.",
+  "color_legend": "cyan/blue = normal tissue; orange/red = malignant (converted)",
+  "story_arc": [
+    "healthy_tissue",
+    "malignant_seeding",
+    "contact_conversion",
+    "tissue_takeover"
+  ],
+  "metric": "malignant_fraction (nondecreasing)",
+  "config": "configs/asal/target_cancer_infection_conversion_narrative.yaml",
+  "aggregate": {
+    "n_accepted": 3,
+    "n_valid": 3,
+    "n_total": 3
+  },
+  "seeds": [
+    {
+      "requested_seed": 11,
+      "run_dir": "runs/asal/20260917-144650",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.5460691899623591,
+      "actual_component_sequence": [
+        0.051,
+        0.194,
+        0.582,
+        0.988
+      ],
+      "failure_reasons": [],
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_infection_conversion_20260917/seed_11/best.gif",
+        "best.png": "runs/asal/cancer_infection_conversion_20260917/seed_11/best.png",
+        "best.mp4": "runs/asal/cancer_infection_conversion_20260917/seed_11/best.mp4"
+      },
+      "keyframes": {
+        "phase1_healthy_tissue.png": "runs/asal/cancer_infection_conversion_20260917/seed_11/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding.png": "runs/asal/cancer_infection_conversion_20260917/seed_11/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion.png": "runs/asal/cancer_infection_conversion_20260917/seed_11/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover.png": "runs/asal/cancer_infection_conversion_20260917/seed_11/phase_keyframes/phase4_tissue_takeover.png"
+      }
+    },
+    {
+      "requested_seed": 21,
+      "run_dir": "runs/asal/20260917-144750",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.9101446421927001,
+      "actual_component_sequence": [
+        0.049,
+        0.152,
+        0.518,
+        0.77
+      ],
+      "failure_reasons": [],
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_infection_conversion_20260917/seed_21/best.gif",
+        "best.png": "runs/asal/cancer_infection_conversion_20260917/seed_21/best.png",
+        "best.mp4": "runs/asal/cancer_infection_conversion_20260917/seed_21/best.mp4"
+      },
+      "keyframes": {
+        "phase1_healthy_tissue.png": "runs/asal/cancer_infection_conversion_20260917/seed_21/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding.png": "runs/asal/cancer_infection_conversion_20260917/seed_21/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion.png": "runs/asal/cancer_infection_conversion_20260917/seed_21/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover.png": "runs/asal/cancer_infection_conversion_20260917/seed_21/phase_keyframes/phase4_tissue_takeover.png"
+      }
+    },
+    {
+      "requested_seed": 31,
+      "run_dir": "runs/asal/20260917-144849",
+      "narrative_accepted": true,
+      "phase_order_valid": true,
+      "narrative_score": 0.7234283583712915,
+      "actual_component_sequence": [
+        0.038,
+        0.193,
+        0.516,
+        0.786
+      ],
+      "failure_reasons": [],
+      "artifacts": {
+        "best.gif": "runs/asal/cancer_infection_conversion_20260917/seed_31/best.gif",
+        "best.png": "runs/asal/cancer_infection_conversion_20260917/seed_31/best.png",
+        "best.mp4": "runs/asal/cancer_infection_conversion_20260917/seed_31/best.mp4"
+      },
+      "keyframes": {
+        "phase1_healthy_tissue.png": "runs/asal/cancer_infection_conversion_20260917/seed_31/phase_keyframes/phase1_healthy_tissue.png",
+        "phase2_malignant_seeding.png": "runs/asal/cancer_infection_conversion_20260917/seed_31/phase_keyframes/phase2_malignant_seeding.png",
+        "phase3_contact_conversion.png": "runs/asal/cancer_infection_conversion_20260917/seed_31/phase_keyframes/phase3_contact_conversion.png",
+        "phase4_tissue_takeover.png": "runs/asal/cancer_infection_conversion_20260917/seed_31/phase_keyframes/phase4_tissue_takeover.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "system": "asal",
+  "mode": "asal_target",
+  "config_path": "configs/asal/target_cancer_cell_multicohort_narrative.yaml",
+  "run_dir": "runs/asal/20260917-132026",
+  "started_at": "2026-09-17T13:20:26+08:00",
+  "completed_at": "2026-09-17T13:21:06+08:00",
+  "run_elapsed_seconds": 40.0,
+  "artifacts": {
+    "image": "best.png",
+    "gif": "best.gif",
+    "mp4": "best.mp4",
+    "narrative_summary": "narrative_summary.json",
+    "trajectory_stats": "trajectory_morphology.json",
+    "raw_trajectory": "trajectory.npz",
+    "resolved_config": "resolved_config.json",
+    "scores": "scores.json",
+    "replay_manifest": "replay_manifest.json"
+  },
+  "metrics": {
+    "best_score": 0.8347632186424181,
+    "num_frames": 64,
+    "search_iters": 2,
+    "search_pop": 4,
+    "search_keep": 4,
+    "replay_matches": true,
+    "narrative_accepted": true,
+    "q1_elapsed_sec": 39.58624053001404,
+    "q1_requested_seed": 11,
+    "q1_profile": "cpu_tiny"
+  },
+  "details": {
+    "prompt": "cancer cell multicohort progression: one transformed mass becomes many colonies (initiation→proliferation→colony_expansion→metastasis); visual metaphor only",
+    "best_theta": [
+      0.9908855960983781,
+      0.0,
+      0.9521332167461818,
+      121.5661856302864,
+      5.6947244590232025
+    ],
+    "foundation_model": "morphology_judge_stub",
+    "substrate": "boids",
+    "runtime": {
+      "device_request": "cpu",
+      "resolved_device": "cpu",
+      "precision": "fp32",
+      "backend": "local"
+    },
+    "active_profile": "cpu_tiny",
+    "narrative_enabled": true,
+    "narrative_keyframes": {
+      "initiation": "phase_keyframes/phase1_initiation.png",
+      "proliferation": "phase_keyframes/phase2_proliferation.png",
+      "colony_expansion": "phase_keyframes/phase3_colony_expansion.png",
+      "metastasis": "phase_keyframes/phase4_metastasis.png"
+    },
+    "narrative_score": 0.8654298251859185,
+    "narrative_phase_order_valid": true,
+    "narrative_failure_reasons": [],
+    "seed": 11,
+    "score_components": {
+      "semantic": 0.7120967924684162,
+      "morphology": null,
+      "narrative": 0.8654298251859185
+    },
+    "mp4_error": null
+  }
+}

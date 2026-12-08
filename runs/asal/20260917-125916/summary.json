@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "system": "asal",
+  "mode": "asal_target",
+  "config_path": "configs/asal/target_cancer_cell_narrative.yaml",
+  "run_dir": "runs/asal/20260917-125916",
+  "started_at": "2026-09-17T12:59:16+08:00",
+  "completed_at": "2026-09-17T12:59:56+08:00",
+  "run_elapsed_seconds": 40.0,
+  "artifacts": {
+    "image": "best.png",
+    "gif": "best.gif",
+    "mp4": "best.mp4",
+    "narrative_summary": "narrative_summary.json",
+    "trajectory_stats": "trajectory_morphology.json",
+    "raw_trajectory": "trajectory.npz",
+    "resolved_config": "resolved_config.json",
+    "scores": "scores.json",
+    "replay_manifest": "replay_manifest.json"
+  },
+  "metrics": {
+    "best_score": 0.8513264728463135,
+    "num_frames": 64,
+    "search_iters": 2,
+    "search_pop": 4,
+    "search_keep": 4,
+    "replay_matches": true,
+    "narrative_accepted": true,
+    "q1_elapsed_sec": 39.81748080253601,
+    "q1_requested_seed": 21,
+    "q1_profile": "cpu_tiny"
+  },
+  "details": {
+    "prompt": "cancer cell progression narrative: initiation of a single transformed cell, uncontrolled proliferation into two masses, invasive outward spread, then distant metastatic colonization",
+    "best_theta": [
+      1.7256883267611782,
+      1.7866519775810321,
+      1.9984090615555303,
+      101.3515759364712,
+      3.036382120524419
+    ],
+    "foundation_model": "morphology_judge_stub",
+    "substrate": "boids",
+    "runtime": {
+      "device_request": "cpu",
+      "resolved_device": "cpu",
+      "precision": "fp32",
+      "backend": "local"
+    },
+    "active_profile": "cpu_tiny",
+    "narrative_enabled": true,
+    "narrative_keyframes": {
+      "initiation": "phase_keyframes/phase1_initiation.png",
+      "proliferation": "phase_keyframes/phase2_proliferation.png",
+      "invasion": "phase_keyframes/phase3_invasion.png",
+      "metastasis": "phase_keyframes/phase4_metastasis.png"
+    },
+    "narrative_score": 0.8794246596212268,
+    "narrative_phase_order_valid": true,
+    "narrative_failure_reasons": [],
+    "seed": 21,
+    "score_components": {
+      "semantic": 0.7389337257466599,
+      "morphology": null,
+      "narrative": 0.8794246596212268
+    },
+    "mp4_error": null
+  }
+}

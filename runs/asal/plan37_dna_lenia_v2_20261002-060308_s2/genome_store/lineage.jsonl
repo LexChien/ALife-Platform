@@ -1,0 +1,366 @@
+{"genome_id": "g-2e9a8f07f31b6e7e", "parents": [], "generation": 0, "fitness": 1.3269202912747489, "op": null, "recorded_at": "2026-10-01T22:03:08.277423+00:00"}
+{"genome_id": "g-11fd785743a8a68e", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.355764+00:00"}
+{"genome_id": "g-d9d92b5e5cc92582", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 1.3256708432348272, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.432681+00:00"}
+{"genome_id": "g-275e773e8908d5fd", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.511387+00:00"}
+{"genome_id": "g-3adca7e82a0f249f", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.588928+00:00"}
+{"genome_id": "g-231290aff2965562", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.666727+00:00"}
+{"genome_id": "g-68ec459e110f2f20", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": -0.04055989583333338, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.745665+00:00"}
+{"genome_id": "g-cdc3f7b3167e7f74", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.822342+00:00"}
+{"genome_id": "g-4fc5cd3f805ca6ae", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.899446+00:00"}
+{"genome_id": "g-8d40b63a6044e451", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": -0.04381510416666671, "op": "mutate", "recorded_at": "2026-10-01T22:03:08.976473+00:00"}
+{"genome_id": "g-25b770ae6c8f1fbb", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.054949+00:00"}
+{"genome_id": "g-a7e9baf42a079113", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 1.3067100390536113, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.133321+00:00"}
+{"genome_id": "g-827229f0eb07018e", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.214757+00:00"}
+{"genome_id": "g-aaa1ceaf04cd7ad9", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 1.2645354497966828, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.293339+00:00"}
+{"genome_id": "g-33aab8c4fe9e564f", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 1.317015432356772, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.370616+00:00"}
+{"genome_id": "g-9f4b3591b0338dd3", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": -0.11803385416666672, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.449784+00:00"}
+{"genome_id": "g-03054afbca4bb9a2", "parents": ["g-11fd785743a8a68e"], "generation": 2, "fitness": -0.22871093750000004, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.525972+00:00"}
+{"genome_id": "g-d7e23fefa6f24533", "parents": ["g-3adca7e82a0f249f"], "generation": 2, "fitness": -0.5275390625, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.604495+00:00"}
+{"genome_id": "g-65f126a35ec7d4af", "parents": ["g-3adca7e82a0f249f"], "generation": 2, "fitness": -0.03893229166666671, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.682878+00:00"}
+{"genome_id": "g-fff304a1ad607ab4", "parents": ["g-3adca7e82a0f249f", "g-33aab8c4fe9e564f"], "generation": 3, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.760359+00:00"}
+{"genome_id": "g-6ed69d833bddf6bc", "parents": ["g-d9d92b5e5cc92582", "g-11fd785743a8a68e"], "generation": 3, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.837577+00:00"}
+{"genome_id": "g-b106de4844418fc2", "parents": ["g-3adca7e82a0f249f", "g-11fd785743a8a68e"], "generation": 3, "fitness": 1.2220686098998925, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.917128+00:00"}
+{"genome_id": "g-0d73257ac3376916", "parents": ["g-3adca7e82a0f249f"], "generation": 2, "fitness": 1.2543887092569077, "op": "mutate", "recorded_at": "2026-10-01T22:03:09.995097+00:00"}
+{"genome_id": "g-b0a98ace70deaae4", "parents": ["g-a7e9baf42a079113"], "generation": 2, "fitness": 1.1974707296781781, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.072114+00:00"}
+{"genome_id": "g-18e6b5a206f88aee", "parents": ["g-d9d92b5e5cc92582"], "generation": 2, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.149134+00:00"}
+{"genome_id": "g-372483309feeec84", "parents": ["g-33aab8c4fe9e564f"], "generation": 2, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.227570+00:00"}
+{"genome_id": "g-e8cd5cee1ba84117", "parents": ["g-3adca7e82a0f249f"], "generation": 2, "fitness": 0.38765487328874837, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.305263+00:00"}
+{"genome_id": "g-642c148caeb91d29", "parents": ["g-a7e9baf42a079113", "g-3adca7e82a0f249f"], "generation": 3, "fitness": 1.2382645336061362, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.385494+00:00"}
+{"genome_id": "g-7e7bf71109b9360e", "parents": ["g-aaa1ceaf04cd7ad9", "g-33aab8c4fe9e564f"], "generation": 3, "fitness": 1.1845906901249863, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.465880+00:00"}
+{"genome_id": "g-17b0c468cfeabe78", "parents": ["g-d9d92b5e5cc92582"], "generation": 2, "fitness": 1.2445664017549884, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.544632+00:00"}
+{"genome_id": "g-d921ad4ddbf69280", "parents": ["g-b0a98ace70deaae4"], "generation": 3, "fitness": 1.249433624346912, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.623014+00:00"}
+{"genome_id": "g-188a6f9b5127d9cd", "parents": ["g-0d73257ac3376916"], "generation": 3, "fitness": 1.2397667901671579, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.701936+00:00"}
+{"genome_id": "g-72907acb8f15648a", "parents": ["g-642c148caeb91d29"], "generation": 4, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.779575+00:00"}
+{"genome_id": "g-8f77910101faf26c", "parents": ["g-d9d92b5e5cc92582"], "generation": 2, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.857517+00:00"}
+{"genome_id": "g-319189ed43cd098f", "parents": ["g-0d73257ac3376916"], "generation": 3, "fitness": 1.2465725202079672, "op": "mutate", "recorded_at": "2026-10-01T22:03:10.936055+00:00"}
+{"genome_id": "g-89cae9e388822388", "parents": ["g-7e7bf71109b9360e", "g-d9d92b5e5cc92582"], "generation": 5, "fitness": 1.0119257239511883, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.016167+00:00"}
+{"genome_id": "g-d6fae51decd1ce7d", "parents": ["g-0d73257ac3376916"], "generation": 3, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.096896+00:00"}
+{"genome_id": "g-1f23030904a12ce6", "parents": ["g-642c148caeb91d29", "g-0d73257ac3376916"], "generation": 5, "fitness": 1.2418699441491672, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.176906+00:00"}
+{"genome_id": "g-b683dff68cbaab35", "parents": ["g-0d73257ac3376916", "g-b0a98ace70deaae4"], "generation": 4, "fitness": 1.2094179410659738, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.254838+00:00"}
+{"genome_id": "g-4edf664b3e9d8101", "parents": ["g-17b0c468cfeabe78"], "generation": 3, "fitness": 1.247110252152303, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.331843+00:00"}
+{"genome_id": "g-c2129ad9104051bc", "parents": ["g-b106de4844418fc2"], "generation": 4, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.419175+00:00"}
+{"genome_id": "g-77d061e4af6dd854", "parents": ["g-2e9a8f07f31b6e7e", "g-b0a98ace70deaae4"], "generation": 4, "fitness": 1.2637911663375438, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.496724+00:00"}
+{"genome_id": "g-988ae901f715afd2", "parents": ["g-17b0c468cfeabe78", "g-d9d92b5e5cc92582"], "generation": 4, "fitness": 1.35455729178491, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.574569+00:00"}
+{"genome_id": "g-f7366ac15f1d1e9c", "parents": ["g-b0a98ace70deaae4", "g-b106de4844418fc2"], "generation": 5, "fitness": 1.2311570739693674, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.652689+00:00"}
+{"genome_id": "g-cc3981f5823260b4", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 1.2868331734087206, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.730445+00:00"}
+{"genome_id": "g-b88b8768c50ace6b", "parents": ["g-1f23030904a12ce6"], "generation": 6, "fitness": 1.3236229086231261, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.809076+00:00"}
+{"genome_id": "g-2bcc34196c8b87dc", "parents": ["g-319189ed43cd098f"], "generation": 4, "fitness": 1.239131978025134, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.889791+00:00"}
+{"genome_id": "g-b0032e1ba579e858", "parents": ["g-77d061e4af6dd854"], "generation": 5, "fitness": 1.2090946635533275, "op": "mutate", "recorded_at": "2026-10-01T22:03:11.967977+00:00"}
+{"genome_id": "g-0700de824d83579c", "parents": ["g-319189ed43cd098f", "g-77d061e4af6dd854"], "generation": 6, "fitness": 1.2648329107035632, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.045816+00:00"}
+{"genome_id": "g-24fc5a7479e13def", "parents": ["g-319189ed43cd098f"], "generation": 4, "fitness": 1.281823042065523, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.123972+00:00"}
+{"genome_id": "g-719dc08649b8fa16", "parents": ["g-d921ad4ddbf69280", "g-2e9a8f07f31b6e7e"], "generation": 5, "fitness": 1.2992464334818687, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.202684+00:00"}
+{"genome_id": "g-0693a22e287164b3", "parents": ["g-4edf664b3e9d8101"], "generation": 4, "fitness": 1.3371754453273759, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.285493+00:00"}
+{"genome_id": "g-1fe852b21013009e", "parents": ["g-d921ad4ddbf69280"], "generation": 4, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.362947+00:00"}
+{"genome_id": "g-91383fa5fce135a2", "parents": ["g-d9d92b5e5cc92582"], "generation": 2, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.442279+00:00"}
+{"genome_id": "g-b9b3907323712c4e", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 1.196134710141946, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.519530+00:00"}
+{"genome_id": "g-4c1e334380c68090", "parents": ["g-1f23030904a12ce6"], "generation": 6, "fitness": 1.323399040089256, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.597011+00:00"}
+{"genome_id": "g-6265fba0441d0133", "parents": ["g-77d061e4af6dd854"], "generation": 5, "fitness": 1.2208836743268647, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.675869+00:00"}
+{"genome_id": "g-2b926e382437c36c", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.753436+00:00"}
+{"genome_id": "g-e6ae7b4f946b7fba", "parents": ["g-4c1e334380c68090"], "generation": 7, "fitness": 1.3412086997231938, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.830648+00:00"}
+{"genome_id": "g-f28ff6cf56b6d378", "parents": ["g-4c1e334380c68090"], "generation": 7, "fitness": 1.267325142095278, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.909033+00:00"}
+{"genome_id": "g-591144c99a15a3da", "parents": ["g-b88b8768c50ace6b", "g-cc3981f5823260b4"], "generation": 8, "fitness": 1.3514455325023231, "op": "mutate", "recorded_at": "2026-10-01T22:03:12.986823+00:00"}
+{"genome_id": "g-d9bff64a421ecd02", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.064037+00:00"}
+{"genome_id": "g-2a861b23942f9a5d", "parents": ["g-2e9a8f07f31b6e7e"], "generation": 1, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.140794+00:00"}
+{"genome_id": "g-8494168e0f5cc4fc", "parents": ["g-b88b8768c50ace6b"], "generation": 7, "fitness": 1.2242300206398464, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.219617+00:00"}
+{"genome_id": "g-2bb7616ff92aebb4", "parents": ["g-cc3981f5823260b4"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.296895+00:00"}
+{"genome_id": "g-1d0b71a4113e60ac", "parents": ["g-719dc08649b8fa16", "g-0693a22e287164b3"], "generation": 7, "fitness": 1.2519908253074992, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.375194+00:00"}
+{"genome_id": "g-52ed78a2798d82f7", "parents": ["g-0693a22e287164b3"], "generation": 5, "fitness": 1.3944811971380113, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.453324+00:00"}
+{"genome_id": "g-49934c7a0673cfd9", "parents": ["g-4c1e334380c68090"], "generation": 7, "fitness": 1.2250863907857552, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.530400+00:00"}
+{"genome_id": "g-56acb939793503cd", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 1.239828145513959, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.608342+00:00"}
+{"genome_id": "g-08efa87d95d665d1", "parents": ["g-b88b8768c50ace6b", "g-24fc5a7479e13def"], "generation": 8, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.684865+00:00"}
+{"genome_id": "g-74868607f3d2aed0", "parents": ["g-b88b8768c50ace6b"], "generation": 7, "fitness": 1.331600709142627, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.761783+00:00"}
+{"genome_id": "g-f57f50d4d43f9698", "parents": ["g-988ae901f715afd2", "g-b88b8768c50ace6b"], "generation": 8, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.838503+00:00"}
+{"genome_id": "g-c6cdd2e23afc3fde", "parents": ["g-e6ae7b4f946b7fba", "g-74868607f3d2aed0"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.915619+00:00"}
+{"genome_id": "g-64d449535f6910fc", "parents": ["g-f28ff6cf56b6d378"], "generation": 8, "fitness": 1.2958044289909834, "op": "mutate", "recorded_at": "2026-10-01T22:03:13.992383+00:00"}
+{"genome_id": "g-8b6f93599758d5c0", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.43671804557069, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.069511+00:00"}
+{"genome_id": "g-0b9be879821be8ce", "parents": ["g-e6ae7b4f946b7fba"], "generation": 8, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.146899+00:00"}
+{"genome_id": "g-ef79ed3830bbdf9e", "parents": ["g-1d0b71a4113e60ac", "g-0693a22e287164b3"], "generation": 9, "fitness": 1.3964015129755272, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.225370+00:00"}
+{"genome_id": "g-c84b9db9d3c99543", "parents": ["g-591144c99a15a3da"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.303013+00:00"}
+{"genome_id": "g-8f1d971734365d86", "parents": ["g-988ae901f715afd2", "g-52ed78a2798d82f7"], "generation": 7, "fitness": 1.3719733641253613, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.382935+00:00"}
+{"genome_id": "g-1c20ad5b031d6516", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.460226+00:00"}
+{"genome_id": "g-6a6ec266c333a958", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 1.301090380642566, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.544400+00:00"}
+{"genome_id": "g-f475288bd35d6988", "parents": ["g-1d0b71a4113e60ac"], "generation": 8, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.623043+00:00"}
+{"genome_id": "g-18b319cd781b9a76", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.701442+00:00"}
+{"genome_id": "g-22d59ca051e54d39", "parents": ["g-e6ae7b4f946b7fba"], "generation": 8, "fitness": 1.4722228728447184, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.883399+00:00"}
+{"genome_id": "g-e089b0a08657100f", "parents": ["g-0693a22e287164b3"], "generation": 5, "fitness": 0.48430473969713034, "op": "mutate", "recorded_at": "2026-10-01T22:03:14.972244+00:00"}
+{"genome_id": "g-ecfa511658787e1c", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.053952+00:00"}
+{"genome_id": "g-8c80f31d19e9bb4b", "parents": ["g-64d449535f6910fc"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.173994+00:00"}
+{"genome_id": "g-b5d96957d0cb719b", "parents": ["g-988ae901f715afd2"], "generation": 5, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.265963+00:00"}
+{"genome_id": "g-ed738c50bd8108c4", "parents": ["g-22d59ca051e54d39", "g-ef79ed3830bbdf9e"], "generation": 11, "fitness": 1.3275540716165604, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.657008+00:00"}
+{"genome_id": "g-f00f962ad0d76e13", "parents": ["g-64d449535f6910fc"], "generation": 9, "fitness": 1.2662823085831796, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.854476+00:00"}
+{"genome_id": "g-78b30cb38c62f699", "parents": ["g-6a6ec266c333a958"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:15.942406+00:00"}
+{"genome_id": "g-cf515657efd7846b", "parents": ["g-6a6ec266c333a958", "g-988ae901f715afd2"], "generation": 7, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.050244+00:00"}
+{"genome_id": "g-09374d770225c57d", "parents": ["g-ef79ed3830bbdf9e"], "generation": 10, "fitness": 1.4145879221011162, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.134882+00:00"}
+{"genome_id": "g-6e6c4328d4aa8b4c", "parents": ["g-64d449535f6910fc", "g-8f1d971734365d86"], "generation": 10, "fitness": 1.2526188864009178, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.225288+00:00"}
+{"genome_id": "g-9afab6bd7eec377c", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.343617+00:00"}
+{"genome_id": "g-618ed7ae4ba82e1a", "parents": ["g-64d449535f6910fc"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.463760+00:00"}
+{"genome_id": "g-f188d199d96eeaaa", "parents": ["g-8f1d971734365d86"], "generation": 8, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.542873+00:00"}
+{"genome_id": "g-d946ed74f78aad84", "parents": ["g-6a6ec266c333a958"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.622107+00:00"}
+{"genome_id": "g-ce09437d2cc95e81", "parents": ["g-64d449535f6910fc"], "generation": 9, "fitness": 1.3241253862600109, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.701632+00:00"}
+{"genome_id": "g-0d1e424e406cd72f", "parents": ["g-52ed78a2798d82f7"], "generation": 6, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.779512+00:00"}
+{"genome_id": "g-869ad98e2784519b", "parents": ["g-f00f962ad0d76e13", "g-09374d770225c57d"], "generation": 12, "fitness": 1.3024798563799773, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.857411+00:00"}
+{"genome_id": "g-9f4e1250d200055d", "parents": ["g-6e6c4328d4aa8b4c"], "generation": 11, "fitness": 1.292013844566436, "op": "mutate", "recorded_at": "2026-10-01T22:03:16.984091+00:00"}
+{"genome_id": "g-d1b6f1d122f84ad3", "parents": ["g-8c80f31d19e9bb4b"], "generation": 10, "fitness": 1.31491168209483, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.064076+00:00"}
+{"genome_id": "g-b77f6ccc96ed4179", "parents": ["g-ce09437d2cc95e81", "g-f00f962ad0d76e13"], "generation": 11, "fitness": 1.3763703430855616, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.146389+00:00"}
+{"genome_id": "g-d2ca09161f7784f1", "parents": ["g-6e6c4328d4aa8b4c"], "generation": 11, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.225781+00:00"}
+{"genome_id": "g-18c4375be2bfd4ed", "parents": ["g-ed738c50bd8108c4"], "generation": 12, "fitness": 1.344316883570943, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.303754+00:00"}
+{"genome_id": "g-b04d241b87d2a98b", "parents": ["g-ce09437d2cc95e81", "g-6e6c4328d4aa8b4c"], "generation": 12, "fitness": 1.289166475971688, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.381807+00:00"}
+{"genome_id": "g-962f39a59dcea367", "parents": ["g-ed738c50bd8108c4", "g-22d59ca051e54d39"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.459991+00:00"}
+{"genome_id": "g-2c2999d84c63aa13", "parents": ["g-09374d770225c57d"], "generation": 11, "fitness": -0.055859375000000044, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.540035+00:00"}
+{"genome_id": "g-3d01154af749026f", "parents": ["g-09374d770225c57d"], "generation": 11, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.618350+00:00"}
+{"genome_id": "g-3c1e82148ae895fa", "parents": ["g-8c80f31d19e9bb4b"], "generation": 10, "fitness": 1.3385509677606062, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.695270+00:00"}
+{"genome_id": "g-90065949ddb4544f", "parents": ["g-ce09437d2cc95e81", "g-6e6c4328d4aa8b4c"], "generation": 12, "fitness": 1.284500597700186, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.773192+00:00"}
+{"genome_id": "g-ed6002582ff185f2", "parents": ["g-ce09437d2cc95e81"], "generation": 10, "fitness": 1.2746440187088472, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.850395+00:00"}
+{"genome_id": "g-c9b2fc638f339b94", "parents": ["g-6e6c4328d4aa8b4c"], "generation": 11, "fitness": 1.2966624626216892, "op": "mutate", "recorded_at": "2026-10-01T22:03:17.927840+00:00"}
+{"genome_id": "g-4a8884705b8b4498", "parents": ["g-18c4375be2bfd4ed"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.005458+00:00"}
+{"genome_id": "g-d61da663e79ce5cb", "parents": ["g-b77f6ccc96ed4179"], "generation": 12, "fitness": 1.3057476118048195, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.082605+00:00"}
+{"genome_id": "g-f9450048dac6e743", "parents": ["g-18c4375be2bfd4ed"], "generation": 13, "fitness": 1.3944445797251859, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.160016+00:00"}
+{"genome_id": "g-6c9e9c6f36071788", "parents": ["g-3c1e82148ae895fa"], "generation": 11, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.240504+00:00"}
+{"genome_id": "g-8f9e11c6b0f5227d", "parents": ["g-b77f6ccc96ed4179"], "generation": 12, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.320431+00:00"}
+{"genome_id": "g-c4508208d2da9e6d", "parents": ["g-3c1e82148ae895fa"], "generation": 11, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.402533+00:00"}
+{"genome_id": "g-105a66426b2d6b2c", "parents": ["g-18c4375be2bfd4ed"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.480472+00:00"}
+{"genome_id": "g-0b6363b52ba9452b", "parents": ["g-c9b2fc638f339b94"], "generation": 12, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.557263+00:00"}
+{"genome_id": "g-2990a02e06767793", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": 1.3172995189395875, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.634268+00:00"}
+{"genome_id": "g-b07d66d5229b7835", "parents": ["g-869ad98e2784519b"], "generation": 13, "fitness": 0.49749200981642994, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.712247+00:00"}
+{"genome_id": "g-cf007f301295ba57", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": 1.4602947583839863, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.789823+00:00"}
+{"genome_id": "g-c5a4e1fed5270a7d", "parents": ["g-09374d770225c57d"], "generation": 11, "fitness": 1.367614043195476, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.867418+00:00"}
+{"genome_id": "g-88d90cc63e19f724", "parents": ["g-c9b2fc638f339b94"], "generation": 12, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:18.944284+00:00"}
+{"genome_id": "g-022199a6bbeb1e02", "parents": ["g-869ad98e2784519b", "g-3c1e82148ae895fa"], "generation": 14, "fitness": 1.32253833168663, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.021786+00:00"}
+{"genome_id": "g-aef133e8950f5d2a", "parents": ["g-d61da663e79ce5cb", "g-cf007f301295ba57"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.098958+00:00"}
+{"genome_id": "g-a8e838bea42a8422", "parents": ["g-d61da663e79ce5cb", "g-f9450048dac6e743"], "generation": 15, "fitness": 1.3314775499836624, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.176681+00:00"}
+{"genome_id": "g-dfe37321fe541127", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.255062+00:00"}
+{"genome_id": "g-4057a994d5942bb2", "parents": ["g-f9450048dac6e743"], "generation": 14, "fitness": -0.01549479166666671, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.332004+00:00"}
+{"genome_id": "g-9cdd750f8329fe4d", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": 1.498728283959433, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.410315+00:00"}
+{"genome_id": "g-0b1ad7f5fbdcee43", "parents": ["g-cf007f301295ba57"], "generation": 10, "fitness": 1.424564193222668, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.487318+00:00"}
+{"genome_id": "g-bb42b7e29a6f893b", "parents": ["g-2990a02e06767793"], "generation": 10, "fitness": 1.3689940278335724, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.564151+00:00"}
+{"genome_id": "g-8f9facb169d3892d", "parents": ["g-2990a02e06767793", "g-022199a6bbeb1e02"], "generation": 16, "fitness": 1.3155497148414117, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.641265+00:00"}
+{"genome_id": "g-9ac231389b89c6fd", "parents": ["g-c5a4e1fed5270a7d"], "generation": 12, "fitness": 1.4471826265204466, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.718186+00:00"}
+{"genome_id": "g-a31a5fa4d34e3f7e", "parents": ["g-022199a6bbeb1e02"], "generation": 15, "fitness": 1.21061217581781, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.806558+00:00"}
+{"genome_id": "g-8fe54b2969a9597f", "parents": ["g-d61da663e79ce5cb"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.887133+00:00"}
+{"genome_id": "g-276507809191d6f5", "parents": ["g-c5a4e1fed5270a7d"], "generation": 12, "fitness": 1.4009320937115213, "op": "mutate", "recorded_at": "2026-10-01T22:03:19.964834+00:00"}
+{"genome_id": "g-0ee7d2888410cdb1", "parents": ["g-d61da663e79ce5cb"], "generation": 13, "fitness": 1.29514044985246, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.042198+00:00"}
+{"genome_id": "g-14514a61b3c3c943", "parents": ["g-f9450048dac6e743"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.119486+00:00"}
+{"genome_id": "g-c7e39db02aa3ba44", "parents": ["g-276507809191d6f5"], "generation": 13, "fitness": 1.5205597103487547, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.196010+00:00"}
+{"genome_id": "g-007a2ac30d4611db", "parents": ["g-9cdd750f8329fe4d"], "generation": 10, "fitness": 1.512789449063572, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.285347+00:00"}
+{"genome_id": "g-e0eac9e8ea296ee9", "parents": ["g-cf007f301295ba57", "g-22d59ca051e54d39"], "generation": 11, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.363267+00:00"}
+{"genome_id": "g-13204a1bac0c081c", "parents": ["g-bb42b7e29a6f893b", "g-0b1ad7f5fbdcee43"], "generation": 12, "fitness": 1.4625742744778112, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.442736+00:00"}
+{"genome_id": "g-2aaa810731af577c", "parents": ["g-0b1ad7f5fbdcee43", "g-22d59ca051e54d39"], "generation": 12, "fitness": 1.3655267741757984, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.522152+00:00"}
+{"genome_id": "g-3ddf99c26803ed19", "parents": ["g-9ac231389b89c6fd"], "generation": 13, "fitness": 0.8354244114208327, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.601671+00:00"}
+{"genome_id": "g-a1fb98eb0614e39e", "parents": ["g-bb42b7e29a6f893b", "g-9ac231389b89c6fd"], "generation": 14, "fitness": 1.3896931986172827, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.679471+00:00"}
+{"genome_id": "g-ab68698e94ceb915", "parents": ["g-22d59ca051e54d39", "g-a8e838bea42a8422"], "generation": 17, "fitness": 1.4195716777182597, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.759092+00:00"}
+{"genome_id": "g-08854053616ab27f", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": -0.12194010416666672, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.835617+00:00"}
+{"genome_id": "g-8f3d1f01307a65ca", "parents": ["g-9ac231389b89c6fd"], "generation": 13, "fitness": 1.3573389893210661, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.917439+00:00"}
+{"genome_id": "g-cb095e2973948be7", "parents": ["g-276507809191d6f5"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:20.995182+00:00"}
+{"genome_id": "g-16d721c11cfcdbe6", "parents": ["g-bb42b7e29a6f893b"], "generation": 11, "fitness": 1.3290986647505647, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.074175+00:00"}
+{"genome_id": "g-2811c47a6e2c39de", "parents": ["g-9ac231389b89c6fd"], "generation": 13, "fitness": 0.9117762389770766, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.151073+00:00"}
+{"genome_id": "g-d66eb6b16c31b077", "parents": ["g-22d59ca051e54d39", "g-a8e838bea42a8422"], "generation": 17, "fitness": 1.3628632556981402, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.344453+00:00"}
+{"genome_id": "g-22697e4be5ebc789", "parents": ["g-c7e39db02aa3ba44"], "generation": 14, "fitness": 1.3721417139162455, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.429951+00:00"}
+{"genome_id": "g-ecdef496f453129f", "parents": ["g-13204a1bac0c081c", "g-2aaa810731af577c"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.659967+00:00"}
+{"genome_id": "g-330b7cf0213831e3", "parents": ["g-22d59ca051e54d39", "g-ab68698e94ceb915"], "generation": 19, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.769423+00:00"}
+{"genome_id": "g-66523c5f7e5ef2ec", "parents": ["g-22d59ca051e54d39"], "generation": 9, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.875621+00:00"}
+{"genome_id": "g-fa87f5fbd462deeb", "parents": ["g-2aaa810731af577c"], "generation": 13, "fitness": 1.2872322723448202, "op": "mutate", "recorded_at": "2026-10-01T22:03:21.954307+00:00"}
+{"genome_id": "g-914bc87bc8223884", "parents": ["g-a1fb98eb0614e39e", "g-2aaa810731af577c"], "generation": 16, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.033208+00:00"}
+{"genome_id": "g-5651610a182b04b8", "parents": ["g-13204a1bac0c081c"], "generation": 13, "fitness": 2.06449478835007, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.112471+00:00"}
+{"genome_id": "g-cdf54c0935b832a0", "parents": ["g-c7e39db02aa3ba44"], "generation": 14, "fitness": 1.5264202437819812, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.190665+00:00"}
+{"genome_id": "g-fd7bcd0e267214d3", "parents": ["g-a1fb98eb0614e39e"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.311695+00:00"}
+{"genome_id": "g-3279d1513cefa4ee", "parents": ["g-2aaa810731af577c"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.427355+00:00"}
+{"genome_id": "g-b5c04c5136ca7918", "parents": ["g-13204a1bac0c081c"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.506298+00:00"}
+{"genome_id": "g-865ef354c0eec3bf", "parents": ["g-c7e39db02aa3ba44"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.584996+00:00"}
+{"genome_id": "g-31c5da62d5f3cea5", "parents": ["g-13204a1bac0c081c"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.662625+00:00"}
+{"genome_id": "g-102261de89e86b22", "parents": ["g-2aaa810731af577c"], "generation": 13, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.740405+00:00"}
+{"genome_id": "g-bde39c84328a760e", "parents": ["g-fa87f5fbd462deeb"], "generation": 14, "fitness": -0.1460286458333334, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.818969+00:00"}
+{"genome_id": "g-70bc2ef12cf7fc25", "parents": ["g-22697e4be5ebc789"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.895805+00:00"}
+{"genome_id": "g-f05c8e378df31ac4", "parents": ["g-5651610a182b04b8", "g-22697e4be5ebc789"], "generation": 16, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:22.974730+00:00"}
+{"genome_id": "g-b14bbf5fadc4a75d", "parents": ["g-fa87f5fbd462deeb", "g-c7e39db02aa3ba44"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.052833+00:00"}
+{"genome_id": "g-2b8db2349dc24e1e", "parents": ["g-330b7cf0213831e3"], "generation": 20, "fitness": 1.5488463516629507, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.130093+00:00"}
+{"genome_id": "g-9a5239fe1aae1650", "parents": ["g-22697e4be5ebc789", "g-5651610a182b04b8"], "generation": 16, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.207248+00:00"}
+{"genome_id": "g-1652b64607a015df", "parents": ["g-007a2ac30d4611db"], "generation": 11, "fitness": 1.4167829828613367, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.285013+00:00"}
+{"genome_id": "g-e266b9d14748ba2e", "parents": ["g-fa87f5fbd462deeb", "g-007a2ac30d4611db"], "generation": 15, "fitness": 1.4151663052606052, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.362051+00:00"}
+{"genome_id": "g-36ab9dccd5733988", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.135418088394183, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.440410+00:00"}
+{"genome_id": "g-b07c388e63a5c425", "parents": ["g-330b7cf0213831e3"], "generation": 20, "fitness": 1.3013033599865682, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.517936+00:00"}
+{"genome_id": "g-f4a4c779aa546aaf", "parents": ["g-fa87f5fbd462deeb"], "generation": 14, "fitness": 1.240603647439196, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.595583+00:00"}
+{"genome_id": "g-61d7d7fcb40d163c", "parents": ["g-c7e39db02aa3ba44"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.673782+00:00"}
+{"genome_id": "g-70214402811d57a0", "parents": ["g-c7e39db02aa3ba44", "g-5651610a182b04b8"], "generation": 15, "fitness": 1.4719353141314393, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.752191+00:00"}
+{"genome_id": "g-dfa05f3d6b71229b", "parents": ["g-ecdef496f453129f", "g-c7e39db02aa3ba44"], "generation": 16, "fitness": 1.4168700403829557, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.830004+00:00"}
+{"genome_id": "g-09b2eb8f9bbd225d", "parents": ["g-e266b9d14748ba2e"], "generation": 16, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.907650+00:00"}
+{"genome_id": "g-f29528eba091b645", "parents": ["g-cdf54c0935b832a0", "g-e266b9d14748ba2e"], "generation": 17, "fitness": 1.4906011860199229, "op": "mutate", "recorded_at": "2026-10-01T22:03:23.985617+00:00"}
+{"genome_id": "g-697089b0eb97be84", "parents": ["g-1652b64607a015df"], "generation": 12, "fitness": 0.9580450150701288, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.063464+00:00"}
+{"genome_id": "g-69d690469b997840", "parents": ["g-dfa05f3d6b71229b", "g-e266b9d14748ba2e"], "generation": 18, "fitness": 1.3854628844305499, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.141308+00:00"}
+{"genome_id": "g-400a8bfa1e97bfb2", "parents": ["g-1652b64607a015df"], "generation": 12, "fitness": 1.345540851419335, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.229256+00:00"}
+{"genome_id": "g-1f51cc90ee2dcd74", "parents": ["g-dfa05f3d6b71229b", "g-5651610a182b04b8"], "generation": 18, "fitness": 1.4084523632474888, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.307872+00:00"}
+{"genome_id": "g-2a5c0c39aeaa5954", "parents": ["g-5651610a182b04b8", "g-2b8db2349dc24e1e"], "generation": 22, "fitness": 1.4781721503503729, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.387732+00:00"}
+{"genome_id": "g-863c1fc163a07e08", "parents": ["g-dfa05f3d6b71229b", "g-1652b64607a015df"], "generation": 18, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.468940+00:00"}
+{"genome_id": "g-6f65daba65d5e40a", "parents": ["g-e266b9d14748ba2e"], "generation": 16, "fitness": 1.3356798077985792, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.551686+00:00"}
+{"genome_id": "g-96298481f4d20587", "parents": ["g-b07c388e63a5c425"], "generation": 21, "fitness": 1.2842442902833928, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.635511+00:00"}
+{"genome_id": "g-efb1516a1a3d8674", "parents": ["g-cdf54c0935b832a0"], "generation": 15, "fitness": 0.00839731488733486, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.715723+00:00"}
+{"genome_id": "g-c2994380877c51a9", "parents": ["g-cdf54c0935b832a0"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.794528+00:00"}
+{"genome_id": "g-f2cf2286b149bf47", "parents": ["g-2b8db2349dc24e1e", "g-1652b64607a015df"], "generation": 22, "fitness": 1.416940645042594, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.873730+00:00"}
+{"genome_id": "g-5736baf5fffa60c9", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.5063261144887736, "op": "mutate", "recorded_at": "2026-10-01T22:03:24.952982+00:00"}
+{"genome_id": "g-96053969c09d2374", "parents": ["g-f2cf2286b149bf47"], "generation": 23, "fitness": 1.3473400322793008, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.036084+00:00"}
+{"genome_id": "g-3697e92e2f9cfda7", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.116249+00:00"}
+{"genome_id": "g-2f999a11198e9126", "parents": ["g-2a5c0c39aeaa5954"], "generation": 23, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.194130+00:00"}
+{"genome_id": "g-b0206d0da03393ba", "parents": ["g-1f51cc90ee2dcd74"], "generation": 19, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.275824+00:00"}
+{"genome_id": "g-fc804642f9a1e0bb", "parents": ["g-69d690469b997840"], "generation": 19, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.352990+00:00"}
+{"genome_id": "g-de737605a7e4870c", "parents": ["g-f29528eba091b645"], "generation": 18, "fitness": 1.3497825952883067, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.433517+00:00"}
+{"genome_id": "g-97f0e682106cb8d6", "parents": ["g-f29528eba091b645"], "generation": 18, "fitness": 1.2804970500065813, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.513088+00:00"}
+{"genome_id": "g-3cc2a0ce83055ecc", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": 0.6073719901349147, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.593394+00:00"}
+{"genome_id": "g-e466bedb12d0b9a9", "parents": ["g-69d690469b997840"], "generation": 19, "fitness": 0.01251061153374961, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.676440+00:00"}
+{"genome_id": "g-1b8c535d8ca2610d", "parents": ["g-2a5c0c39aeaa5954", "g-5651610a182b04b8"], "generation": 24, "fitness": 1.4224144902370843, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.756445+00:00"}
+{"genome_id": "g-4049a63970d49c29", "parents": ["g-f2cf2286b149bf47", "g-2b8db2349dc24e1e"], "generation": 24, "fitness": 1.4775762643294368, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.834322+00:00"}
+{"genome_id": "g-904a614885614bd3", "parents": ["g-2b8db2349dc24e1e", "g-2a5c0c39aeaa5954"], "generation": 24, "fitness": -1.7088541666666668, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.914036+00:00"}
+{"genome_id": "g-6291275eca5b55fc", "parents": ["g-f29528eba091b645", "g-f2cf2286b149bf47"], "generation": 24, "fitness": 1.3855211676133246, "op": "mutate", "recorded_at": "2026-10-01T22:03:25.994072+00:00"}
+{"genome_id": "g-1c72a84fee957e3b", "parents": ["g-1f51cc90ee2dcd74", "g-f29528eba091b645"], "generation": 20, "fitness": 1.4018472781653262, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.073822+00:00"}
+{"genome_id": "g-67812f0b3bb0e33e", "parents": ["g-1b8c535d8ca2610d"], "generation": 25, "fitness": 0.3755066884347676, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.153729+00:00"}
+{"genome_id": "g-5e1dd6b384e3f021", "parents": ["g-4049a63970d49c29"], "generation": 25, "fitness": -1.3992838541666668, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.234712+00:00"}
+{"genome_id": "g-f97af2beb8254546", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.320778+00:00"}
+{"genome_id": "g-a5c399157e16cbd8", "parents": ["g-de737605a7e4870c"], "generation": 19, "fitness": 1.5314731561597272, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.400207+00:00"}
+{"genome_id": "g-2616f988d87a3c39", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.479406+00:00"}
+{"genome_id": "g-dd53f392271bd255", "parents": ["g-96053969c09d2374"], "generation": 24, "fitness": 1.3115303355685748, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.557268+00:00"}
+{"genome_id": "g-e97597c90756ba15", "parents": ["g-de737605a7e4870c"], "generation": 19, "fitness": 1.3967794766733992, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.634626+00:00"}
+{"genome_id": "g-11264d3af414c076", "parents": ["g-5651610a182b04b8", "g-4049a63970d49c29"], "generation": 26, "fitness": 0.9463992299320102, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.712331+00:00"}
+{"genome_id": "g-b72c147a684b295d", "parents": ["g-4049a63970d49c29", "g-1c72a84fee957e3b"], "generation": 26, "fitness": 1.4483816119643669, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.789650+00:00"}
+{"genome_id": "g-fe3080ebb73fdac7", "parents": ["g-96053969c09d2374"], "generation": 24, "fitness": 1.447774637179223, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.866368+00:00"}
+{"genome_id": "g-a07c926631852655", "parents": ["g-6291275eca5b55fc", "g-1c72a84fee957e3b"], "generation": 26, "fitness": 1.4729734846984215, "op": "mutate", "recorded_at": "2026-10-01T22:03:26.948422+00:00"}
+{"genome_id": "g-5db3bb5701d0524d", "parents": ["g-1b8c535d8ca2610d", "g-96053969c09d2374"], "generation": 26, "fitness": 1.389248751729692, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.028641+00:00"}
+{"genome_id": "g-b50b89d1c6eb0bcd", "parents": ["g-de737605a7e4870c"], "generation": 19, "fitness": 1.4378471705587055, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.107404+00:00"}
+{"genome_id": "g-a6d5ed1eda4b0a81", "parents": ["g-1b8c535d8ca2610d"], "generation": 25, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.186751+00:00"}
+{"genome_id": "g-79cd086afa7d691a", "parents": ["g-b72c147a684b295d", "g-e97597c90756ba15"], "generation": 28, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.270904+00:00"}
+{"genome_id": "g-c6880ba98ba466d5", "parents": ["g-e97597c90756ba15"], "generation": 20, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.353805+00:00"}
+{"genome_id": "g-07d06c325b19b541", "parents": ["g-a07c926631852655", "g-2b8db2349dc24e1e"], "generation": 28, "fitness": 1.4969419840636444, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.437026+00:00"}
+{"genome_id": "g-d0c74b8558bc1e62", "parents": ["g-b50b89d1c6eb0bcd"], "generation": 20, "fitness": 0.18523849763733125, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.524396+00:00"}
+{"genome_id": "g-b947dfd37380424a", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.5768662610762554, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.607178+00:00"}
+{"genome_id": "g-1535d85730ecee54", "parents": ["g-a07c926631852655"], "generation": 27, "fitness": 1.4205905913550094, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.687568+00:00"}
+{"genome_id": "g-5ab8427fdf7494fa", "parents": ["g-a5c399157e16cbd8"], "generation": 20, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.767258+00:00"}
+{"genome_id": "g-7035c2963da61e20", "parents": ["g-b72c147a684b295d"], "generation": 27, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.852985+00:00"}
+{"genome_id": "g-978e5f355ece21d7", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:27.934005+00:00"}
+{"genome_id": "g-e04d79c177708661", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.014749+00:00"}
+{"genome_id": "g-1fbde15032f215e1", "parents": ["g-fe3080ebb73fdac7"], "generation": 25, "fitness": -1.0945963541666668, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.101549+00:00"}
+{"genome_id": "g-73c6f43b5f5fa308", "parents": ["g-a5c399157e16cbd8", "g-fe3080ebb73fdac7"], "generation": 26, "fitness": 1.3197676888757197, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.182571+00:00"}
+{"genome_id": "g-1e2737a888aeaba0", "parents": ["g-fe3080ebb73fdac7"], "generation": 25, "fitness": 1.5476735781106736, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.264298+00:00"}
+{"genome_id": "g-48d611dbb6ce9e9c", "parents": ["g-e97597c90756ba15", "g-b50b89d1c6eb0bcd"], "generation": 21, "fitness": 1.3458836870589306, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.350626+00:00"}
+{"genome_id": "g-191145e35c664980", "parents": ["g-07d06c325b19b541"], "generation": 29, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.429503+00:00"}
+{"genome_id": "g-3ea3d73233e42c27", "parents": ["g-07d06c325b19b541", "g-5651610a182b04b8"], "generation": 30, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.509362+00:00"}
+{"genome_id": "g-8952cd99c226c2a8", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.590816+00:00"}
+{"genome_id": "g-843e3b7dd3f4fd52", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": -1.3804036458333335, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.673345+00:00"}
+{"genome_id": "g-fd66e1a288e976a6", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": -0.035351562500000044, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.754224+00:00"}
+{"genome_id": "g-abffd70243cd6441", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": 1.4002773311593835, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.834251+00:00"}
+{"genome_id": "g-c29c60aee74bb854", "parents": ["g-07d06c325b19b541"], "generation": 29, "fitness": 1.3836542704613362, "op": "mutate", "recorded_at": "2026-10-01T22:03:28.920008+00:00"}
+{"genome_id": "g-57e2908f998f03a1", "parents": ["g-5651610a182b04b8", "g-48d611dbb6ce9e9c"], "generation": 23, "fitness": 1.3287340317243082, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.001507+00:00"}
+{"genome_id": "g-0fa285ed721fa9fc", "parents": ["g-5651610a182b04b8", "g-48d611dbb6ce9e9c"], "generation": 23, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.082929+00:00"}
+{"genome_id": "g-a03ff453f4dc1b58", "parents": ["g-48d611dbb6ce9e9c"], "generation": 22, "fitness": 1.2628721884369216, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.160571+00:00"}
+{"genome_id": "g-6acc2bb61b025351", "parents": ["g-5651610a182b04b8", "g-48d611dbb6ce9e9c"], "generation": 23, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.240492+00:00"}
+{"genome_id": "g-fed5622882cae465", "parents": ["g-1e2737a888aeaba0"], "generation": 26, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.318715+00:00"}
+{"genome_id": "g-58c43f7474d7c248", "parents": ["g-1e2737a888aeaba0"], "generation": 26, "fitness": 1.3540031983379504, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.397538+00:00"}
+{"genome_id": "g-34e615e748094bbe", "parents": ["g-2b8db2349dc24e1e"], "generation": 21, "fitness": -0.09459635416666672, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.477951+00:00"}
+{"genome_id": "g-85faec6e9f2e8b9c", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.558944+00:00"}
+{"genome_id": "g-864871bb3748f329", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.641802+00:00"}
+{"genome_id": "g-1b14910bb825111e", "parents": ["g-57e2908f998f03a1"], "generation": 24, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.723314+00:00"}
+{"genome_id": "g-84ae5657a168cc4e", "parents": ["g-a03ff453f4dc1b58"], "generation": 23, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.802363+00:00"}
+{"genome_id": "g-5092d710c1b44639", "parents": ["g-c29c60aee74bb854"], "generation": 30, "fitness": 1.4796279798383178, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.882651+00:00"}
+{"genome_id": "g-3661df09a1e9133f", "parents": ["g-57e2908f998f03a1", "g-5651610a182b04b8"], "generation": 25, "fitness": 1.4109171763769517, "op": "mutate", "recorded_at": "2026-10-01T22:03:29.962456+00:00"}
+{"genome_id": "g-35e2ff5fd2e0fb9f", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.040803+00:00"}
+{"genome_id": "g-247bd0837e14fc24", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.6184122682928166, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.118684+00:00"}
+{"genome_id": "g-ac33399275a1afc6", "parents": ["g-5651610a182b04b8", "g-abffd70243cd6441"], "generation": 23, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.196537+00:00"}
+{"genome_id": "g-8dc0c01ea78a5a46", "parents": ["g-abffd70243cd6441", "g-5651610a182b04b8"], "generation": 23, "fitness": 0.5860248448930043, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.278353+00:00"}
+{"genome_id": "g-b4399bbc34a44d49", "parents": ["g-abffd70243cd6441", "g-c29c60aee74bb854"], "generation": 31, "fitness": 1.3290509040518381, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.357060+00:00"}
+{"genome_id": "g-3933862fd547fff3", "parents": ["g-c29c60aee74bb854", "g-57e2908f998f03a1"], "generation": 31, "fitness": 1.3562830786399733, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.441289+00:00"}
+{"genome_id": "g-5107ad5ffe7503e5", "parents": ["g-191145e35c664980", "g-c29c60aee74bb854"], "generation": 31, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.519362+00:00"}
+{"genome_id": "g-f55dd2293388533f", "parents": ["g-a03ff453f4dc1b58"], "generation": 23, "fitness": 1.2556160015093276, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.611111+00:00"}
+{"genome_id": "g-f5284428f7aab171", "parents": ["g-5092d710c1b44639"], "generation": 31, "fitness": 1.4268605517594615, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.689776+00:00"}
+{"genome_id": "g-cbd3295bdf02d3f4", "parents": ["g-5092d710c1b44639"], "generation": 31, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.767914+00:00"}
+{"genome_id": "g-66f3868be52107ba", "parents": ["g-3933862fd547fff3", "g-f55dd2293388533f"], "generation": 33, "fitness": 1.2874905022182166, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.846218+00:00"}
+{"genome_id": "g-0728443f5c7e57f4", "parents": ["g-b947dfd37380424a", "g-3933862fd547fff3"], "generation": 33, "fitness": 1.3496724582362438, "op": "mutate", "recorded_at": "2026-10-01T22:03:30.924706+00:00"}
+{"genome_id": "g-c705a01524f1ec71", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.002346+00:00"}
+{"genome_id": "g-396a3cc67932ee64", "parents": ["g-3661df09a1e9133f"], "generation": 26, "fitness": -0.023307291666666712, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.081507+00:00"}
+{"genome_id": "g-29c278318ad798ff", "parents": ["g-b4399bbc34a44d49", "g-5651610a182b04b8"], "generation": 33, "fitness": 1.401498432128321, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.159922+00:00"}
+{"genome_id": "g-d75828d063633cc9", "parents": ["g-247bd0837e14fc24", "g-b947dfd37380424a"], "generation": 16, "fitness": 1.411074464931373, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.237927+00:00"}
+{"genome_id": "g-ab8312f8ff7d241f", "parents": ["g-5092d710c1b44639"], "generation": 31, "fitness": 1.4399509234296637, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.315162+00:00"}
+{"genome_id": "g-082ffd45476cdaa0", "parents": ["g-b947dfd37380424a"], "generation": 15, "fitness": 1.523720425290195, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.392106+00:00"}
+{"genome_id": "g-e4e3d92f4d8856e1", "parents": ["g-b947dfd37380424a", "g-5092d710c1b44639"], "generation": 32, "fitness": 1.4196093627294732, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.470314+00:00"}
+{"genome_id": "g-d6bbdb335649860d", "parents": ["g-3661df09a1e9133f"], "generation": 26, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.578104+00:00"}
+{"genome_id": "g-01914063ec606bc3", "parents": ["g-247bd0837e14fc24", "g-3933862fd547fff3"], "generation": 33, "fitness": 0.4975781204325191, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.663710+00:00"}
+{"genome_id": "g-34a51e38ee3eb1cc", "parents": ["g-b4399bbc34a44d49"], "generation": 32, "fitness": 1.3162390773257624, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.742651+00:00"}
+{"genome_id": "g-b6cf35f537e84b73", "parents": ["g-f5284428f7aab171"], "generation": 32, "fitness": 1.4261673243022088, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.821412+00:00"}
+{"genome_id": "g-606119e0e8f051c4", "parents": ["g-ab8312f8ff7d241f"], "generation": 32, "fitness": 0.5033245034486074, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.899688+00:00"}
+{"genome_id": "g-349546565335b2f3", "parents": ["g-29c278318ad798ff", "g-d75828d063633cc9"], "generation": 35, "fitness": 1.3859479059498663, "op": "mutate", "recorded_at": "2026-10-01T22:03:31.979180+00:00"}
+{"genome_id": "g-17cc1543f95433cc", "parents": ["g-f5284428f7aab171"], "generation": 32, "fitness": 1.3463421255073855, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.058227+00:00"}
+{"genome_id": "g-b2e3b383aab4f6f3", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 1.614640695636157, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.136903+00:00"}
+{"genome_id": "g-7da093f389ed7170", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.217415+00:00"}
+{"genome_id": "g-81ee2a5c12436129", "parents": ["g-ab8312f8ff7d241f", "g-29c278318ad798ff"], "generation": 35, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.297133+00:00"}
+{"genome_id": "g-e0f03e5af7125d6c", "parents": ["g-082ffd45476cdaa0"], "generation": 16, "fitness": 1.473081345281696, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.388304+00:00"}
+{"genome_id": "g-18b6c15b38570520", "parents": ["g-ab8312f8ff7d241f"], "generation": 32, "fitness": 1.3186622460197601, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.467564+00:00"}
+{"genome_id": "g-57b0ffb000813f4a", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.3881560518796832, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.547901+00:00"}
+{"genome_id": "g-4ec8d3027c84aa2d", "parents": ["g-ab8312f8ff7d241f"], "generation": 32, "fitness": 1.4147807667732308, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.628854+00:00"}
+{"genome_id": "g-31d11e1e57247eba", "parents": ["g-082ffd45476cdaa0"], "generation": 16, "fitness": 1.5617550668347266, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.709745+00:00"}
+{"genome_id": "g-c5ad082adb33e88e", "parents": ["g-ab8312f8ff7d241f"], "generation": 32, "fitness": 1.485937962649814, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.790501+00:00"}
+{"genome_id": "g-e33e680d2d311c09", "parents": ["g-ab8312f8ff7d241f"], "generation": 32, "fitness": 1.477641474020775, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.870800+00:00"}
+{"genome_id": "g-ed5da2d1f8dd2700", "parents": ["g-31d11e1e57247eba"], "generation": 17, "fitness": -0.9634114583333334, "op": "mutate", "recorded_at": "2026-10-01T22:03:32.949852+00:00"}
+{"genome_id": "g-cfef323b58089850", "parents": ["g-e33e680d2d311c09", "g-5651610a182b04b8"], "generation": 34, "fitness": 1.5360687320496635, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.027445+00:00"}
+{"genome_id": "g-7f5a6f289ac1c591", "parents": ["g-c5ad082adb33e88e"], "generation": 33, "fitness": 1.3014510829179402, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.106323+00:00"}
+{"genome_id": "g-e1a5ec57590f5c13", "parents": ["g-5651610a182b04b8", "g-b6cf35f537e84b73"], "generation": 34, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.184153+00:00"}
+{"genome_id": "g-c4fa6b36d73a0ea4", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.264479+00:00"}
+{"genome_id": "g-851229fb7f2308b5", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.343649+00:00"}
+{"genome_id": "g-b7feeeb8c9d4948d", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.423088+00:00"}
+{"genome_id": "g-42a14daf772c9e66", "parents": ["g-5651610a182b04b8", "g-c5ad082adb33e88e"], "generation": 34, "fitness": 1.3654101759850874, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.504504+00:00"}
+{"genome_id": "g-f168098c2a8f68f1", "parents": ["g-b2e3b383aab4f6f3"], "generation": 16, "fitness": 0.998511260901751, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.589429+00:00"}
+{"genome_id": "g-9c0498c229497284", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.5636882732139654, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.671568+00:00"}
+{"genome_id": "g-31cab2617439f346", "parents": ["g-31d11e1e57247eba", "g-e33e680d2d311c09"], "generation": 34, "fitness": 1.4457353115153726, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.750749+00:00"}
+{"genome_id": "g-e841c00bb29890b6", "parents": ["g-b6cf35f537e84b73"], "generation": 33, "fitness": 1.4204593621349861, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.840829+00:00"}
+{"genome_id": "g-c0b8ce8d81297753", "parents": ["g-c5ad082adb33e88e"], "generation": 33, "fitness": 1.4392104775474257, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.920758+00:00"}
+{"genome_id": "g-64a0637427a1a249", "parents": ["g-e33e680d2d311c09"], "generation": 33, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:33.999685+00:00"}
+{"genome_id": "g-d7b1670366eb0eab", "parents": ["g-9c0498c229497284", "g-42a14daf772c9e66"], "generation": 36, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.087843+00:00"}
+{"genome_id": "g-4894a69d68e50e9a", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.166424+00:00"}
+{"genome_id": "g-cd5d0c1c8028021c", "parents": ["g-42a14daf772c9e66"], "generation": 35, "fitness": 1.3279077790719411, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.244900+00:00"}
+{"genome_id": "g-e8f22ccaa8e66a58", "parents": ["g-42a14daf772c9e66"], "generation": 35, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.322976+00:00"}
+{"genome_id": "g-41dad1187cc75116", "parents": ["g-31cab2617439f346"], "generation": 35, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.410100+00:00"}
+{"genome_id": "g-5eee642b8a8a52f3", "parents": ["g-c0b8ce8d81297753"], "generation": 34, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.489059+00:00"}
+{"genome_id": "g-26b3e76753f360aa", "parents": ["g-c0b8ce8d81297753"], "generation": 34, "fitness": 0.9079325261027614, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.566358+00:00"}
+{"genome_id": "g-cbf7972946b58564", "parents": ["g-cfef323b58089850", "g-5651610a182b04b8"], "generation": 36, "fitness": 1.4389308432573689, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.644927+00:00"}
+{"genome_id": "g-8cd2b794ecc7841e", "parents": ["g-9c0498c229497284"], "generation": 15, "fitness": 0.9675580215907132, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.723452+00:00"}
+{"genome_id": "g-f8b0be82245991df", "parents": ["g-31cab2617439f346"], "generation": 35, "fitness": 1.29990692723238, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.801909+00:00"}
+{"genome_id": "g-6176ab36f84e6a36", "parents": ["g-9c0498c229497284"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.879760+00:00"}
+{"genome_id": "g-c70558dca9b45bbf", "parents": ["g-9c0498c229497284", "g-247bd0837e14fc24"], "generation": 16, "fitness": 1.6303907738595163, "op": "mutate", "recorded_at": "2026-10-01T22:03:34.957385+00:00"}
+{"genome_id": "g-3172a939d2131408", "parents": ["g-247bd0837e14fc24", "g-31cab2617439f346"], "generation": 36, "fitness": 1.7130661650003924, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.036969+00:00"}
+{"genome_id": "g-8a5c53183773b874", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 1.3647132861339866, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.115829+00:00"}
+{"genome_id": "g-61ddec7c578788a1", "parents": ["g-cd5d0c1c8028021c"], "generation": 36, "fitness": 0.90529454523946, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.194874+00:00"}
+{"genome_id": "g-107dafd1d1f74960", "parents": ["g-cd5d0c1c8028021c"], "generation": 36, "fitness": 1.3175922016989157, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.286776+00:00"}
+{"genome_id": "g-c3e72cf67ac48f30", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 1.4024591675914169, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.365741+00:00"}
+{"genome_id": "g-248c19cf7bd1fec5", "parents": ["g-f8b0be82245991df"], "generation": 36, "fitness": 1.3303340209102463, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.444653+00:00"}
+{"genome_id": "g-f3f375544c013125", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.522630+00:00"}
+{"genome_id": "g-19dccaf9838511a4", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.5442265183238646, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.600878+00:00"}
+{"genome_id": "g-20f52deee56fbd8d", "parents": ["g-8a5c53183773b874", "g-3172a939d2131408"], "generation": 38, "fitness": 1.4767917021621344, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.679985+00:00"}
+{"genome_id": "g-590a5f5917452baa", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 1.4721644168829517, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.756904+00:00"}
+{"genome_id": "g-9b08e9c402e45044", "parents": ["g-f8b0be82245991df"], "generation": 36, "fitness": 1.4324083694370557, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.835257+00:00"}
+{"genome_id": "g-9c97ccb6994bc420", "parents": ["g-c70558dca9b45bbf", "g-247bd0837e14fc24"], "generation": 18, "fitness": 1.5904199678517885, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.913940+00:00"}
+{"genome_id": "g-a40a7ea727c09137", "parents": ["g-3172a939d2131408"], "generation": 37, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:35.990318+00:00"}
+{"genome_id": "g-77c12118cb2d7caf", "parents": ["g-f8b0be82245991df"], "generation": 36, "fitness": 1.0091467692266118, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.067780+00:00"}
+{"genome_id": "g-7ecd401f0309ee15", "parents": ["g-247bd0837e14fc24"], "generation": 15, "fitness": 1.5445571964896523, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.145548+00:00"}
+{"genome_id": "g-0fef2c546afac13b", "parents": ["g-3172a939d2131408"], "generation": 37, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.222628+00:00"}
+{"genome_id": "g-6319e93c23c8b5fc", "parents": ["g-590a5f5917452baa", "g-3172a939d2131408"], "generation": 38, "fitness": 1.585311858177666, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.300639+00:00"}
+{"genome_id": "g-791c2b55a5725b8f", "parents": ["g-20f52deee56fbd8d", "g-3172a939d2131408"], "generation": 40, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.377806+00:00"}
+{"genome_id": "g-f2721cb9ef0fb4b3", "parents": ["g-7ecd401f0309ee15"], "generation": 16, "fitness": 1.3922784929194363, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.456227+00:00"}
+{"genome_id": "g-ba881a055526519a", "parents": ["g-19dccaf9838511a4"], "generation": 15, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.533478+00:00"}
+{"genome_id": "g-42fd1f9a571f34c9", "parents": ["g-590a5f5917452baa", "g-9b08e9c402e45044"], "generation": 38, "fitness": 1.5054211114446803, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.613981+00:00"}
+{"genome_id": "g-122315808808c906", "parents": ["g-19dccaf9838511a4", "g-3172a939d2131408"], "generation": 38, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.693635+00:00"}
+{"genome_id": "g-3d2d358eb454dfee", "parents": ["g-9c97ccb6994bc420"], "generation": 19, "fitness": 1.4575235597889236, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.772603+00:00"}
+{"genome_id": "g-4dc7c5bff33fc77c", "parents": ["g-19dccaf9838511a4", "g-7ecd401f0309ee15"], "generation": 17, "fitness": 1.5018679848530139, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.850851+00:00"}
+{"genome_id": "g-775adc1a49ae26cb", "parents": ["g-20f52deee56fbd8d"], "generation": 39, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:36.926696+00:00"}
+{"genome_id": "g-dd0da37042a858e6", "parents": ["g-9b08e9c402e45044"], "generation": 37, "fitness": 1.6345462961235955, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.003951+00:00"}
+{"genome_id": "g-b1a985d1e8441ef7", "parents": ["g-9c97ccb6994bc420", "g-5651610a182b04b8"], "generation": 20, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.081305+00:00"}
+{"genome_id": "g-ccfe23965e492bec", "parents": ["g-5651610a182b04b8"], "generation": 14, "fitness": 1.334304131616194, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.158750+00:00"}
+{"genome_id": "g-c4fe1275d1a5b35b", "parents": ["g-7ecd401f0309ee15"], "generation": 16, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.235912+00:00"}
+{"genome_id": "g-1fead31113353108", "parents": ["g-590a5f5917452baa"], "generation": 16, "fitness": 1.5611745084013873, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.314288+00:00"}
+{"genome_id": "g-51b4e88a95a51221", "parents": ["g-3d2d358eb454dfee"], "generation": 20, "fitness": 1.4710221113034747, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.391301+00:00"}
+{"genome_id": "g-3193588499030ea6", "parents": ["g-42fd1f9a571f34c9", "g-3172a939d2131408"], "generation": 40, "fitness": 1.4408304366400675, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.469268+00:00"}
+{"genome_id": "g-002bbc06b4cd61db", "parents": ["g-6319e93c23c8b5fc"], "generation": 39, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.546248+00:00"}
+{"genome_id": "g-d85bf852bc83b187", "parents": ["g-3d2d358eb454dfee"], "generation": 20, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.623297+00:00"}
+{"genome_id": "g-111390b16329a68c", "parents": ["g-6319e93c23c8b5fc"], "generation": 39, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.702774+00:00"}
+{"genome_id": "g-5ce57b1c4b5fe080", "parents": ["g-dd0da37042a858e6"], "generation": 38, "fitness": 1.4834578893647101, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.780144+00:00"}
+{"genome_id": "g-ff1598a1f19c402a", "parents": ["g-3d2d358eb454dfee"], "generation": 20, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.857305+00:00"}
+{"genome_id": "g-1183bd55f3af84db", "parents": ["g-1fead31113353108"], "generation": 17, "fitness": -0.07897135416666672, "op": "mutate", "recorded_at": "2026-10-01T22:03:37.935087+00:00"}
+{"genome_id": "g-f2b561e884540589", "parents": ["g-4dc7c5bff33fc77c"], "generation": 18, "fitness": 0.9699596728250874, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.012406+00:00"}
+{"genome_id": "g-5b9931f393cc7cfb", "parents": ["g-3d2d358eb454dfee", "g-1fead31113353108"], "generation": 21, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.089083+00:00"}
+{"genome_id": "g-398d787a0d2819f7", "parents": ["g-4dc7c5bff33fc77c", "g-3172a939d2131408"], "generation": 38, "fitness": 1.4773283054564252, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.167194+00:00"}
+{"genome_id": "g-0ae11f4696c39cca", "parents": ["g-3172a939d2131408", "g-6319e93c23c8b5fc"], "generation": 40, "fitness": 1.4603616841050708, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.245119+00:00"}
+{"genome_id": "g-424eeb24acf632bb", "parents": ["g-dd0da37042a858e6"], "generation": 38, "fitness": 0.5100221049819692, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.321922+00:00"}
+{"genome_id": "g-ceb15374ace510dd", "parents": ["g-42fd1f9a571f34c9"], "generation": 39, "fitness": 0.0, "op": "mutate", "recorded_at": "2026-10-01T22:03:38.401793+00:00"}

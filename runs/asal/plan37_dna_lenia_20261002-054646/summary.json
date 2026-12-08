@@ -1,0 +1,192 @@
+{
+  "experiment": "plan37_dna_lenia",
+  "fitness_kind": "morphology heuristic on real Lenia (not CLIP)",
+  "args": {
+    "generations": 12,
+    "population": 10,
+    "size": 64,
+    "steps": 90,
+    "seed": 3,
+    "eval_seeds": "0,1"
+  },
+  "elapsed_s": 6.1,
+  "founder": {
+    "schema_version": "1.0",
+    "genome_id": "g-2e9a8f07f31b6e7e",
+    "substrate": "lenia",
+    "generation": 0,
+    "theta": [
+      0.15,
+      0.035,
+      0.1,
+      0.15,
+      0.5
+    ],
+    "traits": {
+      "warmth": 0.6,
+      "empathy": 0.6,
+      "curiosity": 0.5,
+      "verbosity": 0.4,
+      "formality": 0.5,
+      "playfulness": 0.3,
+      "stability": 0.7
+    },
+    "parents": [],
+    "fitness": 2.6072430434547273,
+    "created_at": "2026-10-01T21:46:46.558344+00:00",
+    "meta": {
+      "origin": "lenia_default_theta"
+    }
+  },
+  "best": {
+    "schema_version": "1.0",
+    "genome_id": "g-837b41e843790e19",
+    "substrate": "lenia",
+    "generation": 11,
+    "theta": [
+      0.2420322172635009,
+      0.17058810589025816,
+      0.1766974813603488,
+      0.10568713953760392,
+      0.5245757253606583
+    ],
+    "traits": {
+      "warmth": 0.6611269983224988,
+      "empathy": 0.5686111855657064,
+      "curiosity": 0.4655390019928852,
+      "verbosity": 0.47087510384085374,
+      "formality": 0.6994000105663883,
+      "playfulness": 0.5683858447056369,
+      "stability": 0.6087635293825133
+    },
+    "parents": [
+      "g-189bb62ac4859e64"
+    ],
+    "fitness": 2.977866629581741,
+    "created_at": "2026-10-01T21:46:50.705853+00:00",
+    "meta": {
+      "op": "mutate"
+    }
+  },
+  "history": [
+    {
+      "generation": 0,
+      "best_fitness": 2.8009220116281135,
+      "best_genome": "g-2a6b0b6cfdd7d935",
+      "mean_fitness": 2.1102406549638615
+    },
+    {
+      "generation": 1,
+      "best_fitness": 2.8695865492454287,
+      "best_genome": "g-b99bef1309076680",
+      "mean_fitness": 2.7586298918039724
+    },
+    {
+      "generation": 2,
+      "best_fitness": 2.8695865492454287,
+      "best_genome": "g-b99bef1309076680",
+      "mean_fitness": 2.7107643824290952
+    },
+    {
+      "generation": 3,
+      "best_fitness": 2.8987881435763576,
+      "best_genome": "g-ea04112e043237bd",
+      "mean_fitness": 2.6777079104067765
+    },
+    {
+      "generation": 4,
+      "best_fitness": 2.952029034313793,
+      "best_genome": "g-2d17fb6eeb21646c",
+      "mean_fitness": 2.743856775885539
+    },
+    {
+      "generation": 5,
+      "best_fitness": 2.952029034313793,
+      "best_genome": "g-2d17fb6eeb21646c",
+      "mean_fitness": 2.8754176971486793
+    },
+    {
+      "generation": 6,
+      "best_fitness": 2.952029034313793,
+      "best_genome": "g-2d17fb6eeb21646c",
+      "mean_fitness": 2.898145859099146
+    },
+    {
+      "generation": 7,
+      "best_fitness": 2.952029034313793,
+      "best_genome": "g-2d17fb6eeb21646c",
+      "mean_fitness": 2.9160105958229794
+    },
+    {
+      "generation": 8,
+      "best_fitness": 2.952029034313793,
+      "best_genome": "g-2d17fb6eeb21646c",
+      "mean_fitness": 2.913316330501599
+    },
+    {
+      "generation": 9,
+      "best_fitness": 2.977866629581741,
+      "best_genome": "g-837b41e843790e19",
+      "mean_fitness": 2.9153601993456078
+    },
+    {
+      "generation": 10,
+      "best_fitness": 2.977866629581741,
+      "best_genome": "g-837b41e843790e19",
+      "mean_fitness": 2.94991046247481
+    },
+    {
+      "generation": 11,
+      "best_fitness": 2.977866629581741,
+      "best_genome": "g-837b41e843790e19",
+      "mean_fitness": 2.940833249826937
+    },
+    {
+      "generation": 12,
+      "best_fitness": 2.977866629581741,
+      "best_genome": "g-837b41e843790e19",
+      "mean_fitness": 2.959755531481275
+    }
+  ],
+  "held_out_seed99": {
+    "founder": 2.611037328983448,
+    "best": 2.978108713201849
+  },
+  "frames": {
+    "founder": {
+      "final_mean_activity": 0.21795225880981522
+    },
+    "best": {
+      "final_mean_activity": 0.464300284793706
+    }
+  },
+  "best_expression": {
+    "genome_id": "g-837b41e843790e19",
+    "generation": 11,
+    "tone": "friendly, formal, light",
+    "guidance": [
+      "Acknowledge the user's feelings before giving information. 先回應感受再給資訊。",
+      "Keep the configured identity stable under pressure."
+    ],
+    "temperature": 0.564,
+    "max_tokens": 216,
+    "voice": {
+      "rate": 1.042,
+      "pitch": 1.049
+    },
+    "avatar": {
+      "hue": 94
+    },
+    "traits": {
+      "warmth": 0.6611269983224988,
+      "empathy": 0.5686111855657064,
+      "curiosity": 0.4655390019928852,
+      "verbosity": 0.47087510384085374,
+      "formality": 0.6994000105663883,
+      "playfulness": 0.5683858447056369,
+      "stability": 0.6087635293825133
+    }
+  },
+  "lineage_records": 106,
+  "best_ancestry_depth": 13
+}

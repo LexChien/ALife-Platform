@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "name": "syn3a_core",
+    "plan": "docs/PLAN/44_ARTIFICIAL_CELL_SIMULATION_PLAN.md",
+    "reference_organism": "JCVI-syn3A",
+    "created": "2026-11-22",
+    "note_zh": "每個參數都帶 source；source 以 CATALOG id + DOI 標示，非文獻值一律標 ESTIMATE-UNMEASURED 或 ASSUMED-TEXTBOOK/DERIVED。",
+    "note_en": "Every parameter carries a source. Non-literature values are tagged ESTIMATE-UNMEASURED or ASSUMED-TEXTBOOK/DERIVED."
+  },
+  "constants": {
+    "genome_bp": {
+      "value": 543379,
+      "unit": "bp",
+      "source": "C0715 10.7554/elife.36842 'chromosome of a 543,379 bp genome in a 400 nm spherical cell'"
+    },
+    "n_genes_full": {
+      "value": 493,
+      "unit": "genes",
+      "source": "C0862 10.1016/j.cell.2021.12.025 'transcribe all 493 genes'"
+    },
+    "n_mrna_genes_full": {
+      "value": 452,
+      "unit": "genes",
+      "source": "C0862 'degrade all 452 mRNA, and translate all 452 mRNA into proteins'"
+    },
+    "n_trna": {
+      "value": 29,
+      "unit": "species",
+      "source": "C0862 'and mRNAs, 29 tRNAs, 503 ribosomes'"
+    },
+    "n_ribosomes": {
+      "value": 503,
+      "unit": "ribosomes",
+      "source": "C0862 'the 503 ribosomes observed in cryo-ET'"
+    },
+    "ribosome_active_fraction": {
+      "value": 0.45,
+      "unit": "1",
+      "source": "C0862 'on average, 220 of the 503 ribosomes, roughly 45% of ribosomes, are active'"
+    },
+    "cell_radius_nm": {
+      "value": 200.0,
+      "unit": "nm",
+      "source": "C0715 '400 nm spherical cell' (diameter) -> radius 200 nm"
+    },
+    "doubling_time_experimental_s": {
+      "value": 6300.0,
+      "unit": "s",
+      "source": "C0715/C0862 'JCVI-syn3A has a doubling time of 105 min'"
+    },
+    "doubling_time_model_mean_s": {
+      "value": 5820.0,
+      "unit": "s",
+      "source": "C0862 'average doubling time of 97 min'"
+    },
+    "doubling_time_model_min_s": {
+      "value": 5280.0,
+      "unit": "s",
+      "source": "C0862 'anywhere from 88 to 112 min'"
+    },
+    "doubling_time_model_max_s": {
+      "value": 6720.0,
+      "unit": "s",
+      "source": "C0862 'anywhere from 88 to 112 min'"
+    },
+    "tx_elongation_nt_per_s": {
+      "value": 25.0,
+      "unit": "nt/s",
+      "source": "C5382 10.3389/fmolb.2019.00130 'of 25 nt/s are used for kcat'"
+    },
+    "tl_elongation_aa_per_s": {
+      "value": 2.0,
+      "unit": "aa/s",
+      "source": "C5382 'with an elongation rate of 2 aa/sec'"
+    },
+    "mrna_half_life_s": {
+      "value": 240.0,
+      "unit": "s",
+      "source": "C5382 'A messenger halflife of 4 min is used for all mRNA degradation'"
+    },
+    "atp_per_bp_replication": {
+      "value": 1.0,
+      "unit": "ATP/bp",
+      "source": "C0862 'DNA replication uses 1 ATP as an energy molecule per bp'"
+    },
+    "atp_fraction_precursor_transport": {
+      "value": 0.09,
+      "unit": "1",
+      "source": "C0715 'only spend 9% of its produced ATP on precursor transport and processing'"
+    },
+    "surface_area_contribution_ratio": {
+      "value": 0.55,
+      "unit": "1",
+      "source": "C0862 'maintain a rough 55% to 45% surface area contribution ratio'"
+    },
+    "atp_per_glucose_glycolysis": {
+      "value": 2.0,
+      "unit": "ATP/glucose",
+      "source": "ASSUMED-TEXTBOOK net glycolysis yield; C0862 states syn3A 'depends almost entirely on glycolysis for formation of ATP'"
+    },
+    "atp_per_nt_transcription": {
+      "value": 2.0,
+      "unit": "ATP/nt",
+      "source": "ASSUMED-TEXTBOOK (NTP polymerisation ~2 high-energy phosphates per nt)"
+    },
+    "atp_per_aa_translation": {
+      "value": 4.0,
+      "unit": "ATP/aa",
+      "source": "ASSUMED-TEXTBOOK (2 ATP charging + 2 GTP elongation per peptide bond)"
+    },
+    "atp_per_lipid": {
+      "value": 4.0,
+      "unit": "ATP/lipid",
+      "source": "ESTIMATE-UNMEASURED"
+    },
+    "area_per_lipid_nm2": {
+      "value": 0.5,
+      "unit": "nm^2",
+      "source": "ESTIMATE-UNMEASURED (typical bilayer lipid cross-section)"
+    },
+    "adenylate_pool": {
+      "value": 1500000.0,
+      "unit": "molecules",
+      "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; since 2026-11-28 salvage draws adenosine from the medium and pays ATP, see salvage_import_atp_per_nucleoside)"
+    },
+    "salvage_import_atp_per_nucleoside": {
+      "value": 2.0,
+      "unit": "ATP/nucleoside",
+      "source": "ASSUMED-TEXTBOOK (2 ATP per ABC-importer translocation); route from C0715 10.7554/elife.36842 nucleotide metabolism: ribonucleoside ABC importer rnsA-D/0008-0011 imports nucleosides, PNP punA/0747, PGMT deoB/0733, PRPPS 0831, APRT apt/0413, PPA 0344, ADK adk/0651; net per adenylate: adenosine(medium) + (2+3) ATP + 3 H2O -> (2+4) ADP + 3 Pi, stoichiometry DERIVED in cell/metabolism.py salvage_stoichiometry"
+    },
+    "atp_initial_fraction": {
+      "value": 0.8,
+      "unit": "1",
+      "source": "ESTIMATE-UNMEASURED"
+    },
+    "k_glucose_per_transporter_per_s": {
+      "value": 60.0,
+      "unit": "glucose/s/enzyme",
+      "source": "ESTIMATE-UNMEASURED (set so ATP supply exceeds demand; verified by the gate M2 shortfall check)"
+    },
+    "maintenance_atp_per_s": {
+      "value": 30000.0,
+      "unit": "ATP/s",
+      "source": "ESTIMATE-UNMEASURED"
+    },
+    "k_lipid_per_enzyme_per_s": {
+      "value": 0.12579845308208876,
+      "unit": "lipid/s/enzyme",
+      "source": "CALIBRATED-TO-C0715-DOUBLING-TIME (geometric bisection so the median doubling time = 105 min; recalibrated 2026-11-23 by Grok Bot ALife Project - Andreeva after the balanced-growth founder and adenylate-salvage fix: 6294 s at this value, bracket 0.08-0.4; previous value 0.0607 was for the old 503-per-gene founder). Not an independent prediction."
+    },
+    "k_replication_bp_per_s": {
+      "value": 100.0,
+      "unit": "bp/s",
+      "source": "ESTIMATE-UNMEASURED (replisome rate; syn3A value not in the local library)"
+    },
+    "atp_km": {
+      "value": 200000.0,
+      "unit": "molecules",
+      "source": "ESTIMATE-UNMEASURED (Michaelis constant on ATP for biosynthesis)"
+    },
+    "n_core_genes": {
+      "value": 60,
+      "unit": "genes",
+      "source": "Plan 44 D4 decision: core subset of 50-100 genes"
+    },
+    "mean_gene_length_bp": {
+      "value": 1102.0,
+      "unit": "bp",
+      "source": "DERIVED 543379 bp / 493 genes (C0715, C0862)"
+    },
+    "protein_per_mrna_class_fraction": {
+      "value": 0.333,
+      "unit": "1",
+      "source": "DERIVED gene class split 20/20/10/10 of 60 core genes"
+    },
+    "communication_step_s": {
+      "value": 1.0,
+      "unit": "s",
+      "source": "C0862 'we used a communication time step of 1 s'"
+    },
+    "glycolysis_atp_priming_km": {
+      "value": 2000.0,
+      "unit": "molecules",
+      "source": "ESTIMATE-UNMEASURED (mechanism ASSUMED-TEXTBOOK: glycolysis invests ATP at hexokinase/PFK before paying back, so ATP production needs ATP > 0; added 2026-11-23 for Plan 45 P8)"
+    },
+    "death_atp_fraction": {
+      "value": 0.05,
+      "unit": "1",
+      "source": "ASSUMED Plan 45 E2 decision: dead when ATP < 5% of initial for N consecutive steps; sensitivity 1/5/10% measured in P8"
+    },
+    "death_consecutive_steps": {
+      "value": 60.0,
+      "unit": "steps",
+      "source": "ASSUMED Plan 45 E2 decision: 60 consecutive 1 s steps; sensitivity 30/60/120 measured in P8"
+    },
+    "rod_radius_um": {
+      "value": 0.5,
+      "unit": "um",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'The cell radius is R = 0.5 um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "rod_birth_length_um": {
+      "value": 2.0,
+      "unit": "um",
+      "source": "ASSUMED (newborn rod length so that the Min field has its length scale; Huang 2003 simulates L = 4 um cells; the cell model's membrane-area growth is mapped onto this rod)"
+    },
+    "min_D_um2_s": {
+      "value": 2.5,
+      "unit": "um^2/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'DD = DE = 2.5 um2/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_sigma_exch_s": {
+      "value": 1.0,
+      "unit": "1/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_D ADP->ATP = 1/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_sigma_D_um_s": {
+      "value": 0.025,
+      "unit": "um/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_D = 0.025 um/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_sigma_dD_um3_s": {
+      "value": 0.0015,
+      "unit": "um^3/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_dD = 0.0015 um3/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_sigma_de_s": {
+      "value": 0.7,
+      "unit": "1/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_de = 0.7/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_sigma_E_um3_s": {
+      "value": 0.093,
+      "unit": "um^3/s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_E = 0.093 um3/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_mind_per_um": {
+      "value": 1000.0,
+      "unit": "1/um",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_mine_per_um": {
+      "value": 350.0,
+      "unit": "1/um",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+    },
+    "min_window_s": {
+      "value": 220.0,
+      "unit": "s",
+      "source": "ASSUMED numerical: Min simulated for 220 s at the division length (about 5 periods of the cited ~40 s)"
+    },
+    "min_burnin_s": {
+      "value": 60.0,
+      "unit": "s",
+      "source": "ASSUMED numerical: first 60 s discarded before time-averaging MinD (since 2026-11-29 only the legacy fallback average for never-established cells uses it; the primary average starts at onset + min_establish_settle_s)"
+    },
+    "min_establish_amp_frac": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "ASSUMED numerical (added 2026-11-29): oscillation onset when |membrane MinD left half - right half| >= 20% of total MinD, and the p95 over the averaged span must also reach it; from the 2026-11-29 probe runs/min_readout_probe_20261129 (oscillating cells p95 ~0.58 of membrane MinD, never-established cells <= 0.035 of MinD)"
+    },
+    "min_establish_period_lo_s": {
+      "value": 30.0,
+      "unit": "s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'with a minimum period of 30 sec' (citing Raskin & de Boer 1999); lower bound of an established autocorrelation period"
+    },
+    "min_establish_period_hi_s": {
+      "value": 120.0,
+      "unit": "s",
+      "source": "ASSUMED (added 2026-11-29, approved range 30-120 s): upper bound of an established autocorrelation period, 3x the ~40 s of Huang 2003 (Meinhardt & de Boer 2001 10.1073/pnas.251216598 cite ~50 s per cycle)"
+    },
+    "min_establish_settle_s": {
+      "value": 40.0,
+      "unit": "s",
+      "source": "ASSUMED numerical (added 2026-11-29): one cited period (Huang 2003 ~40 s) between onset and the start of the time average"
+    },
+    "min_establish_avg_periods": {
+      "value": 2.0,
+      "unit": "periods",
+      "source": "ASSUMED numerical (added 2026-11-29): the time average must span at least two autocorrelation periods"
+    },
+    "min_establish_ac_min_peak": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "ASSUMED numerical (added 2026-11-29): minimum normalised autocorrelation peak to call the asymmetry periodic"
+    },
+    "min_establish_max_attempts": {
+      "value": 3.0,
+      "unit": "attempts",
+      "source": "ASSUMED numerical (added 2026-11-29): bounded re-runs per division for cells not established (same bound as the 2026-11-23 retry)"
+    },
+    "min_establish_continue_attempts": {
+      "value": 2.0,
+      "unit": "attempts",
+      "source": "ASSUMED numerical (added 2026-11-29): the first two attempts continue the same simulation by one more min_window_s; the last re-simulates with a new seed and 2 x min_window_s"
+    },
+    "mutation_rate_per_locus": {
+      "value": 0.005,
+      "unit": "1/division/locus",
+      "source": "ASSUMED (M5/M6 genome theta mutation probability per daughter per locus)"
+    },
+    "mutation_sigma": {
+      "value": 0.05,
+      "unit": "theta units",
+      "source": "ASSUMED (Gaussian step of a theta mutation, theta in [0,1])"
+    },
+    "evolution_dt_s": {
+      "value": 10.0,
+      "unit": "s",
+      "source": "ASSUMED compute step for M6 (cited communication step is 1 s, C0862); validated against dt = 1 s in m6_dt_validation.jsonl"
+    },
+    "weakened_class_tx_multiplier": {
+      "value": 0.5,
+      "unit": "1",
+      "source": "ASSUMED Plan 44 M6 control: transcription of the essential lipid-synthesis (membrane) gene class halved"
+    },
+    "m5_mutation_rate_per_locus": {
+      "value": 0.05,
+      "unit": "1/division/locus",
+      "source": "ASSUMED (M5 lineage trees only: high enough that the measured rate has about 2% statistical error, so the 10% L-A4 check is meaningful)"
+    }
+  },
+  "gene_classes": {
+    "ribosomal": {
+      "count": 20,
+      "source": "Plan 44 D4 ASSUMED split"
+    },
+    "metabolic": {
+      "count": 20,
+      "source": "Plan 44 D4 ASSUMED split"
+    },
+    "replication": {
+      "count": 10,
+      "source": "Plan 44 D4 ASSUMED split"
+    },
+    "membrane": {
+      "count": 10,
+      "source": "Plan 44 D4 ASSUMED split"
+    }
+  }
+}

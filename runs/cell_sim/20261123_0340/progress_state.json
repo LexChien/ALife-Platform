@@ -1,0 +1,72 @@
+{
+ "stages": {
+  "min_validation": {
+   "frac": 1.0,
+   "note": "done in 97 s",
+   "updated": "2026-11-23 03:42:26"
+  },
+  "fullload_v2": {
+   "frac": 1.0,
+   "note": "done in 59 s",
+   "updated": "2026-11-23 03:43:25"
+  },
+  "FULLLOAD_V2": {
+   "frac": 1.0,
+   "note": "t=6600s",
+   "updated": "2026-11-23 03:43:25"
+  },
+  "m5_cpu": {
+   "frac": 1.0,
+   "note": "192/192 founder trees (depth 5)",
+   "updated": "2026-11-23 04:59:26"
+  },
+  "dt_validation": {
+   "frac": 1.0,
+   "note": "done in 9 s",
+   "updated": "2026-11-23 03:43:35"
+  },
+  "m4": {
+   "frac": 1.0,
+   "note": "done in 4552 s",
+   "updated": "2026-11-23 04:59:26"
+  },
+  "M4": {
+   "frac": 1.0,
+   "note": "generation 12/12, not_ready=0",
+   "updated": "2026-11-23 04:59:26"
+  },
+  "p8": {
+   "frac": 1.0,
+   "note": "done in 31 s",
+   "updated": "2026-11-23 04:59:58"
+  },
+  "P8": {
+   "frac": 1.0,
+   "note": "t=9600/9600s",
+   "updated": "2026-11-23 04:59:57"
+  },
+  "p7": {
+   "frac": 1.0,
+   "note": "done in 41 s",
+   "updated": "2026-11-23 05:00:38"
+  },
+  "P7": {
+   "frac": 1.0,
+   "note": "t=38200/38200s",
+   "updated": "2026-11-23 05:00:38"
+  },
+  "m6": {
+   "frac": 0.0,
+   "note": "started",
+   "updated": "2026-11-23 05:00:38"
+  },
+  "M6": {
+   "frac": 0.055,
+   "note": "evolution: min generations 110.0/2000",
+   "updated": "2026-11-23 05:14:26"
+  }
+ },
+ "errors": [],
+ "cpu": "filler trees so far: 55",
+ "current": "M6"
+}

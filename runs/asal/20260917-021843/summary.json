@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "system": "asal",
+  "mode": "asal_target",
+  "config_path": "configs/asal/target_cell_fusion_narrative.yaml",
+  "run_dir": "runs/asal/20260917-021843",
+  "started_at": "2026-09-17T02:18:43+08:00",
+  "completed_at": "2026-09-17T02:19:12+08:00",
+  "run_elapsed_seconds": 29.0,
+  "artifacts": {
+    "image": "best.png",
+    "gif": "best.gif",
+    "mp4": "best.mp4",
+    "narrative_summary": "narrative_summary.json",
+    "trajectory_stats": "trajectory_morphology.json",
+    "raw_trajectory": "trajectory.npz",
+    "resolved_config": "resolved_config.json",
+    "scores": "scores.json",
+    "replay_manifest": "replay_manifest.json"
+  },
+  "metrics": {
+    "best_score": 0.8160144769652984,
+    "num_frames": 48,
+    "search_iters": 2,
+    "search_pop": 4,
+    "search_keep": 4,
+    "replay_matches": true,
+    "narrative_accepted": true,
+    "q1_elapsed_sec": 29.141547441482544,
+    "q1_requested_seed": 11,
+    "q1_profile": "cpu_tiny"
+  },
+  "details": {
+    "prompt": "a microscopy image of a biological cell, phase contrast",
+    "best_theta": [
+      1.0171950541249666,
+      0.0,
+      0.9765412289102343,
+      121.53603219669964,
+      5.662627374575468
+    ],
+    "foundation_model": "morphology_judge_stub",
+    "substrate": "boids",
+    "runtime": {
+      "device_request": "cpu",
+      "resolved_device": "cpu",
+      "precision": "fp32",
+      "backend": "local"
+    },
+    "active_profile": "cpu_tiny",
+    "narrative_enabled": true,
+    "narrative_keyframes": {
+      "birth": "phase_keyframes/phase1_birth.png",
+      "split": "phase_keyframes/phase2_split.png",
+      "fusion": "phase_keyframes/phase3_fusion.png"
+    },
+    "narrative_score": 0.8298682264690165,
+    "narrative_phase_order_valid": true,
+    "narrative_failure_reasons": [],
+    "seed": 11,
+    "score_components": {
+      "semantic": 0.7605994789504252,
+      "morphology": null,
+      "narrative": 0.8298682264690165
+    },
+    "mp4_error": null
+  }
+}

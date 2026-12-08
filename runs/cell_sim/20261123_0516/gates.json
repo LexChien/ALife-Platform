@@ -1,0 +1,1103 @@
+{
+ "M4": {
+  "cells_needing_min_retry": 18,
+  "consecutive_generations_without_collapse": 12,
+  "deterministic_validation": [
+   {
+    "contrast_min_over_max": 0.9999986725704473,
+    "length_um": 2.0,
+    "mind_conservation": 1.0000000000000009,
+    "period_s": 36.18181818181818,
+    "site_fraction": 0.975
+   },
+   {
+    "contrast_min_over_max": 0.45423045355883607,
+    "length_um": 3.0,
+    "mind_conservation": 1.0000000000000018,
+    "period_s": 38.6,
+    "site_fraction": 0.4903494800374121
+   },
+   {
+    "contrast_min_over_max": 0.3367852257411679,
+    "length_um": 4.0,
+    "mind_conservation": 1.0000000000000007,
+    "period_s": 43.77777777777778,
+    "site_fraction": 0.5162372300594902
+   },
+   {
+    "contrast_min_over_max": 0.36848063474757276,
+    "length_um": 5.0,
+    "mind_conservation": 1.0000000000000016,
+    "period_s": 52.0,
+    "site_fraction": 0.48153534085594407
+   },
+   {
+    "contrast_min_over_max": 0.367458587909727,
+    "length_um": 6.0,
+    "mind_conservation": 1.0000000000000013,
+    "period_s": 70.8,
+    "site_fraction": 0.796627770602522
+   }
+  ],
+  "doubling_median_by_generation_s": {
+   "0": 6308.5,
+   "1": 6309.0,
+   "10": 6300.5,
+   "11": 6302.0,
+   "2": 6303.0,
+   "3": 6307.0,
+   "4": 6306.0,
+   "5": 6303.5,
+   "6": 6308.0,
+   "7": 6308.0,
+   "8": 6295.0,
+   "9": 6298.0
+  },
+  "doubling_median_s": 6304.0,
+  "fraction_divisions_dev_le_10pct": 0.993083,
+  "fraction_sites_within_centre_10pct": 0.997559,
+  "gate_doubling_every_generation_88_112_min": "PASS",
+  "gate_generations": "PASS",
+  "gate_site_within_centre_10pct_p95": "PASS",
+  "gate_volume_deviation_p95_le_10pct": "PASS",
+  "max_closure": 0.0,
+  "min_period_median_s": 39.866667,
+  "min_period_p10_p90_s": [
+   32.35,
+   44.32
+  ],
+  "min_retries_total": 18,
+  "mind_conservation_min_max": [
+   1.0,
+   1.0
+  ],
+  "n_divisions": 12288,
+  "n_lineages": 1024,
+  "p2_sa_v_at_division_min_max": [
+   8.13361,
+   12.275231
+  ],
+  "p2_self_made_lipid_fraction_final": 0.999755,
+  "raw_argmin_readout_volume_deviation_p95": 0.520919,
+  "readout_fallbacks": 0,
+  "site_offset_max_of_length": 0.462373,
+  "site_offset_p95_of_length": 0.021389,
+  "status": "PASS",
+  "volume_deviation_max": 0.924745,
+  "volume_deviation_p50": 0.013955,
+  "volume_deviation_p95": 0.042777
+ },
+ "M5": {
+  "doubling_median_by_generation_s": {
+   "0": 6300.0,
+   "1": 6304.0,
+   "2": 6312.5,
+   "3": 6314.0,
+   "4": 6311.0,
+   "5": 6312.0
+  },
+  "gate_depth_ge_3": "PASS",
+  "gate_doubling_every_generation_88_112_min": "PASS",
+  "gate_genome_id_valid": "PASS",
+  "gate_mutation_rate_within_10pct": "PASS",
+  "gate_partition_conserved": "PASS",
+  "gate_protein_fold_1p75_2p25": "PASS",
+  "gate_relations_valid": "PASS",
+  "max_depth_generations": 5,
+  "max_partition_conservation_error": 0.0,
+  "mutation_events": 2319,
+  "mutation_rate_measured": 0.048702,
+  "mutation_rate_rel_error": 0.025958,
+  "mutation_rate_set": 0.05,
+  "mutation_trials": 47616,
+  "n_founders": 192,
+  "n_genome_id_valid": 12096,
+  "n_records": 12096,
+  "n_relations": 11904,
+  "n_relations_valid": 11904,
+  "protein_fold_per_cycle_median": 2.0,
+  "protein_fold_per_cycle_p5_p95": [
+   1.963411,
+   2.041007
+  ],
+  "status": "PASS"
+ },
+ "M6": {
+  "ancestral_doubling_s": [
+   6304.16,
+   6301.82,
+   6301.94,
+   6302.35,
+   6303.72,
+   8463.15,
+   8465.78,
+   8464.98,
+   8464.7,
+   8467.21
+  ],
+  "control_rise_in_pooled_sd": 318.35,
+  "dead_cells_max": 0,
+  "evolved_garden_doubling_s": [
+   4467.73,
+   4475.26,
+   4480.45,
+   4478.97,
+   4469.0,
+   6034.41,
+   6032.39,
+   6043.53,
+   6040.21,
+   6043.5
+  ],
+  "gate_drop_measurable": "PASS",
+  "gate_partial_recovery_le_2000_gens": "PASS",
+  "generations_evolved_min": 2000.0,
+  "max_closure": 0.0,
+  "mutation_rate_measured": 0.005004,
+  "mutation_rate_rel_error": 0.0008,
+  "mutation_rate_set": 0.005,
+  "p6_L_A5_rise_ge_2sd_5_replicates": "PASS",
+  "populations": 10,
+  "replicates_per_condition": 5,
+  "status": "PASS",
+  "theta_mean_final_by_population": [
+   [
+    0.9956623911857605,
+    0.42777591943740845,
+    0.9147947430610657,
+    0.3264448046684265
+   ],
+   [
+    0.9929172992706299,
+    0.2924301028251648,
+    0.7226762771606445,
+    0.6314164400100708
+   ],
+   [
+    0.9847302436828613,
+    0.45643919706344604,
+    0.7641251087188721,
+    0.4095801115036011
+   ],
+   [
+    0.9830358028411865,
+    0.5497827529907227,
+    0.7315268516540527,
+    0.5399789810180664
+   ],
+   [
+    0.996141791343689,
+    0.17067551612854004,
+    0.7376546859741211,
+    0.1461368054151535
+   ],
+   [
+    0.9948664903640747,
+    0.2810688018798828,
+    0.5235568284988403,
+    0.7067552804946899
+   ],
+   [
+    0.9956823587417603,
+    0.12390854954719543,
+    0.4269424378871918,
+    0.5314077734947205
+   ],
+   [
+    0.9912694692611694,
+    0.17473222315311432,
+    0.5314904451370239,
+    0.3766576647758484
+   ],
+   [
+    0.9896371364593506,
+    0.20237115025520325,
+    0.4628112316131592,
+    0.4950001835823059
+   ],
+   [
+    0.989172101020813,
+    0.22428080439567566,
+    0.6068881750106812,
+    0.35728883743286133
+   ]
+  ],
+  "w_ancestral": [
+   0.999784,
+   1.000155,
+   1.000136,
+   1.000071,
+   0.999855,
+   0.744734,
+   0.744503,
+   0.744573,
+   0.744598,
+   0.744377
+  ],
+  "w_evolution_last100": [
+   1.408801,
+   1.408682,
+   1.408117,
+   1.407335,
+   1.406172,
+   1.044384,
+   1.044508,
+   1.044308,
+   1.043817,
+   1.042089
+  ],
+  "w_evolved_garden": [
+   1.410739,
+   1.408364,
+   1.406735,
+   1.407199,
+   1.410339,
+   1.044476,
+   1.044826,
+   1.0429,
+   1.043474,
+   1.042905
+  ],
+  "weakened_drop_in_control_sd": 1504.29,
+  "weakened_fitness_drop": 0.255443,
+  "weakened_recovery_fraction_of_drop": 1.171139,
+  "weakened_rise_in_pooled_sd": 468.67
+ },
+ "M6_dt_check": {
+  "median_dt10_s": 6310.0,
+  "median_dt1_s": 6307.0,
+  "rel_diff": 0.000476,
+  "status": "PASS",
+  "tolerance": 0.02
+ },
+ "P7": {
+  "atp_after": 2171820.8,
+  "atp_before": 1654165.1,
+  "atp_response_latency_63pct_s": 2200.0,
+  "doubling_after_median_s": 6305.0,
+  "doubling_before_median_s": 6306.0,
+  "status": "MEASURED (Plan 45 sets no numeric gate for P7)"
+ },
+ "P8": {
+  "all_criteria_revivals": 0,
+  "by_condition": {
+   "starve=0s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=0s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=10s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.01,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.01,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.01,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.05,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.05,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.05,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.1,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.1,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=120s,frac=0.1,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=20s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=2s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=30s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.01,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.01,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.01,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.05,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.05,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.05,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.1,steps=120": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.1,steps=30": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=5s,frac=0.1,steps=60": {
+    "dead": 0,
+    "divided_after": 64,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.01,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.01,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.01,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.05,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.05,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.05,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.1,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.1,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=600s,frac=0.1,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.01,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.01,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.01,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.05,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.05,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.05,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.1,steps=120": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.1,steps=30": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   },
+   "starve=60s,frac=0.1,steps=60": {
+    "dead": 64,
+    "divided_after": 0,
+    "n": 64,
+    "revived": 0
+   }
+  },
+  "cells": 5184,
+  "dead_cells_that_divided_later": 0,
+  "default_criterion_dead_trials": 192,
+  "default_criterion_revivals": 0,
+  "status": "PASS",
+  "unstarved_control_deaths": 0
+ },
+ "Plan45": {
+  "E3_assembly_index": "NOT MEASURED (the model has no molecular-structure objects to compute an assembly index on)",
+  "P1_L-A1_atp_closure_le_1pct": "PASS",
+  "P2_L-A2_self_made_membrane_ge_50pct": "PASS",
+  "P3_L-A3_ge_3_generations_and_dev_le_10pct": "PASS",
+  "P4_L-A4_trace_and_mutation_rate": "PASS",
+  "P5_development_multicellularity": "NOT IN SCOPE (Lex decision E1: no multicellular development)",
+  "P6_L-A5_fitness_rise_ge_2sd": "PASS",
+  "P7_response": "MEASURED (no numeric gate in Plan 45)",
+  "P8_L-A6_death_irreversible": "PASS",
+  "alive_by_project_convention": "YES (P1-P4, P8 and P6 all PASS)"
+ },
+ "fullload_v2": {
+  "batch": 32768,
+  "cells_divided": 32768,
+  "cells_per_s": 585.5310145529013,
+  "cuda_max_memory_allocated_mb": 80.88037109375,
+  "max_closure": 0.0,
+  "median_s": 6307.0,
+  "wall_s": 55.9628767487593
+ },
+ "provenance": {
+  "assumed_keys": [
+   "atp_per_aa_translation",
+   "atp_per_glucose_glycolysis",
+   "atp_per_nt_transcription",
+   "death_atp_fraction",
+   "death_consecutive_steps",
+   "evolution_dt_s",
+   "k_lipid_per_enzyme_per_s",
+   "m5_mutation_rate_per_locus",
+   "mean_gene_length_bp",
+   "min_burnin_s",
+   "min_window_s",
+   "mutation_rate_per_locus",
+   "mutation_sigma",
+   "protein_per_mrna_class_fraction",
+   "rod_birth_length_um",
+   "weakened_class_tx_multiplier"
+  ],
+  "estimate_unmeasured_keys": [
+   "adenylate_pool",
+   "area_per_lipid_nm2",
+   "atp_initial_fraction",
+   "atp_km",
+   "atp_per_lipid",
+   "glycolysis_atp_priming_km",
+   "k_glucose_per_transporter_per_s",
+   "k_replication_bp_per_s",
+   "maintenance_atp_per_s"
+  ],
+  "fraction_estimate_unmeasured": 0.16981132075471697,
+  "n_assumed": 16,
+  "n_constants": 53,
+  "n_estimate_unmeasured": 9,
+  "n_literature": 28,
+  "status": "PASS",
+  "table": {
+   "adenylate_pool": {
+    "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; salvage ATP cost ASSUMED 0)",
+    "unit": "molecules",
+    "value": 1500000.0
+   },
+   "area_per_lipid_nm2": {
+    "source": "ESTIMATE-UNMEASURED (typical bilayer lipid cross-section)",
+    "unit": "nm^2",
+    "value": 0.5
+   },
+   "atp_fraction_precursor_transport": {
+    "source": "C0715 'only spend 9% of its produced ATP on precursor transport and processing'",
+    "unit": "1",
+    "value": 0.09
+   },
+   "atp_initial_fraction": {
+    "source": "ESTIMATE-UNMEASURED",
+    "unit": "1",
+    "value": 0.8
+   },
+   "atp_km": {
+    "source": "ESTIMATE-UNMEASURED (Michaelis constant on ATP for biosynthesis)",
+    "unit": "molecules",
+    "value": 200000.0
+   },
+   "atp_per_aa_translation": {
+    "source": "ASSUMED-TEXTBOOK (2 ATP charging + 2 GTP elongation per peptide bond)",
+    "unit": "ATP/aa",
+    "value": 4.0
+   },
+   "atp_per_bp_replication": {
+    "source": "C0862 'DNA replication uses 1 ATP as an energy molecule per bp'",
+    "unit": "ATP/bp",
+    "value": 1.0
+   },
+   "atp_per_glucose_glycolysis": {
+    "source": "ASSUMED-TEXTBOOK net glycolysis yield; C0862 states syn3A 'depends almost entirely on glycolysis for formation of ATP'",
+    "unit": "ATP/glucose",
+    "value": 2.0
+   },
+   "atp_per_lipid": {
+    "source": "ESTIMATE-UNMEASURED",
+    "unit": "ATP/lipid",
+    "value": 4.0
+   },
+   "atp_per_nt_transcription": {
+    "source": "ASSUMED-TEXTBOOK (NTP polymerisation ~2 high-energy phosphates per nt)",
+    "unit": "ATP/nt",
+    "value": 2.0
+   },
+   "cell_radius_nm": {
+    "source": "C0715 '400 nm spherical cell' (diameter) -> radius 200 nm",
+    "unit": "nm",
+    "value": 200.0
+   },
+   "communication_step_s": {
+    "source": "C0862 'we used a communication time step of 1 s'",
+    "unit": "s",
+    "value": 1.0
+   },
+   "death_atp_fraction": {
+    "source": "ASSUMED Plan 45 E2 decision: dead when ATP < 5% of initial for N consecutive steps; sensitivity 1/5/10% measured in P8",
+    "unit": "1",
+    "value": 0.05
+   },
+   "death_consecutive_steps": {
+    "source": "ASSUMED Plan 45 E2 decision: 60 consecutive 1 s steps; sensitivity 30/60/120 measured in P8",
+    "unit": "steps",
+    "value": 60.0
+   },
+   "doubling_time_experimental_s": {
+    "source": "C0715/C0862 'JCVI-syn3A has a doubling time of 105 min'",
+    "unit": "s",
+    "value": 6300.0
+   },
+   "doubling_time_model_max_s": {
+    "source": "C0862 'anywhere from 88 to 112 min'",
+    "unit": "s",
+    "value": 6720.0
+   },
+   "doubling_time_model_mean_s": {
+    "source": "C0862 'average doubling time of 97 min'",
+    "unit": "s",
+    "value": 5820.0
+   },
+   "doubling_time_model_min_s": {
+    "source": "C0862 'anywhere from 88 to 112 min'",
+    "unit": "s",
+    "value": 5280.0
+   },
+   "evolution_dt_s": {
+    "source": "ASSUMED compute step for M6 (cited communication step is 1 s, C0862); validated against dt = 1 s in m6_dt_validation.jsonl",
+    "unit": "s",
+    "value": 10.0
+   },
+   "genome_bp": {
+    "source": "C0715 10.7554/elife.36842 'chromosome of a 543,379 bp genome in a 400 nm spherical cell'",
+    "unit": "bp",
+    "value": 543379
+   },
+   "glycolysis_atp_priming_km": {
+    "source": "ESTIMATE-UNMEASURED (mechanism ASSUMED-TEXTBOOK: glycolysis invests ATP at hexokinase/PFK before paying back, so ATP production needs ATP > 0; added 2026-11-23 for Plan 45 P8)",
+    "unit": "molecules",
+    "value": 2000.0
+   },
+   "k_glucose_per_transporter_per_s": {
+    "source": "ESTIMATE-UNMEASURED (set so ATP supply exceeds demand; verified by the gate M2 shortfall check)",
+    "unit": "glucose/s/enzyme",
+    "value": 60.0
+   },
+   "k_lipid_per_enzyme_per_s": {
+    "source": "CALIBRATED-TO-C0715-DOUBLING-TIME (geometric bisection so the median doubling time = 105 min; recalibrated 2026-11-23 by Grok Bot ALife Project - Andreeva after the balanced-growth founder and adenylate-salvage fix: 6294 s at this value, bracket 0.08-0.4; previous value 0.0607 was for the old 503-per-gene founder). Not an independent prediction.",
+    "unit": "lipid/s/enzyme",
+    "value": 0.12579845308208876
+   },
+   "k_replication_bp_per_s": {
+    "source": "ESTIMATE-UNMEASURED (replisome rate; syn3A value not in the local library)",
+    "unit": "bp/s",
+    "value": 100.0
+   },
+   "m5_mutation_rate_per_locus": {
+    "source": "ASSUMED (M5 lineage trees only: high enough that the measured rate has about 2% statistical error, so the 10% L-A4 check is meaningful)",
+    "unit": "1/division/locus",
+    "value": 0.05
+   },
+   "maintenance_atp_per_s": {
+    "source": "ESTIMATE-UNMEASURED",
+    "unit": "ATP/s",
+    "value": 30000.0
+   },
+   "mean_gene_length_bp": {
+    "source": "DERIVED 543379 bp / 493 genes (C0715, C0862)",
+    "unit": "bp",
+    "value": 1102.0
+   },
+   "min_D_um2_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'DD = DE = 2.5 um2/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "um^2/s",
+    "value": 2.5
+   },
+   "min_burnin_s": {
+    "source": "ASSUMED numerical: first 60 s discarded before time-averaging MinD",
+    "unit": "s",
+    "value": 60.0
+   },
+   "min_mind_per_um": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "1/um",
+    "value": 1000.0
+   },
+   "min_mine_per_um": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "1/um",
+    "value": 350.0
+   },
+   "min_sigma_D_um_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_D = 0.025 um/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "um/s",
+    "value": 0.025
+   },
+   "min_sigma_E_um3_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_E = 0.093 um3/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "um^3/s",
+    "value": 0.093
+   },
+   "min_sigma_dD_um3_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_dD = 0.0015 um3/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "um^3/s",
+    "value": 0.0015
+   },
+   "min_sigma_de_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_de = 0.7/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "1/s",
+    "value": 0.7
+   },
+   "min_sigma_exch_s": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'sigma_D ADP->ATP = 1/sec' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "1/s",
+    "value": 1.0
+   },
+   "min_window_s": {
+    "source": "ASSUMED numerical: Min simulated for 220 s at the division length (about 5 periods of the cited ~40 s)",
+    "unit": "s",
+    "value": 220.0
+   },
+   "mrna_half_life_s": {
+    "source": "C5382 'A messenger halflife of 4 min is used for all mRNA degradation'",
+    "unit": "s",
+    "value": 240.0
+   },
+   "mutation_rate_per_locus": {
+    "source": "ASSUMED (M5/M6 genome theta mutation probability per daughter per locus)",
+    "unit": "1/division/locus",
+    "value": 0.005
+   },
+   "mutation_sigma": {
+    "source": "ASSUMED (Gaussian step of a theta mutation, theta in [0,1])",
+    "unit": "theta units",
+    "value": 0.05
+   },
+   "n_core_genes": {
+    "source": "Plan 44 D4 decision: core subset of 50-100 genes",
+    "unit": "genes",
+    "value": 60
+   },
+   "n_genes_full": {
+    "source": "C0862 10.1016/j.cell.2021.12.025 'transcribe all 493 genes'",
+    "unit": "genes",
+    "value": 493
+   },
+   "n_mrna_genes_full": {
+    "source": "C0862 'degrade all 452 mRNA, and translate all 452 mRNA into proteins'",
+    "unit": "genes",
+    "value": 452
+   },
+   "n_ribosomes": {
+    "source": "C0862 'the 503 ribosomes observed in cryo-ET'",
+    "unit": "ribosomes",
+    "value": 503
+   },
+   "n_trna": {
+    "source": "C0862 'and mRNAs, 29 tRNAs, 503 ribosomes'",
+    "unit": "species",
+    "value": 29
+   },
+   "protein_per_mrna_class_fraction": {
+    "source": "DERIVED gene class split 20/20/10/10 of 60 core genes",
+    "unit": "1",
+    "value": 0.333
+   },
+   "ribosome_active_fraction": {
+    "source": "C0862 'on average, 220 of the 503 ribosomes, roughly 45% of ribosomes, are active'",
+    "unit": "1",
+    "value": 0.45
+   },
+   "rod_birth_length_um": {
+    "source": "ASSUMED (newborn rod length so that the Min field has its length scale; Huang 2003 simulates L = 4 um cells; the cell model's membrane-area growth is mapped onto this rod)",
+    "unit": "um",
+    "value": 2.0
+   },
+   "rod_radius_um": {
+    "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'The cell radius is R = 0.5 um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)",
+    "unit": "um",
+    "value": 0.5
+   },
+   "surface_area_contribution_ratio": {
+    "source": "C0862 'maintain a rough 55% to 45% surface area contribution ratio'",
+    "unit": "1",
+    "value": 0.55
+   },
+   "tl_elongation_aa_per_s": {
+    "source": "C5382 'with an elongation rate of 2 aa/sec'",
+    "unit": "aa/s",
+    "value": 2.0
+   },
+   "tx_elongation_nt_per_s": {
+    "source": "C5382 10.3389/fmolb.2019.00130 'of 25 nt/s are used for kcat'",
+    "unit": "nt/s",
+    "value": 25.0
+   },
+   "weakened_class_tx_multiplier": {
+    "source": "ASSUMED Plan 44 M6 control: transcription of the essential lipid-synthesis (membrane) gene class halved",
+    "unit": "1",
+    "value": 0.5
+   }
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "seed": 21,
+  "best_theta": [
+    0.12102723322208779,
+    0.6022145634821701,
+    1.367032283395753,
+    51.92823292083842,
+    4.197658306255507
+  ],
+  "trajectory": {
+    "file": "trajectory.npz",
+    "shape": [
+      64,
+      128,
+      128,
+      3
+    ],
+    "dtype": "uint8"
+  },
+  "config": "resolved_config.json",
+  "scores": "scores.json",
+  "score_formula": "research.asal_engine.scoring.TrajectoryScorer",
+  "absolute_tolerance": 1e-07,
+  "files_sha256": {
+    "trajectory.npz": "7a73f150c88d4afeebb0999a371008c58bfb22dfc47af42f0ab5b64f946a7a07",
+    "resolved_config.json": "baef1180ff50e23a3540a0ab04e81f5af1d5711169b75eb55e6a31d275eb1867",
+    "scores.json": "0e10267fe951946b8824492427f4d6dff996a57f6660f016a9bf7797513e3728",
+    "simulation_states.npz": "f78ff58d9c940d97491f6d9c90961bc54dff6ac4f4e653ce433ee4985f743577",
+    "substrate_stats.json": "4aaff0a7fb7377d51f8515593316b4ec5b5c2490e892ff1360c52acc0c5e3f11",
+    "best.png": "e1f43c345aa3fc643d2065ba1a239a1f114773bfd5fa0a7cc71daa4a9eb5ee8c",
+    "best.gif": "1fe460d90ef6fa9ae9d03cecdcc00c0d24db215039136d4ea97dd83ae7b5f0b0",
+    "best.mp4": "c0442282099cccfeddf024afcd06da35a48e6d67aa565a38a85ab96ba0c86844",
+    "narrative_summary.json": "5704df1b1f64e3e96cf61c145cff05381e30bedef146a93f5f210dc4b24dc8e2",
+    "trajectory_morphology.json": "581609239302f19cb11fe287b3b7bf3d194fa6718df6b731a7453e251ad2ad5c"
+  },
+  "provenance": {
+    "git_revision": "3de9f9c21566cfb9ef7959808a217058792f5f0d",
+    "git_dirty": true,
+    "source_sha256": {
+      "core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "core/artifacts.py": "ce4fc34e740f101e35679d567232b866e20aa2442a70f641e9f2043b83927fe7",
+      "core/config.py": "670790ee5e205c70a8956d1878224b2f56e7f751793351c417d96ded32e3b18e",
+      "core/logger.py": "1af38473585d40c110e670b582102f13a843dbafd3d3d1365debdbe070435a9c",
+      "core/model_registry.py": "6d64b91c05159b95090d8b04afb27d75e61f13fd20326b45c0a35d8ec260ea7a",
+      "core/model_spec.py": "153bb50922d7a6e8124e38d96d23fa1b65881741f2fd15853a7f5990c4302917",
+      "core/registry.py": "91096883396e191d4822a7cbc6f34e7a3f01af53d1351e8e76142661e88aed89",
+      "core/runtime.py": "8ec1f87a47442c025e51062210259cedbb2f5ff3c4dfe1bb6f4198c2b37bf84d",
+      "core/storage.py": "c81cb65e8ed2c85126032fad614f0b0cfcecdd85ac4e05770373ad2d7bb4add2",
+      "core/tracking.py": "e9758d2c809511e6eb35861def38508b1455ed0ff7950c35d01a16687fad05cb",
+      "foundation_models/__init__.py": "bf16455a47d9cd4fbf5a6e85c26c274acf49118c4400e17061fe1cd2719eaa77",
+      "foundation_models/morphology_judge_stub.py": "d864423cc76c24660d0a5fe623af06ab7e8f3f62fa7fd2529b6d3ac99855c4f3",
+      "foundation_models/openclip_adapter.py": "1ce6665eeaaf3372dc6efdf99b56afe0ca7bf2ef16aac7df9690dd6bca89cb02",
+      "foundation_models/random_embedder.py": "e54ee2934614b8ebd7c35511ce446de51c23447c2c8ad1f3730567491d092470",
+      "foundation_models/tiny_vlm_stub.py": "78c5fac241b143ad95e4012aa8c0fe62172b7e9d6133328af08dd230e1b498bc",
+      "research/asal_engine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "research/asal_engine/engine.py": "619e7b8d75155d3f750bdcb6e212330d0578c55e85f89808dc35b1925608eee1",
+      "research/asal_engine/eval_target_search.py": "e5cc66f0a42f9c2f6c6ec9b38fa9d845d6bc07e336675b858c6ac5ab0a41f332",
+      "research/asal_engine/morphology.py": "682b3c040aa2ef8a1bbcc77eac82344ab7e9f27534d5e37a8e80eeed7d43f227",
+      "research/asal_engine/narrative_scores.py": "54aa8b18fc0714947407b0bbe0af7f9477f875e4ea21a9cd1d8649c9e821e89a",
+      "research/asal_engine/provenance.py": "91f218f11a77ba87d01054ae6d8847d6dae7186d1e314dbf8d7e5f1a41dc93ef",
+      "research/asal_engine/replay.py": "cf6c1a26a16a5e0e85eed74bc321dfd6797d68e742519ee45a425fa819275c12",
+      "research/asal_engine/scores.py": "638e5c0adade4991c4b11d1e6b7c9274d0d499cf571bd5658f6fc6bafafeb17a",
+      "research/asal_engine/scoring.py": "a0b6282cb34359f54c71eea0dfa82cda27ead1fddc81bee6cf1add2965197054",
+      "research/asal_engine/search/optim.py": "2273c838249a874476f4f2e499eedfd615b7e742bc9abb4190f1356088feaa1d",
+      "research/asal_engine/substrates/__init__.py": "91ca583c277ada0be4f9f6319ed3aba6a585a012aedf094f044ca98925107fe0",
+      "research/asal_engine/substrates/boids.py": "5329aed2fb78bc65ddf6f7265714765a243bb4cb6c6695adf2a935e24c87c68b",
+      "research/asal_engine/substrates/controlled_cells.py": "7be15354ff855cfc427f2de44121435a99afc2a56df1e62b8684aa72f6ea61dc",
+      "research/asal_engine/substrates/lenia.py": "0e949ba9dd7065f77d3f820973c691f7a3c5775180f35153c43c907bbe9c94cb",
+      "research/asal_engine/substrates/nca.py": "b74a522895be520936c361d86ecf0803830e9bc6a707ff6f4b1971b137dca3b8",
+      "research/asal_engine/substrates/reaction_diffusion.py": "a4d95134ebb3d36c6114799b7170a9eb94ca56cbfa69a2011d9cb886070ed5d4",
+      "research/asal_engine/viz/atlas.py": "2e97b196e31dfd107a12157460c640a545f4ea5f03dc50206a565e3d7ae3f5a8"
+    },
+    "python": "3.10.12",
+    "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+    "packages": {
+      "numpy": "1.26.4",
+      "Pillow": "9.0.1",
+      "torch": "2.5.0a0+872d972e41.nv24.8",
+      "open_clip_torch": "3.3.0",
+      "imageio": "2.37.3"
+    }
+  }
+}
