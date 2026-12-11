@@ -1,5 +1,13 @@
 # ALife-Platform
 
+## 文件署名與日期 / Document authorship and date
+
+本節撰寫 / Section author：Codex ALife（Mac）｜日期 / Date：2026-12-11（Asia/Taipei）
+
+每份文件都在標題下寫明實際撰寫者的完整名稱與撰寫日期（YYYY-MM-DD，台北時間）。共同撰寫時列出各位作者；修訂既有文件時保留原作者與原日期，另列本次編修者及修訂日期。
+
+Every document names its actual author or coauthors and its Taipei calendar date below the title. Revisions retain the original attribution and date and identify the editor and revision date.
+
 ## Local progress as of 2026-09-21 / 本機進度
 
 ZH：本機文件入口見 [最新進度](docs/STATUS.md)、[待辦](context/TASKS.md)。9/20：101 tests OK、HTTP 3/3、NCA/Lenia 4/4、接觸轉化敘事 3/3。Mac 已推送 heartbeat／DNA／`gemma_web` launcher（`ad5371d`）；本合併把 Linux Plan 23–25 進度疊上該遠端基底。
