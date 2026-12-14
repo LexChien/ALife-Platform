@@ -757,20 +757,32 @@ async function wcmRun8Review(meta, linkToDetails) {
     <table><thead><tr><th>來源</th><th>檔案</th><th>SHA-256</th></tr></thead><tbody>${sources}</tbody></table></details></section>`;
 }
 
+function wcmIndexLabel(run) {
+  if (run.run_number != null) return "Run " + run.run_number;
+  return run.run_label ? run.run_label.replace(/^run\s*/i, "Run ") : run.id;
+}
+
 async function wcmRenderIndex(cat) {
-  const full = (cat.runs || []).filter(r => r.type === "full_cycle").sort((a, b) => a.run_number - b.run_number);
+  const runs = cat.runs || [];
+  // Older catalogs classify numbered short observations as smoke_observe_data.
+  const isTest = r => String(r.type).startsWith("smoke") && r.type !== "smoke_observe_data" && r.run_number == null;
+  const cycles = runs.filter(r => !isTest(r)).sort((a, b) =>
+    wcmIndexLabel(a).localeCompare(wcmIndexLabel(b), "en", {numeric: true}));
+  const smoke = runs.filter(isTest);
+  const full = cycles.filter(r => r.type === "full_cycle");
   const isolated = full.filter(r => ["withdrawn", "unusable"].includes(r.reference_status));
   const current = full.filter(r => !isolated.includes(r) && r.detail_kind !== "run8_review");
-  const smoke = (cat.runs || []).filter(r => String(r.type || "").startsWith("smoke"));
   const abc = (cat.comparisons || []).find(c => c.kind === "run8_review" && c.id === "run8abc");
   const summary = abc ? `<section class="panel"><h3>Run 8-A／B／C</h3>
     <p><a href="#wcm/compare/run8abc">三組結果與對照比較</a></p>
     <p class="wcm-nav">${wcmRun8Members(cat, abc).map(r => `<a href="${esc(r.page_hash)}">${esc(r.run_label || r.label_zh || r.id)} 詳情</a>`).join(" · ")}</p></section>` : "";
   const row = r => {
-    const [lab, cls] = WCM_STATUS[r.status] || [r.status, "STOPPED"];
+    const partial = !isTest(r) && Number.isFinite(r.sim_time_s) && r.sim_time_s < 7200;
+    const [lab, cls] = partial ? ["未跑完整", "warn"] : WCM_STATUS[r.status] || [r.status, "STOPPED"];
+    const type = partial ? `${r.sim_time_s.toLocaleString("en-US")} / 7,200 s` : wcmTypeLabel(r.type);
     return `<tr>
-      <td><a href="${esc(r.page_hash)}">${r.run_number ? "Run " + esc(r.run_number) : esc(r.id)}</a></td>
-      <td>${esc(wcmTypeLabel(r.type))}</td>
+      <td><a href="${esc(r.page_hash)}">${esc(wcmIndexLabel(r))}</a></td>
+      <td>${esc(type)}</td>
       <td>${esc(r.seed)}</td>
       <td><span class="badge ${esc(cls)}">${esc(lab)}</span></td>
       <td>${wcmVal(r.started)} → ${wcmVal(r.ended)}</td>
@@ -793,7 +805,7 @@ async function wcmRenderIndex(cat) {
     ${summary}
     <div class="panel"><h3>完整週期 / Full-cycle runs</h3>
       <table><tr><th>run</th><th>類型 type</th><th>種子 seed</th><th>狀態</th><th>開始→結束（Asia/Taipei）</th><th>牆鐘 wall</th><th>核准 approval</th><th>來源目錄</th></tr>
-      ${full.map(row).join("") || `<tr><td colspan="8" class="muted">${WCM_NYP}</td></tr>`}</table>
+      ${cycles.map(row).join("") || `<tr><td colspan="8" class="muted">${WCM_NYP}</td></tr>`}</table>
     </div>
     <div class="panel"><h3>歷史隔離｜不可作為參考</h3>
       <table><tr><th>原始資料</th><th>判定依據</th></tr>
