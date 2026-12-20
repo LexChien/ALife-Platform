@@ -1,0 +1,26 @@
+body{font-family:-apple-system,"PingFang TC","Helvetica Neue",sans-serif;margin:0;background:#11151c;color:#dde3ea}
+header{padding:10px 16px;background:#1a2130;border-bottom:1px solid #2b3548}
+h1{font-size:20px;margin:0 0 8px}h1 small{font-size:13px;color:#8fa0b8;font-weight:normal}
+h3{font-size:14px;margin:14px 0 6px;color:#b9c6d8}
+nav button{background:#243049;color:#dde3ea;border:1px solid #34425f;border-radius:6px;padding:6px 10px;margin-right:4px;cursor:pointer}
+nav button.on{background:#3b5c99;border-color:#5b7fc4}
+.tab{display:none;padding:10px 16px}.tab.on{display:block}
+.row{display:flex;flex-wrap:wrap;gap:18px}.col{flex:1 1 520px;min-width:0}
+canvas{background:#0b0e13;border:1px solid #2b3548;max-width:100%;image-rendering:pixelated}
+.controls{margin:6px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,button{background:#1f2738;color:#dde3ea;border:1px solid #34425f;border-radius:4px;padding:3px 6px}
+input[type=range]{width:512px;max-width:100%}
+.mono{font-family:Menlo,monospace}.small{font-size:12px}
+.list{max-height:220px;overflow:auto;border:1px solid #2b3548;padding:4px;background:#0b0e13}
+.banner{background:#1d3a2a;border:1px solid #2f6b47;padding:6px 10px;border-radius:6px;margin-bottom:8px;font-size:13px}
+.banner.warn{background:#3a321d;border-color:#7a6430}
+.status{padding:4px 16px;font-size:12px;color:#8fa0b8}
+table{border-collapse:collapse}td,th{border:1px solid #2b3548;padding:2px 6px;text-align:left}
+.pass{color:#5fd38d}.fail{color:#ff6b6b}.na{color:#8fa0b8}
+footer{padding:10px 16px;color:#6f7f96}
+/* v2 (2026-11-30, Grok Bot ALife Project - Andreeva) */
+.v-match{color:#5fd38d}.v-deviate{color:#ff8f6b}.v-assumed{color:#c9b458}.v-ref{color:#8fb3ff}.v-na{color:#8fa0b8}
+#plan-table td{vertical-align:top;max-width:340px;word-break:break-word}
+.idlink{color:#8fb3ff;cursor:pointer;text-decoration:underline}
+#plan-gates td{vertical-align:top}#plan-gates td:nth-child(2){min-width:260px;max-width:420px}#plan-gates td:nth-child(3){max-width:640px;word-break:break-all}
+#plan-table td:first-child,#plan-gates td:first-child{white-space:nowrap}

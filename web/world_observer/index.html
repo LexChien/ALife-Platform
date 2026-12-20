@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALife 世界觀察 v2 / World Observer v2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- World observer v1 (Plan 49 §11, web/world_observer/). Author: Grok Bot ALife Project - Andreeva, 2026-11-29.
+     v2 (2026-11-30, same author): tabs Life and Plan check (life.js), data from tools/world_viewer/export_life_data.py.
+     Read-only: shows only exported real run outputs from /data/; missing data is labelled, never invented. -->
+<header>
+  <h1>ALife 世界觀察 v2 <small>World Observer v2 · 唯讀 / read-only</small></h1>
+  <nav id="tabs">
+    <button data-tab="world" class="on">世界 World</button>
+    <button data-tab="life">生老病死 Life</button>
+    <button data-tab="plan">企劃對照 Plan check</button>
+    <button data-tab="cells">細胞分裂 Cell division</button>
+    <button data-tab="lineage">譜系 Lineage</button>
+    <button data-tab="min">Min 振盪 Oscillation</button>
+    <button data-tab="p78">P7 / P8</button>
+    <button data-tab="sources">資料來源 Sources</button>
+  </nav>
+</header>
+<div id="status" class="status">載入中… / loading…</div>
+
+<section id="tab-world" class="tab on">
+  <div class="banner">D0 環境：只有 C/N/P 養分場，<b>生物尚未啟用</b>（organisms_enabled = false）。/ D0 environment: C/N/P nutrient fields only, <b>no organisms enabled</b>.</div>
+  <div class="row">
+    <div class="col">
+      <div class="controls">
+        <label>Run <select id="w0-run"></select></label>
+        <label>物質 Species <select id="w0-sp"></select></label>
+        <label>色階 Scale <select id="w0-scale"><option value="global">全程固定 / fixed over run</option><option value="frame">每格自動 / per frame</option></select></label>
+      </div>
+      <canvas id="w0-map" width="512" height="512"></canvas>
+      <div class="controls">
+        <button id="w0-prev">◀</button><button id="w0-play">▶ 播放 Play</button><button id="w0-next">▶|</button>
+        <label>速度 Speed <select id="w0-speed"><option>1</option><option selected>4</option><option>10</option><option>30</option></select> 格/秒 fps</label>
+      </div>
+      <input id="w0-slider" type="range" min="0" max="0" value="0">
+      <div id="w0-tick" class="mono"></div>
+      <div id="w0-hover" class="mono small"></div>
+      <canvas id="w0-legend" width="512" height="28"></canvas>
+    </div>
+    <div class="col">
+      <h3>總量（每 tick，ledger.jsonl）/ Totals per tick</h3>
+      <canvas id="w0-totals" width="560" height="220"></canvas>
+      <h3>此時附近事件 / Events near this tick</h3>
+      <div id="w0-events" class="list mono small"></div>
+      <h3>來源 / Provenance</h3>
+      <div id="w0-prov" class="mono small"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tab-life" class="tab">
+  <div id="life-banner" class="banner">載入中… / loading…</div>
+  <div class="row">
+    <div class="col">
+      <div class="controls">
+        <label>底圖 Layer <select id="life-layer"><option value="S">基質 Substrate S</option><option value="V">病原 Pathogen V</option><option value="none">無 None</option></select></label>
+        <label><input type="checkbox" id="life-dots" checked> 個體 Individuals</label>
+        <span class="small"><span style="color:#d8f3dc">●</span> 健康 healthy <span style="color:#ff5c5c">●</span> 感染 infected <span style="color:#ffa94d">●</span> 損傷≥0.5 damaged <span style="color:#ffd43b">□</span> 毒素區 toxin box</span>
+      </div>
+      <canvas id="life-map" width="512" height="512"></canvas>
+      <div class="controls">
+        <button id="life-prev">◀</button><button id="life-play">▶ 播放 Play</button><button id="life-next">▶|</button>
+        <label>速度 Speed <select id="life-speed"><option>2</option><option selected>6</option><option>15</option><option>30</option></select> 格/秒 fps</label>
+      </div>
+      <input id="life-slider" type="range" min="0" max="0" value="0">
+      <div id="life-tick" class="mono"></div>
+      <div id="life-hover" class="mono small"></div>
+      <h3>個體 / Individual <input id="life-id" size="8" placeholder="id"> <button id="life-go">查看 Show</button> <button id="life-rand">隨機存活者 Random alive</button></h3>
+      <div class="small">在地圖上點一個點即可選取 / click a dot on the map to select</div>
+      <canvas id="life-tl" width="560" height="70"></canvas>
+      <div id="life-ind" class="mono small"></div>
+    </div>
+    <div class="col">
+      <h3>族群 / Population（存活、感染中；黃線＝目前時間）</h3>
+      <canvas id="life-pop" width="560" height="200"></canvas>
+      <h3>每小時出生與死亡（分死因）/ Births and deaths per hour by cause</h3>
+      <canvas id="life-bd" width="560" height="200"></canvas>
+      <h3>死因分佈（全程）/ Causes of death (whole run)</h3>
+      <canvas id="life-causes" width="560" height="120"></canvas>
+      <h3>此刻年齡分佈 / Age distribution at this frame（小時 h）</h3>
+      <canvas id="life-age" width="560" height="180"></canvas>
+      <h3>平均損傷 / Mean damage D（0＝無損傷，1＝停止生長）</h3>
+      <canvas id="life-dmg" width="560" height="160"></canvas>
+      <h3>劇本命令 / Scripted commands</h3>
+      <div id="life-cmds" class="mono small"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tab-plan" class="tab">
+  <div class="banner warn">每列＝企劃 §3 的一條規則：參數、出處、企劃目標、實驗參考值、模擬量測值、判定。LC-G4–G7 多為「模型照輸入運作」的自洽檢查，不是獨立實驗驗證。/ One row per proposal §3 rule. LC-G4–G7 are mostly self-consistency checks, not independent experimental validation.</div>
+  <div id="plan-head" class="mono small"></div>
+  <h3>驗收門檻 / Gates (LC-G1–G8)</h3>
+  <div id="plan-gates" class="small"></div>
+  <h3>規則對照 / Rule-by-rule check <label class="small">判定篩選 filter <select id="plan-filter"><option value="">全部 all</option><option>match</option><option>deviate</option><option>assumed</option><option>reference</option><option>not measured</option></select></label></h3>
+  <div id="plan-table" class="small"></div>
+</section>
+
+<section id="tab-cells" class="tab">
+  <div id="cell-gates"></div>
+  <div class="row">
+    <div class="col"><h3>體積偏差分布 / Volume deviation (門檻 10% 紅線)</h3><canvas id="c-dev" width="560" height="220"></canvas></div>
+    <div class="col"><h3>分裂位點分布 / Division site (中央 ±10% 綠區)</h3><canvas id="c-site" width="560" height="220"></canvas></div>
+  </div>
+  <div class="controls"><label>世代 Generation <select id="c-gen"></select></label> <span id="c-gen-info" class="mono small"></span></div>
+  <div class="row">
+    <div class="col"><h3>Min 週期（自相關）/ Min period (autocorrelation)</h3><canvas id="c-per" width="560" height="220"></canvas></div>
+    <div class="col"><h3>起振時間 vs 體積偏差 / Onset vs volume deviation</h3><canvas id="c-onset" width="560" height="220"></canvas></div>
+  </div>
+  <div class="row">
+    <div class="col"><h3>每代 / Per generation</h3><div id="c-gens" class="mono small"></div></div>
+    <div class="col"><h3>重跑種類 / Re-run kinds</h3><div id="c-kinds" class="mono small"></div></div>
+  </div>
+</section>
+
+<section id="tab-lineage" class="tab">
+  <div class="controls"><label>始祖 Founder <select id="l-founder"></select></label>
+    <span class="small">顏色＝倍增時間；紅點＝該次分裂有突變位點 / colour = doubling time; red dot = mutated loci at that division</span></div>
+  <canvas id="l-tree" width="1100" height="420"></canvas>
+  <div id="l-hover" class="mono small"></div>
+  <div id="l-info" class="mono small"></div>
+</section>
+
+<section id="tab-min" class="tab">
+  <div class="banner warn">這是 2026-11-29 唯讀探針的資料（NumPy 重寫的 MinBatchGPU._step、4.0 µm 細胞），<b>不是 M4 run 的軌跡</b>；M4 run 只存每次分裂的摘要。/ Probe data, <b>not traces from the M4 run</b> (M4 stores per-division summaries only).</div>
+  <div class="controls"><label>細胞 Cell <select id="m-cell"></select></label> <span id="m-info" class="mono small"></span></div>
+  <h3>膜上 MinD 時空圖（橫軸時間、縱軸位置）/ Membrane MinD kymograph (x = time, y = position)</h3>
+  <canvas id="m-kymo" width="1100" height="200"></canvas>
+  <h3>左右不對稱 / Left−right asymmetry</h3>
+  <canvas id="m-asym" width="1100" height="160"></canvas>
+  <h3>時間平均輪廓 / Time-averaged profile</h3>
+  <canvas id="m-prof" width="560" height="200"></canvas>
+  <h3>確定性驗證（本 run 的 m4_min_validation）/ Deterministic validation from the run</h3>
+  <div id="m-val" class="mono small"></div>
+</section>
+
+<section id="tab-p78" class="tab">
+  <h3>P7：葡萄糖步階與 ATP 反應 / glucose step and ATP response</h3>
+  <canvas id="p7-chart" width="1100" height="240"></canvas>
+  <div id="p7-info" class="mono small"></div>
+  <h3>P8：飢餓與死亡 / starvation and death</h3>
+  <div id="p8-table" class="mono small"></div>
+</section>
+
+<section id="tab-sources" class="tab">
+  <div id="sources" class="mono small"></div>
+</section>
+
+<footer class="small">只顯示真實 run 輸出；缺資料會標示「無資料」。/ Shows real run outputs only; missing data is marked. — Grok Bot ALife Project - Andreeva, 2026-11-29 (v1) / 2026-11-30 (v2)</footer>
+<script src="app.js"></script>
+<script src="life.js"></script>
+</body>
+</html>

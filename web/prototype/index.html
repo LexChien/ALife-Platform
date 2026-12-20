@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ALIFE PROTOTYPE</title>
+<style>
+  :root { --bg:#0b0f14; --panel:#121821; --line:#243041; --text:#e8eef7; --muted:#8b9bb0; --accent:#ff7a3d; --ok:#3dd68c; --chip:#1b2533; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans TC", sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { display:grid; grid-template-columns: 1.35fr 0.9fr; gap:14px; height:100vh; padding:14px; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .hd { padding:12px 14px; border-bottom:1px solid var(--line); font-weight:700; letter-spacing:.02em; }
+  .sub { color:var(--muted); font-size:12px; font-weight:500; margin-top:2px; }
+  .viz { flex:1; display:flex; align-items:center; justify-content:center; background:radial-gradient(circle at 50% 40%, #1a1010 0%, #0a0d12 70%); position:relative; min-height:280px; }
+  .viz img { max-width:92%; max-height:92%; border-radius:10px; box-shadow:0 0 40px rgba(255,122,61,.25); }
+  .badge { position:absolute; top:12px; left:12px; background:rgba(0,0,0,.55); border:1px solid var(--line); padding:4px 8px; border-radius:999px; font-size:11px; color:var(--ok); }
+  .meta { padding:12px 14px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); display:grid; gap:6px; }
+  .meta b { color:var(--text); }
+  .phases { display:grid; grid-template-columns: repeat(3,1fr); gap:8px; padding:0 14px 12px; }
+  .phases figure { margin:0; background:#0a0e14; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .phases img { width:100%; height:88px; object-fit:cover; display:block; background:#000; }
+  .phases figcaption { text-align:center; font-size:11px; padding:6px; color:var(--muted); text-transform:lowercase; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; padding:0 14px 14px; }
+  .chip { background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:5px 10px; font-size:11px; color:var(--muted); }
+  .chip.on { color:#b8f0d0; border-color:#2a5a44; }
+  .chat { flex:1; overflow:auto; padding:12px; display:flex; flex-direction:column; gap:10px; }
+  .msg { max-width:92%; padding:10px 12px; border-radius:12px; font-size:13px; line-height:1.45; white-space:pre-wrap; }
+  .msg.user { align-self:flex-end; background:#203047; }
+  .msg.bot { align-self:flex-start; background:#18212d; border:1px solid var(--line); }
+  .composer { display:flex; gap:8px; padding:12px; border-top:1px solid var(--line); }
+  .composer input { flex:1; background:#0a0e14; border:1px solid var(--line); border-radius:10px; color:var(--text); padding:10px 12px; }
+  .composer button { background:var(--accent); color:#111; border:0; border-radius:10px; padding:0 14px; font-weight:700; cursor:pointer; }
+  .runs { padding:0 14px 14px; font-size:12px; color:var(--muted); max-height:120px; overflow:auto; }
+  .runs div { padding:4px 0; border-bottom:1px dashed #1e2836; cursor:pointer; }
+  .runs div:hover { color:var(--text); }
+  @media (max-width: 980px) { .wrap { grid-template-columns:1fr; height:auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="panel">
+    <div class="hd">ALIFE PROTOTYPE — ASAL + DIGITAL CLONE + GEMMA VOICE
+      <div class="sub" id="runSub">loading…</div>
+    </div>
+    <div class="viz">
+      <div class="badge">SYSTEM READY · ASAL</div>
+      <img id="mainImg" alt="lifeform"/>
+    </div>
+    <div class="meta" id="metaBox"></div>
+    <div class="phases" id="phaseBox"></div>
+    <div class="chips" id="chipBox"></div>
+    <div class="hd" style="border-top:1px solid var(--line); border-bottom:none;">RECENT RUNS</div>
+    <div class="runs" id="runList"></div>
+  </section>
+  <section class="panel">
+    <div class="hd">Gemma Chat
+      <div class="sub">Local llama_cpp / gemma · answers from live status</div>
+    </div>
+    <div class="chat" id="chat"></div>
+    <div class="composer">
+      <input id="q" placeholder="問 ASAL 演化進度、分數、階段…" />
+      <button id="send">SEND</button>
+    </div>
+  </section>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+function addMsg(role, text) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + (role === 'user' ? 'user' : 'bot');
+  d.textContent = text;
+  $('chat').appendChild(d);
+  $('chat').scrollTop = $('chat').scrollHeight;
+}
+async function loadStatus(runId) {
+  const url = runId ? `/api/status?run_id=${encodeURIComponent(runId)}` : '/api/status';
+  const s = await fetch(url).then(r => r.json());
+  $('runSub').textContent = `${s.engine} · ${s.engine_state} · LOG ${s.run_id} / ${s.status}`;
+  $('mainImg').src = s.main_image || '';
+  $('metaBox').innerHTML = `
+    <div><b>best_score</b>=${s.best_score ?? '—'} · <b>narrative_score</b>=${s.narrative_score ?? '—'} · <b>phase_order_valid</b>=${s.phase_order_valid}</div>
+    <div>Capabilities ${s.capabilities_done}/${s.capabilities_total}; TASKS done=${s.tasks_done}, pending=${s.tasks_pending}</div>
+    <div>run_dir: <b>${s.run_dir}</b></div>`;
+  $('phaseBox').innerHTML = (s.phases || []).map(p => `
+    <figure><img src="${p.image || ''}" alt="${p.name}"/><figcaption>${p.name}</figcaption></figure>`).join('');
+  $('chipBox').innerHTML = (s.chips || []).map(c => `<span class="chip ${c.on?'on':''}">${c.label}</span>`).join('');
+  $('runList').innerHTML = (s.recent_runs || []).map(r =>
+    `<div data-id="${r.id}">${r.id} · score=${r.best_score ?? '—'} · ${r.label || ''}</div>`).join('');
+  document.querySelectorAll('#runList div').forEach(el => el.onclick = () => loadStatus(el.dataset.id));
+  window.__status = s;
+}
+async function ask() {
+  const q = $('q').value.trim();
+  if (!q) return;
+  addMsg('user', q);
+  $('q').value = '';
+  const res = await fetch('/api/chat', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({message:q, run_id: window.__status?.run_id})});
+  const data = await res.json();
+  addMsg('bot', data.reply || data.error || '(no reply)');
+}
+$('send').onclick = ask;
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') ask(); });
+loadStatus().then(() => addMsg('bot', 'Prototype 已復原並啟動。可問 birth/split/fusion 分數，或切換 RECENT RUNS。'));
+</script>
+</body>
+</html>
