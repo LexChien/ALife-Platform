@@ -1,0 +1,13 @@
+{
+  "arm_id": "B0",
+  "arm_label": "Run 9-B0 (seed 20261219, no-event control)",
+  "case_id": "RUN9-DESIGN-20261219-01",
+  "communicate": "communicate_run8C.py",
+  "communicate_sha256": "59abfe4a38ce4869c1f034b5e3ba122dff10a801bf5955a3493241e175532126",
+  "group": "B",
+  "intervention": "none",
+  "isolation_note": "Historical Run 7 Control is not a Run 9 control and is never merged.",
+  "paired_control": "self (Group B control)",
+  "seed": 20261219,
+  "sim_time_s": 7200
+}
