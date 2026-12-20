@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALife world2 觀察站 / Observer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title"><b>ALife world2 觀察站</b> <span class="sub">Observer · schema world2.v1 · 只讀 / read-only</span></div>
+  <div id="mode" class="mode"></div>
+</header>
+<nav id="topnav" class="topnav" hidden><a data-nav="w2" href="#">world2 簡化族群模型 / simplified population model</a><a data-nav="wcm" href="#wcm">完整細胞 / Full cell (CME-ODE)</a></nav>
+<div id="banner" class="banner" hidden></div>
+<main id="main"><p class="muted">載入中… / loading…</p></main>
+<footer>
+  <span>模擬只在 Jetson 板上執行；本頁只顯示板上提交的投影資料。/ Simulation runs on the Jetson only; this page shows committed projections.</span>
+  <span>ALife Project - Andreeva · 契約 / contract 02_contract_final.md</span>
+</footer>
+<script src="data.js" onerror="void 0"></script>
+<script src="app.js"></script>
+</body>
+</html>
