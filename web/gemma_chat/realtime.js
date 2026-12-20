@@ -6,7 +6,7 @@
   const statusEl = $("rtStatus"), modeSel = $("rtMode"), connectBtn = $("rtConnect"), pttBtn = $("rtPtt");
   const transcriptEl = $("rtTranscript");
   let ws = null, ctx = null, node = null, stream = null, sessionId = null;
-  let queue = [], playing = null, turnId = null, stopT = null, firstPlayedReported = {};
+  let queue = [], playing = null, player = null, currentItem = null, turnId = null, stopT = null, firstPlayedReported = {};
 
   function wsUrl() {
     const port = (parseInt(location.port || "80", 10) + 1);
@@ -16,28 +16,66 @@
   function send(obj) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(obj)); }
 
   // ---------------------------------------------------------------- playback queue
-  function enqueue(url, kind, tid) { queue.push({ url, kind, tid }); if (!playing) playNext(); }
-  function playNext() {
-    const item = queue.shift();
-    if (!item) { playing = null; send({ type: "playback", event: "ended", turn_id: turnId }); return; }
-    const a = new Audio(item.url);
-    playing = a;
+  function ensurePlayer() {
+    if (player) return player;
+    const a = new Audio();
     if (window.DigiAvatar) window.DigiAvatar.attach(a);
     a.onplay = () => {
-      if (item.kind === "sentence" && !firstPlayedReported[item.tid]) {
+      const item = currentItem;
+      if (item && item.kind === "sentence" && !firstPlayedReported[item.tid]) {
         firstPlayedReported[item.tid] = true;
         send({ type: "playback", event: "started", turn_id: item.tid });
       }
     };
     a.onended = playNext;
     a.onerror = playNext;
+    player = a;
+    return player;
+  }
+  function releasePlayer() {
+    if (!player) return;
+    player.pause();
+    player.removeAttribute("src");
+    player.load();
+    if (player._digiSrc && typeof player._digiSrc.disconnect === "function") {
+      try { player._digiSrc.disconnect(); } catch (_) {}
+      player._digiSrc = null;
+    }
+    player = null;
+    playing = null;
+    currentItem = null;
+  }
+  function enqueue(url, kind, tid) { queue.push({ url, kind, tid }); if (!playing) playNext(); }
+  function playNext() {
+    const item = queue.shift();
+    if (!item) {
+      playing = null;
+      currentItem = null;
+      if (player) {
+        player.pause();
+        player.removeAttribute("src");
+        player.load();
+      }
+      send({ type: "playback", event: "ended", turn_id: turnId });
+      return;
+    }
+    const a = ensurePlayer();
+    currentItem = item;
+    playing = a;
+    a.src = item.url;
     const p = a.play();
     if (p && p.catch) p.catch(playNext);
   }
   function stopAll(why, detectMs) {
     const t0 = performance.now();
     queue = [];
-    if (playing) { playing.pause(); playing = null; }
+    if (playing) {
+      playing.pause();
+      playing.removeAttribute("src");
+      playing.load();
+      playing = null;
+    }
+    currentItem = null;
     send({ type: "playback", event: "stopped", turn_id: turnId, latency_ms: Math.round(performance.now() - t0), why, detect_ms: detectMs });
   }
 
@@ -86,7 +124,7 @@
       try { await startMic(); } catch (e) { setStatus(`MIC ERROR ${e.message}`); }
     };
     ws.onmessage = (m) => { try { onEvent(JSON.parse(m.data)); } catch (e) { console.warn(e); } };
-    ws.onclose = () => { setStatus("DISCONNECTED"); connectBtn.textContent = "LIVE VOICE"; stopMic(); ws = null; };
+    ws.onclose = () => { setStatus("DISCONNECTED"); if (connectBtn) connectBtn.textContent = "LIVE VOICE"; stopMic(); releasePlayer(); ws = null; };
     ws.onerror = () => setStatus("WS ERROR (is the realtime port up?)");
   }
   function disconnect() { if (ws) ws.close(); }

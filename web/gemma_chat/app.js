@@ -322,7 +322,7 @@ async function queryMicrophonePermission() {
     result.onchange = () => {
       microphonePermission = result.state;
       if (result.state === "granted") {
-        micHint.textContent = "麥克風權限已允許，可開始語音輸入";
+        if (micHint) micHint.textContent = "麥克風權限已允許，可開始語音輸入";
         if (micState !== "mic_listening") {
           setMicState("mic_ready");
         }
@@ -557,7 +557,7 @@ function startAudioLevelMonitor(stream) {
     mediaRecorderPeakLevel = Math.max(mediaRecorderPeakLevel, rms);
     if (micState === "mic_listening") {
       const signal = rms >= 0.012 ? "收到聲音" : "收音偏弱";
-      micHint.textContent = `正在錄音：${signal}，說完後再按一次停止`;
+      if (micHint) micHint.textContent = `正在錄音：${signal}，說完後再按一次停止`;
     }
   }, 180);
 }
@@ -575,14 +575,14 @@ function hasEnoughRecordedSignal() {
 
 async function startServerRecording() {
   if (!supportsServerRecording()) {
-    micHint.textContent = "此瀏覽器不支援錄音上傳模式，請改用最新 Chrome 或 Edge";
+    if (micHint) micHint.textContent = "此瀏覽器不支援錄音上傳模式，請改用最新 Chrome 或 Edge";
     setMicState("mic_error");
     return;
   }
 
   const micAccess = await ensureMicrophoneAccess(true, true);
   if (!micAccess.ok) {
-    micHint.textContent = `麥克風權限或裝置不可用：${micAccess.reason}`;
+    if (micHint) micHint.textContent = `麥克風權限或裝置不可用：${micAccess.reason}`;
     setMicState("mic_error");
     return;
   }
@@ -607,12 +607,12 @@ async function startServerRecording() {
     stopSpeechPlayback();
     clearErrorState();
     micButton.textContent = "⏹️ 停止錄音";
-    micHint.textContent = "正在錄音，說完後再按一次停止";
+    if (micHint) micHint.textContent = "正在錄音，說完後再按一次停止";
     setMicState("mic_listening");
   };
 
   mediaRecorder.onerror = (event) => {
-    micHint.textContent = `錄音失敗：${formatMicError(event.error || event.name || event)}`;
+    if (micHint) micHint.textContent = `錄音失敗：${formatMicError(event.error || event.name || event)}`;
     cleanupRecorderStream();
     setMicState("mic_error");
   };
@@ -625,7 +625,7 @@ async function startServerRecording() {
       const blob = new Blob(mediaRecorderChunks, { type: mediaRecorder.mimeType || mimeType || "audio/webm" });
       if (!hadSignal) {
         cleanupRecorderStream();
-        micHint.textContent = "錄音幾乎是靜音，沒有送出轉寫。請檢查麥克風輸入來源，或靠近麥克風再錄一次。";
+        if (micHint) micHint.textContent = "錄音幾乎是靜音，沒有送出轉寫。請檢查麥克風輸入來源，或靠近麥克風再錄一次。";
         setMicState("mic_error");
         return;
       }
@@ -639,7 +639,7 @@ async function startServerRecording() {
           cleanupRecorderStream();
           appendMessage("user", voicePayload.transcript || "");
           const t = voicePayload.timings || {};
-          micHint.textContent = `語音對話完成（STT ${t.stt_s ?? "-"}s / 總計 ${t.total_s ?? "-"}s）`;
+          if (micHint) micHint.textContent = `語音對話完成（STT ${t.stt_s ?? "-"}s / 總計 ${t.total_s ?? "-"}s）`;
           setMicState("mic_ready");
           deliverReply(voicePayload);
         } finally {
@@ -649,7 +649,7 @@ async function startServerRecording() {
       }
       const payload = await uploadRecordingForTranscription(blob);
       messageInput.value = payload.transcript || "";
-      micHint.textContent = shouldAutoSubmit
+      if (micHint) micHint.textContent = shouldAutoSubmit
         ? "本機轉寫完成，已自動送出"
         : "本機轉寫完成，等待你確認送出";
       cleanupRecorderStream();
@@ -661,7 +661,7 @@ async function startServerRecording() {
       }
     } catch (error) {
       cleanupRecorderStream();
-      micHint.textContent = `本機語音轉寫失敗：${formatMicError(error)}`;
+      if (micHint) micHint.textContent = `本機語音轉寫失敗：${formatMicError(error)}`;
       setMicState("mic_error");
     }
   };
@@ -819,29 +819,29 @@ function speakText(text) {
 function configureRecognition() {
   if (isServerRecordingMode()) {
     if (!window.isSecureContext) {
-      micHint.textContent = "目前頁面不是安全環境，請改用 localhost 或 https";
+      if (micHint) micHint.textContent = "目前頁面不是安全環境，請改用 localhost 或 https";
       setMicState("mic_error");
       return;
     }
     if (!supportsServerRecording()) {
-      micHint.textContent = "此瀏覽器不支援錄音上傳模式，請改用 Chrome 或 Edge";
+      if (micHint) micHint.textContent = "此瀏覽器不支援錄音上傳模式，請改用 Chrome 或 Edge";
       setMicState("mic_unavailable");
       return;
     }
-    micHint.textContent = "可使用本機錄音轉寫，按一下開始錄音，再按一次停止";
+    if (micHint) micHint.textContent = "可使用本機錄音轉寫，按一下開始錄音，再按一次停止";
     setMicState("mic_ready");
     return;
   }
 
   if (!SpeechRecognition) {
     micButton.disabled = true;
-    micHint.textContent = "此瀏覽器不支援 Web Speech API，請改用 Chrome 或 Edge";
+    if (micHint) micHint.textContent = "此瀏覽器不支援 Web Speech API，請改用 Chrome 或 Edge";
     setMicState("mic_unavailable");
     return;
   }
 
   if (!window.isSecureContext) {
-    micHint.textContent = "目前不是安全頁面環境，麥克風可能無法使用";
+    if (micHint) micHint.textContent = "目前不是安全頁面環境，麥克風可能無法使用";
   }
 
   recognition = new SpeechRecognition();
@@ -850,13 +850,13 @@ function configureRecognition() {
   recognition.interimResults = true;
   recognition.maxAlternatives = 1;
 
-  micHint.textContent = "可使用麥克風語音輸入，第一次使用會要求權限";
+  if (micHint) micHint.textContent = "可使用麥克風語音輸入，第一次使用會要求權限";
   setMicState("mic_ready");
 
   recognition.onstart = () => {
     recognitionActive = true;
     micButton.textContent = "⏹️ 停止收音";
-    micHint.textContent = "正在聽你說話";
+    if (micHint) micHint.textContent = "正在聽你說話";
     stopSpeechPlayback();
     clearErrorState();
     setMicState("mic_listening");
@@ -871,7 +871,7 @@ function configureRecognition() {
   };
 
   recognition.onnomatch = () => {
-    micHint.textContent = "沒有辨識到清楚語音，請再試一次";
+    if (micHint) micHint.textContent = "沒有辨識到清楚語音，請再試一次";
   };
 
   recognition.onend = async () => {
@@ -880,7 +880,7 @@ function configureRecognition() {
     micButton.textContent = "🎙️ 語音輸入";
     setMicState("mic_processing");
     const shouldAutoSubmit = Boolean(autoSubmitToggle.checked);
-    micHint.textContent = finalText
+    if (micHint) micHint.textContent = finalText
       ? shouldAutoSubmit
         ? "語音已轉成文字，已自動送出"
         : "語音已轉成文字，等待你確認送出"
@@ -896,7 +896,7 @@ function configureRecognition() {
   recognition.onerror = (event) => {
     recognitionActive = false;
     micButton.textContent = "🎙️ 語音輸入";
-    micHint.textContent = `語音辨識失敗：${event.error}`;
+    if (micHint) micHint.textContent = `語音辨識失敗：${event.error}`;
     setMicState("mic_error");
   };
 }
@@ -918,14 +918,14 @@ micButton.addEventListener("click", async () => {
       await startServerRecording();
     } catch (error) {
       cleanupRecorderStream();
-      micHint.textContent = `啟動本機錄音失敗：${formatMicError(error)}`;
+      if (micHint) micHint.textContent = `啟動本機錄音失敗：${formatMicError(error)}`;
       setMicState("mic_error");
     }
     return;
   }
 
   if (!recognition) {
-    micHint.textContent = "目前瀏覽器沒有可用的語音辨識功能";
+    if (micHint) micHint.textContent = "目前瀏覽器沒有可用的語音辨識功能";
     return;
   }
 
@@ -933,21 +933,21 @@ micButton.addEventListener("click", async () => {
     try {
       recognition.stop();
     } catch (error) {
-      micHint.textContent = `停止收音失敗：${formatMicError(error)}`;
+      if (micHint) micHint.textContent = `停止收音失敗：${formatMicError(error)}`;
       setMicState("mic_error");
     }
     return;
   }
 
   if (!window.isSecureContext) {
-    micHint.textContent = "目前頁面不是安全環境，請改用 localhost 或 https";
+    if (micHint) micHint.textContent = "目前頁面不是安全環境，請改用 localhost 或 https";
     setMicState("mic_error");
     return;
   }
 
   const micAccess = await ensureMicrophoneAccess(true);
   if (!micAccess.ok) {
-    micHint.textContent = `麥克風權限或裝置不可用：${micAccess.reason}`;
+    if (micHint) micHint.textContent = `麥克風權限或裝置不可用：${micAccess.reason}`;
     setMicState("mic_error");
     return;
   }
@@ -958,7 +958,7 @@ micButton.addEventListener("click", async () => {
   try {
     recognition.start();
   } catch (error) {
-    micHint.textContent = `啟動語音輸入失敗：${formatMicError(error)}`;
+    if (micHint) micHint.textContent = `啟動語音輸入失敗：${formatMicError(error)}`;
     setMicState("mic_error");
   }
 });

@@ -68,10 +68,13 @@ def _bootstrap_asal_python():
 
     # Preserve the known-good Jetson cuSPARSELt path used by the historical ASAL env.
     candidate_root = candidate.parent.parent
-    cusparselt = candidate_root / "lib" / "python3.10" / "site-packages" / "nvidia" / "cusparselt" / "lib"
-    ld_parts = []
-    if cusparselt.exists():
-        ld_parts.append(str(cusparselt))
+    lib_dir = candidate_root / "lib"
+    cusparselt_dirs = (
+        sorted(lib_dir.glob("python*/site-packages/nvidia/cusparselt/lib"))
+        if lib_dir.is_dir()
+        else []
+    )
+    ld_parts = [str(p) for p in cusparselt_dirs if p.exists()]
     existing_ld = env.get("LD_LIBRARY_PATH")
     if existing_ld:
         ld_parts.append(existing_ld)
@@ -81,11 +84,10 @@ def _bootstrap_asal_python():
     os.execve(str(candidate), [str(candidate), *sys.argv], env)
 
 
-_bootstrap_asal_python()
-
-from research.asal_engine.engine import ASALEngine
-
 def main():
+    _bootstrap_asal_python()
+    from research.asal_engine.engine import ASALEngine
+
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)

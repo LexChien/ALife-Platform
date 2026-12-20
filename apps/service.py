@@ -123,9 +123,25 @@ class JobManager:
 
     def close(self):
         self.stopping.set()
-        if self.process and self.process.poll() is None:
-            os.killpg(self.process.pid, signal.SIGTERM)
+        proc = self.process
+        if proc and proc.poll() is None:
+            try:
+                os.killpg(proc.pid, signal.SIGTERM)
+            except ProcessLookupError:
+                pass
         self.thread.join(timeout=5)
+        proc = self.process or proc
+        if proc and proc.poll() is None:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            try:
+                proc.wait(timeout=2)
+            except Exception:
+                pass
+        if self.thread.is_alive():
+            self.thread.join(timeout=2)
 
 
 def create_app(directory=None):

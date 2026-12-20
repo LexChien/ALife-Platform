@@ -1,10 +1,12 @@
 from pathlib import Path
 from datetime import datetime
 import json
+import uuid
 
 def make_run_dir(base="runs"):
-    ts = datetime.now().strftime("%Y%m%d-%H%M%S")
-    p = Path(base) / ts
+    ts = datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    short_id = uuid.uuid4().hex[:6]
+    p = Path(base) / f"{ts}_{short_id}"
     p.mkdir(parents=True, exist_ok=True)
     return p
 
