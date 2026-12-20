@@ -1,0 +1,26 @@
+# Local temporary / cache / agent tool directories
+.agent/
+.alife_autopilot_cache/
+.andreeva_tmp/
+.codex-attachments/
+.wcm_service/
+autopilot.log
+
+# Local retired-file backup & config backups (preserved on disk, not uploaded)
+oldBackup/
+configs/alife_lan_peers.env.bak_*
+
+# Private or >100 MB GitHub-limit files under runs/ (kept on disk, not uploaded) - added 2026-12-20
+runs/google_gemma4_private_upload/
+runs/yaying_clone/
+runs/**/corpus.sqlite3
+runs/**/counts_1.csv
+
+# Local environment file (real paths/IPs stay on this machine; .env.example is tracked)
+.env
+
+# World2 follow-up archive containing a LAN IP (kept on disk, not uploaded) - Lex 2026-12-20
+runs/world2_followup_codex08_20261205_1957/diffs/codex08_files.tar
+
+# Historical raw board-ssh test outputs containing local paths (kept on disk, not uploaded)
+prep_ops/test_results_*.txt
