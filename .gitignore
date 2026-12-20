@@ -24,3 +24,7 @@ runs/world2_followup_codex08_20261205_1957/diffs/codex08_files.tar
 
 # Historical raw board-ssh test outputs containing local paths (kept on disk, not uploaded)
 prep_ops/test_results_*.txt
+
+# Python bytecode cache directory (not source; kept on disk)
+.pycache/
+**/__pycache__/

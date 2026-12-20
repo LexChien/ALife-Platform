@@ -13,6 +13,28 @@ from core.runtime import RuntimeManager
 from core.tracking import init_tracker
 
 
+def _alife_dotenv_value(name):
+    """Read one KEY=VALUE from the repo-root .env (local, untracked); return None if absent."""
+    try:
+        lines = (ROOT / ".env").read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return None
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key.startswith("export "):
+            key = key[len("export "):].strip()
+        if key == name:
+            value = value.strip()
+            if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+                value = value[1:-1]
+            return value or None
+    return None
+
+
 def _candidate_asal_python():
     override = os.environ.get("ALIFE_ASAL_PYTHON")
     if override:
@@ -24,9 +46,13 @@ def _candidate_asal_python():
     if local_env.exists():
         return local_env
 
-    legacy_env = Path("/home/lexchien/Documents/ASAL/.venv/bin/python")
-    if legacy_env.exists():
-        return legacy_env
+    legacy_venv = os.environ.get("ALIFE_ASAL_VENV")
+    if not legacy_venv:
+        legacy_venv = _alife_dotenv_value("ALIFE_ASAL_VENV")
+    if legacy_venv:
+        legacy_env = Path(legacy_venv).expanduser() / "bin" / "python"
+        if legacy_env.exists():
+            return legacy_env
 
     return None
 
