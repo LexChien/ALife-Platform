@@ -59,6 +59,9 @@ def run_batch(batch: int = 64, config: Optional[RunConfig] = None, params: Optio
     mrna = torch.poisson(k_tx / k_deg, generator=g)
     protein = torch.tensor(balanced_protein(params, genes), device=dev, dtype=dtype).unsqueeze(0).repeat(batch, 1)
     pool_per_lipid = params["adenylate_pool"] / founder_lipids(params)   # salvage target (cell/metabolism.py)
+    from .metabolism import salvage_stoichiometry
+    _st = salvage_stoichiometry(params)
+    salv = {"atp_cost": -_st["atp"], "adp": _st["adp"]}
     pool = params["adenylate_pool"]
     atp = torch.full((batch,), pool * params["atp_initial_fraction"], device=dev, dtype=dtype)
     adp = pool - atp
@@ -104,9 +107,12 @@ def run_batch(batch: int = 64, config: Optional[RunConfig] = None, params: Optio
         atp = torch.clamp(atp + produced - consumed, min=0.0)
         atp = torch.minimum(atp, pool_before)
         adp = pool_before - atp
-        closure = ((atp + adp) - pool_before).abs() / pool_before
+        # nucleotide salvage, mass/energy conserving since 2026-11-28 (cell/metabolism.py salvage_stoichiometry)
+        n_salv = torch.minimum(torch.clamp(pool_per_lipid * lipids - (atp + adp), min=0.0), atp / salv["atp_cost"])
+        atp = atp - n_salv * salv["atp_cost"]
+        adp = adp + n_salv * salv["adp"]
+        closure = ((atp + adp) - (pool_before + n_salv)).abs() / pool_before
         max_closure = max(max_closure, float(closure.max().item()))
-        adp = adp + torch.clamp(pool_per_lipid * lipids - (atp + adp), min=0.0)   # nucleotide salvage
 
         t += dt
         area = lipids * params["area_per_lipid_nm2"] / 2.0

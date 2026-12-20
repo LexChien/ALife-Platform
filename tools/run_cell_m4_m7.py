@@ -83,6 +83,7 @@ def cpu_main(run: str, founders: int, depth: int, mu: float, sigma: float, stop_
     """CPU side: M5 trees on all cores, then filler trees until the stop flag exists."""
     from cell.heredity import _tree_worker
     out = Path(run) / "m5_lineage.jsonl"
+    frozen_params = str(Path(run) / "run_params.json")   # fix 2026-11-28: CPU trees read the frozen copy
     filler = Path(run) / "m5_filler_lineage.jsonl"
     # one core is left to the GPU driver process (it launches graphs and syncs), so CPU workers +
     # GPU feeder = all cores busy without starving the GPU feeder
@@ -93,7 +94,7 @@ def cpu_main(run: str, founders: int, depth: int, mu: float, sigma: float, stop_
         if not done_main:
             n = 0
             with out.open("w") as fh:
-                for recs in pool.imap_unordered(_tree_worker, [(i, depth, mu, sigma, 5000 + i) for i in range(founders)]):
+                for recs in pool.imap_unordered(_tree_worker, [(i, depth, mu, sigma, 5000 + i, frozen_params) for i in range(founders)]):
                     for r in recs:
                         fh.write(json.dumps(r) + "\n")
                     n += 1
@@ -102,7 +103,7 @@ def cpu_main(run: str, founders: int, depth: int, mu: float, sigma: float, stop_
         k = founders
         with filler.open("a") as fh:
             while not Path(stop_flag).exists():
-                batch = [(k + i, depth, mu, sigma, 5000 + k + i) for i in range(procs)]
+                batch = [(k + i, depth, mu, sigma, 5000 + k + i, frozen_params) for i in range(procs)]
                 for recs in pool.imap_unordered(_tree_worker, batch):
                     for r in recs:
                         fh.write(json.dumps(r) + "\n")
@@ -121,14 +122,37 @@ def main() -> int:
     ap.add_argument("--m5-founders", type=int, default=192)
     ap.add_argument("--m5-depth", type=int, default=5)
     ap.add_argument("--fullload-batch", type=int, default=32768)
+    ap.add_argument("--stages", default=",".join(GPU_STAGES),
+                    help="comma list of GPU stages to run (others are recorded as skipped, not as passed)")
     a = ap.parse_args()
     run = Path(a.run); run.mkdir(parents=True, exist_ok=True)
     prog = Progress(run)
     stamp = run / "stages.jsonl"
+    selected = [s for s in a.stages.split(",") if s]
+    unknown = sorted(set(selected) - set(GPU_STAGES))
+    if unknown:
+        raise SystemExit(f"unknown stages: {unknown}")
 
     from cell import experiments as ex
-    from cell.params import load_params
-    p = load_params()
+    from cell.params import freeze_params, load_frozen_params
+    # fix 2026-11-28 (Plan 49 G10): freeze the parameter file into the run before anything runs; every
+    # stage and the report read this copy, so later edits of the defaults cannot change this run.
+    frozen = freeze_params(run)
+    p = load_frozen_params(run)
+    manifest = run / "run_manifest.json"
+    if not manifest.exists():
+        import hashlib
+        import subprocess
+        def _sha(f):
+            return hashlib.sha256((ROOT / f).read_bytes()).hexdigest()
+        code = sorted(str(f.relative_to(ROOT)) for d in ("cell", "dna") for f in (ROOT / d).rglob("*.py"))
+        code += ["tools/run_cell_m4_m7.py", "tools/cell_sim_supervisor.sh"]
+        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", "cell", "dna", "tools/run_cell_m4_m7.py"],
+                               cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+        manifest.write_text(json.dumps({"created": now(), "argv": sys.argv, "stages": selected,
+                                        "frozen_params": frozen, "git_head": head, "git_dirty_paths": dirty,
+                                        "code_sha256": {f: _sha(f) for f in code}}, indent=1))
     stop_flag = run / "gpu_finished.flag"
     if stop_flag.exists():
         stop_flag.unlink()
@@ -153,20 +177,23 @@ def main() -> int:
         prog.stage(stage, frac, note)
 
     jobs = {
-        "min_validation": lambda: ex.min_validation(run),
-        "fullload_v2": lambda: ex.fullload_v2(run, batch=a.fullload_batch, progress=cb),
-        "dt_validation": lambda: ex.dt_validation(run),
-        "m4": lambda: ex.m4_lineages(run, batch=a.m4_batch, generations=a.m4_generations, progress=cb),
-        "p8": lambda: ex.p8_death(run, progress=cb),
-        "p7": lambda: ex.p7_response(run, progress=cb),
+        "min_validation": lambda: ex.min_validation(run, params=p),
+        "fullload_v2": lambda: ex.fullload_v2(run, batch=a.fullload_batch, progress=cb, params=p),
+        "dt_validation": lambda: ex.dt_validation(run, params=p),
+        "m4": lambda: ex.m4_lineages(run, batch=a.m4_batch, generations=a.m4_generations, progress=cb, params=p),
+        "p8": lambda: ex.p8_death(run, progress=cb, params=p),
+        "p7": lambda: ex.p7_response(run, progress=cb, params=p),
         "m6": lambda: ex.m6_evolution(run, n_pop=a.m6_npop, generations=a.m6_generations,
                                       mu=p["mutation_rate_per_locus"], sigma=p["mutation_sigma"],
-                                      dt=p["evolution_dt_s"], progress=cb),
+                                      dt=p["evolution_dt_s"], progress=cb, params=p),
     }
     rc = 0
     for name in GPU_STAGES:
         marker = run / f"stage_{name}.done"
         if marker.exists():
+            continue
+        if name not in selected:
+            prog.stage(name, 0.0, "SKIPPED in this run (--stages); not run, not passed")
             continue
         prog.stage(name, 0.0, "started")
         t0 = time.time()

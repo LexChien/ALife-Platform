@@ -61,9 +61,13 @@ def mutate_genome(parent: Genome, rng: np.random.Generator, mu: float, sigma: fl
                                           "mutated_loci": loci})
 
 
-def run_tree(founder_index: int, depth: int, mu: float, sigma: float, seed: int) -> List[Dict[str, Any]]:
-    """Simulate the complete division tree of one founder for `depth` generations of divisions."""
-    base = load_params()
+def run_tree(founder_index: int, depth: int, mu: float, sigma: float, seed: int,
+             params_path: str | None = None) -> List[Dict[str, Any]]:
+    """Simulate the complete division tree of one founder for `depth` generations of divisions.
+
+    params_path: the run's frozen run_params.json (fix 2026-11-28); None = current defaults (tests only).
+    """
+    base = load_params(path=params_path) if params_path else load_params()
     genes = build_gene_table(base)
     rng = np.random.default_rng(seed)
     founder = Genome(theta=neutral_theta(), substrate="cell",
@@ -158,8 +162,8 @@ def verify_lineage(records: List[Dict[str, Any]], store_root: Path | None = None
         store = GenomeStore(store_root)
         for r in sorted(records, key=lambda x: x["generation"]):
             g = genomes[r["cell_uid"]]
-            if not store.path_for(g.genome_id).exists():   # first occurrence only (identical genomes share an id)
-                store.put(g)
+            # every individual is recorded (fix 2026-11-28): identical genomes share a file, not a pedigree
+            store.put(g, individual_id=r["cell_uid"])
         leaves = [r for r in records if r["generation"] == max(x["generation"] for x in records)]
         chains_ok = 0
         for r in leaves:

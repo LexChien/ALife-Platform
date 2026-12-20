@@ -32,6 +32,39 @@ def _r(x, n=6):
     return round(float(x), n)
 
 
+def _min_establishment_summary(divs, dev) -> Dict[str, Any]:
+    """2026-11-29 Min audit summary. Information only: no gate reads these numbers (the M4 gates stay the
+    strict Plan 44 wording on every division). Old runs without the audit fields get an empty dict."""
+    if not divs or "min_established" not in divs[0]:
+        return {}
+    est = np.array([bool(d["min_established"]) for d in divs])
+    onset = np.array([d["min_onset_s"] for d in divs if d.get("min_onset_s") is not None], dtype=float)
+    sf = np.array([d["min_period_signflip_s"] for d in divs if d.get("min_period_signflip_s") is not None], dtype=float)
+    kinds: Dict[str, int] = {}
+    for d in divs:
+        k = d.get("min_retry_kinds", "")
+        kinds[k or "none"] = kinds.get(k or "none", 0) + 1
+    src: Dict[str, int] = {}
+    for d in divs:
+        src[d.get("min_readout_source", "?")] = src.get(d.get("min_readout_source", "?"), 0) + 1
+    sync = np.array([d["site_phase_sync_secondary"] for d in divs if d.get("site_phase_sync_secondary") is not None], dtype=float)
+    sdev = np.abs(2.0 * sync - 1.0)
+    return {
+        "n_min_established_final": int(est.sum()),
+        "n_min_not_established_final": int((~est).sum()),
+        "n_dev_gt_10pct_among_not_established": int((dev[~est] > 0.10).sum()),
+        "n_dev_gt_10pct_among_established": int((dev[est] > 0.10).sum()),
+        "min_onset_s_median_p90_max": [_r(np.median(onset)), _r(np.percentile(onset, 90)), _r(onset.max())] if onset.size else None,
+        "n_min_no_onset": int(len(divs) - onset.size),
+        "min_retry_kinds_counts": dict(sorted(kinds.items())),
+        "min_readout_source_counts": dict(sorted(src.items())),
+        "min_period_signflip_median_s_legacy": _r(np.median(sf)) if sf.size else None,
+        "secondary_unapproved_phase_sync_volume_deviation_max": _r(sdev.max()) if sdev.size else None,
+        "secondary_unapproved_phase_sync_n_dev_gt_10pct": int((sdev > 0.10).sum()),
+        "secondary_unapproved_phase_sync_n_missing": int(len(divs) - sync.size),
+    }
+
+
 def gate_m4(run: Path) -> Dict[str, Any]:
     divs = _read(run / "m4_divisions.jsonl")
     gens = _read(run / "m4_generations.jsonl")
@@ -52,20 +85,29 @@ def gate_m4(run: Path) -> Dict[str, Any]:
     out = {
         "n_divisions": len(divs), "n_lineages": len({d["slot"] for d in divs}),
         "consecutive_generations_without_collapse": ok_gens,
-        "volume_deviation_p50": _r(np.percentile(dev, 50)), "volume_deviation_p95": _r(np.percentile(dev, 95)),
+        "volume_deviation_p50": _r(np.percentile(dev, 50)),
         "volume_deviation_max": _r(dev.max()), "fraction_divisions_dev_le_10pct": _r((dev <= 0.10).mean()),
-        "site_offset_p95_of_length": _r(np.percentile(centre, 95)), "site_offset_max_of_length": _r(centre.max()),
+        "n_divisions_dev_gt_10pct": int((dev > 0.10).sum()),
+        "site_offset_max_of_length": _r(centre.max()),
         "fraction_sites_within_centre_10pct": _r((centre <= 0.10).mean()),
+        "n_sites_outside_centre_10pct": int((centre > 0.10).sum()),
+        # p95 values are SECONDARY information only: a p95 threshold was never approved by Lex and is not
+        # in Plan 44 section 7 / Plan 45 L-A3, so no gate below reads them (fix 2026-11-28).
+        "secondary_unapproved_volume_deviation_p95": _r(np.percentile(dev, 95)),
+        "secondary_unapproved_site_offset_p95_of_length": _r(np.percentile(centre, 95)),
         "raw_argmin_readout_volume_deviation_p95": _r(np.percentile(np.abs(2.0 * np.array([d["site_argmin"] for d in divs]) - 1.0), 95)) if "site_argmin" in divs[0] else None,
         "readout_fallbacks": int(sum(1 for d in divs if d.get("readout_fallback"))),
         "cells_needing_min_retry": int(sum(1 for d in divs if d.get("min_retries", 0) > 0)),
         "min_retries_total": int(sum(d.get("min_retries", 0) for d in divs)),
         "min_period_median_s": _r(np.median(periods)) if periods.size else None,
         "min_period_p10_p90_s": [_r(np.percentile(periods, 10)), _r(np.percentile(periods, 90))] if periods.size else None,
+        "min_period_basis": ("autocorrelation of the left/right membrane-MinD asymmetry (since 2026-11-29)"
+                             if "min_period_signflip_s" in divs[0] else "legacy sign-flip (zero-crossing) estimate"),
         "mind_conservation_min_max": [_r(min(d["mind_conservation"] for d in divs)), _r(max(d["mind_conservation"] for d in divs))],
         "doubling_median_s": _r(np.median(dbl)) if dbl.size else None,
         "deterministic_validation": val,
     }
+    out.update(_min_establishment_summary(divs, dev))
     # balanced growth across generations (added 2026-11-23, Grok Bot ALife Project - Andreeva):
     # every generation's median doubling must stay in the C0862 simulated band 88-112 min
     by_gen: Dict[int, list] = {}
@@ -76,17 +118,27 @@ def gate_m4(run: Path) -> Dict[str, Any]:
     out["doubling_median_by_generation_s"] = {str(g): _r(v, 1) for g, v in gen_med.items()}
     out["gate_doubling_every_generation_88_112_min"] = "PASS" if gen_med and all(
         88 * 60 <= v <= 112 * 60 for v in gen_med.values()) else "FAIL"
+    # Plan 44 section 7 M4, read strictly (fix 2026-11-28): >= 10 consecutive generations without collapse,
+    # daughter volume deviation <= 10% and division site within centre +-10% -- for EVERY division.
+    out["criteria_source"] = "Plan 44 section 7 M4 (and Plan 45 L-A3): every division, no percentile"
     out["gate_generations"] = "PASS" if ok_gens >= 10 else "FAIL"
-    out["gate_volume_deviation_p95_le_10pct"] = "PASS" if out["volume_deviation_p95"] <= 0.10 else "FAIL"
-    out["gate_site_within_centre_10pct_p95"] = "PASS" if out["site_offset_p95_of_length"] <= 0.10 else "FAIL"
-    out["status"] = "PASS" if all(out[k] == "PASS" for k in ("gate_generations", "gate_volume_deviation_p95_le_10pct",
-                                                               "gate_site_within_centre_10pct_p95",
-                                                               "gate_doubling_every_generation_88_112_min")) else "FAIL"
+    out["gate_volume_deviation_every_division_le_10pct"] = "PASS" if dev.max() <= 0.10 else "FAIL"
+    out["gate_site_within_centre_10pct_every_division"] = "PASS" if centre.max() <= 0.10 else "FAIL"
+    strict = ("gate_generations", "gate_volume_deviation_every_division_le_10pct",
+              "gate_site_within_centre_10pct_every_division")
+    out["status_plan44_original_criteria"] = "PASS" if all(out[k] == "PASS" for k in strict) else "FAIL"
+    # the 88-112 min doubling gate (added 2026-11-23 from C0862) can only make M4 stricter, never looser
+    out["status"] = "PASS" if (out["status_plan44_original_criteria"] == "PASS"
+                               and out["gate_doubling_every_generation_88_112_min"] == "PASS") else "FAIL"
     # Plan 45 P2 / P3 from the same records
     out["p2_self_made_lipid_fraction_final"] = _r(gens[-1]["self_made_lipid_fraction_mean"]) if gens else None
     sav = np.array([d["sa_v_at_division_um_inv"] for d in divs])
     out["p2_sa_v_at_division_min_max"] = [_r(sav.min()), _r(sav.max())]
     out["max_closure"] = _r(max(g["max_closure"] for g in gens)) if gens else None
+    if gens and "adenylate_ledger_residual" in gens[0]:
+        out["adenylate_ledger_residual_max"] = _r(max(g["adenylate_ledger_residual"] for g in gens), 12)
+        out["salvage_adenylate_imported_mean_final"] = _r(gens[-1]["salvage_adenylate_imported_mean"], 1)
+        out["salvage_atp_spent_mean_final"] = _r(gens[-1]["salvage_atp_spent_mean"], 1)
     return out
 
 
@@ -95,9 +147,12 @@ def gate_m5(run: Path) -> Dict[str, Any]:
     if not recs:
         return {"status": "NOT RUN"}
     from cell.heredity import verify_lineage
-    from cell.params import load_params
+    from cell.params import load_frozen_params
+    frozen = load_frozen_params(run)
+    if frozen is None:   # fix 2026-11-28: never fall back to today's defaults
+        return {"status": "NOT VERIFIABLE (run has no frozen run_params.json)"}
     v = verify_lineage(recs)
-    mu = load_params()["m5_mutation_rate_per_locus"]
+    mu = frozen["m5_mutation_rate_per_locus"]
     v.pop("errors", None)
     v["mutation_rate_set"] = mu
     v["mutation_rate_rel_error"] = _r(abs(v["mutation_rate_measured"] - mu) / mu) if v["mutation_rate_measured"] else None
@@ -252,9 +307,11 @@ def gate_fullload(run: Path) -> Dict[str, Any]:
     return rows[0] if rows else {"status": "NOT RUN"}
 
 
-def provenance() -> Dict[str, Any]:
-    from cell.params import load_params
-    p = load_params()
+def provenance(run: Path) -> Dict[str, Any]:
+    from cell.params import load_frozen_params
+    p = load_frozen_params(run)   # fix 2026-11-28: the run's frozen parameters, not the current defaults
+    if p is None:
+        return {"status": "NOT VERIFIABLE (run has no frozen run_params.json)"}
     rep = p.provenance_report()
     rep["status"] = "PASS" if rep["fraction_estimate_unmeasured"] <= 0.40 else "FAIL (qualitative only, Plan 44 section 8)"
     rep["table"] = {k: {"value": v["value"], "unit": v.get("unit"), "source": v["source"]} for k, v in p.constants.items()}
@@ -263,7 +320,10 @@ def provenance() -> Dict[str, Any]:
 
 def compute_gates(run: Path) -> Dict[str, Any]:
     g = {"M4": gate_m4(run), "M5": gate_m5(run), "M6": gate_m6(run), "M6_dt_check": gate_dt(run),
-         "P8": gate_p8(run), "P7": gate_p7(run), "fullload_v2": gate_fullload(run), "provenance": provenance()}
+         "P8": gate_p8(run), "P7": gate_p7(run), "fullload_v2": gate_fullload(run), "provenance": provenance(run)}
+    fp = run / "run_params.json"
+    g["frozen_params"] = ({"file": fp.name, "sha256": __import__("hashlib").sha256(fp.read_bytes()).hexdigest()}
+                          if fp.exists() else {"status": "MISSING (gates that need parameters are NOT VERIFIABLE)"})
     m4, m5, m6, p8 = g["M4"], g["M5"], g["M6"], g["P8"]
 
     def st_(cond):
@@ -271,7 +331,7 @@ def compute_gates(run: Path) -> Dict[str, Any]:
     life = {
         "P1_L-A1_atp_closure_le_1pct": st_(all((x.get("max_closure") is not None and x["max_closure"] <= 0.01) for x in (m4, m6))) if m4.get("max_closure") is not None and m6.get("max_closure") is not None else "NOT MEASURED",
         "P2_L-A2_self_made_membrane_ge_50pct": st_(m4.get("p2_self_made_lipid_fraction_final", 0) >= 0.5) if m4.get("p2_self_made_lipid_fraction_final") is not None else "NOT MEASURED",
-        "P3_L-A3_ge_3_generations_and_dev_le_10pct": st_(m4.get("consecutive_generations_without_collapse", 0) >= 3 and m4.get("volume_deviation_p95", 1) <= 0.10) if "volume_deviation_p95" in m4 else "NOT MEASURED",
+        "P3_L-A3_ge_3_generations_and_dev_le_10pct": st_(m4.get("consecutive_generations_without_collapse", 0) >= 3 and m4.get("volume_deviation_max", 1) <= 0.10) if "volume_deviation_max" in m4 else "NOT MEASURED",
         "P4_L-A4_trace_and_mutation_rate": st_(m5.get("status") == "PASS") if m5.get("status") != "NOT RUN" else "NOT MEASURED",
         "P5_development_multicellularity": "NOT IN SCOPE (Lex decision E1: no multicellular development)",
         "P6_L-A5_fitness_rise_ge_2sd": m6.get("p6_L_A5_rise_ge_2sd_5_replicates", "NOT MEASURED"),

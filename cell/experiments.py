@@ -14,7 +14,7 @@ from typing import Any, Callable, Dict, Optional
 import numpy as np
 
 from .genome_map import build_gene_table
-from .min_system import MinBatchGPU, MinParams
+from .min_system import EstablishCriteria, MinBatchGPU, MinParams, min_attempt_plan, min_needs_retry
 from .params import load_params
 from .population import CellBatch
 
@@ -25,15 +25,23 @@ def _noop(stage: str, frac: float, note: str) -> None:
     pass
 
 
+def _rnd(x, n: int = 2):
+    """Compact JSON float: rounded, NaN -> None (2026-11-29)."""
+    x = float(x)
+    return round(x, n) if math.isfinite(x) else None
+
+
 def _jl(fh, row: Dict[str, Any]) -> None:
     fh.write(json.dumps(row, separators=(",", ":")) + "\n")
 
 
 # --------------------------------------------------------------------------- M4 + P2/P3
 def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int = 4,
-                min_dt: float = 1e-3, min_dx: float = 0.1, progress: Progress = _noop) -> Dict[str, Any]:
+                min_dt: float = 1e-3, min_dx: float = 0.1, progress: Progress = _noop, params=None) -> Dict[str, Any]:
     import torch
-    p = load_params(); genes = build_gene_table(p); mp = MinParams.from_params(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p); mp = MinParams.from_params(p)
+    crit = EstablishCriteria.from_params(p)
+    plan = min_attempt_plan(p)
     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=60)
     rng = torch.Generator(device=cb.dev); rng.manual_seed(seed + 1)
     L_birth = p["rod_birth_length_um"]; area_ref = cb.area0
@@ -54,26 +62,38 @@ def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int =
             sav = (area / 1e6) / (4.0 / 3.0 * math.pi * (torch.sqrt(area / (4 * math.pi)) / 1000.0) ** 3)
             lengths = (L_birth * area / area_ref).cpu().numpy()
             tm = time.perf_counter()
-            mb = MinBatchGPU(mp, lengths, dx=min_dx, dt=min_dt, seed=seed * 1000 + gen)
-            prof = mb.run(window, burn)
-            res = mb.results(prof)
-            # Root-cause fix (2026-11-23, run attempt 1): in a 220 s window a few cells (~0.5%) had not
-            # established the pole-to-pole oscillation (no trough, abnormal period); the argmin fallback
-            # then put the site at a pole and the kept 3% minicell died. Real Min oscillates through the
-            # whole cycle, so the short window is our artefact: re-simulate only those cells with a
-            # longer window (new seed), up to 3 times, and record how many retries each cell needed.
-            retries = np.zeros(batch, dtype=int)
-            for attempt in range(3):
-                bad = np.where(res["readout_fallback"] | ~np.isfinite(res["period_s"]))[0]
+            mb = MinBatchGPU(mp, lengths, dx=min_dx, dt=min_dt, seed=seed * 1000 + gen, crit=crit)
+            mb.run(window, burn)
+            res = mb.results()
+            # 2026-11-29 (Lex approval 09:28 "修改，在板子上重新跑"): the re-run trigger now includes "oscillation
+            # not established" (amplitude, autocorrelation period 30-120 s, averaging span), not only fallback/NaN.
+            # Attempts are bounded by min_attempt_plan (2026-11-29 12:40, Lex 12:27 "調整參數 給我重跑"): first up
+            # to 4 CONTINUATIONS of the same simulation by min_establish_extend_s (no re-initialisation; a cell
+            # that has not yet averaged 4 periods is unfinished, not re-seeded), then one fresh re-seed of
+            # min_establish_reseed_s.
+            # Cells still not established after the last attempt keep their measured site (never hard-coded)
+            # and are counted in the report.
+            retries = np.zeros(batch, dtype=int); kinds = [""] * batch
+            cur, cur_idx = mb, np.arange(batch)
+            for attempt, (kind, secs) in enumerate(plan):
+                bad = np.where(min_needs_retry(res))[0]
                 if bad.size == 0:
                     break
-                mb2 = MinBatchGPU(mp, lengths[bad], dx=min_dx, dt=min_dt, seed=seed * 1000 + gen + 7919 * (attempt + 1))
-                prof2 = mb2.run(2.0 * window, burn)
-                r2 = mb2.results(prof2)
-                for key in ("site_fraction", "site_argmin", "readout_fallback", "period_s",
-                            "mind_conservation", "mine_conservation"):
-                    res[key][bad] = r2[key]
+                new_seed = seed * 1000 + gen + 7919 * (attempt + 1)
+                if kind == "C":
+                    sub = cur.take(np.searchsorted(cur_idx, bad), seed=new_seed)
+                    sub.run(secs, burn)
+                else:
+                    sub = MinBatchGPU(mp, lengths[bad], dx=min_dx, dt=min_dt, seed=new_seed, crit=crit)
+                    sub.run(secs, burn)
+                r2 = sub.results()
+                for key in res:
+                    if key != "length_um":
+                        res[key][bad] = r2[key]
                 retries[bad] += 1
+                for i in bad:
+                    kinds[i] += kind
+                cur, cur_idx = sub, bad
             torch.cuda.synchronize() if cb.dev.type == "cuda" else None
             min_wall += time.perf_counter() - tm
             frac = torch.as_tensor(res["site_fraction"], device=cb.dev, dtype=torch.float32).clamp(0.02, 0.98)
@@ -90,6 +110,12 @@ def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int =
                          "site_argmin": float(res["site_argmin"][i]), "readout_fallback": bool(res["readout_fallback"][i]),
                          "min_retries": int(retries[i]),
                          "doubling_s": float(d["doubling_s"][i]), "min_period_s": float(res["period_s"][i]),
+                         # 2026-11-29 compact Min audit (min_period_s is now the autocorrelation period)
+                         "min_period_signflip_s": _rnd(res["period_signflip_s"][i]), "min_established": bool(res["established"][i]),
+                         "min_onset_s": _rnd(res["onset_s"][i]), "min_amp95": _rnd(res["amp95"][i], 4),
+                         "min_avg_span_s": _rnd(res["avg_span_s"][i]), "min_retry_kinds": kinds[i],
+                         "min_readout_source": str(res["readout_source"][i]),
+                         "site_phase_sync_secondary": _rnd(res["site_phase_sync"][i], 5), "min_sync_cycles": int(res["sync_cycles"][i]),
                          "mind_conservation": float(res["mind_conservation"][i]),
                          "mine_conservation": float(res["mine_conservation"][i]),
                          "sa_v_at_division_um_inv": float(sav_np[i]),
@@ -99,6 +125,10 @@ def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int =
             self_made = 1.0 - float((cb.lipids_founder / cb.lipids).mean())
             _jl(fg, {"gen": gen, "not_ready": not_ready, "sim_time_s": float(cb.t),
                      "self_made_lipid_fraction_mean": self_made, "max_closure": float(cb.max_closure),
+                     "adenylate_ledger_residual": cb.adenylate_ledger_residual(),
+                     "salvage_adenylate_imported_mean": float(cb.salvaged.mean()),
+                     "salvage_atp_spent_mean": float(cb.salvage_atp.mean()),
+                     "salvage_pi_released_mean": float(cb.pi_released.mean()),
                      "nan_state": bool(torch.isnan(cb.atp).any() or torch.isnan(cb.lipids).any()),
                      "dead": int((cb.dead > 0.5).sum()), "grow_wall_s": grow_wall, "min_wall_s": min_wall})
             fh.flush(); fg.flush()
@@ -107,10 +137,10 @@ def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int =
             "grow_wall_s": grow_wall, "min_wall_s": min_wall}
 
 
-def min_validation(out: Path, lengths=(2.0, 3.0, 4.0, 5.0, 6.0), seed: int = 7) -> Dict[str, Any]:
+def min_validation(out: Path, lengths=(2.0, 3.0, 4.0, 5.0, 6.0), seed: int = 7, params=None) -> Dict[str, Any]:
     """Deterministic 1D reduction vs Huang 2003 (period ~40 s at L = 4 um, centre minimum)."""
     from .min_system import deterministic_profile
-    p = load_params(); mp = MinParams.from_params(p)
+    p = params if params is not None else load_params(); mp = MinParams.from_params(p)
     rows = []
     with (out / "m4_min_validation.jsonl").open("w") as fh:
         for L in lengths:
@@ -122,9 +152,9 @@ def min_validation(out: Path, lengths=(2.0, 3.0, 4.0, 5.0, 6.0), seed: int = 7) 
 
 
 # --------------------------------------------------------------------------- dt check
-def dt_validation(out: Path, batch: int = 4096, seed: int = 11) -> Dict[str, Any]:
+def dt_validation(out: Path, batch: int = 4096, seed: int = 11, params=None) -> Dict[str, Any]:
     import torch
-    p = load_params(); genes = build_gene_table(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p)
     res = {}
     with (out / "m6_dt_validation.jsonl").open("w") as fh:
         for dt, K in ((1.0, 60), (10.0, 6)):
@@ -144,9 +174,9 @@ def dt_validation(out: Path, batch: int = 4096, seed: int = 11) -> Dict[str, Any
 def m6_evolution(out: Path, n_pop: int = 1024, replicates: int = 5, generations: int = 2000,
                  mu: float = 0.005, sigma: float = 0.05, dt: float = 10.0, seed: int = 6,
                  window_gen: int = 10, ancestral_gens: int = 30, garden_gens: int = 20,
-                 progress: Progress = _noop) -> Dict[str, Any]:
+                 progress: Progress = _noop, params=None) -> Dict[str, Any]:
     import torch
-    p = load_params(); genes = build_gene_table(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p)
     P = 2 * replicates; B = P * n_pop
     weak_mult = p["weakened_class_tx_multiplier"]
     tx = np.ones((B, len(genes)))
@@ -169,7 +199,7 @@ def m6_evolution(out: Path, n_pop: int = 1024, replicates: int = 5, generations:
             ready = torch.nonzero(cb.frozen > 0.5).squeeze(1)
             if ready.numel():
                 pops = pop_of[ready]
-                victims = pops * n_pop + torch.randint(0, n_pop, (ready.numel(),), device=dev)
+                victims = pops * n_pop + torch.randint(0, n_pop, (ready.numel(),), device=dev, generator=cb.gen)
                 # victims are drawn from the whole population (any cell can be washed out, as in a
                 # turbidostat); a ready cell that is itself someone's victim loses its division, and a
                 # victim slot is used by one mother only. (A first version only allowed non-ready
@@ -225,9 +255,9 @@ def m6_evolution(out: Path, n_pop: int = 1024, replicates: int = 5, generations:
 
 
 # --------------------------------------------------------------------------- P8 + P7
-def p8_death(out: Path, per_cell: int = 64, seed: int = 8, progress: Progress = _noop) -> Dict[str, Any]:
+def p8_death(out: Path, per_cell: int = 64, seed: int = 8, progress: Progress = _noop, params=None) -> Dict[str, Any]:
     import torch
-    p = load_params(); genes = build_gene_table(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p)
     durations = [0, 2, 5, 10, 20, 30, 60, 120, 600]
     fracs = [0.01, 0.05, 0.10]
     nsteps = [30, 60, 120]
@@ -262,9 +292,9 @@ def p8_death(out: Path, per_cell: int = 64, seed: int = 8, progress: Progress = 
     return {"cells": B, "combos": len(combos)}
 
 
-def p7_response(out: Path, batch: int = 2048, seed: int = 9, progress: Progress = _noop) -> Dict[str, Any]:
+def p7_response(out: Path, batch: int = 2048, seed: int = 9, progress: Progress = _noop, params=None) -> Dict[str, Any]:
     import torch
-    p = load_params(); genes = build_gene_table(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p)
     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=10)
     t_step, t_total, level = 13000.0, 13000.0 + 4 * 6300.0, 0.5
     with (out / "p7_response.jsonl").open("w") as fh:
@@ -286,10 +316,10 @@ def p7_response(out: Path, batch: int = 2048, seed: int = 9, progress: Progress 
 
 
 # --------------------------------------------------------------------------- full-load v2 benchmark
-def fullload_v2(out: Path, batch: int = 32768, seed: int = 12, progress: Progress = _noop) -> Dict[str, Any]:
+def fullload_v2(out: Path, batch: int = 32768, seed: int = 12, progress: Progress = _noop, params=None) -> Dict[str, Any]:
     """Same single-cycle benchmark as M0-M3 full load, with the CUDA-graph engine (dt = 1 s)."""
     import torch
-    p = load_params(); genes = build_gene_table(p)
+    p = params if params is not None else load_params(); genes = build_gene_table(p)
     t0 = time.perf_counter()
     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=60)
     while not bool((cb.frozen > 0.5).all()) and float(cb.t) < 40000:

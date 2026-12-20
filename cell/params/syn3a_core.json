@@ -121,7 +121,12 @@
     "adenylate_pool": {
       "value": 1500000.0,
       "unit": "molecules",
-      "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; salvage ATP cost ASSUMED 0)"
+      "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; since 2026-11-28 salvage draws adenosine from the medium and pays ATP, see salvage_import_atp_per_nucleoside)"
+    },
+    "salvage_import_atp_per_nucleoside": {
+      "value": 2.0,
+      "unit": "ATP/nucleoside",
+      "source": "ASSUMED-TEXTBOOK (2 ATP per ABC-importer translocation); route from C0715 10.7554/elife.36842 nucleotide metabolism: ribonucleoside ABC importer rnsA-D/0008-0011 imports nucleosides, PNP punA/0747, PGMT deoB/0733, PRPPS 0831, APRT apt/0413, PPA 0344, ADK adk/0651; net per adenylate: adenosine(medium) + (2+3) ATP + 3 H2O -> (2+4) ADP + 3 Pi, stoichiometry DERIVED in cell/metabolism.py salvage_stoichiometry"
     },
     "atp_initial_fraction": {
       "value": 0.8,
@@ -239,14 +244,64 @@
       "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
     },
     "min_window_s": {
-      "value": 220.0,
+      "value": 300.0,
       "unit": "s",
-      "source": "ASSUMED numerical: Min simulated for 220 s at the division length (about 5 periods of the cited ~40 s)"
+      "source": "ASSUMED numerical: first Min pass at the division length; 220 s until 2026-11-29 12:27, 300 s since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log). With the 4-period rule an established cell needs onset + settle 40 s + 4 periods: in 0941 that was p50 239 s, p90 265 s, p95 276 s, so 300 s completes 98.3% of cells in the first pass, whereas 220 s completed 9.0% and every other cell would need an extension"
     },
     "min_burnin_s": {
       "value": 60.0,
       "unit": "s",
-      "source": "ASSUMED numerical: first 60 s discarded before time-averaging MinD"
+      "source": "ASSUMED numerical: first 60 s discarded before time-averaging MinD (since 2026-11-29 only the legacy fallback average for never-established cells uses it; the primary average starts at onset + min_establish_settle_s)"
+    },
+    "min_establish_amp_frac": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "ASSUMED numerical (added 2026-11-29): oscillation onset when |membrane MinD left half - right half| >= 20% of total MinD, and the p95 over the averaged span must also reach it; from the 2026-11-29 probe runs/min_readout_probe_20261129 (oscillating cells p95 ~0.58 of membrane MinD, never-established cells <= 0.035 of MinD) KEPT at 0.2 on (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log): in 0941 the amp95 of established cells is continuous from 0.20 to 0.45 with no gap; the 0.20-0.21 bin had max site offset 0.0515 (the 0.209 case, averaged over only 2.6 periods) and the following bins 0.038-0.047, so the data do not show that a stricter threshold is needed; the 4-period rule addresses that case"
+    },
+    "min_establish_period_lo_s": {
+      "value": 30.0,
+      "unit": "s",
+      "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'with a minimum period of 30 sec' (citing Raskin & de Boer 1999); lower bound of an established autocorrelation period"
+    },
+    "min_establish_period_hi_s": {
+      "value": 120.0,
+      "unit": "s",
+      "source": "ASSUMED (added 2026-11-29, approved range 30-120 s): upper bound of an established autocorrelation period, 3x the ~40 s of Huang 2003 (Meinhardt & de Boer 2001 10.1073/pnas.251216598 cite ~50 s per cycle)"
+    },
+    "min_establish_settle_s": {
+      "value": 40.0,
+      "unit": "s",
+      "source": "ASSUMED numerical (added 2026-11-29): one cited period (Huang 2003 ~40 s) between onset and the start of the time average"
+    },
+    "min_establish_avg_periods": {
+      "value": 4.0,
+      "unit": "periods",
+      "source": "ASSUMED numerical (added 2026-11-29 as 2; 4 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): the time average must span at least four autocorrelation periods. In 0941 both remaining established volume failures (0.1031, 0.1022) had averaged over < 3 periods; the 2,004 divisions averaged over >= 4 periods had max volume deviation 0.0557"
+    },
+    "min_establish_ac_min_peak": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "ASSUMED numerical (added 2026-11-29): minimum normalised autocorrelation peak to call the asymmetry periodic"
+    },
+    "min_establish_max_attempts": {
+      "value": 5.0,
+      "unit": "attempts",
+      "source": "ASSUMED numerical (3 until 2026-11-29 12:27; 5 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): bounded re-runs per division for cells not established = min_establish_continue_attempts extensions + 1 final fresh re-seed"
+    },
+    "min_establish_continue_attempts": {
+      "value": 4.0,
+      "unit": "attempts",
+      "source": "ASSUMED numerical (2 until 2026-11-29 12:27; 4 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): a cell not yet established, including one that has not yet averaged 4 periods, first CONTINUES the same simulation by min_establish_extend_s, up to 4 times, before any re-seed. Budget min_window_s 300 + 4 x 180 = 1,020 s >= worst observed onset 498.4 s + settle 40 s + 4 x period_hi 120 s = 1,018.4 s, so the worst case observed in 0941 still completes even at the longest allowed period"
+    },
+    "min_establish_extend_s": {
+      "value": 180.0,
+      "unit": "s",
+      "source": "ASSUMED numerical (added (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): length of each continuation of the same simulation; 300 s + 4 x 180 s = 1,020 s >= 1,018.4 s (worst observed onset 498.4 s + 40 s settle + 4 x 120 s)"
+    },
+    "min_establish_reseed_s": {
+      "value": 1020.0,
+      "unit": "s",
+      "source": "ASSUMED numerical (added (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): window of the final fresh re-seed (was 2 x min_window_s = 440 s), equal to the full continuation budget 300 + 4 x 180 s. The probe showed that cells stuck in a sub-threshold or non-oscillating state are not rescued by continuations (54 of 1,024 still failing after 3 continuations), while 621 of 648 fresh re-seeds in 0941 were established"
     },
     "mutation_rate_per_locus": {
       "value": 0.005,

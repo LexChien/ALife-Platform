@@ -145,9 +145,12 @@ class TestBalancedLineage(unittest.TestCase):
         from cell.state import founder_lipids, initial_state
         p = load_params(); g = build_gene_table(p)
         st = initial_state(p, g, seed=0)
-        st.lipids *= 2.0
-        added = metabolism.salvage_adenylate(p, st)
-        self.assertAlmostEqual(added, p["adenylate_pool"], delta=1.0)
+        # 2026-11-28: salvage now pays ATP (cell/metabolism.py salvage_stoichiometry), so the test grows the
+        # membrane by 10% (affordable) instead of doubling it at once; ATP-limited cases are in
+        # tests/test_cell_fixes_20261128.py.
+        st.lipids *= 1.1
+        added = metabolism.salvage_adenylate(p, st)["adenylate_imported"]
+        self.assertAlmostEqual(added, 0.1 * p["adenylate_pool"], delta=1.0)
         self.assertAlmostEqual((st.atp + st.adp) / st.lipids, p["adenylate_pool"] / founder_lipids(p), places=6)
 
     def test_lineage_doubling_is_stationary(self):
