@@ -18,6 +18,7 @@ def main():
     ap.add_argument("--steps", type=int, default=20); ap.add_argument("--guidance", type=float, default=1.5)
     ap.add_argument("--lead", type=int, default=2); ap.add_argument("--fps", type=float, default=25.0)
     ap.add_argument("--deepcache", type=int, default=1); ap.add_argument("--seed", type=int, default=1247)
+    ap.add_argument("--sdpa-budget", type=float, default=0.5, help="GB per chunked-attention call (0 = off)")
     a = ap.parse_args()
     out = Path(a.out).resolve(); wd = out.parent / (out.stem + "_work"); wd.mkdir(parents=True, exist_ok=True)
     vid = Path(a.video).resolve(); aud = Path(a.audio).resolve()
@@ -33,6 +34,9 @@ def main():
            "--video_path", str(v25), "--audio_path", str(drv), "--video_out_path", str(raw), "--temp_dir", str(wd / "tmp"), "--seed", str(a.seed)]
     if a.deepcache: cmd.append("--enable_deepcache")
     env = dict(os.environ, LS_DEVICE=os.environ.get("LS_DEVICE", "mps"), PYTORCH_ENABLE_MPS_FALLBACK="1")
+    if a.sdpa_budget > 0:   # v7: chunked attention via sitecustomize (memory fit on M1 Max)
+        env.update(YY_SDPA_PATCH="1", YY_TOOLS=str(ROOT / "tools"), YY_SDPA_BUDGET_GB=str(a.sdpa_budget),
+                   PYTHONPATH=str(LS / "yy_site") + os.pathsep + env.get("PYTHONPATH", ""))
     subprocess.run(cmd, cwd=str(LS), env=env, check=True)
     gen = time.time() - t0
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-i", str(aud), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "12",

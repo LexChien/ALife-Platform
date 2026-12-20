@@ -38,6 +38,8 @@ class ASALEngine:
         def simulate(theta, collect_frames=False, collect_states=False):
             substrate.reset(theta, seed=seed)
             frames = []
+            local_states = {}
+            local_stats = []
             for _ in range(cfg["runtime"]["steps"]):
                 substrate.step(cfg["runtime"]["substeps"])
                 if collect_frames:
@@ -46,9 +48,13 @@ class ASALEngine:
                     for field in ("positions", "velocities", "grid"):
                         value = getattr(substrate, field, None)
                         if isinstance(value, np.ndarray):
-                            captured_states.setdefault(field, []).append(value.copy())
+                            local_states.setdefault(field, []).append(value.copy())
                     if hasattr(substrate, "stats"):
-                        trajectory_stats.append(substrate.stats())
+                        local_stats.append(substrate.stats())
+            if collect_states:
+                captured_states.clear()
+                captured_states.update(local_states)
+                trajectory_stats[:] = local_stats
             return frames if collect_frames else [np.asarray(substrate.render())]
 
         def eval_theta(theta):
