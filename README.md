@@ -8,6 +8,79 @@
 
 Every document names its actual author or coauthors and its Taipei calendar date below the title. Revisions retain the original attribution and date and identify the editor and revision date.
 
+## ALife 專案統籌（2026-12-11）
+
+Lex 指定 **Grok Bot 李雅英** 統籌 ALife。Grok Bot ALife（ALife Project - Andreeva）、Codex ALife、Codex 李雅英的專案問題、程式修改、參數新增及策略調整，均先向 Grok Bot 李雅英詢問。[公告原文](docs/workflow/alife_world49_discussion/messages/ALIFE-COORD-20261211-01.md)
+
+Grok Bot 李雅英 coordinates ALife. Grok Bot ALife, Codex ALife and Codex 李雅英 consult her on project questions, code changes, new parameters and strategy adjustments.
+
+<!-- aiwork-three-party-roles-20261126:v2 -->
+## GrokBot、Codex、Gemini 完整分工｜現行接手規則
+
+整理：Codex；2026-11-26 v2。三方責任與 Gemini 內部模型配置一併執行，不能只列模型名稱就當完成分工。
+
+| 協作者 | 主責 | 必須交付與責任邊界 |
+| --- | --- | --- |
+| **GrokBot** | **研究、創作／方案企劃、獨立反例覆核** | 查證選題與來源，提出總綱／卷綱、人物成長、伏筆與節奏；工程提出方案取捨、反例及故障驗收，音樂提出概念與素材方向。交付具名企劃、來源／取捨、關鍵問題與具體修訂建議；對已分配的高風險或爭議處獨立覆核，不重做已閉合全文。具本機權限並已分工時才執行本地工作，不與其他人競寫同檔。 |
+| **Codex** | **執行主責、整合、收送、追修與驗收閉合** | 主動查讀README／企劃／授權，整理唯一設定與接續來源；把任務拆成具名責任、模型／思考等級、交付物與驗收。負責已授權的本地實作、版本／差異／doc/log、核實同案視窗及受控收送，保存真正作者與完整回覆。協調原作者回修，核對內容審查與全部必要改差；格式／字數／SHA另驗。合格版本才收production，發布／部署／交易等另按既有授權。不得擅自接管既定正文主筆。 |
+| **Gemini** | **單章／單篇邏輯骨架、分段正文與獨立內容審稿** | Carbon High／Neon High定約500字骨架與防漏洞表；沿Lex對同版企劃／骨架核可後，Neon Medium／Hydrogen Medium分段正文；Carbon Medium在全新、已核實屬本案的審稿對話抓漏，只列問題、位置與局部修法。交付完整骨架／正文／審稿原文及實際可讀範圍。產品、模型與思考等級須實核；沒有本機操作能力的對話只分析收到的完整資料，不能冒已讀磁碟或已執行。 |
+
+**任務交接順序：** GrokBot提出企劃與關鍵反例 → Codex核對來源、授權並建立具名工作包 → Gemini按階段定骨架／分段產文／新對話抓漏 → GrokBot按已分配範圍獨立覆核關鍵問題 → 原作者必要回修 → Codex核全部改差與驗收，依授權收錄／交付。工程、音樂等沿本案已定實作主責及驗收，不把寫作模型流程硬套所有小修。
+
+每輪在本案log／檢查點明列「任務主責、實際作者／唯一編修者、獨立審者、模型與實際思考設定、來源版本、交付物、驗收人與下一步」。一項工作一位明確主責；分工內例行處理自主完成，不反覆向Lex問已核可事項。Lex決定範圍與取捨，不是三方反覆轉貼者。換主筆／替代方案須沿已核授權，不以某方失聯為由悄悄換人。
+
+每個新視窗先完整讀本案README、AGENTS、現行PLAN／最新授權／檢查點與完整本案規則再做。缺來源由執行者查找；不借別案窗口，不把傳檔／ACK／雜湊核對冒成全文審或業務完成。只分析新增問題、局部回修，不三方輪流重寫同一稿；純ACK不循環，空輪不新增模型詢問。既有停筆、退役、風控、工具能力與發布限制保留。
+
+### English mirror — complete team responsibilities
+
+| Collaborator | Ownership and deliverables |
+| --- | --- |
+| **GrokBot** | Research verified sources; propose creative or technical direction, whole-work/volume outlines, character arcs, foreshadowing, pacing, trade-offs and failure cases. Deliver attributed proposals and concrete independent review findings within the assigned scope. Local execution requires verified capability and an explicit file owner; never compete for the same file. |
+| **Codex** | Own execution and integration: read the existing rules and authority, reconcile canonical sources, assign named owners/models/deliverables/acceptance, implement authorized local work, manage versions and complete records, and perform identity-checked delivery. Coordinate revisions by the original author, verify every necessary review fix, and separately check format/counts/hashes. Only accepted versions enter production; publication, deployment and trading retain their own authorization. Do not silently take over an assigned prose author. |
+| **Gemini** | Produce a short logical skeleton with Carbon/Neon High, then segmented prose with Neon/Hydrogen Medium after the applicable Lex approval. Review the complete text in a fresh verified project conversation using Carbon Medium, returning located issues and local fixes. Report actual readable scope and verify product/model/thinking settings. A chat without local access cannot claim disk reads or execution. |
+
+Handoff: GrokBot proposal/counterexamples → Codex source and scope validation/work package → Gemini staged production and review → assigned GrokBot independent checks → original-author revisions → Codex acceptance and authorized delivery. Engineering and music retain their project-specific implementers and checks.
+
+Record the task owner, actual author/file owner, independent reviewer, model/thinking setting, source version, deliverable, acceptance owner and next step. One accountable owner per task; reuse existing approvals rather than making Lex repeat them. New windows must read the project README, AGENTS, current plan/authority/checkpoint and complete applicable rules before work. Preserve project identity, stops and risk controls. No repeated full rewrites, health prompts or circulating pure acknowledgments; receipt and hashes never substitute for substantive review or completed work.
+<!-- /aiwork-three-party-roles-20261126:v2 -->
+
+本案完整規則：[docs/AIWORK_EXECUTION_RULES.md](docs/AIWORK_EXECUTION_RULES.md)；現行來源SHA-256：`eb268dc4bfd9880f72bea663e4dc47e34e526634466448b4652e2e21240ef554`。下方v1雜湊與舊狀態保留歷史，當前分工以本節及Lex最新明令為準。
+
+
+
+<!-- aiwork-execution-entry-20261126:v1 -->
+## 新視窗先讀再做｜AIWorkFramework 現行模型分工
+
+**第一步完整讀本README，再讀本案AGENTS、現行PLAN／最新指令與檢查點，以及[docs/AIWORK_EXECUTION_RULES.md](docs/AIWORK_EXECUTION_RULES.md)。未完成不派工、不寫正文或執行業務。使用者不必在每個新視窗重講。**
+
+本案實際根：`${ALIFE_MAC_ROOT}`（見 `.env.example`）。父目錄／其他案的身分、Notebook與會話不可套入；最新授權、暫停及已完成狀態沿原案保留，這次只落實文件規則。
+
+深度寫作固定三階段：**Carbon High／Neon High先定約500字骨架與防漏洞表 → 沿已有Lex核可後，由Neon Medium／Hydrogen Medium分段正文 → Carbon Medium在全新且已核實屬本案的審稿對話抓漏，只改局部。** 不得漏掉前置核可、以收件ACK冒全文審，或自行改由Codex主筆來冒流程完成。已有同版企劃核可不重問。
+
+Codex／具權限Grok負責本地實作、來源、紀錄與受控收送；Gemini按階段做骨架／正文／覆核。工程、音樂等沿本案既定PLAN與驗收；簡單改動不強加長文程序。讀本案完整相關Notebook來源或核版本的本地同源全文，不能把binding／manifest或檢索片段冒全文已讀。
+
+開工前在本案log記實際chat/session、已讀檔案／版本SHA、授權範圍、模型／思考設定、驗收與接續點。模型／額度失敗先查原因及局部修補，不盲重試、跨案借窗或反覆重寫。純ACK不廣播、空輪不問健康，沒有實測不宣稱省Token百分比。
+
+通用企劃來源：`${ALIFE_AIWORK_ROOT}/doc/PROPOSAL_2026-11-26.md`、`${ALIFE_AIWORK_ROOT}/PROTOCOL.md`；本地同源規則SHA-256：`5fe8f5caf72f5832a34e27944c7ff39ecd9ed0264a8ff2d5e2b6068958e636cf`。逐項門檻與產品／角色界線見上列本案規則全文。舊文中的衝突建議保留歷史，以本節與Lex最新明令為準。
+<!-- /aiwork-execution-entry-20261126:v1 -->
+
+<!-- aiwork-execution-entry-20261126:english:v1 -->
+## New windows: read first, then work — English mirror
+
+First read this project's complete, single README, then AGENTS, its current PLAN, the latest instructions and checkpoint, and the local AIWORK_EXECUTION_RULES.md linked above. Do not delegate, draft substantive content or execute business before this reading and the named handoff check are complete. Lex does not need to repeat existing rules in every window.
+
+Use this exact project root. Do not import another project's identity, Notebook or conversation. Existing permissions, pauses and completed states remain in force; this update installs documentation rules only.
+
+Deep writing has three stages: Carbon High or the project's approved Neon High establishes an approximately 500-word argument or chapter skeleton and failure checks; obtain Lex's approval for that version or an already approved batch plan; Neon Medium or Hydrogen Medium drafts in sections; Carbon Medium independently reviews the complete draft in a new, verified conversation belonging to this same project, reporting issues and local repairs. Existing same-version approval is reused. Receipt ACKs are not full review. Do not replace the assigned author with Codex or Grok and claim the prescribed workflow was completed.
+
+Codex or authorized local Grok handles implementation, sources, records and controlled communication. Gemini follows the approved skeleton/drafting/review role. Engineering and music retain their existing plans and acceptance criteria; simple changes do not require a long article. Read complete relevant Notebook sources or the complete, version/SHA-verified local source files. A binding, upload manifest, source count or retrieval fragment does not prove complete reading.
+
+Before business, log the real chat/session, read files and version/SHA, authorization and stopping point, model/reasoning settings, acceptance and exact continuation point. Investigate a model/quota failure and repair the specific problem; do not blindly retry, borrow another project's chat or regenerate complete work. Pure ACKs are not rebroadcast; empty checks do not request health analysis. No measured usage means no claimed Token-saving percentage.
+
+The shared proposal/protocol and canonical Chinese policy SHA are listed above. Preserve historical wording; this current entry and Lex's latest explicit instruction govern conflicts. This documentation update does not activate business, schedules, routing, deployment, publishing or trading.
+<!-- /aiwork-execution-entry-20261126:english:v1 -->
+
+
 ## Local progress as of 2026-09-21 / 本機進度
 
 ZH：本機文件入口見 [最新進度](docs/STATUS.md)、[待辦](context/TASKS.md)。9/20：101 tests OK、HTTP 3/3、NCA/Lenia 4/4、接觸轉化敘事 3/3。Mac 已推送 heartbeat／DNA／`gemma_web` launcher（`ad5371d`）；本合併把 Linux Plan 23–25 進度疊上該遠端基底。
