@@ -1,0 +1,18 @@
+{
+  "seed": 7,
+  "steps": 900,
+  "n_divisions": 16320,
+  "doubling_median_s": 6300.0,
+  "doubling_mean_s": 6329.360294117647,
+  "doubling_sd_s": 196.02116380313893,
+  "doubling_cv": 0.03097013832271742,
+  "partition_mean": 0.5000816923406862,
+  "partition_sd": 0.008017364660322213,
+  "overrides": {
+    "substrate_init": 1000000.0,
+    "damage_lambda_per_min": 0.0,
+    "toxin_lambda_center_per_min": 0.0,
+    "move_prob": 0.0
+  },
+  "note": "dt = 60 s, so division ages are quantised to 60 s"
+}

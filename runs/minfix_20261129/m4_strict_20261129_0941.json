@@ -1,0 +1,120 @@
+{
+ "n_divisions": 12288,
+ "n_lineages": 1024,
+ "consecutive_generations_without_collapse": 12,
+ "volume_deviation_p50": 0.016417,
+ "volume_deviation_max": 0.219223,
+ "fraction_divisions_dev_le_10pct": 0.999756,
+ "n_divisions_dev_gt_10pct": 3,
+ "site_offset_max_of_length": 0.109612,
+ "fraction_sites_within_centre_10pct": 0.999919,
+ "n_sites_outside_centre_10pct": 1,
+ "secondary_unapproved_volume_deviation_p95": 0.045554,
+ "secondary_unapproved_site_offset_p95_of_length": 0.022777,
+ "raw_argmin_readout_volume_deviation_p95": 0.519374,
+ "readout_fallbacks": 0,
+ "cells_needing_min_retry": 974,
+ "min_retries_total": 2324,
+ "min_period_median_s": 40.289439,
+ "min_period_p10_p90_s": [
+  36.3367,
+  44.291744
+ ],
+ "min_period_basis": "autocorrelation of the left/right membrane-MinD asymmetry (since 2026-11-29)",
+ "mind_conservation_min_max": [
+  1.0,
+  1.0
+ ],
+ "doubling_median_s": 6304.0,
+ "deterministic_validation": [
+  {
+   "length_um": 2.0,
+   "period_s": 36.18181818181818,
+   "site_fraction": 0.975,
+   "contrast_min_over_max": 0.9999986725704473,
+   "mind_conservation": 1.0000000000000009
+  },
+  {
+   "length_um": 3.0,
+   "period_s": 38.6,
+   "site_fraction": 0.4903494800374121,
+   "contrast_min_over_max": 0.45423045355883607,
+   "mind_conservation": 1.0000000000000018
+  },
+  {
+   "length_um": 4.0,
+   "period_s": 43.77777777777778,
+   "site_fraction": 0.5162372300594902,
+   "contrast_min_over_max": 0.3367852257411679,
+   "mind_conservation": 1.0000000000000007
+  },
+  {
+   "length_um": 5.0,
+   "period_s": 52.0,
+   "site_fraction": 0.48153534085594407,
+   "contrast_min_over_max": 0.36848063474757276,
+   "mind_conservation": 1.0000000000000016
+  },
+  {
+   "length_um": 6.0,
+   "period_s": 70.8,
+   "site_fraction": 0.796627770602522,
+   "contrast_min_over_max": 0.367458587909727,
+   "mind_conservation": 1.0000000000000013
+  }
+ ],
+ "n_min_established_final": 12261,
+ "n_min_not_established_final": 27,
+ "n_dev_gt_10pct_among_not_established": 1,
+ "n_dev_gt_10pct_among_established": 2,
+ "min_onset_s_median_p90_max": [
+  37.0,
+  66.22,
+  498.4
+ ],
+ "n_min_no_onset": 8,
+ "min_retry_kinds_counts": {
+  "C": 272,
+  "CC": 54,
+  "CCF": 648,
+  "none": 11314
+ },
+ "min_readout_source_counts": {
+  "legacy_burnin": 11,
+  "onset": 12277
+ },
+ "min_period_signflip_median_s_legacy": 40.07,
+ "secondary_unapproved_phase_sync_volume_deviation_max": 0.37578,
+ "secondary_unapproved_phase_sync_n_dev_gt_10pct": 9,
+ "secondary_unapproved_phase_sync_n_missing": 12,
+ "doubling_median_by_generation_s": {
+  "0": 6304.0,
+  "1": 6301.0,
+  "2": 6297.5,
+  "3": 6300.0,
+  "4": 6305.0,
+  "5": 6302.5,
+  "6": 6307.0,
+  "7": 6306.0,
+  "8": 6307.0,
+  "9": 6304.5,
+  "10": 6305.0,
+  "11": 6306.0
+ },
+ "gate_doubling_every_generation_88_112_min": "PASS",
+ "criteria_source": "Plan 44 section 7 M4 (and Plan 45 L-A3): every division, no percentile",
+ "gate_generations": "PASS",
+ "gate_volume_deviation_every_division_le_10pct": "FAIL",
+ "gate_site_within_centre_10pct_every_division": "FAIL",
+ "status_plan44_original_criteria": "FAIL",
+ "status": "FAIL",
+ "p2_self_made_lipid_fraction_final": 0.999755,
+ "p2_sa_v_at_division_min_max": [
+  9.934649,
+  10.924952
+ ],
+ "max_closure": 0.0,
+ "adenylate_ledger_residual_max": 0.0,
+ "salvage_adenylate_imported_mean_final": 18002396.7,
+ "salvage_atp_spent_mean_final": 90011983.6
+}

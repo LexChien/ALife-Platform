@@ -1,0 +1,24 @@
+{
+  "path": "models/gemma/gemma.gguf",
+  "bytes": 3427873600,
+  "sha256": "9446a58374502af449cb8e6ba3bc997791351ec3a7ff7ad13ef8b9ed3d820d98",
+  "gguf_metadata": {
+    "general.architecture": "gemma4",
+    "general.type": "model",
+    "general.sampling.top_k": 64,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "4742fe843cc01b9aed62122f6e0ddd13ea48b3d3",
+    "general.finetune": "4742fe843cc01b9aed62122f6e0ddd13ea48b3d3",
+    "general.size_label": "4.6B",
+    "general.license": "apache-2.0",
+    "general.license.link": "https://ai.google.dev/gemma/docs/gemma_4_license",
+    "general.tags": [
+      "any-to-any"
+    ],
+    "general.quantization_version": 2,
+    "general.file_type": 15
+  },
+  "upstream_repository_verified": false,
+  "note": "Local metadata only; publisher, source repository and license rights not independently verified."
+}

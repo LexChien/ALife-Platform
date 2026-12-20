@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "genome_id": "g-fced9de1b3fe29ac",
+  "substrate": "clone",
+  "generation": 0,
+  "theta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "traits": {
+    "warmth": 0.7,
+    "empathy": 0.75,
+    "curiosity": 0.5,
+    "verbosity": 0.35,
+    "formality": 0.4,
+    "playfulness": 0.3,
+    "stability": 0.8
+  },
+  "parents": [],
+  "fitness": null,
+  "created_at": "2026-10-01T21:31:55.771257+00:00",
+  "meta": {
+    "origin": "founder"
+  }
+}

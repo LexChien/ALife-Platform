@@ -1,0 +1,120 @@
+{
+ "gpu_diffusion": [
+  {
+   "grid": "64x64",
+   "fields": 16,
+   "ms_per_step": 0.38189037004485726,
+   "steps_per_s": 2618.552543973651,
+   "field_MB": 0.25,
+   "peak_alloc_MB": 0.75
+  },
+  {
+   "grid": "256x256",
+   "fields": 16,
+   "ms_per_step": 2.466098700533621,
+   "steps_per_s": 405.4987741502874,
+   "field_MB": 4.0,
+   "peak_alloc_MB": 12.0
+  },
+  {
+   "grid": "1024x1024",
+   "fields": 16,
+   "ms_per_step": 31.140726500113185,
+   "steps_per_s": 32.112288709653754,
+   "field_MB": 64.0,
+   "peak_alloc_MB": 192.0
+  }
+ ],
+ "diffusion_closure_float64_rel_err_200steps": 2.216898292585292e-16,
+ "diffusion_closure_float32_rel_err_200steps": 2.0996119251116932e-10,
+ "gpu_agent_state_tick": [
+  {
+   "agents": 1000,
+   "state_MB": 1.953125,
+   "ms_per_tick": 0.11374042514944449,
+   "ticks_per_s": 8791.948849198441
+  },
+  {
+   "agents": 10000,
+   "state_MB": 19.53125,
+   "ms_per_tick": 1.6713594400789589,
+   "ticks_per_s": 598.3153449941071
+  },
+  {
+   "agents": 100000,
+   "state_MB": 195.3125,
+   "ms_per_tick": 16.569704600260593,
+   "ticks_per_s": 60.351106077308884
+  }
+ ],
+ "gpu_batched_ode_bergman_rk4": [
+  {
+   "individuals": 10000,
+   "ms_per_rk4_step": 3.6830756498966366,
+   "indiv_steps_per_s": 2715122.0747476756
+  },
+  {
+   "individuals": 100000,
+   "ms_per_rk4_step": 3.677387780044228,
+   "indiv_steps_per_s": 27193215.94058196
+  }
+ ],
+ "cpu_numpy_diffusion_1thread": [
+  {
+   "grid": "64x64",
+   "fields": 16,
+   "ms_per_step": 0.46451564005110413,
+   "steps_per_s": 2152.780043939929
+  },
+  {
+   "grid": "256x256",
+   "fields": 16,
+   "ms_per_step": 6.927728399750777,
+   "steps_per_s": 144.3474602780292
+  },
+  {
+   "grid": "1024x1024",
+   "fields": 16,
+   "ms_per_step": 352.3878656560555,
+   "steps_per_s": 2.8377821640885883
+  }
+ ],
+ "cpu_python_agent_loop_8vars": [
+  {
+   "agents": 128,
+   "ms_per_tick": 0.22560126992175356,
+   "ticks_per_s": 4432.599161994235
+  },
+  {
+   "agents": 10000,
+   "ms_per_tick": 17.66406899938981,
+   "ticks_per_s": 56.61209770152869
+  }
+ ],
+ "cpu_gillespie_ssa_python": [
+  {
+   "reactions": 200,
+   "species": 60,
+   "events": 20000,
+   "events_per_s": 23012.61031830675
+  },
+  {
+   "reactions": 2000,
+   "species": 300,
+   "events": 5000,
+   "events_per_s": 13206.050845183388
+  }
+ ],
+ "io_events_jsonl_fsync_per_1000": {
+  "events": 200000,
+  "events_per_s": 124196.53959944991,
+  "bytes_per_event": 87.33445,
+  "MB_per_s": 10.344158628293208
+ },
+ "io_snapshot_100k_agents_205MB_fsync": {
+  "seconds": 0.38977477297885343,
+  "MB_per_s": 501.0906645069006
+ },
+ "peak_rss_MB_host": 1195.53125,
+ "gpu_peak_alloc_MB_total": 196.251953125
+}

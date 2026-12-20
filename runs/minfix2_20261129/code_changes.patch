@@ -1,0 +1,243 @@
+--- a/cell/min_system.py
++++ b/cell/min_system.py
+@@ -146,7 +146,7 @@
+     period_lo_s: float = 30.0     # Huang 2003 (citing Raskin & de Boer 1999): minimum in vivo period 30 s
+     period_hi_s: float = 120.0    # ASSUMED upper bound (3x the cited ~40 s)
+     settle_s: float = 40.0        # ASSUMED: one cited period after onset before averaging
+-    min_avg_periods: float = 2.0  # ASSUMED: average over at least two periods
++    min_avg_periods: float = 4.0  # ASSUMED: average over at least four periods (2 until 2026-11-29 12:27)
+     ac_min_peak: float = 0.2      # ASSUMED: autocorrelation peak needed to call it periodic
+ 
+     @classmethod
+@@ -204,6 +204,21 @@
+     return (~res["established"]) | res["readout_fallback"] | ~np.isfinite(res["period_s"])
+ 
+ 
++def min_attempt_plan(p: Params):
++    """Bounded Min re-run schedule for one division (2026-11-29 12:40, Lex 12:27 "調整參數 給我重跑").
++
++    ZH：未建立（含平均未滿 4 個週期）的細胞先「接續同一模擬」min_establish_extend_s，最多
++    min_establish_continue_attempts 次；之後才換新 seed 重跑一次 min_establish_reseed_s。
++    EN: a cell not yet established (including one that has not averaged 4 periods yet) first CONTINUES the same
++    simulation by min_establish_extend_s, up to min_establish_continue_attempts times; only then is it re-seeded
++    once for min_establish_reseed_s. Returns [(kind, seconds), ...] with kind "C" (continue) or "F" (fresh).
++    """
++    n_att = int(p["min_establish_max_attempts"]); n_cont = int(p["min_establish_continue_attempts"])
++    plan = [("C", float(p["min_establish_extend_s"]))] * min(n_cont, n_att)
++    plan += [("F", float(p["min_establish_reseed_s"]))] * max(0, n_att - n_cont)
++    return plan
++
++
+ class MinBatchGPU:
+     """Stochastic (tau-leaping + binomial hopping) 1D Min model for a batch of cells on CUDA.
+ 
+--- a/cell/experiments.py
++++ b/cell/experiments.py
+@@ -14,7 +14,7 @@
+ import numpy as np
+ 
+ from .genome_map import build_gene_table
+-from .min_system import EstablishCriteria, MinBatchGPU, MinParams, min_needs_retry
++from .min_system import EstablishCriteria, MinBatchGPU, MinParams, min_attempt_plan, min_needs_retry
+ from .params import load_params
+ from .population import CellBatch
+ 
+@@ -41,7 +41,7 @@
+     import torch
+     p = params if params is not None else load_params(); genes = build_gene_table(p); mp = MinParams.from_params(p)
+     crit = EstablishCriteria.from_params(p)
+-    n_cont = int(p["min_establish_continue_attempts"]); n_att = int(p["min_establish_max_attempts"])
++    plan = min_attempt_plan(p)
+     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=60)
+     rng = torch.Generator(device=cb.dev); rng.manual_seed(seed + 1)
+     L_birth = p["rod_birth_length_um"]; area_ref = cb.area0
+@@ -67,23 +67,25 @@
+             res = mb.results()
+             # 2026-11-29 (Lex approval 09:28 "修改，在板子上重新跑"): the re-run trigger now includes "oscillation
+             # not established" (amplitude, autocorrelation period 30-120 s, averaging span), not only fallback/NaN.
+-            # Attempts are bounded: the first `n_cont` CONTINUE the same simulation by one more window (no
+-            # re-initialisation), the rest re-simulate with a new seed and a 2x window (the 2026-11-23 retry).
++            # Attempts are bounded by min_attempt_plan (2026-11-29 12:40, Lex 12:27 "調整參數 給我重跑"): first up
++            # to 4 CONTINUATIONS of the same simulation by min_establish_extend_s (no re-initialisation; a cell
++            # that has not yet averaged 4 periods is unfinished, not re-seeded), then one fresh re-seed of
++            # min_establish_reseed_s.
+             # Cells still not established after the last attempt keep their measured site (never hard-coded)
+             # and are counted in the report.
+             retries = np.zeros(batch, dtype=int); kinds = [""] * batch
+             cur, cur_idx = mb, np.arange(batch)
+-            for attempt in range(n_att):
++            for attempt, (kind, secs) in enumerate(plan):
+                 bad = np.where(min_needs_retry(res))[0]
+                 if bad.size == 0:
+                     break
+                 new_seed = seed * 1000 + gen + 7919 * (attempt + 1)
+-                if attempt < n_cont:
++                if kind == "C":
+                     sub = cur.take(np.searchsorted(cur_idx, bad), seed=new_seed)
+-                    sub.run(window, burn); kind = "C"
++                    sub.run(secs, burn)
+                 else:
+                     sub = MinBatchGPU(mp, lengths[bad], dx=min_dx, dt=min_dt, seed=new_seed, crit=crit)
+-                    sub.run(2.0 * window, burn); kind = "F"
++                    sub.run(secs, burn)
+                 r2 = sub.results()
+                 for key in res:
+                     if key != "length_um":
+--- a/cell/params/syn3a_core.json
++++ b/cell/params/syn3a_core.json
+@@ -244,9 +244,9 @@
+       "source": "Huang, Meir & Wingreen 2003 PNAS 10.1073/pnas.2135445100 'total concentrations of MinD and MinE are 1,000/um and 350/um' (E. coli value; syn3A has no Min system: used for a Min-reconstituted artificial cell as in C6322 Godino 2019)"
+     },
+     "min_window_s": {
+-      "value": 220.0,
++      "value": 300.0,
+       "unit": "s",
+-      "source": "ASSUMED numerical: Min simulated for 220 s at the division length (about 5 periods of the cited ~40 s)"
++      "source": "ASSUMED numerical: first Min pass at the division length; 220 s until 2026-11-29 12:27, 300 s since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log). With the 4-period rule an established cell needs onset + settle 40 s + 4 periods: in 0941 that was p50 239 s, p90 265 s, p95 276 s, so 300 s completes 98.3% of cells in the first pass, whereas 220 s completed 9.0% and every other cell would need an extension"
+     },
+     "min_burnin_s": {
+       "value": 60.0,
+@@ -256,7 +256,7 @@
+     "min_establish_amp_frac": {
+       "value": 0.2,
+       "unit": "1",
+-      "source": "ASSUMED numerical (added 2026-11-29): oscillation onset when |membrane MinD left half - right half| >= 20% of total MinD, and the p95 over the averaged span must also reach it; from the 2026-11-29 probe runs/min_readout_probe_20261129 (oscillating cells p95 ~0.58 of membrane MinD, never-established cells <= 0.035 of MinD)"
++      "source": "ASSUMED numerical (added 2026-11-29): oscillation onset when |membrane MinD left half - right half| >= 20% of total MinD, and the p95 over the averaged span must also reach it; from the 2026-11-29 probe runs/min_readout_probe_20261129 (oscillating cells p95 ~0.58 of membrane MinD, never-established cells <= 0.035 of MinD) KEPT at 0.2 on (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log): in 0941 the amp95 of established cells is continuous from 0.20 to 0.45 with no gap; the 0.20-0.21 bin had max site offset 0.0515 (the 0.209 case, averaged over only 2.6 periods) and the following bins 0.038-0.047, so the data do not show that a stricter threshold is needed; the 4-period rule addresses that case"
+     },
+     "min_establish_period_lo_s": {
+       "value": 30.0,
+@@ -274,9 +274,9 @@
+       "source": "ASSUMED numerical (added 2026-11-29): one cited period (Huang 2003 ~40 s) between onset and the start of the time average"
+     },
+     "min_establish_avg_periods": {
+-      "value": 2.0,
++      "value": 4.0,
+       "unit": "periods",
+-      "source": "ASSUMED numerical (added 2026-11-29): the time average must span at least two autocorrelation periods"
++      "source": "ASSUMED numerical (added 2026-11-29 as 2; 4 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): the time average must span at least four autocorrelation periods. In 0941 both remaining established volume failures (0.1031, 0.1022) had averaged over < 3 periods; the 2,004 divisions averaged over >= 4 periods had max volume deviation 0.0557"
+     },
+     "min_establish_ac_min_peak": {
+       "value": 0.2,
+@@ -284,15 +284,25 @@
+       "source": "ASSUMED numerical (added 2026-11-29): minimum normalised autocorrelation peak to call the asymmetry periodic"
+     },
+     "min_establish_max_attempts": {
+-      "value": 3.0,
++      "value": 5.0,
+       "unit": "attempts",
+-      "source": "ASSUMED numerical (added 2026-11-29): bounded re-runs per division for cells not established (same bound as the 2026-11-23 retry)"
++      "source": "ASSUMED numerical (3 until 2026-11-29 12:27; 5 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): bounded re-runs per division for cells not established = min_establish_continue_attempts extensions + 1 final fresh re-seed"
+     },
+     "min_establish_continue_attempts": {
+-      "value": 2.0,
++      "value": 4.0,
+       "unit": "attempts",
+-      "source": "ASSUMED numerical (added 2026-11-29): the first two attempts continue the same simulation by one more min_window_s; the last re-simulates with a new seed and 2 x min_window_s"
++      "source": "ASSUMED numerical (2 until 2026-11-29 12:27; 4 since (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): a cell not yet established, including one that has not yet averaged 4 periods, first CONTINUES the same simulation by min_establish_extend_s, up to 4 times, before any re-seed. Budget min_window_s 300 + 4 x 180 = 1,020 s >= worst observed onset 498.4 s + settle 40 s + 4 x period_hi 120 s = 1,018.4 s, so the worst case observed in 0941 still completes even at the longest allowed period"
+     },
++    "min_establish_extend_s": {
++      "value": 180.0,
++      "unit": "s",
++      "source": "ASSUMED numerical (added (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): length of each continuation of the same simulation; 300 s + 4 x 180 s = 1,020 s >= 1,018.4 s (worst observed onset 498.4 s + 40 s settle + 4 x 120 s)"
++    },
++    "min_establish_reseed_s": {
++      "value": 1020.0,
++      "unit": "s",
++      "source": "ASSUMED numerical (added (changed 2026-11-29 12:40 Asia/Taipei, Lex 12:27 \"調整參數 給我重跑\"; data: runs/cell_sim/20261129_0941 and runs/minfix2_20261129/probe_continuation.log)): window of the final fresh re-seed (was 2 x min_window_s = 440 s), equal to the full continuation budget 300 + 4 x 180 s. The probe showed that cells stuck in a sub-threshold or non-oscillating state are not rescued by continuations (54 of 1,024 still failing after 3 continuations), while 621 of 648 fresh re-seeds in 0941 were established"
++    },
+     "mutation_rate_per_locus": {
+       "value": 0.005,
+       "unit": "1/division/locus",
+--- a/tests/test_min_establishment_20261129.py
++++ b/tests/test_min_establishment_20261129.py
+@@ -63,7 +63,8 @@
+         self.assertTrue(math.isnan(per))
+ 
+     def test_established_oscillation(self):
+-        c = EstablishCriteria(); a = _trace(50.0, 40.0, 0.5, 220.0)
++        # 300 s since 2026-11-29 12:40: the default now needs 4 periods (50 + 40 + 4 x 40 = 250 s <= 300 s)
++        c = EstablishCriteria(); a = _trace(50.0, 40.0, 0.5, 300.0)
+         on, acc = _onset_and_acc(a, c)
+         e = establishment(a, on, acc, BLOCK, c)
+         self.assertTrue(e["established"], e)
+--- /dev/null
++++ b/tests/test_min_param_tuning_20261129.py
+@@ -0,0 +1,78 @@
++"""Tests for the 2026-11-29 12:40 Min parameter tuning (Lex 12:27 Asia/Taipei "調整參數 給我重跑").
++
++ZH：平均至少 4 個自相關週期；未滿 4 週期先接續同一模擬（最多 4 次 × 180 s），最後才換 seed 重跑 1,020 s；
++第一段 300 s；振幅門檻維持 0.2（不放寬）；每項改動都在參數檔標 ASSUMED 與理由；最差情況預算足夠。
++EN: the average must span >= 4 autocorrelation periods; a cell short of 4 periods is first continued (up to
++4 x 180 s) and only then re-seeded once for 1,020 s; first pass 300 s; amplitude threshold stays 0.2 (not
++loosened); every change is marked ASSUMED with its rationale; the worst-case budget suffices.
++
++Author / 作者: Grok Bot ALife Project - Andreeva, 2026-11-29 (Asia/Taipei).
++"""
++import unittest
++
++import numpy as np
++
++from cell.min_system import EstablishCriteria, establishment, min_attempt_plan
++from cell.params import load_params
++
++BLOCK = 0.2
++WORST_ONSET_0941_S = 498.4   # max onset in runs/cell_sim/20261129_0941/m4_divisions.jsonl
++
++
++def _sine(onset_s, period_s, amp, total_s):
++    t = np.arange(int(total_s / BLOCK)) * BLOCK
++    return np.where(t >= onset_s, amp * np.sin(2 * np.pi * (t - onset_s) / period_s), 0.0)
++
++
++def _acc_blocks(total_s, onset_s, crit):
++    return max(0, int(round((total_s - onset_s - crit.settle_s) / BLOCK)))
++
++
++class TestMinParamTuning(unittest.TestCase):
++    def setUp(self):
++        self.p = load_params(); self.c = EstablishCriteria.from_params(self.p)
++
++    def test_values_and_assumed_sources(self):
++        p = self.p
++        self.assertEqual(self.c.min_avg_periods, 4.0)
++        self.assertEqual(EstablishCriteria().min_avg_periods, 4.0)
++        self.assertEqual(p["min_window_s"], 300.0)
++        self.assertEqual(p["min_establish_amp_frac"], 0.2)            # kept, never loosened
++        for k in ("min_window_s", "min_establish_avg_periods", "min_establish_max_attempts",
++                  "min_establish_continue_attempts", "min_establish_extend_s", "min_establish_reseed_s",
++                  "min_establish_amp_frac"):
++            self.assertIn("ASSUMED", p.source(k), k)
++            self.assertIn("2026-11-29", p.source(k), k)
++
++    def test_attempt_plan_extends_before_reseeding(self):
++        self.assertEqual(min_attempt_plan(self.p), [("C", 180.0)] * 4 + [("F", 1020.0)])
++
++    def test_worst_case_budget_covers_four_longest_periods(self):
++        p = self.p
++        chain = p["min_window_s"] + sum(s for k, s in min_attempt_plan(p) if k == "C")
++        need = WORST_ONSET_0941_S + self.c.settle_s + self.c.min_avg_periods * self.c.period_hi_s
++        self.assertGreaterEqual(chain, need)
++        self.assertGreaterEqual(p["min_establish_reseed_s"], need)
++
++    def test_three_and_a_half_periods_is_unfinished_four_is_done(self):
++        c = self.c
++        for total, ok in ((50 + 40 + 3.5 * 40, False), (50 + 40 + 4.2 * 40, True)):
++            a = _sine(50.0, 40.0, 0.5, total)
++            e = establishment(a, int(round(50.0 / BLOCK)), _acc_blocks(total, 50.0, c), BLOCK, c)
++            self.assertEqual(e["established"], ok, (total, e))
++
++    def test_late_onset_finishes_within_the_extension_chain(self):
++        c = self.c; total = self.p["min_window_s"] + 4 * self.p["min_establish_extend_s"]
++        a = _sine(WORST_ONSET_0941_S, 52.4, 0.5, total)   # 52.4 s = longest established period in 0941
++        e = establishment(a, int(round(WORST_ONSET_0941_S / BLOCK)), _acc_blocks(total, WORST_ONSET_0941_S, c), BLOCK, c)
++        self.assertTrue(e["established"], e)
++
++    def test_sub_threshold_amplitude_still_fails(self):
++        c = self.c; total = 600.0
++        a = _sine(20.0, 34.0, 0.19, total)
++        e = establishment(a, int(round(20.0 / BLOCK)), _acc_blocks(total, 20.0, c), BLOCK, c)
++        self.assertFalse(e["established"], e)
++
++
++if __name__ == "__main__":
++    unittest.main()

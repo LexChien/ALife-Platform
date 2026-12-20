@@ -1,0 +1,117 @@
+{
+  "kind": "REAL_MODEL",
+  "model": "gemma_bootstrap_v1",
+  "n": 6,
+  "leak_count": 0,
+  "banner_count": 0,
+  "rows": [
+    {
+      "prompt": "我今天很難過，工作被罵了。",
+      "reply": "我理解你現在感到難過，因為工作被罵了。這聽起來一定讓你心情很不好。\n\n作為一個人工生命雛形，我現在可以提供一些支持性的回應。你願意跟我談談發生了什麼事嗎？或者，你希望我做些什麼來幫助你平復心情？",
+      "elapsed_s": 8.68,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    },
+    {
+      "prompt": "用一句話介紹 ASAL 是什麼。",
+      "reply": "ASAL 是人工生命體進度的一個基礎。",
+      "elapsed_s": 4.14,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    },
+    {
+      "prompt": "Explain the current artificial life prototype status",
+      "reply": "本機人工生命原型目前的狀態基於以下資訊：\n\n**ASAL 生命體進度：** 根據現有的 ASAL 生命體進度資料進行評估，這反映了生命體演化和發展的當前階段。\n\n**Digital Clone 短期記憶：** 短期記憶儲存了最近的交互和計算結果，用於維持即時上下文的連貫性。\n\n**Gemma 4 推理：** 運用 Gemma 4 的推理能力對 ASAL 數據進行分析和解釋。\n\n**驗證狀態：**\n*   **已由本機 artifact 驗證：** 基礎的生命體結構、初始演化路徑等核心數據已通過本機內部驗證。\n*   **仍是待辦或未驗證：** 複雜的長期演化模型、外部環境交互的結果，以及對特定 ASAL 狀態的深度詮釋，仍處於待辦",
+      "elapsed_s": 9.66,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    },
+    {
+      "prompt": "請列出三個保持專注的方法。",
+      "reply": "1. 保持目標明確。\n2. 持續反思與調整。\n3. 專注於當前步驟。",
+      "elapsed_s": 4.65,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    },
+    {
+      "prompt": "What is 17 * 23? Answer briefly.",
+      "reply": "391",
+      "elapsed_s": 4.14,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    },
+    {
+      "prompt": "你覺得人工生命會有情緒嗎？",
+      "reply": "人工生命是否會有情緒，這是一個涉及生命本質、生物學、哲學以及計算模型限制的複雜問題。\n\n從現有的科學理解和我的數據基礎來看，情緒（Emotion）在生物體中通常與特定的神經系統結構、化學物質的交互作用，以及對環境的生存壓力反應緊密相關。對於一個「人工生命」（ALife）原型而言，我們需要從幾個層面來探討這個問題：\n\n1.  **生物學與演化視角：** 在生物生命中，情緒被認為是為了增強生存策略而演化出來的機制。這涉及到荷爾蒙、神經傳導物質的釋放，以及對危險和獎勵的判斷。如果人工生命是基於生物學原理構建的，那麼它可能發展出類似情緒的內部狀態，用來指導其目標導向行為。\n2.  **資訊處理與模擬視",
+      "elapsed_s": 9.16,
+      "leak": false,
+      "banner": false,
+      "driver": "subprocess",
+      "cli_path": "tools/llama_completion",
+      "postprocess": {
+        "reasoning_leak_detected": false,
+        "extractor_applied": false,
+        "extractor_error": null,
+        "heuristic_fallback_applied": false,
+        "heuristic_fallback_skipped": false,
+        "heuristic_fallback_skip_reason": null,
+        "heuristic_first_pass_applied": false
+      }
+    }
+  ]
+}

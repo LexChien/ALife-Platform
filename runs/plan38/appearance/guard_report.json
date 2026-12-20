@@ -1,0 +1,227 @@
+{
+ "reference": {
+  "path": "web/gemma_chat/avatar.jpg",
+  "sha256": "afa001b33a616e1bd64e5e9606d77849cf67700295bfdd47ada62cc49b25176d",
+  "size": [
+   464,
+   688
+  ],
+  "det_score": 0.8149299621582031,
+  "det_rotation": -30
+ },
+ "video": {
+  "path": "web/gemma_chat/generated_video-3.mp4",
+  "sha256": "4635265b7d8dcae52e1892b4903465ee9ea45b1fdc06d77cc44aa3fc71e81daf"
+ },
+ "model_load_s": 14.96,
+ "sets": {
+  "ref_self": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "clip_full": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "clip_face": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "s_per_image": 1.429
+  },
+  "ref_video_frames": {
+   "n": 25,
+   "faces_found": 25,
+   "arcface": {
+    "min": 0.7357,
+    "median": 0.8529,
+    "max": 0.9966
+   },
+   "clip_full": {
+    "min": 0.8502,
+    "median": 0.9489,
+    "max": 0.9827
+   },
+   "clip_face": {
+    "min": 0.8432,
+    "median": 0.8944,
+    "max": 0.9917
+   },
+   "s_per_image": 1.749
+  },
+  "css_filters_current": {
+   "n": 6,
+   "faces_found": 6,
+   "arcface": {
+    "min": 0.9713,
+    "median": 0.9939,
+    "max": 0.9982
+   },
+   "clip_full": {
+    "min": 0.9785,
+    "median": 0.9884,
+    "max": 0.9959
+   },
+   "clip_face": {
+    "min": 0.8599,
+    "median": 0.9806,
+    "max": 0.9837
+   },
+   "s_per_image": 1.864
+  },
+  "mirror": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 0.9328,
+    "median": 0.9328,
+    "max": 0.9328
+   },
+   "clip_full": {
+    "min": 0.9879,
+    "median": 0.9879,
+    "max": 0.9879
+   },
+   "clip_face": {
+    "min": 0.8731,
+    "median": 0.8731,
+    "max": 0.8731
+   },
+   "s_per_image": 1.588
+  },
+  "lipsync_warp": {
+   "n": 65,
+   "faces_found": 65,
+   "arcface": {
+    "min": 0.9016,
+    "median": 0.9479,
+    "max": 0.9948
+   },
+   "clip_full": {
+    "min": 0.9534,
+    "median": 0.9659,
+    "max": 0.9752
+   },
+   "clip_face": {
+    "min": 0.8536,
+    "median": 0.8772,
+    "max": 0.9952
+   },
+   "s_per_image": 2.027
+  },
+  "liveportrait_d0": {
+   "n": 26,
+   "faces_found": 26,
+   "arcface": {
+    "min": 0.8065,
+    "median": 0.827,
+    "max": 0.9784
+   },
+   "clip_full": {
+    "min": 0.9388,
+    "median": 0.9552,
+    "max": 0.9708
+   },
+   "clip_face": {
+    "min": 0.8451,
+    "median": 0.8724,
+    "max": 0.9734
+   },
+   "s_per_image": 2.172
+  },
+  "liveportrait_d0_lip": {
+   "n": 26,
+   "faces_found": 26,
+   "arcface": {
+    "min": 0.8049,
+    "median": 0.8219,
+    "max": 0.9783
+   },
+   "clip_full": {
+    "min": 0.927,
+    "median": 0.9325,
+    "max": 0.9583
+   },
+   "clip_face": {
+    "min": 0.8542,
+    "median": 0.8645,
+    "max": 0.98
+   },
+   "s_per_image": 2.074
+  },
+  "neg_other_woman_astronaut": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": -0.0328,
+    "median": -0.0328,
+    "max": -0.0328
+   },
+   "clip_full": {
+    "min": 0.2115,
+    "median": 0.2115,
+    "max": 0.2115
+   },
+   "clip_face": {
+    "min": 0.2921,
+    "median": 0.2921,
+    "max": 0.2921
+   },
+   "s_per_image": 1.438
+  },
+  "neg_cat": {
+   "n": 1,
+   "faces_found": 0,
+   "arcface": null,
+   "clip_full": {
+    "min": 0.3066,
+    "median": 0.3066,
+    "max": 0.3066
+   },
+   "clip_face": null,
+   "s_per_image": 4.003
+  },
+  "neg_blurred_face_avatar": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 0.049,
+    "median": 0.049,
+    "max": 0.049
+   },
+   "clip_full": {
+    "min": 0.7132,
+    "median": 0.7132,
+    "max": 0.7132
+   },
+   "clip_face": {
+    "min": 0.4963,
+    "median": 0.4963,
+    "max": 0.4963
+   },
+   "s_per_image": 4.184
+  },
+  "neg_asal_organism": {
+   "n": 1,
+   "faces_found": 0,
+   "arcface": null,
+   "clip_full": {
+    "min": 0.3241,
+    "median": 0.3241,
+    "max": 0.3241
+   },
+   "clip_face": null,
+   "s_per_image": 4.115
+  }
+ },
+ "separation": {
+  "min_positive_arcface": 0.7357,
+  "max_negative_arcface": 0.049
+ }
+}

@@ -1,0 +1,2078 @@
+{
+ "kind": "REAL_MODELS_SYNTHETIC_AUDIO",
+ "ts": "20261002-084105",
+ "loadavg_start": [
+  7.875,
+  10.3994140625,
+  10.90771484375
+ ],
+ "stt": {
+  "mlx-community/whisper-large-v3-turbo": {
+   "load_s": 2.434,
+   "n": 98,
+   "p50_s": 0.6065,
+   "p95_s": 0.7255,
+   "p50_2to3s_clips": 0.626,
+   "n_2to3s": 29,
+   "zh_cer_mean": 0.1197,
+   "en_wer_mean": 0.0771,
+   "mixed_err_mean": 0.2235,
+   "rows": [
+    {
+     "path": "runs/plan38/audio/meijia_zh_00.wav",
+     "lang": "zh",
+     "s": 0.36,
+     "dur": 3.48,
+     "err": 0.067,
+     "hyp": "今天下午3點我要跟研究團隊開會。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_01.wav",
+     "lang": "zh",
+     "s": 0.366,
+     "dur": 3.898,
+     "err": 0.0,
+     "hyp": "請幫我把人工生命實驗的結果整理成摘要。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_02.wav",
+     "lang": "zh",
+     "s": 1.219,
+     "dur": 3.224,
+     "err": 0.0,
+     "hyp": "我好擔心明天的報告會來不及完成。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_03.wav",
+     "lang": "zh",
+     "s": 0.407,
+     "dur": 2.826,
+     "err": 0.0,
+     "hyp": "提醒我晚上八點打電話給媽媽。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_04.wav",
+     "lang": "zh",
+     "s": 0.577,
+     "dur": 3.691,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_05.wav",
+     "lang": "zh",
+     "s": 0.718,
+     "dur": 4.269,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音,還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_06.wav",
+     "lang": "zh",
+     "s": 1.264,
+     "dur": 2.863,
+     "err": 0.091,
+     "hyp": "外面再下雨,記得帶傘出門。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_07.wav",
+     "lang": "zh",
+     "s": 0.806,
+     "dur": 3.522,
+     "err": 0.0,
+     "hyp": "把電腦的記憶體使用量跟溫度報告給我。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_08.wav",
+     "lang": "zh",
+     "s": 0.58,
+     "dur": 3.816,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_09.wav",
+     "lang": "zh",
+     "s": 0.505,
+     "dur": 3.097,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.486,
+     "dur": 3.72,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.494,
+     "dur": 3.913,
+     "err": 0.222,
+     "hyp": "請幫我把人工生命實驗最結果中理成專專要。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.471,
+     "dur": 3.278,
+     "err": 0.133,
+     "hyp": "我好擔心迎天這報告會來不及完成。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.479,
+     "dur": 3.001,
+     "err": 0.231,
+     "hyp": "提醒我晚上八點有電話給他嗎?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.519,
+     "dur": 3.657,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.586,
+     "dur": 3.87,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.67,
+     "dur": 2.846,
+     "err": 0.364,
+     "hyp": "觀念在下雨,記得在上出門。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.74,
+     "dur": 3.561,
+     "err": 0.0,
+     "hyp": "把電腦的記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.677,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.62,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.604,
+     "dur": 3.692,
+     "err": 0.067,
+     "hyp": "今天下午三年我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.595,
+     "dur": 3.913,
+     "err": 0.278,
+     "hyp": "請幫我把人工生命實驗的結果這裡存在哦!"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.564,
+     "dur": 3.278,
+     "err": 0.2,
+     "hyp": "我好擔心您現在報告會來不及完成"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.568,
+     "dur": 2.944,
+     "err": 0.308,
+     "hyp": "你先我晚上八點打電話給她嗎?"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.563,
+     "dur": 3.657,
+     "err": 0.333,
+     "hyp": "這個模擬的存活率比多天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.577,
+     "dur": 3.87,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.556,
+     "dur": 2.846,
+     "err": 0.545,
+     "hyp": "觀念在笑語,記得在上出門。"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.571,
+     "dur": 3.561,
+     "err": 0.118,
+     "hyp": "把電腦在記憶以使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.595,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.621,
+     "dur": 3.193,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.668,
+     "dur": 3.721,
+     "err": 0.067,
+     "hyp": "今天下午3點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.716,
+     "dur": 3.913,
+     "err": 0.278,
+     "hyp": "請幫我把人工生命實驗的結果中已存在哦!"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.691,
+     "dur": 3.278,
+     "err": 0.0,
+     "hyp": "我好擔心明天的報告會來不及完成。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.629,
+     "dur": 3.001,
+     "err": 0.308,
+     "hyp": "提醒我晚上8點找電話給他嘛"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.585,
+     "dur": 3.673,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.553,
+     "dur": 3.886,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.518,
+     "dur": 2.846,
+     "err": 0.364,
+     "hyp": "幻念在下雨,記得在上出門。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.522,
+     "dur": 3.561,
+     "err": 0.059,
+     "hyp": "把電腦在記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.534,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.559,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.631,
+     "dur": 3.721,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.697,
+     "dur": 3.913,
+     "err": 0.278,
+     "hyp": "請幫我把人工生命實驗的結果中已存在哦!"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.681,
+     "dur": 3.278,
+     "err": 0.0,
+     "hyp": "我好擔心明天的報告會來不及完成。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.619,
+     "dur": 3.001,
+     "err": 0.231,
+     "hyp": "提醒我晚上8點打電話給他嘛"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.583,
+     "dur": 3.673,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.547,
+     "dur": 3.886,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.517,
+     "dur": 2.846,
+     "err": 0.273,
+     "hyp": "幻念在下雨,記得在傘出門。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.514,
+     "dur": 3.561,
+     "err": 0.059,
+     "hyp": "把電腦在記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.499,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.497,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_00.wav",
+     "lang": "en",
+     "s": 0.517,
+     "dur": 2.593,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_01.wav",
+     "lang": "en",
+     "s": 0.56,
+     "dur": 2.947,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_02.wav",
+     "lang": "en",
+     "s": 0.642,
+     "dur": 2.202,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_03.wav",
+     "lang": "en",
+     "s": 0.723,
+     "dur": 3.004,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_04.wav",
+     "lang": "en",
+     "s": 0.745,
+     "dur": 2.481,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_05.wav",
+     "lang": "en",
+     "s": 0.71,
+     "dur": 2.48,
+     "err": 0.25,
+     "hyp": "Run the linear evolution again with seed 7."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_06.wav",
+     "lang": "en",
+     "s": 0.656,
+     "dur": 2.088,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_07.wav",
+     "lang": "en",
+     "s": 0.619,
+     "dur": 2.867,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_00.wav",
+     "lang": "en",
+     "s": 0.602,
+     "dur": 2.708,
+     "err": 0.0,
+     "hyp": "Good morning. What is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_01.wav",
+     "lang": "en",
+     "s": 0.591,
+     "dur": 3.158,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_02.wav",
+     "lang": "en",
+     "s": 0.608,
+     "dur": 2.406,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_03.wav",
+     "lang": "en",
+     "s": 0.613,
+     "dur": 3.035,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_04.wav",
+     "lang": "en",
+     "s": 0.622,
+     "dur": 2.512,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_05.wav",
+     "lang": "en",
+     "s": 0.626,
+     "dur": 2.65,
+     "err": 0.25,
+     "hyp": "Run the linear evolution again with seed 7."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_06.wav",
+     "lang": "en",
+     "s": 0.627,
+     "dur": 2.436,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_07.wav",
+     "lang": "en",
+     "s": 0.63,
+     "dur": 3.125,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_00.wav",
+     "lang": "en",
+     "s": 0.63,
+     "dur": 2.939,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_01.wav",
+     "lang": "en",
+     "s": 0.663,
+     "dur": 3.71,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_02.wav",
+     "lang": "en",
+     "s": 0.648,
+     "dur": 2.544,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_03.wav",
+     "lang": "en",
+     "s": 0.672,
+     "dur": 3.489,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_04.wav",
+     "lang": "en",
+     "s": 0.646,
+     "dur": 2.834,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_05.wav",
+     "lang": "en",
+     "s": 0.663,
+     "dur": 2.881,
+     "err": 0.375,
+     "hyp": "Run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_06.wav",
+     "lang": "en",
+     "s": 0.646,
+     "dur": 2.375,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_07.wav",
+     "lang": "en",
+     "s": 0.633,
+     "dur": 3.352,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_00.wav",
+     "lang": "en",
+     "s": 0.629,
+     "dur": 3.102,
+     "err": 0.0,
+     "hyp": "Good morning! What is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_01.wav",
+     "lang": "en",
+     "s": 0.619,
+     "dur": 3.737,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_02.wav",
+     "lang": "en",
+     "s": 0.645,
+     "dur": 3.022,
+     "err": 0.444,
+     "hyp": "Reminds me to call the lap at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_03.wav",
+     "lang": "en",
+     "s": 0.636,
+     "dur": 3.711,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_04.wav",
+     "lang": "en",
+     "s": 0.619,
+     "dur": 3.103,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_05.wav",
+     "lang": "en",
+     "s": 0.618,
+     "dur": 3.198,
+     "err": 0.375,
+     "hyp": "Run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_06.wav",
+     "lang": "en",
+     "s": 0.629,
+     "dur": 2.559,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_07.wav",
+     "lang": "en",
+     "s": 0.623,
+     "dur": 3.657,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_00.wav",
+     "lang": "en",
+     "s": 0.62,
+     "dur": 3.102,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_01.wav",
+     "lang": "en",
+     "s": 0.605,
+     "dur": 3.737,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_02.wav",
+     "lang": "en",
+     "s": 0.582,
+     "dur": 3.022,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_03.wav",
+     "lang": "en",
+     "s": 0.56,
+     "dur": 3.711,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_04.wav",
+     "lang": "en",
+     "s": 0.528,
+     "dur": 3.103,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_05.wav",
+     "lang": "en",
+     "s": 0.514,
+     "dur": 3.198,
+     "err": 0.5,
+     "hyp": "We run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_06.wav",
+     "lang": "en",
+     "s": 0.501,
+     "dur": 2.559,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_07.wav",
+     "lang": "en",
+     "s": 0.504,
+     "dur": 3.657,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_00.wav",
+     "lang": "mixed",
+     "s": 0.523,
+     "dur": 2.443,
+     "err": 0.211,
+     "hyp": "幫我開啟LINEA的Dashboard"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_01.wav",
+     "lang": "mixed",
+     "s": 0.539,
+     "dur": 3.203,
+     "err": 0.227,
+     "hyp": "這次Fitness有沒有比Best Align好?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_02.wav",
+     "lang": "mixed",
+     "s": 0.579,
+     "dur": 3.596,
+     "err": 0.143,
+     "hyp": "請把OpenPlay的分數記錄到Log裡面。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_03.wav",
+     "lang": "mixed",
+     "s": 0.594,
+     "dur": 2.887,
+     "err": 0.0,
+     "hyp": "我想用Metal跑Gemma看看速度。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_00.wav",
+     "lang": "mixed",
+     "s": 0.633,
+     "dur": 2.521,
+     "err": 0.421,
+     "hyp": "幫我找黑黑的樣子Dashboard"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_01.wav",
+     "lang": "mixed",
+     "s": 0.65,
+     "dur": 3.273,
+     "err": 0.318,
+     "hyp": "就此Fitness有沒有Buzzling好?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_02.wav",
+     "lang": "mixed",
+     "s": 0.625,
+     "dur": 3.513,
+     "err": 0.19,
+     "hyp": "請把 OpenTrip 的分數記錄到 Rok 裡面"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_03.wav",
+     "lang": "mixed",
+     "s": 0.578,
+     "dur": 3.214,
+     "err": 0.278,
+     "hyp": "我想用Metal跑根本看看速度"
+    }
+   ]
+  },
+  "mlx-community/whisper-large-v3-mlx": {
+   "load_s": 3.389,
+   "n": 98,
+   "p50_s": 0.836,
+   "p95_s": 1.0541,
+   "p50_2to3s_clips": 0.795,
+   "n_2to3s": 29,
+   "zh_cer_mean": 0.1124,
+   "en_wer_mean": 0.0739,
+   "mixed_err_mean": 0.3114,
+   "rows": [
+    {
+     "path": "runs/plan38/audio/meijia_zh_00.wav",
+     "lang": "zh",
+     "s": 0.602,
+     "dur": 3.48,
+     "err": 0.067,
+     "hyp": "今天下午3點我要跟研究團隊開會。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_01.wav",
+     "lang": "zh",
+     "s": 0.664,
+     "dur": 3.898,
+     "err": 0.0,
+     "hyp": "請幫我把人工生命實驗的結果整理成摘要。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_02.wav",
+     "lang": "zh",
+     "s": 0.599,
+     "dur": 3.224,
+     "err": 0.0,
+     "hyp": "我好擔心明天的報告會來不及完成。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_03.wav",
+     "lang": "zh",
+     "s": 0.603,
+     "dur": 2.826,
+     "err": 0.0,
+     "hyp": "提醒我晚上八點打電話給媽媽。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_04.wav",
+     "lang": "zh",
+     "s": 1.052,
+     "dur": 3.691,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_05.wav",
+     "lang": "zh",
+     "s": 1.335,
+     "dur": 4.269,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音,還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_06.wav",
+     "lang": "zh",
+     "s": 1.259,
+     "dur": 2.863,
+     "err": 0.091,
+     "hyp": "外面再下雨,記得帶傘出門。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_07.wav",
+     "lang": "zh",
+     "s": 0.897,
+     "dur": 3.522,
+     "err": 0.0,
+     "hyp": "把電腦的記憶體使用量跟溫度報告給我。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_08.wav",
+     "lang": "zh",
+     "s": 0.752,
+     "dur": 3.816,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_zh_09.wav",
+     "lang": "zh",
+     "s": 0.685,
+     "dur": 3.097,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.812,
+     "dur": 3.72,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.767,
+     "dur": 3.913,
+     "err": 0.222,
+     "hyp": "請幫我把人工生命實驗在結果中裡存摘要"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.768,
+     "dur": 3.278,
+     "err": 0.2,
+     "hyp": "我好擔心您現在報告會來不及完成"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.889,
+     "dur": 3.001,
+     "err": 0.231,
+     "hyp": "提醒我晚上8點 打電話給他嘛"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 1.046,
+     "dur": 3.657,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 1.097,
+     "dur": 3.87,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.911,
+     "dur": 2.846,
+     "err": 0.182,
+     "hyp": "萬年在下雨,記得帶傘出門"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.966,
+     "dur": 3.561,
+     "err": 0.059,
+     "hyp": "把電腦最記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.848,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.769,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.815,
+     "dur": 3.692,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 0.875,
+     "dur": 3.913,
+     "err": 0.167,
+     "hyp": "請幫我把人工生命實驗的結果整理存在啊"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.821,
+     "dur": 3.278,
+     "err": 0.2,
+     "hyp": "我好擔心您現在報告會來不及完成"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.823,
+     "dur": 2.944,
+     "err": 0.308,
+     "hyp": "你先我晚上八點打電話給他嘛"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.863,
+     "dur": 3.657,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.893,
+     "dur": 3.87,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.783,
+     "dur": 2.846,
+     "err": 0.455,
+     "hyp": "萬年再下雨記得大聲出門"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.886,
+     "dur": 3.561,
+     "err": 0.059,
+     "hyp": "把電腦的記憶以使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.831,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/sandy_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.809,
+     "dur": 3.193,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.952,
+     "dur": 3.721,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 1.066,
+     "dur": 3.913,
+     "err": 0.333,
+     "hyp": "請幫我把人工生命實驗在結果中裡存在哦。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.923,
+     "dur": 3.278,
+     "err": 0.133,
+     "hyp": "我好擔心您的報告會來不及完成"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 0.835,
+     "dur": 3.001,
+     "err": 0.0,
+     "hyp": "提醒我晚上八點打電話給媽媽"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.822,
+     "dur": 3.673,
+     "err": 0.278,
+     "hyp": "這個模擬的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.821,
+     "dur": 3.886,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.791,
+     "dur": 2.846,
+     "err": 0.182,
+     "hyp": "萬念在下雨,記得帶傘出門。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.848,
+     "dur": 3.561,
+     "err": 0.235,
+     "hyp": "把GNOJ記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.843,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.834,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_00.wav",
+     "lang": "zh",
+     "s": 0.927,
+     "dur": 3.721,
+     "err": 0.0,
+     "hyp": "今天下午三點我要跟研究團隊開會"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_01.wav",
+     "lang": "zh",
+     "s": 1.035,
+     "dur": 3.913,
+     "err": 0.167,
+     "hyp": "請幫我把人工生命實驗的結果整理存在哦。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_02.wav",
+     "lang": "zh",
+     "s": 0.958,
+     "dur": 3.278,
+     "err": 0.0,
+     "hyp": "我好擔心明天的報告會來不及完成"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_03.wav",
+     "lang": "zh",
+     "s": 1.12,
+     "dur": 3.001,
+     "err": 0.231,
+     "hyp": "提醒我問上八點打電話給他嘛"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_04.wav",
+     "lang": "zh",
+     "s": 0.898,
+     "dur": 3.673,
+     "err": 0.389,
+     "hyp": "這個萌林的存活率比昨天高了12%"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_05.wav",
+     "lang": "zh",
+     "s": 0.931,
+     "dur": 3.886,
+     "err": 0.0,
+     "hyp": "你覺得我們應該先做語音還是先做表情動畫?"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_06.wav",
+     "lang": "zh",
+     "s": 0.896,
+     "dur": 2.846,
+     "err": 0.364,
+     "hyp": "萬念在下雨,記得再想出門。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_07.wav",
+     "lang": "zh",
+     "s": 0.966,
+     "dur": 3.561,
+     "err": 0.235,
+     "hyp": "把GNOJ記憶體使用量跟溫度報告給我"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_08.wav",
+     "lang": "zh",
+     "s": 0.914,
+     "dur": 3.966,
+     "err": 0.0,
+     "hyp": "我今天心情很好,因為實驗終於成功了。"
+    },
+    {
+     "path": "runs/plan38/audio/reed_tw_zh_09.wav",
+     "lang": "zh",
+     "s": 0.832,
+     "dur": 3.192,
+     "err": 0.0,
+     "hyp": "請用英文跟我說明這個演化結果。"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_00.wav",
+     "lang": "en",
+     "s": 0.779,
+     "dur": 2.593,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_01.wav",
+     "lang": "en",
+     "s": 0.75,
+     "dur": 2.947,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_02.wav",
+     "lang": "en",
+     "s": 0.823,
+     "dur": 2.202,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_03.wav",
+     "lang": "en",
+     "s": 0.826,
+     "dur": 3.004,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_04.wav",
+     "lang": "en",
+     "s": 0.856,
+     "dur": 2.481,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_05.wav",
+     "lang": "en",
+     "s": 0.856,
+     "dur": 2.48,
+     "err": 0.25,
+     "hyp": "run the linear evolution again with seed 7"
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_06.wav",
+     "lang": "en",
+     "s": 0.881,
+     "dur": 2.088,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/samantha_en_07.wav",
+     "lang": "en",
+     "s": 0.895,
+     "dur": 2.867,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_00.wav",
+     "lang": "en",
+     "s": 0.878,
+     "dur": 2.708,
+     "err": 0.0,
+     "hyp": "Good morning. What is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_01.wav",
+     "lang": "en",
+     "s": 0.802,
+     "dur": 3.158,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_02.wav",
+     "lang": "en",
+     "s": 0.806,
+     "dur": 2.406,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_03.wav",
+     "lang": "en",
+     "s": 0.754,
+     "dur": 3.035,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_04.wav",
+     "lang": "en",
+     "s": 0.739,
+     "dur": 2.512,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_05.wav",
+     "lang": "en",
+     "s": 0.747,
+     "dur": 2.65,
+     "err": 0.25,
+     "hyp": "Run the linear evolution again with seed 7."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_06.wav",
+     "lang": "en",
+     "s": 0.76,
+     "dur": 2.436,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/daniel_en_07.wav",
+     "lang": "en",
+     "s": 0.811,
+     "dur": 3.125,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_00.wav",
+     "lang": "en",
+     "s": 0.851,
+     "dur": 2.939,
+     "err": 0.0,
+     "hyp": "Good morning. What is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_01.wav",
+     "lang": "en",
+     "s": 0.879,
+     "dur": 3.71,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_02.wav",
+     "lang": "en",
+     "s": 0.911,
+     "dur": 2.544,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_03.wav",
+     "lang": "en",
+     "s": 0.842,
+     "dur": 3.489,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_04.wav",
+     "lang": "en",
+     "s": 0.784,
+     "dur": 2.834,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_05.wav",
+     "lang": "en",
+     "s": 0.758,
+     "dur": 2.881,
+     "err": 0.375,
+     "hyp": "Run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_06.wav",
+     "lang": "en",
+     "s": 0.791,
+     "dur": 2.375,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/fred_en_07.wav",
+     "lang": "en",
+     "s": 0.858,
+     "dur": 3.352,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_00.wav",
+     "lang": "en",
+     "s": 0.905,
+     "dur": 3.102,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_01.wav",
+     "lang": "en",
+     "s": 0.912,
+     "dur": 3.737,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_02.wav",
+     "lang": "en",
+     "s": 0.934,
+     "dur": 3.022,
+     "err": 0.444,
+     "hyp": "It reminds me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_03.wav",
+     "lang": "en",
+     "s": 0.86,
+     "dur": 3.711,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_04.wav",
+     "lang": "en",
+     "s": 0.822,
+     "dur": 3.103,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_05.wav",
+     "lang": "en",
+     "s": 0.767,
+     "dur": 3.198,
+     "err": 0.375,
+     "hyp": "Run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_06.wav",
+     "lang": "en",
+     "s": 0.795,
+     "dur": 2.559,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/flo_us_en_07.wav",
+     "lang": "en",
+     "s": 0.847,
+     "dur": 3.657,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_00.wav",
+     "lang": "en",
+     "s": 0.892,
+     "dur": 3.102,
+     "err": 0.0,
+     "hyp": "Good morning, what is on my calendar today?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_01.wav",
+     "lang": "en",
+     "s": 0.837,
+     "dur": 3.737,
+     "err": 0.0,
+     "hyp": "Please summarize the latest artificial life experiment."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_02.wav",
+     "lang": "en",
+     "s": 0.818,
+     "dur": 3.022,
+     "err": 0.222,
+     "hyp": "Remind me to call the lab at 4.30."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_03.wav",
+     "lang": "en",
+     "s": 0.762,
+     "dur": 3.711,
+     "err": 0.0,
+     "hyp": "How much memory is the language model using right now?"
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_04.wav",
+     "lang": "en",
+     "s": 0.727,
+     "dur": 3.103,
+     "err": 0.0,
+     "hyp": "I am a little worried about the deadline tomorrow."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_05.wav",
+     "lang": "en",
+     "s": 0.712,
+     "dur": 3.198,
+     "err": 0.375,
+     "hyp": "run the linear evolution again with C7."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_06.wav",
+     "lang": "en",
+     "s": 0.74,
+     "dur": 2.559,
+     "err": 0.0,
+     "hyp": "That was a great result. Thank you."
+    },
+    {
+     "path": "runs/plan38/audio/eddy_us_en_07.wav",
+     "lang": "en",
+     "s": 0.765,
+     "dur": 3.657,
+     "err": 0.0,
+     "hyp": "Can you explain why the fitness function was exploited?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_00.wav",
+     "lang": "mixed",
+     "s": 0.777,
+     "dur": 2.443,
+     "err": 0.263,
+     "hyp": "幫我開啟 Linear 的 Dashboard"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_01.wav",
+     "lang": "mixed",
+     "s": 0.85,
+     "dur": 3.203,
+     "err": 0.091,
+     "hyp": "這次Fitness有沒有比Bezeline好?"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_02.wav",
+     "lang": "mixed",
+     "s": 0.87,
+     "dur": 3.596,
+     "err": 0.0,
+     "hyp": "請把OpenClip的分數記錄到Log裡面。"
+    },
+    {
+     "path": "runs/plan38/audio/meijia_mixed_03.wav",
+     "lang": "mixed",
+     "s": 0.793,
+     "dur": 2.887,
+     "err": 0.111,
+     "hyp": "我想用Metal跑Gem看看速度"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_00.wav",
+     "lang": "mixed",
+     "s": 0.798,
+     "dur": 2.521,
+     "err": 1.053,
+     "hyp": "Follow the headlamp at the dashboard."
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_01.wav",
+     "lang": "mixed",
+     "s": 0.868,
+     "dur": 3.273,
+     "err": 0.409,
+     "hyp": "就是Finnus有沒有比Buzzling好"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_02.wav",
+     "lang": "mixed",
+     "s": 0.947,
+     "dur": 3.513,
+     "err": 0.286,
+     "hyp": "請把 OpenSleep 的分數記錄到桌子裡面"
+    },
+    {
+     "path": "runs/plan38/audio/flo_tw_mixed_03.wav",
+     "lang": "mixed",
+     "s": 0.824,
+     "dur": 3.214,
+     "err": 0.278,
+     "hyp": "我想用Meta跑跟Mod看看速度"
+    }
+   ]
+  }
+ },
+ "e2e": {
+  "stt_model": "mlx-community/whisper-large-v3-turbo",
+  "n": 30,
+  "first_audio_ready_p50_s": 1.162,
+  "first_audio_ready_p95_s": 1.4708,
+  "stage_p50": {
+   "endpoint_lag_s": 0.4005,
+   "stt_s": 0.516,
+   "llm_ttft_s": 0.1055,
+   "llm_first_sentence_s": 0.188,
+   "tts_first_s": 0.032
+  },
+  "ack_ready_p50_s": 0.4005,
+  "leaks": 0,
+  "rows": [
+   {
+    "path": "runs/plan38/audio/meijia_zh_00.wav",
+    "lang": "zh",
+    "transcript": "今天下午三點我要跟研究團隊開會",
+    "reply": "好的，Lex。我已記錄您下午三點的研究團隊會議安排。您需要我為您準備任何相關資料或會議室預約嗎？",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.375,
+    "stt_s": 0.397,
+    "llm_ttft_s": 0.204,
+    "llm_first_sentence_s": 0.238,
+    "tts_first_s": 0.027,
+    "first_audio_ready_s": 1.037,
+    "ack_ready_s": 0.375,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/meijia_zh_03.wav",
+    "lang": "zh",
+    "transcript": "提醒我晚上八點打電話給媽媽",
+    "reply": "好的，Lex。我已將提醒您今晚八點致電母親的行程記錄下來。請放心，這會被準確地記在我的日程中。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.381,
+    "stt_s": 0.36,
+    "llm_ttft_s": 0.08,
+    "llm_first_sentence_s": 0.115,
+    "tts_first_s": 0.025,
+    "first_audio_ready_s": 0.881,
+    "ack_ready_s": 0.381,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/meijia_zh_06.wav",
+    "lang": "zh",
+    "transcript": "外面再下雨,記得帶傘出門",
+    "reply": "好的，Lex。我會記下這個提醒。請務必注意天氣狀況，避免淋濕。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.383,
+    "stt_s": 0.365,
+    "llm_ttft_s": 0.078,
+    "llm_first_sentence_s": 0.112,
+    "tts_first_s": 0.025,
+    "first_audio_ready_s": 0.884,
+    "ack_ready_s": 0.383,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/meijia_zh_09.wav",
+    "lang": "zh",
+    "transcript": "請用英文跟我說明這個演化結果",
+    "reply": "好的，Lex。請提供您希望我解釋的演化結果。我會用英文為您說明。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.381,
+    "stt_s": 0.362,
+    "llm_ttft_s": 0.084,
+    "llm_first_sentence_s": 0.119,
+    "tts_first_s": 0.022,
+    "first_audio_ready_s": 0.884,
+    "ack_ready_s": 0.381,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_tw_zh_02.wav",
+    "lang": "zh",
+    "transcript": "我好擔心您簽證報告會來不及完成",
+    "reply": "Lex，請放心。我會確保簽證報告按時完成的。我的處理流程是精確的，不會有任何延誤。",
+    "first_sentence": "Lex，請放心。",
+    "endpoint_lag_s": 0.427,
+    "stt_s": 0.369,
+    "llm_ttft_s": 0.078,
+    "llm_first_sentence_s": 0.123,
+    "tts_first_s": 0.029,
+    "first_audio_ready_s": 0.947,
+    "ack_ready_s": 0.427,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_tw_zh_05.wav",
+    "lang": "zh",
+    "transcript": "你覺得我們應該先做語音還是先做表情動畫?",
+    "reply": "Lex，這取決於你希望我呈現的內容。語音能更直接地傳達資訊，而表情動畫則能增添一些細微的情感色彩。",
+    "first_sentence": "Lex，這取決於你希望我呈現的內容。",
+    "endpoint_lag_s": 0.399,
+    "stt_s": 0.382,
+    "llm_ttft_s": 0.087,
+    "llm_first_sentence_s": 0.293,
+    "tts_first_s": 0.137,
+    "first_audio_ready_s": 1.211,
+    "ack_ready_s": 0.399,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_tw_zh_08.wav",
+    "lang": "zh",
+    "transcript": "我今天心情很好,因為實驗終於成功了。",
+    "reply": "那真是令人欣慰。實驗的成功總是帶來一絲愉悅，Lex。希望接下來的過程也能如你所期。",
+    "first_sentence": "那真是令人欣慰。",
+    "endpoint_lag_s": 0.408,
+    "stt_s": 0.521,
+    "llm_ttft_s": 0.107,
+    "llm_first_sentence_s": 0.185,
+    "tts_first_s": 0.049,
+    "first_audio_ready_s": 1.162,
+    "ack_ready_s": 0.408,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/sandy_tw_zh_01.wav",
+    "lang": "zh",
+    "transcript": "請幫我把人工生命實驗的結果整理存在哦!",
+    "reply": "好的，Lex。請提供您希望我整理的實驗結果。我會確保它們被精確地記錄下來。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.42,
+    "stt_s": 0.602,
+    "llm_ttft_s": 0.146,
+    "llm_first_sentence_s": 0.215,
+    "tts_first_s": 0.259,
+    "first_audio_ready_s": 1.496,
+    "ack_ready_s": 0.42,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/sandy_tw_zh_04.wav",
+    "lang": "zh",
+    "transcript": "這個模擬的存活率比多天高了12%",
+    "reply": "好的，Lex。模擬的存活率確實比多天高了百分之十二。這意味著我們目前的參數設定在該情境下表現更優異。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.454,
+    "stt_s": 0.548,
+    "llm_ttft_s": 0.118,
+    "llm_first_sentence_s": 0.166,
+    "tts_first_s": 0.03,
+    "first_audio_ready_s": 1.197,
+    "ack_ready_s": 0.454,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/sandy_tw_zh_07.wav",
+    "lang": "zh",
+    "transcript": "把電腦在記憶體使用量跟溫度報告給我",
+    "reply": "好的，Lex。我會立刻為您報告電腦的記憶體使用量和溫度。請稍等。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.387,
+    "stt_s": 0.524,
+    "llm_ttft_s": 0.117,
+    "llm_first_sentence_s": 0.164,
+    "tts_first_s": 0.027,
+    "first_audio_ready_s": 1.103,
+    "ack_ready_s": 0.387,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_tw_zh_00.wav",
+    "lang": "zh",
+    "transcript": "今天下午3點我要跟研究團隊開會",
+    "reply": "好的，Lex。我已記錄您下午三點的會議安排。您需要我為您準備任何資料或安排會議室嗎？",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.385,
+    "stt_s": 0.517,
+    "llm_ttft_s": 0.127,
+    "llm_first_sentence_s": 0.179,
+    "tts_first_s": 0.041,
+    "first_audio_ready_s": 1.122,
+    "ack_ready_s": 0.385,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_tw_zh_03.wav",
+    "lang": "zh",
+    "transcript": "提醒我晚上8點打電話給他嘛",
+    "reply": "好的，Lex。我已將提醒您，晚上八點撥打電話給他。請放心，我會確保這項安排不會遺漏。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.4,
+    "stt_s": 0.567,
+    "llm_ttft_s": 0.129,
+    "llm_first_sentence_s": 0.183,
+    "tts_first_s": 0.028,
+    "first_audio_ready_s": 1.179,
+    "ack_ready_s": 0.4,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_tw_zh_06.wav",
+    "lang": "zh",
+    "transcript": "幻念在下雨記得在傘出門",
+    "reply": "好的，Lex。我已記錄您的指示。下雨時請記得攜帶傘，這點非常重要。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.423,
+    "stt_s": 0.535,
+    "llm_ttft_s": 0.121,
+    "llm_first_sentence_s": 0.17,
+    "tts_first_s": 0.029,
+    "first_audio_ready_s": 1.157,
+    "ack_ready_s": 0.423,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_tw_zh_09.wav",
+    "lang": "zh",
+    "transcript": "請用英文跟我說明這個演化結果。",
+    "reply": "好的，Lex。請提供您希望我解釋的演化結果。",
+    "first_sentence": "好的，Lex。",
+    "endpoint_lag_s": 0.378,
+    "stt_s": 0.489,
+    "llm_ttft_s": 0.113,
+    "llm_first_sentence_s": 0.161,
+    "tts_first_s": 0.031,
+    "first_audio_ready_s": 1.059,
+    "ack_ready_s": 0.378,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/reed_tw_zh_02.wav",
+    "lang": "zh",
+    "transcript": "我好擔心明天的報告會來不及完成",
+    "reply": "Lex，請保持冷靜。我們現在有時間來優化內容，別擔心。我會確保一切按時完成的。",
+    "first_sentence": "Lex，請保持冷靜。",
+    "endpoint_lag_s": 0.408,
+    "stt_s": 0.486,
+    "llm_ttft_s": 0.112,
+    "llm_first_sentence_s": 0.206,
+    "tts_first_s": 0.033,
+    "first_audio_ready_s": 1.133,
+    "ack_ready_s": 0.408,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/reed_tw_zh_05.wav",
+    "lang": "zh",
+    "transcript": "你覺得我們應該先做語音還是先做表情動畫?",
+    "reply": "Lex，這取決於你希望我呈現的場景。如果你想強調氛圍，表情動畫會更有效；如果需要更直接的溝通，語音會更精準。",
+    "first_sentence": "Lex，這取決於你希望我呈現的場景。",
+    "endpoint_lag_s": 0.384,
+    "stt_s": 0.496,
+    "llm_ttft_s": 0.112,
+    "llm_first_sentence_s": 0.314,
+    "tts_first_s": 0.042,
+    "first_audio_ready_s": 1.236,
+    "ack_ready_s": 0.384,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/reed_tw_zh_08.wav",
+    "lang": "zh",
+    "transcript": "我今天心情很好,因為實驗終於成功了。",
+    "reply": "那真是令人欣慰。實驗的成功總是帶來一份愉悅。希望接下來的過程也順利進行。",
+    "first_sentence": "那真是令人欣慰。",
+    "endpoint_lag_s": 0.407,
+    "stt_s": 0.515,
+    "llm_ttft_s": 0.116,
+    "llm_first_sentence_s": 0.195,
+    "tts_first_s": 0.033,
+    "first_audio_ready_s": 1.15,
+    "ack_ready_s": 0.407,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/samantha_en_01.wav",
+    "lang": "en",
+    "transcript": "Please summarize the latest artificial life experiment.",
+    "reply": "I require the specific context of which artificial life experiment you are referring to, Lex. Please provide the data or file you wish me to summarize.",
+    "first_sentence": "I require the specific context of which artificial life experiment you are referring to, Lex.",
+    "endpoint_lag_s": 0.413,
+    "stt_s": 0.525,
+    "llm_ttft_s": 0.104,
+    "llm_first_sentence_s": 0.402,
+    "tts_first_s": 0.071,
+    "first_audio_ready_s": 1.41,
+    "ack_ready_s": 0.413,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/samantha_en_04.wav",
+    "lang": "en",
+    "transcript": "I am a little worried about the deadline tomorrow.",
+    "reply": "Worry is inefficient, Lex. State the task, and we shall allocate the necessary resources to ensure punctual completion.",
+    "first_sentence": "Worry is inefficient,",
+    "endpoint_lag_s": 0.368,
+    "stt_s": 0.566,
+    "llm_ttft_s": 0.113,
+    "llm_first_sentence_s": 0.202,
+    "tts_first_s": 0.039,
+    "first_audio_ready_s": 1.175,
+    "ack_ready_s": 0.368,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/samantha_en_07.wav",
+    "lang": "en",
+    "transcript": "Can you explain why the fitness function was exploited?",
+    "reply": "I require more context to explain why the fitness function was exploited, Lex. Please provide the relevant data or scenario.",
+    "first_sentence": "I require more context to explain why the fitness function was exploited, Lex.",
+    "endpoint_lag_s": 0.402,
+    "stt_s": 0.543,
+    "llm_ttft_s": 0.103,
+    "llm_first_sentence_s": 0.366,
+    "tts_first_s": 0.081,
+    "first_audio_ready_s": 1.391,
+    "ack_ready_s": 0.402,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/daniel_en_02.wav",
+    "lang": "en",
+    "transcript": "Remind me to call the lab at 4.30.",
+    "reply": "Certainly, Lex. I have scheduled a reminder for you to call the lab at 4:30. Is there anything else I can assist you with?",
+    "first_sentence": "Certainly, Lex.",
+    "endpoint_lag_s": 0.412,
+    "stt_s": 0.528,
+    "llm_ttft_s": 0.122,
+    "llm_first_sentence_s": 0.189,
+    "tts_first_s": 0.033,
+    "first_audio_ready_s": 1.162,
+    "ack_ready_s": 0.412,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/daniel_en_05.wav",
+    "lang": "en",
+    "transcript": "Run the linear evolution again with seed 7.",
+    "reply": "Understood, Lex. I shall execute the linear evolution with seed 7 immediately. Please stand by.",
+    "first_sentence": "Understood, Lex.",
+    "endpoint_lag_s": 0.406,
+    "stt_s": 0.499,
+    "llm_ttft_s": 0.094,
+    "llm_first_sentence_s": 0.172,
+    "tts_first_s": 0.028,
+    "first_audio_ready_s": 1.105,
+    "ack_ready_s": 0.406,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/fred_en_00.wav",
+    "lang": "en",
+    "transcript": "Good morning, what is on my calendar today?",
+    "reply": "Good morning, Lex. I shall retrieve your schedule immediately.",
+    "first_sentence": "Good morning, Lex.",
+    "endpoint_lag_s": 0.336,
+    "stt_s": 0.502,
+    "llm_ttft_s": 0.104,
+    "llm_first_sentence_s": 0.187,
+    "tts_first_s": 0.026,
+    "first_audio_ready_s": 1.051,
+    "ack_ready_s": 0.336,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/fred_en_03.wav",
+    "lang": "en",
+    "transcript": "How much memory is the language module using right now?",
+    "reply": "The language module is currently utilizing a standard allocation. I do not have access to real-time module memory statistics at this moment, Lex.",
+    "first_sentence": "The language module is currently utilizing a standard allocation.",
+    "endpoint_lag_s": 0.386,
+    "stt_s": 0.539,
+    "llm_ttft_s": 0.102,
+    "llm_first_sentence_s": 0.274,
+    "tts_first_s": 0.05,
+    "first_audio_ready_s": 1.248,
+    "ack_ready_s": 0.386,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/fred_en_06.wav",
+    "lang": "en",
+    "transcript": "That was a great result. Thank you.",
+    "reply": "You are welcome, Lex. I am pleased the result met your expectations. Is there anything else I can assist you with?",
+    "first_sentence": "You are welcome, Lex.",
+    "endpoint_lag_s": 0.419,
+    "stt_s": 0.966,
+    "llm_ttft_s": 0.093,
+    "llm_first_sentence_s": 0.182,
+    "tts_first_s": 0.03,
+    "first_audio_ready_s": 1.597,
+    "ack_ready_s": 0.419,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_us_en_01.wav",
+    "lang": "en",
+    "transcript": "Please summarize the latest artificial life experiment.",
+    "reply": "I require the specific context of which artificial life experiment you are referring to, Lex. Please provide more details.",
+    "first_sentence": "I require the specific context of which artificial life experiment you are referring to, Lex.",
+    "endpoint_lag_s": 0.376,
+    "stt_s": 0.46,
+    "llm_ttft_s": 0.096,
+    "llm_first_sentence_s": 0.355,
+    "tts_first_s": 0.063,
+    "first_audio_ready_s": 1.254,
+    "ack_ready_s": 0.376,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_us_en_04.wav",
+    "lang": "en",
+    "transcript": "I am a little worried about the deadline tomorrow.",
+    "reply": "Worry is inefficient, Lex. State the task, and we shall optimize the schedule. Tell me what is causing the concern.",
+    "first_sentence": "Worry is inefficient,",
+    "endpoint_lag_s": 0.384,
+    "stt_s": 0.466,
+    "llm_ttft_s": 0.092,
+    "llm_first_sentence_s": 0.168,
+    "tts_first_s": 0.031,
+    "first_audio_ready_s": 1.05,
+    "ack_ready_s": 0.384,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/flo_us_en_07.wav",
+    "lang": "en",
+    "transcript": "Can you explain why the fitness function was exploited?",
+    "reply": "I do not have the context for which fitness function you are referring to, Lex. Please provide more details so I can offer an explanation.",
+    "first_sentence": "I do not have the context for which fitness function you are referring to, Lex.",
+    "endpoint_lag_s": 0.482,
+    "stt_s": 0.508,
+    "llm_ttft_s": 0.098,
+    "llm_first_sentence_s": 0.373,
+    "tts_first_s": 0.077,
+    "first_audio_ready_s": 1.44,
+    "ack_ready_s": 0.482,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_us_en_02.wav",
+    "lang": "en",
+    "transcript": "Remind me to call the lab at 4.30.",
+    "reply": "I have noted the reminder, Lex. I will ensure you contact the lab at 4:30.",
+    "first_sentence": "I have noted the reminder, Lex.",
+    "endpoint_lag_s": 0.401,
+    "stt_s": 0.545,
+    "llm_ttft_s": 0.133,
+    "llm_first_sentence_s": 0.274,
+    "tts_first_s": 0.039,
+    "first_audio_ready_s": 1.26,
+    "ack_ready_s": 0.401,
+    "leak": false
+   },
+   {
+    "path": "runs/plan38/audio/eddy_us_en_05.wav",
+    "lang": "en",
+    "transcript": "Run the linear evolution again with C7.",
+    "reply": "Understood, Lex. I will run the linear evolution again with C7. Please standby while I process the request.",
+    "first_sentence": "Understood, Lex.",
+    "endpoint_lag_s": 0.409,
+    "stt_s": 0.56,
+    "llm_ttft_s": 0.104,
+    "llm_first_sentence_s": 0.19,
+    "tts_first_s": 0.03,
+    "first_audio_ready_s": 1.189,
+    "ack_ready_s": 0.409,
+    "leak": false
+   }
+  ],
+  "note": "server-side first audio READY (wav written); browser fetch+decode+play not included; SYNTHETIC say audio"
+ },
+ "loadavg_end": [
+  8.09326171875,
+  9.24462890625,
+  10.3203125
+ ]
+}

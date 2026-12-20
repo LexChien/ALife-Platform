@@ -1,0 +1,40 @@
+{
+  "dataset": "RAVDESS speech (Livingstone & Russo 2018, Zenodo 1188976), 24 actors, English, acted",
+  "n_clips": 1248,
+  "n_high": 768,
+  "n_low": 480,
+  "labels": {
+    "high": "happy/angry/fearful/surprised",
+    "low": "neutral/calm/sad",
+    "excluded": "disgust"
+  },
+  "auc_heuristic_raw_r1": 0.8557752821180555,
+  "auc_heuristic_same_weights_per_speaker_z": 0.8857801649305554,
+  "auc_logistic_per_speaker_z_leave_actors_out": 0.9356526692708333,
+  "auc_product_online_session_baseline": 0.9298768459436603,
+  "auc_raw_heuristic_same_online_clips": 0.8573435403446479,
+  "online_note": "Product arousal_from_prosody_calibrated, baseline from prior turns only (5 random orders/actor); coefficients were fit on all actors, so this is not fully held-out for the coefficients.",
+  "acc_logistic_cv_at_0": 0.8766025641025641,
+  "auc_single_feature_z": {
+    "rms_db": 0.923825412326389,
+    "pitch_hz_mean": 0.8657524956597222,
+    "pitch_hz_std": 0.7380194769965278,
+    "voiced_ratio": 0.44417724609375
+  },
+  "logistic_full_fit": {
+    "features": [
+      "rms_db",
+      "pitch_hz_mean",
+      "pitch_hz_std",
+      "voiced_ratio"
+    ],
+    "coef": [
+      3.5431,
+      -0.2273,
+      0.119,
+      -0.833
+    ],
+    "intercept": 1.5135
+  },
+  "scope_caveat": "Acted English speech at studio level; per-speaker z needs a per-session baseline in product."
+}

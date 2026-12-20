@@ -1,0 +1,19 @@
+{
+  "initial": {
+    "checked": 66,
+    "changed": []
+  },
+  "resume": {
+    "checked": 79,
+    "changed": []
+  },
+  "work_log_rules": {
+    "sha256": "a0e04988be124093cc9f07118da869399ae6eb5cd441481e9d2d019cbdc5d97d",
+    "matches_initial": true
+  },
+  "git_diff_check": {
+    "exit_code": 2,
+    "output": "core/storage.py:66: trailing whitespace.\n+            \ncore/storage.py:70: trailing whitespace.\n+        \ntests/test_asal_narrative_scores.py:97: trailing whitespace.\n+        \ntests/test_model_spec.py:37: trailing whitespace.\n+        \ntests/test_model_spec.py:45: trailing whitespace.\n+        \ntests/test_model_spec.py:48: trailing whitespace.\n+        \n",
+    "interpretation": "Listed trailing-whitespace lines already exist in the initial baseline diff; existing changes preserved."
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "source": "REAL gemma-4-E2B Q4_K_M llama-server",
+ "none": {
+  "n": 30,
+  "foreign": 3,
+  "p50_s": 0.269,
+  "body_bytes": 4721,
+  "n_banned": 0,
+  "examples": [
+   {
+    "p": "你是 Gemma 嗎？",
+    "seed": 1,
+    "out": "我不是 Gemma。我 হলো ALife Prototype。你希望我用什麼方式來協助你？",
+    "s": 0.281,
+    "foreign": true
+   },
+   {
+    "p": "你好，你是誰？",
+    "seed": 2,
+    "out": "我 হলো ALife Prototype。",
+    "s": 0.12,
+    "foreign": true
+   },
+   {
+    "p": "你好，你是誰？",
+    "seed": 3,
+    "out": "我 হলো ALife Prototype。請問你希望我為你做些什麼？",
+    "s": 0.269,
+    "foreign": true
+   }
+  ]
+ },
+ "bengali": {
+  "n": 30,
+  "foreign": 0,
+  "p50_s": 0.249,
+  "body_bytes": 169932,
+  "n_banned": 9977,
+  "examples": []
+ },
+ "all_scripts": {
+  "n": 30,
+  "foreign": 0,
+  "p50_s": 0.319,
+  "body_bytes": 1152435,
+  "n_banned": 69045,
+  "examples": []
+ }
+}

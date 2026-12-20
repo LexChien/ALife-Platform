@@ -1,0 +1,56 @@
+# machine: ubuntu Linux ubuntu 5.15.148-tegra #1 SMP PREEMPT Thu Sep 18 15:08:33 PDT 2025 aarch64 aarch64 aarch64 GNU/Linux
+# date_start: 2026-10-05 14:59:44 +0800
+# git HEAD: f8bd8e02b34397ffd0ae550569112d9a8316d8fb
+# note: attempt1 called .venv/bin/python directly without run_tests.sh LD_LIBRARY_PATH (cusparseLt) -> torch import error; this run uses run_tests.sh per file
+## cmd: env -u LD_LIBRARY_PATH ./tools/run_tests.sh -v -p test_mlx_worker.py
+test_exceptions_propagate (test_mlx_worker.MLXWorkerTests) ... ok
+test_serialises_callables_on_one_thread (test_mlx_worker.MLXWorkerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.126s
+
+OK
+## rc=0
+## cmd: env -u LD_LIBRARY_PATH ./tools/run_tests.sh -v -p test_whisper_repetition_guard.py
+test_caps_absurd_length (test_whisper_repetition_guard.CollapseRepeatedNgramsTests) ... ok
+test_collapses_looped_phrase (test_whisper_repetition_guard.CollapseRepeatedNgramsTests) ... ok
+test_empty (test_whisper_repetition_guard.CollapseRepeatedNgramsTests) ... ok
+test_preserves_normal_text (test_whisper_repetition_guard.CollapseRepeatedNgramsTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+## rc=0
+## cmd: env -u LD_LIBRARY_PATH ./tools/run_tests.sh -v -p test_memory_embeddings.py
+test_suffix_is_stable_and_safe (test_memory_embeddings.CollectionSuffixTests) ... ok
+test_encode_is_serialised (test_memory_embeddings.ConcurrentEncodeLockTests) ... ok
+test_chinese_paraphrase_retrieval_and_migration (test_memory_embeddings.MultilingualMemoryTests) ... skipped 'requires sentence-transformers + chromadb (installed on Mac)'
+test_query_and_doc_prefixes_differ (test_memory_embeddings.MultilingualMemoryTests) ... skipped 'requires sentence-transformers + chromadb (installed on Mac)'
+test_second_switch_keeps_memories_from_intermediate_collection (test_memory_embeddings.MultilingualMemoryTests) ... skipped 'requires sentence-transformers + chromadb (installed on Mac)'
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.246s
+
+OK (skipped=3)
+## rc=0
+## cmd: env -u LD_LIBRARY_PATH ./tools/run_tests.sh -v -p test_clone_profiles.py
+test_plan40_clip_names_whitelisted_and_traversal_blocked (test_clone_profiles.ClipWhitelistTest) ... ok
+test_ack_retarget_background_returns_fast (test_clone_profiles.CloneProfilesTest) ... ok
+test_ack_retarget_renames_for_clone_voice (test_clone_profiles.CloneProfilesTest) ... ok
+test_avatar_clip_mapping (test_clone_profiles.CloneProfilesTest) ... ok
+test_base_profile_is_original_config (test_clone_profiles.CloneProfilesTest) ... ok
+test_build_voice_reads_ref_text_and_falls_back (test_clone_profiles.CloneProfilesTest) ... ok
+test_env_override (test_clone_profiles.CloneProfilesTest) ... ok
+test_missing_private_persona_falls_back_to_base (test_clone_profiles.CloneProfilesTest) ... ok
+test_public_lists_voices (test_clone_profiles.CloneProfilesTest) ... ok
+test_yaying_profile_overlays_without_mutating_base (test_clone_profiles.CloneProfilesTest) ... ok
+test_build_voice_hybrid_flag (test_clone_profiles.HybridTTSTests) ... ok
+test_chunk0_fast_rest_clone (test_clone_profiles.HybridTTSTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.225s
+
+OK
+## rc=0
+# date_end: 2026-10-05 15:00:11 +0800

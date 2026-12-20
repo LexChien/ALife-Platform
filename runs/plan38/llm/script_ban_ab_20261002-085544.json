@@ -1,0 +1,27 @@
+{
+ "source": "REAL gemma-4-E2B Q4_K_M llama-server",
+ "none": {
+  "n": 30,
+  "foreign": 0,
+  "p50_s": 0.241,
+  "body_bytes": 736,
+  "n_banned": 0,
+  "examples": []
+ },
+ "bengali": {
+  "n": 30,
+  "foreign": 0,
+  "p50_s": 0.244,
+  "body_bytes": 165947,
+  "n_banned": 9977,
+  "examples": []
+ },
+ "all_scripts": {
+  "n": 30,
+  "foreign": 0,
+  "p50_s": 0.27,
+  "body_bytes": 1148450,
+  "n_banned": 69045,
+  "examples": []
+ }
+}

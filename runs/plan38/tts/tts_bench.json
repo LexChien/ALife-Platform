@@ -1,0 +1,693 @@
+{
+ "started": "2026-10-02 06:50:30",
+ "voices": {
+  "say:Meijia": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 1.175,
+     "audio_s": 1.36,
+     "rtf": 0.864,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.473,
+     "audio_s": 6.196,
+     "rtf": 0.238,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.232,
+     "audio_s": 3.627,
+     "rtf": 0.34,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 1.175,
+   "median_rtf": 0.34,
+   "mean_roundtrip_err": 0.193
+  },
+  "say:Flo-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 1.718,
+     "audio_s": 1.36,
+     "rtf": 1.263,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.223,
+     "audio_s": 6.196,
+     "rtf": 0.197,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.206,
+     "audio_s": 3.627,
+     "rtf": 0.333,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 1.718,
+   "median_rtf": 0.333,
+   "mean_roundtrip_err": 0.193
+  },
+  "say:Flo-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 1.132,
+     "audio_s": 1.401,
+     "rtf": 0.808,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 1.317,
+     "audio_s": 4.86,
+     "rtf": 0.271,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 2.317,
+     "audio_s": 2.431,
+     "rtf": 0.953,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 1.132,
+   "median_rtf": 0.808,
+   "mean_roundtrip_err": 0.088
+  },
+  "say:Sandy-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 0.723,
+     "audio_s": 1.36,
+     "rtf": 0.531,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.241,
+     "audio_s": 6.196,
+     "rtf": 0.2,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.015,
+     "audio_s": 3.627,
+     "rtf": 0.28,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 0.723,
+   "median_rtf": 0.28,
+   "mean_roundtrip_err": 0.193
+  },
+  "say:Sandy-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 1.237,
+     "audio_s": 1.401,
+     "rtf": 0.882,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 0.903,
+     "audio_s": 4.86,
+     "rtf": 0.186,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 1.636,
+     "audio_s": 2.431,
+     "rtf": 0.673,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 1.237,
+   "median_rtf": 0.673,
+   "mean_roundtrip_err": 0.088
+  },
+  "say:Shelley-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 1.798,
+     "audio_s": 1.36,
+     "rtf": 1.322,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.095,
+     "audio_s": 6.196,
+     "rtf": 0.177,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.892,
+     "audio_s": 3.627,
+     "rtf": 0.522,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 1.798,
+   "median_rtf": 0.522,
+   "mean_roundtrip_err": 0.193
+  },
+  "say:Shelley-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 1.111,
+     "audio_s": 1.401,
+     "rtf": 0.793,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 0.921,
+     "audio_s": 4.86,
+     "rtf": 0.189,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 1.492,
+     "audio_s": 2.431,
+     "rtf": 0.614,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 1.111,
+   "median_rtf": 0.614,
+   "mean_roundtrip_err": 0.088
+  },
+  "say:Samantha": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 1.222,
+     "audio_s": 1.401,
+     "rtf": 0.872,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 1.195,
+     "audio_s": 4.86,
+     "rtf": 0.246,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 0.797,
+     "audio_s": 2.431,
+     "rtf": 0.328,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 1.222,
+   "median_rtf": 0.328,
+   "mean_roundtrip_err": 0.088
+  },
+  "kokoro:zf_xiaobei": {
+   "engine": "kokoro",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 3.472,
+     "audio_s": 1.493,
+     "rtf": 2.325,
+     "asr": "腰的延遲",
+     "err": 0.8
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 10.358,
+     "audio_s": 7.744,
+     "rtf": 1.338,
+     "asr": "我已经把今天的C, 医院前过程里高了纯无约率比昨天高了百分之C22",
+     "err": 0.5
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 7.666,
+     "audio_s": 4.267,
+     "rtf": 1.797,
+     "asr": "提醒你三天的五位以来有喜,分总开喜。",
+     "err": 0.533
+    }
+   ],
+   "first_sentence_synth_s": 3.472,
+   "median_rtf": 1.797,
+   "mean_roundtrip_err": 0.611
+  },
+  "kokoro:zf_xiaoxiao": {
+   "engine": "kokoro",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 3.242,
+     "audio_s": 1.259,
+     "rtf": 2.576,
+     "asr": "",
+     "err": 1.0
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 7.548,
+     "audio_s": 6.379,
+     "rtf": 1.183,
+     "asr": "我已經把今天的洗、煙、潔過程裡繞了存活率比昨天高了百分之幾C",
+     "err": 0.321
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 4.801,
+     "audio_s": 3.605,
+     "rtf": 1.332,
+     "asr": "提醒你散店豆芋味以來又洗,分總開洗",
+     "err": 0.733
+    }
+   ],
+   "first_sentence_synth_s": 3.242,
+   "median_rtf": 1.332,
+   "mean_roundtrip_err": 0.685
+  },
+  "kokoro:af_heart": {
+   "engine": "kokoro",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 2.212,
+     "audio_s": 1.131,
+     "rtf": 1.956,
+     "asr": "Of course Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 5.987,
+     "audio_s": 4.992,
+     "rtf": 1.199,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 3.14,
+     "audio_s": 2.645,
+     "rtf": 1.187,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 2.212,
+   "median_rtf": 1.199,
+   "mean_roundtrip_err": 0.088
+  },
+  "kokoro:af_bella": {
+   "engine": "kokoro",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 2.725,
+     "audio_s": 1.067,
+     "rtf": 2.554,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 5.85,
+     "audio_s": 5.163,
+     "rtf": 1.133,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 4.85,
+     "audio_s": 2.709,
+     "rtf": 1.79,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 2.725,
+   "median_rtf": 1.79,
+   "mean_roundtrip_err": 0.088
+  },
+  "piper:zh_CN-huayan-medium": {
+   "engine": "piper",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 0.337,
+     "audio_s": 0.813,
+     "rtf": 0.415,
+     "asr": "好的嘞",
+     "err": 0.6
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.49,
+     "audio_s": 5.457,
+     "rtf": 0.273,
+     "asr": "我已经把今天的实验结果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.677,
+     "audio_s": 3.239,
+     "rtf": 0.518,
+     "asr": "提醒你三点的会议还有十分钟开始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 0.337,
+   "median_rtf": 0.415,
+   "mean_roundtrip_err": 0.26
+  },
+  "piper:en_US-amy-medium": {
+   "engine": "piper",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 0.569,
+     "audio_s": 1.474,
+     "rtf": 0.386,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 0.877,
+     "audio_s": 5.608,
+     "rtf": 0.156,
+     "asr": "I have summarized today's experiment, survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 0.324,
+     "audio_s": 3.158,
+     "rtf": 0.103,
+     "asr": "Your 3 o'clock meeting starts in 10 minutes.",
+     "err": 0.222
+    }
+   ],
+   "first_sentence_synth_s": 0.569,
+   "median_rtf": 0.156,
+   "mean_roundtrip_err": 0.125
+  }
+ },
+ "speaker_similarity_resemblyzer": {
+  "say:Meijia": {
+   "say:Meijia": 1.0,
+   "say:Flo-zhTW": 1.0,
+   "say:Flo-enUS": 0.736,
+   "say:Sandy-zhTW": 1.0,
+   "say:Sandy-enUS": 0.736,
+   "say:Shelley-zhTW": 1.0,
+   "say:Shelley-enUS": 0.736,
+   "say:Samantha": 0.736,
+   "kokoro:zf_xiaobei": 0.689,
+   "kokoro:zf_xiaoxiao": 0.729,
+   "kokoro:af_heart": 0.738,
+   "kokoro:af_bella": 0.752,
+   "piper:zh_CN-huayan-medium": 0.757,
+   "piper:en_US-amy-medium": 0.688
+  },
+  "say:Flo-zhTW": {
+   "say:Meijia": 1.0,
+   "say:Flo-zhTW": 1.0,
+   "say:Flo-enUS": 0.736,
+   "say:Sandy-zhTW": 1.0,
+   "say:Sandy-enUS": 0.736,
+   "say:Shelley-zhTW": 1.0,
+   "say:Shelley-enUS": 0.736,
+   "say:Samantha": 0.736,
+   "kokoro:zf_xiaobei": 0.689,
+   "kokoro:zf_xiaoxiao": 0.729,
+   "kokoro:af_heart": 0.738,
+   "kokoro:af_bella": 0.752,
+   "piper:zh_CN-huayan-medium": 0.757,
+   "piper:en_US-amy-medium": 0.688
+  },
+  "say:Flo-enUS": {
+   "say:Meijia": 0.736,
+   "say:Flo-zhTW": 0.736,
+   "say:Flo-enUS": 1.0,
+   "say:Sandy-zhTW": 0.736,
+   "say:Sandy-enUS": 1.0,
+   "say:Shelley-zhTW": 0.736,
+   "say:Shelley-enUS": 1.0,
+   "say:Samantha": 1.0,
+   "kokoro:zf_xiaobei": 0.643,
+   "kokoro:zf_xiaoxiao": 0.591,
+   "kokoro:af_heart": 0.734,
+   "kokoro:af_bella": 0.74,
+   "piper:zh_CN-huayan-medium": 0.587,
+   "piper:en_US-amy-medium": 0.659
+  },
+  "say:Sandy-zhTW": {
+   "say:Meijia": 1.0,
+   "say:Flo-zhTW": 1.0,
+   "say:Flo-enUS": 0.736,
+   "say:Sandy-zhTW": 1.0,
+   "say:Sandy-enUS": 0.736,
+   "say:Shelley-zhTW": 1.0,
+   "say:Shelley-enUS": 0.736,
+   "say:Samantha": 0.736,
+   "kokoro:zf_xiaobei": 0.689,
+   "kokoro:zf_xiaoxiao": 0.729,
+   "kokoro:af_heart": 0.738,
+   "kokoro:af_bella": 0.752,
+   "piper:zh_CN-huayan-medium": 0.757,
+   "piper:en_US-amy-medium": 0.688
+  },
+  "say:Sandy-enUS": {
+   "say:Meijia": 0.736,
+   "say:Flo-zhTW": 0.736,
+   "say:Flo-enUS": 1.0,
+   "say:Sandy-zhTW": 0.736,
+   "say:Sandy-enUS": 1.0,
+   "say:Shelley-zhTW": 0.736,
+   "say:Shelley-enUS": 1.0,
+   "say:Samantha": 1.0,
+   "kokoro:zf_xiaobei": 0.643,
+   "kokoro:zf_xiaoxiao": 0.591,
+   "kokoro:af_heart": 0.734,
+   "kokoro:af_bella": 0.74,
+   "piper:zh_CN-huayan-medium": 0.587,
+   "piper:en_US-amy-medium": 0.659
+  },
+  "say:Shelley-zhTW": {
+   "say:Meijia": 1.0,
+   "say:Flo-zhTW": 1.0,
+   "say:Flo-enUS": 0.736,
+   "say:Sandy-zhTW": 1.0,
+   "say:Sandy-enUS": 0.736,
+   "say:Shelley-zhTW": 1.0,
+   "say:Shelley-enUS": 0.736,
+   "say:Samantha": 0.736,
+   "kokoro:zf_xiaobei": 0.689,
+   "kokoro:zf_xiaoxiao": 0.729,
+   "kokoro:af_heart": 0.738,
+   "kokoro:af_bella": 0.752,
+   "piper:zh_CN-huayan-medium": 0.757,
+   "piper:en_US-amy-medium": 0.688
+  },
+  "say:Shelley-enUS": {
+   "say:Meijia": 0.736,
+   "say:Flo-zhTW": 0.736,
+   "say:Flo-enUS": 1.0,
+   "say:Sandy-zhTW": 0.736,
+   "say:Sandy-enUS": 1.0,
+   "say:Shelley-zhTW": 0.736,
+   "say:Shelley-enUS": 1.0,
+   "say:Samantha": 1.0,
+   "kokoro:zf_xiaobei": 0.643,
+   "kokoro:zf_xiaoxiao": 0.591,
+   "kokoro:af_heart": 0.734,
+   "kokoro:af_bella": 0.74,
+   "piper:zh_CN-huayan-medium": 0.587,
+   "piper:en_US-amy-medium": 0.659
+  },
+  "say:Samantha": {
+   "say:Meijia": 0.736,
+   "say:Flo-zhTW": 0.736,
+   "say:Flo-enUS": 1.0,
+   "say:Sandy-zhTW": 0.736,
+   "say:Sandy-enUS": 1.0,
+   "say:Shelley-zhTW": 0.736,
+   "say:Shelley-enUS": 1.0,
+   "say:Samantha": 1.0,
+   "kokoro:zf_xiaobei": 0.643,
+   "kokoro:zf_xiaoxiao": 0.591,
+   "kokoro:af_heart": 0.734,
+   "kokoro:af_bella": 0.74,
+   "piper:zh_CN-huayan-medium": 0.587,
+   "piper:en_US-amy-medium": 0.659
+  },
+  "kokoro:zf_xiaobei": {
+   "say:Meijia": 0.689,
+   "say:Flo-zhTW": 0.689,
+   "say:Flo-enUS": 0.643,
+   "say:Sandy-zhTW": 0.689,
+   "say:Sandy-enUS": 0.643,
+   "say:Shelley-zhTW": 0.689,
+   "say:Shelley-enUS": 0.643,
+   "say:Samantha": 0.643,
+   "kokoro:zf_xiaobei": 1.0,
+   "kokoro:zf_xiaoxiao": 0.819,
+   "kokoro:af_heart": 0.711,
+   "kokoro:af_bella": 0.673,
+   "piper:zh_CN-huayan-medium": 0.686,
+   "piper:en_US-amy-medium": 0.661
+  },
+  "kokoro:zf_xiaoxiao": {
+   "say:Meijia": 0.729,
+   "say:Flo-zhTW": 0.729,
+   "say:Flo-enUS": 0.591,
+   "say:Sandy-zhTW": 0.729,
+   "say:Sandy-enUS": 0.591,
+   "say:Shelley-zhTW": 0.729,
+   "say:Shelley-enUS": 0.591,
+   "say:Samantha": 0.591,
+   "kokoro:zf_xiaobei": 0.819,
+   "kokoro:zf_xiaoxiao": 1.0,
+   "kokoro:af_heart": 0.732,
+   "kokoro:af_bella": 0.676,
+   "piper:zh_CN-huayan-medium": 0.852,
+   "piper:en_US-amy-medium": 0.678
+  },
+  "kokoro:af_heart": {
+   "say:Meijia": 0.738,
+   "say:Flo-zhTW": 0.738,
+   "say:Flo-enUS": 0.734,
+   "say:Sandy-zhTW": 0.738,
+   "say:Sandy-enUS": 0.734,
+   "say:Shelley-zhTW": 0.738,
+   "say:Shelley-enUS": 0.734,
+   "say:Samantha": 0.734,
+   "kokoro:zf_xiaobei": 0.711,
+   "kokoro:zf_xiaoxiao": 0.732,
+   "kokoro:af_heart": 1.0,
+   "kokoro:af_bella": 0.874,
+   "piper:zh_CN-huayan-medium": 0.667,
+   "piper:en_US-amy-medium": 0.798
+  },
+  "kokoro:af_bella": {
+   "say:Meijia": 0.752,
+   "say:Flo-zhTW": 0.752,
+   "say:Flo-enUS": 0.74,
+   "say:Sandy-zhTW": 0.752,
+   "say:Sandy-enUS": 0.74,
+   "say:Shelley-zhTW": 0.752,
+   "say:Shelley-enUS": 0.74,
+   "say:Samantha": 0.74,
+   "kokoro:zf_xiaobei": 0.673,
+   "kokoro:zf_xiaoxiao": 0.676,
+   "kokoro:af_heart": 0.874,
+   "kokoro:af_bella": 1.0,
+   "piper:zh_CN-huayan-medium": 0.619,
+   "piper:en_US-amy-medium": 0.731
+  },
+  "piper:zh_CN-huayan-medium": {
+   "say:Meijia": 0.757,
+   "say:Flo-zhTW": 0.757,
+   "say:Flo-enUS": 0.587,
+   "say:Sandy-zhTW": 0.757,
+   "say:Sandy-enUS": 0.587,
+   "say:Shelley-zhTW": 0.757,
+   "say:Shelley-enUS": 0.587,
+   "say:Samantha": 0.587,
+   "kokoro:zf_xiaobei": 0.686,
+   "kokoro:zf_xiaoxiao": 0.852,
+   "kokoro:af_heart": 0.667,
+   "kokoro:af_bella": 0.619,
+   "piper:zh_CN-huayan-medium": 1.0,
+   "piper:en_US-amy-medium": 0.667
+  },
+  "piper:en_US-amy-medium": {
+   "say:Meijia": 0.688,
+   "say:Flo-zhTW": 0.688,
+   "say:Flo-enUS": 0.659,
+   "say:Sandy-zhTW": 0.688,
+   "say:Sandy-enUS": 0.659,
+   "say:Shelley-zhTW": 0.688,
+   "say:Shelley-enUS": 0.659,
+   "say:Samantha": 0.659,
+   "kokoro:zf_xiaobei": 0.661,
+   "kokoro:zf_xiaoxiao": 0.678,
+   "kokoro:af_heart": 0.798,
+   "kokoro:af_bella": 0.731,
+   "piper:zh_CN-huayan-medium": 0.667,
+   "piper:en_US-amy-medium": 1.0
+  }
+ }
+}

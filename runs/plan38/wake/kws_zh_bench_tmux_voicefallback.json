@@ -1,0 +1,79 @@
+{
+ "keyword": [
+  "你好管家"
+ ],
+ "tokens": [
+  [
+   "n",
+   "ǐ",
+   "h",
+   "ǎo",
+   "g",
+   "uǎn",
+   "j",
+   "iā"
+  ]
+ ],
+ "model": "sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01",
+ "source": "SYNTHETIC say",
+ "thr_0.15": {
+  "tpr": 0.887,
+  "tpr_clean": 0.9,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.0815,
+  "missed": [
+   "Tingting|230|white15db|你好管家，現在幾點？",
+   "Sinji|None|clean|你好管家",
+   "Sinji|None|white15db|你好管家",
+   "Sinji|None|clean|你好管家，現在幾點？",
+   "Sinji|None|white15db|你好管家，現在幾點？",
+   "Sinji|230|clean|你好管家",
+   "Sinji|230|white15db|你好管家",
+   "Sinji|230|clean|你好管家，現在幾點？",
+   "Sinji|230|white15db|你好管家，現在幾點？"
+  ]
+ },
+ "thr_0.25": {
+  "tpr": 0.887,
+  "tpr_clean": 0.9,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.1079,
+  "missed": [
+   "Tingting|230|white15db|你好管家，現在幾點？",
+   "Sinji|None|clean|你好管家",
+   "Sinji|None|white15db|你好管家",
+   "Sinji|None|clean|你好管家，現在幾點？",
+   "Sinji|None|white15db|你好管家，現在幾點？",
+   "Sinji|230|clean|你好管家",
+   "Sinji|230|white15db|你好管家",
+   "Sinji|230|clean|你好管家，現在幾點？",
+   "Sinji|230|white15db|你好管家，現在幾點？"
+  ]
+ },
+ "thr_0.35": {
+  "tpr": 0.887,
+  "tpr_clean": 0.9,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.0961,
+  "missed": [
+   "Tingting|230|white15db|你好管家，現在幾點？",
+   "Sinji|None|clean|你好管家",
+   "Sinji|None|white15db|你好管家",
+   "Sinji|None|clean|你好管家，現在幾點？",
+   "Sinji|None|white15db|你好管家，現在幾點？",
+   "Sinji|230|clean|你好管家",
+   "Sinji|230|white15db|你好管家",
+   "Sinji|230|clean|你好管家，現在幾點？",
+   "Sinji|230|white15db|你好管家，現在幾點？"
+  ]
+ }
+}

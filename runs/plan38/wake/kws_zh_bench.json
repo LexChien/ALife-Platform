@@ -1,0 +1,88 @@
+{
+ "keyword": [
+  "你好管家"
+ ],
+ "tokens": [
+  [
+   "n",
+   "ǐ",
+   "h",
+   "ǎo",
+   "g",
+   "uǎn",
+   "j",
+   "iā"
+  ]
+ ],
+ "model": "sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01",
+ "source": "SYNTHETIC say",
+ "thr_0.15": {
+  "tpr": 0.6,
+  "tpr_clean": 0.8,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.1029,
+  "missed": [
+   "Flo (中文（台灣）)|None|white15db|你好管家",
+   "Flo (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|clean|你好管家",
+   "Sandy (中文（台灣）)|None|white15db|你好管家",
+   "Sandy (中文（台灣）)|None|clean|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|None|white15db|你好管家",
+   "Shelley (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|230|white15db|你好管家",
+   "Shelley (中文（台灣）)|230|white15db|你好管家，現在幾點？",
+   "Eddy (中文（台灣）)|None|white15db|你好管家",
+   "Eddy (中文（台灣）)|None|white15db|你好管家，現在幾點？"
+  ]
+ },
+ "thr_0.25": {
+  "tpr": 0.6,
+  "tpr_clean": 0.8,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.0894,
+  "missed": [
+   "Flo (中文（台灣）)|None|white15db|你好管家",
+   "Flo (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|clean|你好管家",
+   "Sandy (中文（台灣）)|None|white15db|你好管家",
+   "Sandy (中文（台灣）)|None|clean|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|None|white15db|你好管家",
+   "Shelley (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|230|white15db|你好管家",
+   "Shelley (中文（台灣）)|230|white15db|你好管家，現在幾點？",
+   "Eddy (中文（台灣）)|None|white15db|你好管家",
+   "Eddy (中文（台灣）)|None|white15db|你好管家，現在幾點？"
+  ]
+ },
+ "thr_0.35": {
+  "tpr": 0.6,
+  "tpr_clean": 0.8,
+  "n_pos": 80,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "confuser_hits": [],
+  "rtf": 0.0695,
+  "missed": [
+   "Flo (中文（台灣）)|None|white15db|你好管家",
+   "Flo (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|clean|你好管家",
+   "Sandy (中文（台灣）)|None|white15db|你好管家",
+   "Sandy (中文（台灣）)|None|clean|你好管家，現在幾點？",
+   "Sandy (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|None|white15db|你好管家",
+   "Shelley (中文（台灣）)|None|white15db|你好管家，現在幾點？",
+   "Shelley (中文（台灣）)|230|white15db|你好管家",
+   "Shelley (中文（台灣）)|230|white15db|你好管家，現在幾點？",
+   "Eddy (中文（台灣）)|None|white15db|你好管家",
+   "Eddy (中文（台灣）)|None|white15db|你好管家，現在幾點？"
+  ]
+ }
+}

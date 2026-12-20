@@ -1,0 +1,37 @@
+{
+  "dataset": "RAVDESS speech (Livingstone & Russo 2018, Zenodo 1188976), 24 actors, English, acted",
+  "n_clips": 1248,
+  "n_high": 768,
+  "n_low": 480,
+  "labels": {
+    "high": "happy/angry/fearful/surprised",
+    "low": "neutral/calm/sad",
+    "excluded": "disgust"
+  },
+  "auc_heuristic_raw_r1": 0.7338039822048611,
+  "auc_heuristic_same_weights_per_speaker_z": 0.9164713541666666,
+  "auc_logistic_per_speaker_z_leave_actors_out": 0.9204589843750001,
+  "acc_logistic_cv_at_0": 0.8709935897435898,
+  "auc_single_feature_z": {
+    "rms_db": 0.923825412326389,
+    "pitch_hz_mean": 0.840283203125,
+    "pitch_hz_std": 0.8680189344618054,
+    "voiced_ratio": 0.9117119683159721
+  },
+  "logistic_full_fit": {
+    "features": [
+      "rms_db",
+      "pitch_hz_mean",
+      "pitch_hz_std",
+      "voiced_ratio"
+    ],
+    "coef": [
+      1.9813,
+      0.059,
+      0.3707,
+      0.5016
+    ],
+    "intercept": 1.209
+  },
+  "scope_caveat": "Acted English speech at studio level; per-speaker z needs a per-session baseline in product."
+}

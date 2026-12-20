@@ -1,0 +1,35 @@
+# machine: MacBookPro Darwin MacBookPro 24.3.0 Darwin Kernel Version 24.3.0: Thu Jan  2 20:24:16 PST 2025; root:xnu-11215.81.4~3/RELEASE_ARM64_T6000 arm64
+# date_start: 2026-10-05 14:59:19 +0800
+# git HEAD: f8bd8e02b34397ffd0ae550569112d9a8316d8fb
+# cmd: .venv/bin/python -m unittest -v tests.test_mlx_worker tests.test_whisper_repetition_guard tests.test_memory_embeddings tests.test_clone_profiles
+test_exceptions_propagate (tests.test_mlx_worker.MLXWorkerTests.test_exceptions_propagate) ... ok
+test_serialises_callables_on_one_thread (tests.test_mlx_worker.MLXWorkerTests.test_serialises_callables_on_one_thread) ... ok
+test_caps_absurd_length (tests.test_whisper_repetition_guard.CollapseRepeatedNgramsTests.test_caps_absurd_length) ... ok
+test_collapses_looped_phrase (tests.test_whisper_repetition_guard.CollapseRepeatedNgramsTests.test_collapses_looped_phrase) ... ok
+test_empty (tests.test_whisper_repetition_guard.CollapseRepeatedNgramsTests.test_empty) ... ok
+test_preserves_normal_text (tests.test_whisper_repetition_guard.CollapseRepeatedNgramsTests.test_preserves_normal_text) ... ok
+test_suffix_is_stable_and_safe (tests.test_memory_embeddings.CollectionSuffixTests.test_suffix_is_stable_and_safe) ... ok
+test_encode_is_serialised (tests.test_memory_embeddings.ConcurrentEncodeLockTests.test_encode_is_serialised) ... ok
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7834.38it/s]
+test_chinese_paraphrase_retrieval_and_migration (tests.test_memory_embeddings.MultilingualMemoryTests.test_chinese_paraphrase_retrieval_and_migration) ... ok
+test_query_and_doc_prefixes_differ (tests.test_memory_embeddings.MultilingualMemoryTests.test_query_and_doc_prefixes_differ) ... ok
+test_second_switch_keeps_memories_from_intermediate_collection (tests.test_memory_embeddings.MultilingualMemoryTests.test_second_switch_keeps_memories_from_intermediate_collection) ... ok
+test_plan40_clip_names_whitelisted_and_traversal_blocked (tests.test_clone_profiles.ClipWhitelistTest.test_plan40_clip_names_whitelisted_and_traversal_blocked) ... ok
+test_ack_retarget_background_returns_fast (tests.test_clone_profiles.CloneProfilesTest.test_ack_retarget_background_returns_fast) ... ok
+test_ack_retarget_renames_for_clone_voice (tests.test_clone_profiles.CloneProfilesTest.test_ack_retarget_renames_for_clone_voice) ... ok
+test_avatar_clip_mapping (tests.test_clone_profiles.CloneProfilesTest.test_avatar_clip_mapping) ... ok
+test_base_profile_is_original_config (tests.test_clone_profiles.CloneProfilesTest.test_base_profile_is_original_config) ... ok
+test_build_voice_reads_ref_text_and_falls_back (tests.test_clone_profiles.CloneProfilesTest.test_build_voice_reads_ref_text_and_falls_back) ... ok
+test_env_override (tests.test_clone_profiles.CloneProfilesTest.test_env_override) ... ok
+test_missing_private_persona_falls_back_to_base (tests.test_clone_profiles.CloneProfilesTest.test_missing_private_persona_falls_back_to_base) ... ok
+test_public_lists_voices (tests.test_clone_profiles.CloneProfilesTest.test_public_lists_voices) ... ok
+test_yaying_profile_overlays_without_mutating_base (tests.test_clone_profiles.CloneProfilesTest.test_yaying_profile_overlays_without_mutating_base) ... ok
+test_build_voice_hybrid_flag (tests.test_clone_profiles.HybridTTSTests.test_build_voice_hybrid_flag) ... ok
+test_chunk0_fast_rest_clone (tests.test_clone_profiles.HybridTTSTests.test_chunk0_fast_rest_clone) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 8.204s
+
+OK
+# rc=0
+# date_end: 2026-10-05 14:59:36 +0800

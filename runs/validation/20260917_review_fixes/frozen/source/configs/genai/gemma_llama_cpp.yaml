@@ -1,0 +1,24 @@
+defaults:
+  runtime_profile:
+    device: auto
+    precision: fp32
+    backend: local
+  tracking:
+    enabled: false
+  llm:
+    model_id: gemma_bootstrap_v1
+    cli_path: third_party/llama.cpp/build/bin/llama-completion
+    context_length: 4096
+    temperature: 0.7
+    max_tokens: 256
+    n_gpu_layers: 0
+    verbose: false
+
+system: "You are a multimodal assistant for ALife-Platform."
+prompt: "Generate a futuristic AI cell organism concept"
+context: "prototype baseline"
+
+profiles:
+  cpu_smoke:
+    runtime_profile:
+      device: cpu

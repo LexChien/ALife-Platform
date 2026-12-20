@@ -1,0 +1,617 @@
+{
+ "source": "REAL gemma_web WS (turbo STT, llama-server, resident Meijia TTS); input SYNTHETIC say -v Meijia",
+ "n": 30,
+ "first_audio_p50_s": 2.513,
+ "first_audio_p95_s": 5.501,
+ "ack_p50_s": 0.442,
+ "transcript_p50_s": 1.052,
+ "barge": [
+  {
+   "stop": true,
+   "stop_from_onset_ms": 201,
+   "server_detect_ms": 211
+  },
+  {
+   "stop": true,
+   "stop_from_onset_ms": 222,
+   "server_detect_ms": 209
+  },
+  {
+   "stop": true,
+   "stop_from_onset_ms": 222,
+   "server_detect_ms": 212
+  },
+  {
+   "stop": true,
+   "stop_from_onset_ms": 202,
+   "server_detect_ms": 212
+  },
+  {
+   "stop": true,
+   "stop_from_onset_ms": 221,
+   "server_detect_ms": 211
+  }
+ ],
+ "barge_stop_p50_ms": 221,
+ "rows": [
+  {
+   "text": "現在幾點了？",
+   "transcript": "現在幾點了?",
+   "ack_s": 0.548,
+   "transcript_s": 1.688,
+   "first_audio_s": 5.501,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0005,
+    "stt_done": 1.147,
+    "first_audio_ready": 4.96,
+    "first_sentence": 4.9601,
+    "turn_done": 13.1796
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.088
+   }
+  },
+  {
+   "text": "幫我想一個晚餐的點子。",
+   "transcript": "幫我想一個晚餐的點子",
+   "ack_s": 0.433,
+   "transcript_s": 1.937,
+   "first_audio_s": 4.524,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0003,
+    "stt_done": 1.5096,
+    "first_audio_ready": 4.0986,
+    "first_sentence": 4.0987,
+    "turn_done": 6.785
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.12
+   }
+  },
+  {
+   "text": "什麼是人工生命？",
+   "transcript": "什麼是人工生命?",
+   "ack_s": 0.433,
+   "transcript_s": 1.51,
+   "first_audio_s": 2.63,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 1.0789,
+    "first_audio_ready": 2.1996,
+    "first_sentence": 2.1997,
+    "turn_done": 5.129
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "我今天有點累。",
+   "transcript": "我今天有點累",
+   "ack_s": 0.435,
+   "transcript_s": 0.863,
+   "first_audio_s": 2.785,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.431,
+    "first_audio_ready": 2.3536,
+    "first_sentence": 2.3539,
+    "turn_done": 4.9543
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.544
+   }
+  },
+  {
+   "text": "跟我說一個簡短的笑話。",
+   "transcript": "跟我說一個簡短的笑話",
+   "ack_s": 0.443,
+   "transcript_s": 1.33,
+   "first_audio_s": 2.569,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.8886,
+    "first_audio_ready": 2.128,
+    "first_sentence": 2.1281,
+    "turn_done": 4.7366
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "東京是哪個國家的首都？",
+   "transcript": "東京是哪個國家的首都?",
+   "ack_s": 0.428,
+   "transcript_s": 1.459,
+   "first_audio_s": 2.554,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 1.0343,
+    "first_audio_ready": 2.1305,
+    "first_sentence": 2.1306,
+    "turn_done": 4.1894
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "給我一句鼓勵的話。",
+   "transcript": "給我一句鼓勵的話",
+   "ack_s": 0.432,
+   "transcript_s": 1.019,
+   "first_audio_s": null,
+   "server_marks": null,
+   "stt": null
+  },
+  {
+   "text": "你是誰？",
+   "transcript": null,
+   "ack_s": null,
+   "transcript_s": null,
+   "first_audio_s": null,
+   "server_marks": null,
+   "stt": null
+  },
+  {
+   "text": "現在幾點了？",
+   "transcript": null,
+   "ack_s": null,
+   "transcript_s": null,
+   "first_audio_s": 7.327,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0003,
+    "stt_done": 0.5902,
+    "first_audio_ready": 62.453,
+    "first_sentence": 62.4531,
+    "turn_done": 64.5458
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "幫我想一個晚餐的點子。",
+   "transcript": "幫我想一個晚餐的點子",
+   "ack_s": 0.462,
+   "transcript_s": 2.015,
+   "first_audio_s": 3.368,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0003,
+    "stt_done": 1.5614,
+    "first_audio_ready": 2.9154,
+    "first_sentence": 2.9159,
+    "turn_done": 5.6468
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.12
+   }
+  },
+  {
+   "text": "什麼是人工生命？",
+   "transcript": "什麼是人工生命?",
+   "ack_s": 0.457,
+   "transcript_s": 1.699,
+   "first_audio_s": 2.895,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0003,
+    "stt_done": 1.246,
+    "first_audio_ready": 2.4423,
+    "first_sentence": 2.4423,
+    "turn_done": 5.4144
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "我今天有點累。",
+   "transcript": "我今天有點累",
+   "ack_s": 0.457,
+   "transcript_s": 1.487,
+   "first_audio_s": 2.701,
+   "server_marks": {
+    "speech_end": 0.0001,
+    "ack_audio": 0.0005,
+    "stt_done": 1.034,
+    "first_audio_ready": 2.2483,
+    "first_sentence": 2.2484,
+    "turn_done": 4.4783
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.544
+   }
+  },
+  {
+   "text": "跟我說一個簡短的笑話。",
+   "transcript": "跟我說一個簡短的笑話",
+   "ack_s": 0.443,
+   "transcript_s": 0.882,
+   "first_audio_s": 1.843,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.4417,
+    "first_audio_ready": 1.4036,
+    "first_sentence": 1.4037,
+    "turn_done": 3.83
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "東京是哪個國家的首都？",
+   "transcript": "東京是哪個國家的首都?",
+   "ack_s": 0.489,
+   "transcript_s": 0.93,
+   "first_audio_s": 1.916,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0004,
+    "stt_done": 0.4448,
+    "first_audio_ready": 1.4306,
+    "first_sentence": 1.4308,
+    "turn_done": 4.0153
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "給我一句鼓勵的話。",
+   "transcript": "給我一句鼓勵的話",
+   "ack_s": 0.449,
+   "transcript_s": 1.079,
+   "first_audio_s": 2.064,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.6311,
+    "first_audio_ready": 1.6178,
+    "first_sentence": 1.6178,
+    "turn_done": 4.6436
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "你是誰？",
+   "transcript": "你是誰?",
+   "ack_s": 0.6,
+   "transcript_s": 1.058,
+   "first_audio_s": 1.901,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0004,
+    "stt_done": 0.4604,
+    "first_audio_ready": 1.3054,
+    "first_sentence": 1.3056,
+    "turn_done": 4.0218
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.0
+   }
+  },
+  {
+   "text": "現在幾點了？",
+   "transcript": "現在幾點了?",
+   "ack_s": 0.421,
+   "transcript_s": 0.871,
+   "first_audio_s": 1.863,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.4524,
+    "first_audio_ready": 1.4447,
+    "first_sentence": 1.4448,
+    "turn_done": 3.8676
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.256
+   }
+  },
+  {
+   "text": "幫我想一個晚餐的點子。",
+   "transcript": "幫我想一個晚餐的點子",
+   "ack_s": 0.43,
+   "transcript_s": 1.023,
+   "first_audio_s": 2.101,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.5967,
+    "first_audio_ready": 1.6749,
+    "first_sentence": 1.6752,
+    "turn_done": 4.3523
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.12
+   }
+  },
+  {
+   "text": "什麼是人工生命？",
+   "transcript": "什麼是人工生命?",
+   "ack_s": 0.435,
+   "transcript_s": 1.052,
+   "first_audio_s": 2.547,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.6145,
+    "first_audio_ready": 2.1158,
+    "first_sentence": 2.1161,
+    "turn_done": 4.6156
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.736
+   }
+  },
+  {
+   "text": "我今天有點累。",
+   "transcript": "我今天有點累",
+   "ack_s": 0.419,
+   "transcript_s": 1.487,
+   "first_audio_s": 2.513,
+   "server_marks": {
+    "speech_end": 0.0001,
+    "ack_audio": 0.0003,
+    "stt_done": 1.0727,
+    "first_audio_ready": 2.0995,
+    "first_sentence": 2.0998,
+    "turn_done": 4.7921
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.512
+   }
+  },
+  {
+   "text": "跟我說一個簡短的笑話。",
+   "transcript": "跟我說一個簡短的笑話",
+   "ack_s": 0.462,
+   "transcript_s": 0.85,
+   "first_audio_s": 1.758,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.3896,
+    "first_audio_ready": 1.2924,
+    "first_sentence": 1.2928,
+    "turn_done": 3.937
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "東京是哪個國家的首都？",
+   "transcript": "東京是哪個國家的首都?",
+   "ack_s": 0.573,
+   "transcript_s": 1.014,
+   "first_audio_s": 1.979,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0006,
+    "stt_done": 0.4438,
+    "first_audio_ready": 1.4105,
+    "first_sentence": 1.4106,
+    "turn_done": 3.6041
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.344
+   }
+  },
+  {
+   "text": "給我一句鼓勵的話。",
+   "transcript": "給我一句鼓勵的話",
+   "ack_s": 0.431,
+   "transcript_s": 0.899,
+   "first_audio_s": 2.129,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0005,
+    "stt_done": 0.4711,
+    "first_audio_ready": 1.702,
+    "first_sentence": 1.7021,
+    "turn_done": 4.4694
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "你是誰？",
+   "transcript": "你是誰?",
+   "ack_s": 0.431,
+   "transcript_s": 0.864,
+   "first_audio_s": 1.966,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.4337,
+    "first_audio_ready": 1.537,
+    "first_sentence": 1.5371,
+    "turn_done": 3.9455
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.0
+   }
+  },
+  {
+   "text": "現在幾點了？",
+   "transcript": "現在幾點了?",
+   "ack_s": 0.443,
+   "transcript_s": 1.011,
+   "first_audio_s": 1.992,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.5711,
+    "first_audio_ready": 1.5529,
+    "first_sentence": 1.553,
+    "turn_done": 3.8985
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.288
+   }
+  },
+  {
+   "text": "幫我想一個晚餐的點子。",
+   "transcript": "幫我想一個晚餐的點子",
+   "ack_s": 0.47,
+   "transcript_s": 0.942,
+   "first_audio_s": 2.071,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0036,
+    "stt_done": 0.4884,
+    "first_audio_ready": 1.618,
+    "first_sentence": 1.6181,
+    "turn_done": 4.143
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.12
+   }
+  },
+  {
+   "text": "什麼是人工生命？",
+   "transcript": "什麼是人工生命?",
+   "ack_s": 0.435,
+   "transcript_s": 1.049,
+   "first_audio_s": 2.282,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.6172,
+    "first_audio_ready": 1.8504,
+    "first_sentence": 1.8506,
+    "turn_done": 4.3397
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.768
+   }
+  },
+  {
+   "text": "我今天有點累。",
+   "transcript": "我今天有點累",
+   "ack_s": 0.436,
+   "transcript_s": 0.872,
+   "first_audio_s": 1.821,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 0.4397,
+    "first_audio_ready": 1.3881,
+    "first_sentence": 1.3883,
+    "turn_done": 3.9865
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.544
+   }
+  },
+  {
+   "text": "跟我說一個簡短的笑話。",
+   "transcript": "跟我說一個簡短的笑話",
+   "ack_s": 0.442,
+   "transcript_s": 2.146,
+   "first_audio_s": 4.354,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0003,
+    "stt_done": 1.706,
+    "first_audio_ready": 3.915,
+    "first_sentence": 3.9152,
+    "turn_done": 6.0872
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  },
+  {
+   "text": "東京是哪個國家的首都？",
+   "transcript": "東京是哪個國家的首都?",
+   "ack_s": 0.428,
+   "transcript_s": 1.677,
+   "first_audio_s": 2.704,
+   "server_marks": {
+    "speech_end": 0.0001,
+    "ack_audio": 0.0003,
+    "stt_done": 1.2524,
+    "first_audio_ready": 2.2796,
+    "first_sentence": 2.2798,
+    "turn_done": 4.4542
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 2.312
+   }
+  }
+ ],
+ "note": "times from end of the utterance audio (client clock); endpoint silence included"
+}

@@ -1,0 +1,939 @@
+{
+  "protocol": "protocol.json",
+  "source_snapshot": "source_snapshot.tar.gz",
+  "source_snapshot_sha256": "af2df4f84ef4a364682cdfff302ba9b68e7f26a6d053f433e254fab6c59e9f6a",
+  "source_stable_during_run": true,
+  "aggregate": {
+    "boids_baseline": {
+      "accepted": 5,
+      "total": 5,
+      "success_rate": 1.0,
+      "wilson_95_interval": [
+        0.5655175352168251,
+        1.0
+      ],
+      "mean_narrative_score": 0.8195083134545953,
+      "total_elapsed_seconds": 168.8800416080012
+    },
+    "controlled_cells": {
+      "accepted": 5,
+      "total": 5,
+      "success_rate": 1.0,
+      "wilson_95_interval": [
+        0.5655175352168251,
+        1.0
+      ],
+      "mean_narrative_score": 0.8355340117479872,
+      "total_elapsed_seconds": 21.820281563999743
+    }
+  },
+  "rows": [
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/boids_baseline_seed11",
+      "seed": 11,
+      "elapsed_seconds": 48.32761653200214,
+      "accepted": true,
+      "narrative_score": 0.8268460933215223,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8,
+          "longest_qualified_run": 24,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.647271763577738,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6722972972972973
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8135962727742833,
+        "recorded_score": 0.8135962727742833,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "avg_speed": 3.0
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/boids_baseline_seed21",
+      "seed": 21,
+      "elapsed_seconds": 52.85124747000009,
+      "accepted": true,
+      "narrative_score": 0.8059087073627199,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.330971842380146,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6363636363636364
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.7980750183918545,
+        "recorded_score": 0.7980750183918545,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "avg_speed": 3.0
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/boids_baseline_seed31",
+      "seed": 31,
+      "elapsed_seconds": 22.890325100001064,
+      "accepted": true,
+      "narrative_score": 0.8294138645001643,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.01232539030402624,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.014981273408239737,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 17.212581050064802,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6507772020725389
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8157228855187411,
+        "recorded_score": 0.8157228855187411,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "avg_speed": 3.0
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/boids_baseline_seed41",
+      "seed": 41,
+      "elapsed_seconds": 22.602547081998637,
+      "accepted": true,
+      "narrative_score": 0.8215548003669915,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 19,
+          "fragment_fraction": 0.025329280648429542,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.29292134368725,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6492146596858639
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8089811845585773,
+        "recorded_score": 0.8089811845585773,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "avg_speed": 3.0
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/boids_baseline_seed51",
+      "seed": 51,
+      "elapsed_seconds": 22.208305423999263,
+      "accepted": true,
+      "narrative_score": 0.8138181017215788,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 15,
+          "fragment_fraction": 0.03730017761989346,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 14.00443578368266,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.6454005934718101
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8029112256666613,
+        "recorded_score": 0.8029112256666613,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "avg_speed": 3.0
+      },
+      "variant": "boids_baseline"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/controlled_cells_seed11",
+      "seed": 11,
+      "elapsed_seconds": 4.306244551000418,
+      "accepted": true,
+      "narrative_score": 0.8349451443761757,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.330156550233475,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9240506329113924
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8143844978976386,
+        "recorded_score": 0.8143844978976386,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7187089184272765,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/controlled_cells_seed21",
+      "seed": 21,
+      "elapsed_seconds": 4.445823458001541,
+      "accepted": true,
+      "narrative_score": 0.8363521538734466,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.375167930601648,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.924
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8153718942451502,
+        "recorded_score": 0.8153718942451502,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.6923429120180631,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/controlled_cells_seed31",
+      "seed": 31,
+      "elapsed_seconds": 4.47714829799952,
+      "accepted": true,
+      "narrative_score": 0.8379442971738157,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.8666666666666667,
+          "longest_qualified_run": 26,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7666666666666667,
+          "longest_qualified_run": 23,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.597962931986787,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.930628272251309
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8163992509676598,
+        "recorded_score": 0.8163992509676598,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7988073157499689,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/controlled_cells_seed41",
+      "seed": 41,
+      "elapsed_seconds": 4.306701685000007,
+      "accepted": true,
+      "narrative_score": 0.8340953380282303,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7,
+          "longest_qualified_run": 21,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 12.14932158087822,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9165487977369166
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8138030958505933,
+        "recorded_score": 0.8138030958505933,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000003,
+        "mean_speed": 0.7963017570835959,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/controlled_cells_seed51",
+      "seed": 51,
+      "elapsed_seconds": 4.284363571998256,
+      "accepted": true,
+      "narrative_score": 0.8343331252882678,
+      "failure_reasons": [],
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "phases": [
+        {
+          "name": "birth",
+          "accepted": true,
+          "qualified_sustain_ratio": 1.0,
+          "longest_qualified_run": 30,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "split",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.9,
+          "longest_qualified_run": 27,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        },
+        {
+          "name": "fusion",
+          "accepted": true,
+          "qualified_sustain_ratio": 0.7333333333333333,
+          "longest_qualified_run": 22,
+          "fragment_fraction": 0.0,
+          "failure_reasons": []
+        }
+      ],
+      "continuity": {
+        "score": 1.0,
+        "accepted": true,
+        "events": [],
+        "max_centroid_jump": 13.260511874192845,
+        "max_allowed_jump": 25.6,
+        "minimum_mass_retention": 0.9220430107526881
+      },
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.8139706520517508,
+        "recorded_score": 0.8139706520517508,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": true,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "particle_count": 120,
+        "raster_mass": 120.00000000000004,
+        "mean_speed": 0.738528846073644,
+        "control": "explicit_phase_external_potential",
+        "autonomous_reproduction": false
+      },
+      "variant": "controlled_cells"
+    }
+  ],
+  "automata": [
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/nca_baseline",
+      "seed": 11,
+      "elapsed_seconds": 4.036868159000733,
+      "accepted": null,
+      "narrative_score": null,
+      "failure_reasons": [],
+      "sequence": null,
+      "phases": [],
+      "continuity": null,
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.6957181096076965,
+        "recorded_score": 0.6957181096076965,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": null,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "mean_cell_mass": 0.023135196417570114,
+        "active_cells": 821,
+        "rule": "local_sobel_mlp_with_diffusion_growth_prior",
+        "weights_loaded": false
+      },
+      "substrate": "nca"
+    },
+    {
+      "run_dir": "runs/validation/asal_delivery_20260917_probe/lenia_baseline",
+      "seed": 11,
+      "elapsed_seconds": 0.7394320230014273,
+      "accepted": null,
+      "narrative_score": null,
+      "failure_reasons": [],
+      "sequence": null,
+      "phases": [],
+      "continuity": null,
+      "replay": {
+        "verified": true,
+        "file_hashes_match": true,
+        "file_errors": [],
+        "source_matches": true,
+        "changed_sources": [],
+        "score_matches": true,
+        "component_matches": {
+          "semantic": true,
+          "morphology": true,
+          "narrative": true
+        },
+        "weights_match": true,
+        "narrative_matches": true,
+        "recomputed_score": 0.7271445393562317,
+        "recorded_score": 0.7271445393562317,
+        "absolute_difference": 0.0,
+        "absolute_tolerance": 1e-07,
+        "narrative_accepted": null,
+        "resimulated": true,
+        "mismatched_frames": [],
+        "mismatched_states": [],
+        "resimulation_matches": true
+      },
+      "video": {
+        "decoded": false,
+        "error": "MP4 missing"
+      },
+      "final_stats": {
+        "mean_activity": 0.22756527700873902,
+        "mass": 932.107374627795,
+        "active_cells": 1880,
+        "rule": "fft_ring_kernel_gaussian_growth"
+      },
+      "substrate": "lenia"
+    }
+  ],
+  "all_replays_verified": true,
+  "all_videos_decoded": false,
+  "manual_visual_review": "pending; contact sheets must be inspected and recorded separately"
+}

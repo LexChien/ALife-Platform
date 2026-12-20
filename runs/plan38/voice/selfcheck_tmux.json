@@ -1,0 +1,14 @@
+{
+ "context": "tmux",
+ "voice": "Meijia",
+ "provider": "macos_resident",
+ "resident_vs_say": "identical",
+ "pcm_sha256": "b6f98e8e1bb5dd1221b9595dbef866c9d9c55ef3494c63c140d4d513955dd4c1",
+ "samples": 87946,
+ "say_samples": 87946,
+ "elapsed_s": 5.553,
+ "vs_reference": "identical",
+ "reference_context": "foreground_agent_shell",
+ "ok": true,
+ "level": "identical"
+}

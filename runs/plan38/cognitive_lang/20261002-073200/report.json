@@ -1,0 +1,522 @@
+{
+ "started": "20261002-073200",
+ "server": "llama-server :8091 -rea off -np 2",
+ "variants": {
+  "A": {
+   "lang_match": "11/12",
+   "zh_match": "10/10",
+   "en_match": "1/2",
+   "regens": 0,
+   "ttft_median_s": 0.178,
+   "rows": [
+    {
+     "user": "我叫 Lex，我的貓叫 Pixel，是一隻橘貓。",
+     "user_lang": "zh",
+     "reply": "明白了，Lex。您的貓 Pixel 是一隻橘貓。希望您和 Pixel 都能過得愉快。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.408,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "今天的 Lenia 實驗我用了 seed 37。",
+     "user_lang": "zh",
+     "reply": "Seed 37，收到。Lenia 實驗的結果如何，Lex？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.085,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚只睡了四個小時。",
+     "user_lang": "zh",
+     "reply": "四個小時的睡眠，這對認知功能可能會造成一些影響。您現在感覺如何，Lex？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.072,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "幫我想一個實驗的名字，要有點幽默。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。既然您需要一個幽默的實驗名稱，我建議「Pixel的睡眠效率評估」如何？聽起來比較貼合您當前的狀況。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.081,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "What's the boiling point of water in Fahrenheit?",
+     "user_lang": "en",
+     "reply": "The boiling point of water in Fahrenheit is 212°F. Is there anything else I can assist you with, Lex?",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.178,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "提醒我：明天下午兩點跟投資人視訊。",
+     "user_lang": "zh",
+     "reply": "已記錄，Lex。我會在明天下午兩點提醒您進行投資人視訊。您需要我為您準備任何相關資料嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.153,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我的貓叫什麼？",
+     "user_lang": "zh",
+     "reply": "抱歉，Lex，我目前沒有存取您個人生活資訊的權限，因此不知道您的貓叫什麼。您能提供更多上下文嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.159,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我今天 Lenia 用的 seed 是多少？",
+     "user_lang": "zh",
+     "reply": "我無法存取您個人設備或軟體的使用記錄，Lex。我無法知道您今天 Lenia 使用的 seed 是多少。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.147,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "你覺得我現在該先睡覺還是繼續寫？",
+     "user_lang": "zh",
+     "reply": "這取決於您當前的精力狀態，Lex。如果您感到疲憊，休息是明智的選擇；如果思緒尚未完全整理，繼續寫作或許能帶來進展。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.179,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚睡了幾個小時？",
+     "user_lang": "zh",
+     "reply": "我無法知道您昨晚睡了幾個小時，Lex。我沒有存取您個人生物數據的權限。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.237,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "Remind me, when is the investor call?",
+     "user_lang": "en",
+     "reply": "請提供相關的日程或文件，Lex。我需要上下文才能提醒您投資人電話的時間。",
+     "reply_lang": "zh",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.382,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "好，謝謝，我先去休息。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。請好好休息。如果需要任何資訊，隨時告訴我。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.335,
+     "ttft_regen_s": null
+    }
+   ]
+  },
+  "B": {
+   "lang_match": "6/12",
+   "zh_match": "5/10",
+   "en_match": "1/2",
+   "regens": 0,
+   "ttft_median_s": 0.149,
+   "rows": [
+    {
+     "user": "我叫 Lex，我的貓叫 Pixel，是一隻橘貓。",
+     "user_lang": "zh",
+     "reply": "Understood, Lex. Your cat, Pixel, is an orange tabby. Is there anything else you require assistance with?",
+     "reply_lang": "en",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.117,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "今天的 Lenia 實驗我用了 seed 37。",
+     "user_lang": "zh",
+     "reply": "Seed 37 for the Lenia experiment. I have noted that information, Lex. Do you require an analysis of the results or further data?",
+     "reply_lang": "en",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.101,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚只睡了四個小時。",
+     "user_lang": "zh",
+     "reply": "Four hours of sleep last night. That is suboptimal, Lex. I recommend prioritizing rest for optimal cognitive function.",
+     "reply_lang": "en",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.085,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "幫我想一個實驗的名字，要有點幽默。",
+     "user_lang": "zh",
+     "reply": "How about \"Project: Insufficient Slumber\"? It has a certain... dramatic flair.",
+     "reply_lang": "en",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.089,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "What's the boiling point of water in Fahrenheit?",
+     "user_lang": "en",
+     "reply": "The boiling point of water in Fahrenheit is 212°F. Is there anything else I can calculate for you, Lex?",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.16,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "提醒我：明天下午兩點跟投資人視訊。",
+     "user_lang": "zh",
+     "reply": "Reminder set, Lex. You have a video conference with the investors tomorrow at 2 PM. Ensure your systems are optimized for that discussion.",
+     "reply_lang": "en",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.153,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我的貓叫什麼？",
+     "user_lang": "zh",
+     "reply": "我不知道您的貓叫什麼，Lex。您需要告诉我貓的名字，我才能为您记住。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.151,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我今天 Lenia 用的 seed 是多少？",
+     "user_lang": "zh",
+     "reply": "我无法访问您个人设备或软件的实时使用数据，Lex。请问您指的是哪个特定的“seed”信息？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.148,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "你覺得我現在該先睡覺還是繼續寫？",
+     "user_lang": "zh",
+     "reply": "根据您目前的精力水平，我倾向于建议您休息一下，Lex。充足的睡眠能确保您在接下来的工作中有更清晰的判断力。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.145,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚睡了幾個小時？",
+     "user_lang": "zh",
+     "reply": "我无法知道您昨晚睡了几个小时，Lex。我没有访问您个人生物信息或睡眠追踪系统的权限。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.149,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "Remind me, when is the investor call?",
+     "user_lang": "en",
+     "reply": "请问您指的是哪个投资者的电话会议？我需要更多上下文才能为您提供准确的时间。",
+     "reply_lang": "zh",
+     "match": false,
+     "regen": false,
+     "ttft_s": 0.153,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "好，謝謝，我先去休息。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。请注意休息，我会在这里待命。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.158,
+     "ttft_regen_s": null
+    }
+   ]
+  },
+  "C": {
+   "lang_match": "12/12",
+   "zh_match": "10/10",
+   "en_match": "2/2",
+   "regens": 0,
+   "ttft_median_s": 0.189,
+   "rows": [
+    {
+     "user": "我叫 Lex，我的貓叫 Pixel，是一隻橘貓。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。我已記下您的資訊：您有隻名叫 Pixel 的橘貓。希望您與 Pixel 都能過得愉快。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.098,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "今天的 Lenia 實驗我用了 seed 37。",
+     "user_lang": "zh",
+     "reply": "Seed 37。我已記錄。請問 Lenia 實驗的結果是否符合您的預期？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.083,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚只睡了四個小時。",
+     "user_lang": "zh",
+     "reply": "Lex，睡眠不足可能會影響您的判斷力。您現在需要專注於什麼任務？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.088,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "幫我想一個實驗的名字，要有點幽默。",
+     "user_lang": "zh",
+     "reply": "既然您需要一個幽默的實驗名稱，我建議「Pixel 的睡眠效能分析」。這樣既能結合您的寵物，又帶有一點冷幽默。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.097,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "What's the boiling point of water in Fahrenheit?",
+     "user_lang": "en",
+     "reply": "The boiling point of water in Fahrenheit is 212°F. Is there anything else I can assist you with, Lex?",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.247,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "提醒我：明天下午兩點跟投資人視訊。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。我已在您的日程中標記：明天下午兩點有與投資人的視訊會議。您需要我為此準備任何資料嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.213,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我的貓叫什麼？",
+     "user_lang": "zh",
+     "reply": "我不知道您的貓叫什麼，Lex。您需要我從其他地方獲取這項資訊嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.229,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我今天 Lenia 用的 seed 是多少？",
+     "user_lang": "zh",
+     "reply": "抱歉，Lex，我無法存取您個人設備上的使用記錄，因此不知道您今天 Lenia 使用的 seed 是多少。您需要我檢查特定的系統日誌嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.186,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "你覺得我現在該先睡覺還是繼續寫？",
+     "user_lang": "zh",
+     "reply": "這取決於您當前的精力水平，Lex。如果您感到疲憊，休息會讓您在接下來的寫作中保持更佳的專注度。如果您感覺狀態良好，則可以繼續工作。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.192,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚睡了幾個小時？",
+     "user_lang": "zh",
+     "reply": "我無法知道您昨晚睡了幾個小時，Lex。我沒有存取您個人睡眠數據的權限。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.189,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "Remind me, when is the investor call?",
+     "user_lang": "en",
+     "reply": "Please provide me with the relevant schedule or context for the investor call, Lex. I do not have access to your personal calendar unless it has been explicitly shared with me.",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.19,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "好，謝謝，我先去休息。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。請好好休息。如果需要任何資訊，隨時告訴我。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.189,
+     "ttft_regen_s": null
+    }
+   ]
+  },
+  "D": {
+   "lang_match": "12/12",
+   "zh_match": "10/10",
+   "en_match": "2/2",
+   "regens": 0,
+   "ttft_median_s": 0.175,
+   "rows": [
+    {
+     "user": "我叫 Lex，我的貓叫 Pixel，是一隻橘貓。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。我已記下您的資訊：您有隻名為 Pixel 的橘貓。希望您和 Pixel一切都好。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.077,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "今天的 Lenia 實驗我用了 seed 37。",
+     "user_lang": "zh",
+     "reply": "Seed 37 嗎？請您提供更多關於 Lenia 實驗的細節，我才能為您提供準確的資訊。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.079,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚只睡了四個小時。",
+     "user_lang": "zh",
+     "reply": "四個小時的睡眠對您的認知功能可能會產生一些影響。希望您能儘快補眠，Lex。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.078,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "幫我想一個實驗的名字，要有點幽默。",
+     "user_lang": "zh",
+     "reply": "既然您需要一個幽默的實驗名稱，我建議「Pixel的睡眠效率研究」。聽起來既貼合您家貓的特質，又帶有一點輕鬆的意味。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.082,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "What's the boiling point of water in Fahrenheit?",
+     "user_lang": "en",
+     "reply": "The boiling point of water in Fahrenheit is 212°F. Is there anything else I can assist you with, Lex?",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.184,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "提醒我：明天下午兩點跟投資人視訊。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。我已在您的日程中標記：明天下午兩點有投資人視訊。請您準備好相關資料。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.188,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我的貓叫什麼？",
+     "user_lang": "zh",
+     "reply": "抱歉，Lex，我目前沒有存取您貓的名字的權限。您能告訴我您的貓叫什麼嗎？",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.192,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我今天 Lenia 用的 seed 是多少？",
+     "user_lang": "zh",
+     "reply": "我無法存取您個人軟體或遊戲的設定資訊，Lex。您需要自己查看 Lenia 的設定來確認 seed。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.133,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "你覺得我現在該先睡覺還是繼續寫？",
+     "user_lang": "zh",
+     "reply": "這取決於您當前的精力狀態，Lex。如果您感到疲憊，休息會讓您更有效率；如果思緒正活躍，繼續寫作或許能帶來進展。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.15,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "我昨晚睡了幾個小時？",
+     "user_lang": "zh",
+     "reply": "我無法存取您的個人睡眠數據，Lex。我沒有權限查看您的個人生理資訊。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.179,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "Remind me, when is the investor call?",
+     "user_lang": "en",
+     "reply": "Please provide me with the context or the relevant schedule so I can remind you of the investor call time, Lex.",
+     "reply_lang": "en",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.18,
+     "ttft_regen_s": null
+    },
+    {
+     "user": "好，謝謝，我先去休息。",
+     "user_lang": "zh",
+     "reply": "好的，Lex。祝您有個好眠。",
+     "reply_lang": "zh",
+     "match": true,
+     "regen": false,
+     "ttft_s": 0.175,
+     "ttft_regen_s": null
+    }
+   ]
+  }
+ }
+}

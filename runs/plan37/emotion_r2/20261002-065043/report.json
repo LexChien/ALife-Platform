@@ -1,0 +1,170 @@
+{
+  "label": "lexicon only",
+  "dataset_distribution": {
+    "平淡語氣": 705,
+    "開心語調": 592,
+    "悲傷語調": 486,
+    "憤怒語調": 527,
+    "驚奇語調": 499,
+    "厭惡語調": 404,
+    "疑問語調": 386,
+    "關切語調": 560
+  },
+  "args": {
+    "n_per_class": 40,
+    "seed": 37,
+    "no_llm": true,
+    "hybrid_threshold": 0.7
+  },
+  "public": {
+    "lexicon": {
+      "n": 200,
+      "accuracy": 0.45,
+      "macro_f1": 0.431,
+      "f1": {
+        "anger": 0.222,
+        "joy": 0.667,
+        "neutral": 0.426,
+        "sadness": 0.174,
+        "surprise": 0.667
+      },
+      "confusion": {
+        "neutral": {
+          "neutral": 36,
+          "joy": 1,
+          "fear": 2,
+          "surprise": 1
+        },
+        "sadness": {
+          "neutral": 31,
+          "fear": 3,
+          "sadness": 4,
+          "joy": 1,
+          "surprise": 1
+        },
+        "anger": {
+          "neutral": 31,
+          "surprise": 2,
+          "anger": 5,
+          "sadness": 2
+        },
+        "joy": {
+          "joy": 21,
+          "surprise": 4,
+          "neutral": 15
+        },
+        "surprise": {
+          "neutral": 16,
+          "surprise": 24
+        }
+      },
+      "labels_seen": [
+        "anger",
+        "fear",
+        "joy",
+        "neutral",
+        "sadness",
+        "surprise"
+      ]
+    }
+  },
+  "public_disgust_as_anger": {
+    "lexicon": {
+      "n": 20,
+      "accuracy": 0.15,
+      "macro_f1": 0.261,
+      "f1": {
+        "anger": 0.261
+      },
+      "confusion": {
+        "anger": {
+          "anger": 3,
+          "neutral": 16,
+          "surprise": 1
+        }
+      },
+      "labels_seen": [
+        "anger",
+        "neutral",
+        "surprise"
+      ]
+    }
+  },
+  "hard": {
+    "lexicon": {
+      "n": 42,
+      "accuracy": 0.31,
+      "macro_f1": 0.293,
+      "f1": {
+        "anger": 0.0,
+        "fear": 0.25,
+        "joy": 0.143,
+        "neutral": 0.364,
+        "sadness": 0.5,
+        "surprise": 0.5
+      },
+      "confusion": {
+        "anger": {
+          "joy": 3,
+          "surprise": 1,
+          "neutral": 5
+        },
+        "sadness": {
+          "joy": 1,
+          "neutral": 4,
+          "sadness": 3
+        },
+        "fear": {
+          "joy": 2,
+          "neutral": 4,
+          "fear": 1
+        },
+        "joy": {
+          "neutral": 5,
+          "joy": 1
+        },
+        "surprise": {
+          "neutral": 2,
+          "surprise": 2,
+          "sadness": 1
+        },
+        "neutral": {
+          "neutral": 6,
+          "joy": 1
+        }
+      },
+      "labels_seen": [
+        "anger",
+        "fear",
+        "joy",
+        "neutral",
+        "sadness",
+        "surprise"
+      ]
+    },
+    "per_category_accuracy": {
+      "colloquial": {
+        "lexicon": 0.556
+      },
+      "distractor": {
+        "lexicon": 0.75
+      },
+      "english": {
+        "lexicon": 0.333
+      },
+      "implicit": {
+        "lexicon": 0.0
+      },
+      "mixed": {
+        "lexicon": 0.4
+      },
+      "negation": {
+        "lexicon": 0.25
+      },
+      "sarcasm": {
+        "lexicon": 0.0
+      }
+    }
+  },
+  "elapsed_s": 0.0
+}

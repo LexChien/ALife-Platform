@@ -1,0 +1,8 @@
+{
+  "status": "trained_minimal_smoke",
+  "baseline_val_nll": 0.8872963711619377,
+  "adapted_val_nll": 0.0010707441324484535,
+  "nll_improved": true,
+  "adapter_weights_changed": true,
+  "elapsed_seconds": 278.10741209983826
+}

@@ -1,0 +1,7 @@
+[15:59:35] zh_loop_x40: in_len=704 out_len=41 1.26ms out='好的，我們今天來討論一下這個計畫的進度。謝謝大家收看，請記得訂閱我的頻道。下次見。'
+[15:59:35] en_loop_x30: in_len=751 out_len=55 1.92ms out='Okay so the plan is ready. Thank you for watching. Bye.'
+[15:59:35] normal_zh: in_len=246 out_len=246 13.37ms out='早上七點，城市慢慢醒來，街角的早餐店已經排起長長的隊伍。公車司機打開廣播，播報今天的路況與天氣，提醒乘客記得帶傘。在辦公室裡，工程師們一邊喝咖啡，一邊討論新版本的測試計畫。中午時分，公園裡有人散步，有人在樹下看書，也有小朋友在追逐鴿子。下午的會議討論了預算、時程與人力安排，大家同意下週再檢討一次。傍晚下起小雨，騎腳踏車'
+[15:59:35] huge_50k: in_len=50000 out_len=5 2.34ms out='字字字字…'
+[15:59:35] period sweep (min_period=4..max_period=64; unit*30): collapsed periods=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]; not collapsed=[]
+[15:59:35] SUMMARY checks={'zh_loop_collapsed': True, 'en_loop_collapsed': True, 'normal_unchanged': True, 'huge_capped': True, 'period_sweep_all_collapsed': True} pass=True
+[15:59:35] wrote runs/tests/gemma_web_ngram_fix_20261005_1559/ngram.json

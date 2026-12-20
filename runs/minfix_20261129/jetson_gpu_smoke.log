@@ -1,0 +1,7 @@
+B=1024 device=cuda wall per sim-s 2.283 s (incl. graph capture)
+B=1024 steady wall per sim-s 0.948
+B=64 device=cuda wall per sim-s 0.520 s (incl. graph capture)
+B=64 steady wall per sim-s 0.307
+take ok blk 120 asym len 120 cons 1.0 1.0
+onset found 10 of 64 at 20 s; acc_blocks max 0.0
+max GPU mem MB 6.928896

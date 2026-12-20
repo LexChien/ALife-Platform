@@ -1,0 +1,72 @@
+{
+ "source": "REAL gemma_web WS (turbo STT, llama-server, resident Meijia TTS); input SYNTHETIC say -v Meijia",
+ "n": 4,
+ "first_audio_p50_s": 21.834,
+ "first_audio_p95_s": 21.834,
+ "ack_p50_s": 0.442,
+ "transcript_p50_s": 3.462,
+ "barge": [
+  {
+   "stop": false,
+   "stop_from_onset_ms": null,
+   "server_detect_ms": null
+  },
+  {
+   "stop": false,
+   "stop_from_onset_ms": null,
+   "server_detect_ms": null
+  }
+ ],
+ "barge_stop_p50_ms": null,
+ "rows": [
+  {
+   "text": "現在幾點了？",
+   "transcript": "現在幾點了?",
+   "ack_s": 0.442,
+   "transcript_s": 3.462,
+   "first_audio_s": null,
+   "server_marks": null,
+   "stt": null
+  },
+  {
+   "text": "幫我想一個晚餐的點子。",
+   "transcript": null,
+   "ack_s": null,
+   "transcript_s": null,
+   "first_audio_s": 21.834,
+   "server_marks": null,
+   "stt": null
+  },
+  {
+   "text": "什麼是人工生命？",
+   "transcript": "什麼是人工生命?",
+   "ack_s": 3.445,
+   "transcript_s": 9.495,
+   "first_audio_s": null,
+   "server_marks": null,
+   "stt": null
+  },
+  {
+   "text": "我今天有點累。",
+   "transcript": null,
+   "ack_s": null,
+   "transcript_s": null,
+   "first_audio_s": null,
+   "server_marks": {
+    "speech_end": 0.0,
+    "ack_audio": 0.0002,
+    "stt_done": 3.0198,
+    "first_audio_ready": 50.7668,
+    "first_sentence": 50.7671,
+    "barge_in": 56.5098,
+    "turn_done": 104.0757
+   },
+   "stt": {
+    "language": "zh",
+    "elapsed_s": null,
+    "audio_s": 1.088
+   }
+  }
+ ],
+ "note": "times from end of the utterance audio (client clock); endpoint silence included"
+}

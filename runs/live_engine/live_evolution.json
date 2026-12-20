@@ -1,0 +1,1569 @@
+{
+  "schema_version": "1.0",
+  "title": "ARTIFICIAL LIFE EVOLUTIONARY HISTORY & HEARTBEAT LOG",
+  "run_dir": "runs/asal/20260424-195441",
+  "run_id": "20260424-195441",
+  "status": "completed",
+  "best_score": 0.8316692393321459,
+  "narrative_score": 0.7827486676690139,
+  "phase_order_valid": true,
+  "engine": "llama_cpp / gemma",
+  "engine_state": "idle",
+  "phases": [
+    "birth",
+    "split",
+    "fusion"
+  ],
+  "keyframes": {
+    "birth": "phase_keyframes/phase1_birth.png",
+    "split": "phase_keyframes/phase2_split.png",
+    "fusion": "phase_keyframes/phase3_fusion.png"
+  },
+  "artifacts": {
+    "gif": "best.gif",
+    "mp4": null,
+    "png": "best.png"
+  },
+  "rows": [
+    {
+      "time_s": 0.0,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1326,
+      "morphology": "1 / 1826",
+      "components": 1,
+      "area": 1826.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 0
+    },
+    {
+      "time_s": 3.867,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1405,
+      "morphology": "8 / 751",
+      "components": 8,
+      "area": 751.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 1
+    },
+    {
+      "time_s": 7.733,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.1483,
+      "morphology": "1 / 1787",
+      "components": 1,
+      "area": 1787.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 2
+    },
+    {
+      "time_s": 11.6,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.1562,
+      "morphology": "6 / 961",
+      "components": 6,
+      "area": 961.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 3
+    },
+    {
+      "time_s": 15.467,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.164,
+      "morphology": "5 / 934",
+      "components": 5,
+      "area": 934.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 4
+    },
+    {
+      "time_s": 19.333,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1719,
+      "morphology": "4 / 1144",
+      "components": 4,
+      "area": 1144.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 5
+    },
+    {
+      "time_s": 23.2,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1797,
+      "morphology": "3 / 1123",
+      "components": 3,
+      "area": 1123.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 6
+    },
+    {
+      "time_s": 27.067,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1876,
+      "morphology": "6 / 706",
+      "components": 6,
+      "area": 706.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 7
+    },
+    {
+      "time_s": 30.933,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.1954,
+      "morphology": "3 / 924",
+      "components": 3,
+      "area": 924.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 8
+    },
+    {
+      "time_s": 34.8,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.2033,
+      "morphology": "6 / 697",
+      "components": 6,
+      "area": 697.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 9
+    },
+    {
+      "time_s": 38.667,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.2112,
+      "morphology": "8 / 676",
+      "components": 8,
+      "area": 676.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 10
+    },
+    {
+      "time_s": 42.533,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.219,
+      "morphology": "6 / 684",
+      "components": 6,
+      "area": 684.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 11
+    },
+    {
+      "time_s": 46.4,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2269,
+      "morphology": "8 / 600",
+      "components": 8,
+      "area": 600.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 12
+    },
+    {
+      "time_s": 50.267,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2347,
+      "morphology": "2 / 945",
+      "components": 2,
+      "area": 945.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 13
+    },
+    {
+      "time_s": 54.133,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2426,
+      "morphology": "10 / 551",
+      "components": 10,
+      "area": 551.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 14
+    },
+    {
+      "time_s": 58.0,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2504,
+      "morphology": "1 / 2211",
+      "components": 1,
+      "area": 2211.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 15
+    },
+    {
+      "time_s": 61.867,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.2583,
+      "morphology": "9 / 559",
+      "components": 9,
+      "area": 559.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 16
+    },
+    {
+      "time_s": 65.733,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.2661,
+      "morphology": "4 / 899",
+      "components": 4,
+      "area": 899.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 17
+    },
+    {
+      "time_s": 69.6,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.274,
+      "morphology": "8 / 610",
+      "components": 8,
+      "area": 610.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 18
+    },
+    {
+      "time_s": 73.467,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2818,
+      "morphology": "3 / 914",
+      "components": 3,
+      "area": 914.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 19
+    },
+    {
+      "time_s": 77.333,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2897,
+      "morphology": "12 / 502",
+      "components": 12,
+      "area": 502.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 20
+    },
+    {
+      "time_s": 81.2,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.2976,
+      "morphology": "15 / 465",
+      "components": 15,
+      "area": 465.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 21
+    },
+    {
+      "time_s": 85.067,
+      "state": "idle",
+      "phase": "birth",
+      "score": 0.3054,
+      "morphology": "3 / 1488",
+      "components": 3,
+      "area": 1488.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 22
+    },
+    {
+      "time_s": 88.933,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.3133,
+      "morphology": "5 / 561",
+      "components": 5,
+      "area": 561.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 23
+    },
+    {
+      "time_s": 92.8,
+      "state": "thinking",
+      "phase": "birth",
+      "score": 0.3211,
+      "morphology": "8 / 736",
+      "components": 8,
+      "area": 736.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 24
+    },
+    {
+      "time_s": 96.667,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.329,
+      "morphology": "8 / 659",
+      "components": 8,
+      "area": 659.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 25
+    },
+    {
+      "time_s": 100.533,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3368,
+      "morphology": "8 / 559",
+      "components": 8,
+      "area": 559.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 26
+    },
+    {
+      "time_s": 104.4,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3447,
+      "morphology": "7 / 803",
+      "components": 7,
+      "area": 803.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 27
+    },
+    {
+      "time_s": 108.267,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3525,
+      "morphology": "7 / 683",
+      "components": 7,
+      "area": 683.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 28
+    },
+    {
+      "time_s": 112.133,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3604,
+      "morphology": "5 / 679",
+      "components": 5,
+      "area": 679.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 29
+    },
+    {
+      "time_s": 116.0,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.3682,
+      "morphology": "5 / 828",
+      "components": 5,
+      "area": 828.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 30
+    },
+    {
+      "time_s": 119.867,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.3761,
+      "morphology": "2 / 1490",
+      "components": 2,
+      "area": 1490.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 31
+    },
+    {
+      "time_s": 123.733,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.384,
+      "morphology": "12 / 531",
+      "components": 12,
+      "area": 531.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 32
+    },
+    {
+      "time_s": 127.6,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3918,
+      "morphology": "16 / 354",
+      "components": 16,
+      "area": 354.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 33
+    },
+    {
+      "time_s": 131.467,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.3997,
+      "morphology": "15 / 385",
+      "components": 15,
+      "area": 385.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 34
+    },
+    {
+      "time_s": 135.333,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4075,
+      "morphology": "6 / 598",
+      "components": 6,
+      "area": 598.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 35
+    },
+    {
+      "time_s": 139.2,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4154,
+      "morphology": "1 / 2396",
+      "components": 1,
+      "area": 2396.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 36
+    },
+    {
+      "time_s": 143.067,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.4232,
+      "morphology": "4 / 831",
+      "components": 4,
+      "area": 831.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 37
+    },
+    {
+      "time_s": 146.933,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.4311,
+      "morphology": "4 / 994",
+      "components": 4,
+      "area": 994.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 38
+    },
+    {
+      "time_s": 150.8,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4389,
+      "morphology": "7 / 608",
+      "components": 7,
+      "area": 608.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 39
+    },
+    {
+      "time_s": 154.667,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4468,
+      "morphology": "8 / 632",
+      "components": 8,
+      "area": 632.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 40
+    },
+    {
+      "time_s": 158.533,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4546,
+      "morphology": "7 / 726",
+      "components": 7,
+      "area": 726.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 41
+    },
+    {
+      "time_s": 162.4,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4625,
+      "morphology": "5 / 782",
+      "components": 5,
+      "area": 782.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 42
+    },
+    {
+      "time_s": 166.267,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4704,
+      "morphology": "5 / 1083",
+      "components": 5,
+      "area": 1083.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 43
+    },
+    {
+      "time_s": 170.133,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.4782,
+      "morphology": "5 / 750",
+      "components": 5,
+      "area": 750.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 44
+    },
+    {
+      "time_s": 174.0,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.4861,
+      "morphology": "7 / 786",
+      "components": 7,
+      "area": 786.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 45
+    },
+    {
+      "time_s": 177.867,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.4939,
+      "morphology": "1 / 1639",
+      "components": 1,
+      "area": 1639.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 46
+    },
+    {
+      "time_s": 181.733,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5018,
+      "morphology": "8 / 677",
+      "components": 8,
+      "area": 677.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 47
+    },
+    {
+      "time_s": 185.6,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5096,
+      "morphology": "5 / 885",
+      "components": 5,
+      "area": 885.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 48
+    },
+    {
+      "time_s": 189.467,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5175,
+      "morphology": "13 / 423",
+      "components": 13,
+      "area": 423.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 49
+    },
+    {
+      "time_s": 193.333,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5253,
+      "morphology": "8 / 684",
+      "components": 8,
+      "area": 684.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 50
+    },
+    {
+      "time_s": 197.2,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.5332,
+      "morphology": "10 / 594",
+      "components": 10,
+      "area": 594.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 51
+    },
+    {
+      "time_s": 201.067,
+      "state": "thinking",
+      "phase": "split",
+      "score": 0.541,
+      "morphology": "5 / 849",
+      "components": 5,
+      "area": 849.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 52
+    },
+    {
+      "time_s": 204.933,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5489,
+      "morphology": "8 / 619",
+      "components": 8,
+      "area": 619.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 53
+    },
+    {
+      "time_s": 208.8,
+      "state": "idle",
+      "phase": "split",
+      "score": 0.5568,
+      "morphology": "6 / 747",
+      "components": 6,
+      "area": 747.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 54
+    },
+    {
+      "time_s": 212.667,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.5646,
+      "morphology": "1 / 1529",
+      "components": 1,
+      "area": 1529.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 55
+    },
+    {
+      "time_s": 216.533,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.5725,
+      "morphology": "1 / 1509",
+      "components": 1,
+      "area": 1509.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 56
+    },
+    {
+      "time_s": 220.4,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.5803,
+      "morphology": "4 / 1060",
+      "components": 4,
+      "area": 1060.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 57
+    },
+    {
+      "time_s": 224.267,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.5882,
+      "morphology": "14 / 423",
+      "components": 14,
+      "area": 423.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 58
+    },
+    {
+      "time_s": 228.133,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.596,
+      "morphology": "6 / 750",
+      "components": 6,
+      "area": 750.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 59
+    },
+    {
+      "time_s": 232.0,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6039,
+      "morphology": "7 / 743",
+      "components": 7,
+      "area": 743.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 60
+    },
+    {
+      "time_s": 235.867,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6117,
+      "morphology": "5 / 807",
+      "components": 5,
+      "area": 807.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 61
+    },
+    {
+      "time_s": 239.733,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6196,
+      "morphology": "3 / 1189",
+      "components": 3,
+      "area": 1189.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 62
+    },
+    {
+      "time_s": 243.6,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6274,
+      "morphology": "6 / 526",
+      "components": 6,
+      "area": 526.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 63
+    },
+    {
+      "time_s": 247.467,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6353,
+      "morphology": "5 / 759",
+      "components": 5,
+      "area": 759.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 64
+    },
+    {
+      "time_s": 251.333,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.6432,
+      "morphology": "8 / 745",
+      "components": 8,
+      "area": 745.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 65
+    },
+    {
+      "time_s": 255.2,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.651,
+      "morphology": "4 / 806",
+      "components": 4,
+      "area": 806.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 66
+    },
+    {
+      "time_s": 259.067,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6589,
+      "morphology": "5 / 735",
+      "components": 5,
+      "area": 735.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 67
+    },
+    {
+      "time_s": 262.933,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6667,
+      "morphology": "8 / 675",
+      "components": 8,
+      "area": 675.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 68
+    },
+    {
+      "time_s": 266.8,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6746,
+      "morphology": "6 / 719",
+      "components": 6,
+      "area": 719.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 69
+    },
+    {
+      "time_s": 270.667,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6824,
+      "morphology": "2 / 1561",
+      "components": 2,
+      "area": 1561.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 70
+    },
+    {
+      "time_s": 274.533,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.6903,
+      "morphology": "10 / 463",
+      "components": 10,
+      "area": 463.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 71
+    },
+    {
+      "time_s": 278.4,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.6981,
+      "morphology": "5 / 749",
+      "components": 5,
+      "area": 749.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 72
+    },
+    {
+      "time_s": 282.267,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.706,
+      "morphology": "3 / 1103",
+      "components": 3,
+      "area": 1103.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 73
+    },
+    {
+      "time_s": 286.133,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7138,
+      "morphology": "2 / 1209",
+      "components": 2,
+      "area": 1209.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 74
+    },
+    {
+      "time_s": 290.0,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7217,
+      "morphology": "3 / 1408",
+      "components": 3,
+      "area": 1408.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 75
+    },
+    {
+      "time_s": 293.867,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7296,
+      "morphology": "7 / 663",
+      "components": 7,
+      "area": 663.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 76
+    },
+    {
+      "time_s": 297.733,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7374,
+      "morphology": "8 / 699",
+      "components": 8,
+      "area": 699.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 77
+    },
+    {
+      "time_s": 301.6,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7453,
+      "morphology": "8 / 527",
+      "components": 8,
+      "area": 527.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 78
+    },
+    {
+      "time_s": 305.467,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.7531,
+      "morphology": "6 / 806",
+      "components": 6,
+      "area": 806.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 79
+    },
+    {
+      "time_s": 309.333,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.761,
+      "morphology": "3 / 893",
+      "components": 3,
+      "area": 893.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 80
+    },
+    {
+      "time_s": 313.2,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7688,
+      "morphology": "2 / 1415",
+      "components": 2,
+      "area": 1415.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 81
+    },
+    {
+      "time_s": 317.067,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7767,
+      "morphology": "6 / 632",
+      "components": 6,
+      "area": 632.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 82
+    },
+    {
+      "time_s": 320.933,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7845,
+      "morphology": "3 / 827",
+      "components": 3,
+      "area": 827.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 83
+    },
+    {
+      "time_s": 324.8,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7924,
+      "morphology": "13 / 432",
+      "components": 13,
+      "area": 432.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 84
+    },
+    {
+      "time_s": 328.667,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.8003,
+      "morphology": "5 / 817",
+      "components": 5,
+      "area": 817.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 85
+    },
+    {
+      "time_s": 332.533,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.8081,
+      "morphology": "4 / 1052",
+      "components": 4,
+      "area": 1052.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 86
+    },
+    {
+      "time_s": 336.4,
+      "state": "thinking",
+      "phase": "fusion",
+      "score": 0.816,
+      "morphology": "2 / 1122",
+      "components": 2,
+      "area": 1122.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 87
+    },
+    {
+      "time_s": 340.267,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.8238,
+      "morphology": "9 / 490",
+      "components": 9,
+      "area": 490.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 88
+    },
+    {
+      "time_s": 344.133,
+      "state": "idle",
+      "phase": "fusion",
+      "score": 0.7827,
+      "morphology": "3 / 1130",
+      "components": 3,
+      "area": 1130.0,
+      "dna_theta": [
+        0.9858,
+        0.0,
+        0.6402,
+        121.5642,
+        5.646
+      ],
+      "frame_index": 89
+    }
+  ],
+  "capabilities": {
+    "asal_worklogs": true,
+    "morphology_narrative": true,
+    "boids_phase_control": true,
+    "cell_fusion_config": true,
+    "web_presentation": true,
+    "digital_clone": true,
+    "gemma_voice": true,
+    "formal_lora": false
+  }
+}

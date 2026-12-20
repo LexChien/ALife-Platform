@@ -1,0 +1,1570 @@
+[
+  {
+    "path": "log/2026-11-23/alife_world_spec_w0.md",
+    "title": "ALife 模擬世界規格書 W0（Plan 46–48）與分學科文獻庫 / ALife simulated world spec W0 (Plans 46–48) and discipline-sorted literature library",
+    "source": "platform",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-23 09:59 Asia/Taipei",
+    "summary": "ZH：Lex 新構想（02:15–02:31）的模擬世界規格 W0：Plan 46（總覽、多尺度 R0–R6、世界層、計算預算、模組地圖、觀察介面、Codex/Gemini 協作與署名協定、W0–W14 門檻、決策 F1–F15）、Plan 47（前期：起源到死亡、疾病、免疫、醫療、延壽）、Plan 48（中後期：心理、群體、物種與種族、文化、經濟、國家），共 1,347 行，中英全文；181 個引用全部經 Crossref/arXiv 驗證（6 筆憑記憶的 DOI 錯誤已更正）；docs/PDF/World 13 個學科資料夾新增 34 份合法 OA PDF（797 頁），既有庫 8 份，無 OA 95、被擋 44；無程式、無模擬、無提交。EN: Spec W0 of Lex's simulated world (idea 02:15–02:31): Plan 46 (overview, multi-scale R0–R6, world layer, compute budget, module map, observation UI, Codex/Gemini collaboration and attribution protocol, W0–W14 gates, decisions F1–F15), Plan 47 (early phase: origin to death, disease, immunity, medicine, longevity), Plan 48 (mid/late: psychology, groups, species and races, culture, economy, nations); 1,347 lines, full Chinese and English; all 181 citations verified via Crossref/arXiv (6 DOIs from memory corrected); docs/PDF/World 13 discipline folders with 34 new legal OA PDFs (797 pages), 8 in the existing library, 95 no OA, 44 blocked; no code, no simulation, no commit.",
+    "tags": [
+      "plan46",
+      "plan47",
+      "plan48",
+      "alife-world",
+      "spec",
+      "literature",
+      "observation-ui",
+      "collaboration"
+    ]
+  },
+  {
+    "path": "log/2026-11-23/artificial_cell_sim_m4_m7_results.md",
+    "title": "人工細胞模擬 M4–M7 與 Plan 45 生命體過程：完成結果與交接 / Artificial cell simulation M4–M7 and Plan 45 life-form process: results and handoff",
+    "source": "platform",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-23 09:25 Asia/Taipei",
+    "summary": "ZH：run 20261123_0516 完成（05:16–08:40，錯誤 0）：M0–M3 重驗 PASS（倍增中位 6,299 s）；M4 PASS（1,024×12 代，體積偏差 p95 0.0428，位置 p95 0.0214，倍增 6,304 s）；M5 PASS（12,096 筆，突變率 0.048702，蛋白倍數 2.000）；M6 PASS（削弱下降 0.2554，恢復 117%，上升 ≥318 SD；無代價上限為注意事項）；M7 重算 identical；P8 PASS（0 復活）；P7 無回應；全頻 v2 GPU 90.0%、585.5 cells/s vs 20261122_1854 32.6%、165.5 cells/s；整個 run CPU 97.8%、GPU 76.9%、tj 峰值 67.69 °C、RAM 峰值 5,425 MB。EN: run 20261123_0516 complete (05:16–08:40, 0 errors): M0–M3 re-gate PASS (median doubling 6,299 s); M4 PASS (1,024×12 gens, volume dev p95 0.0428, site p95 0.0214, doubling 6,304 s); M5 PASS (12,096 records, mutation 0.048702, protein fold 2.000); M6 PASS (weakened drop 0.2554, recovery 117%, rise ≥318 SD; cost-free ceiling is a caveat); M7 recompute identical; P8 PASS (0 revivals); P7 no response; full-load v2 GPU 90.0%, 585.5 cells/s vs 20261122_1854 32.6%, 165.5 cells/s; whole run CPU 97.8%, GPU 76.9%, tj peak 67.69 °C, RAM peak 5,425 MB.",
+    "tags": [
+      "plan44",
+      "plan45",
+      "cell-sim",
+      "jetson",
+      "results",
+      "m4-m7",
+      "handoff"
+    ]
+  },
+  {
+    "path": "log/2026-11-23/artificial_cell_sim_adder_size_fix.md",
+    "title": "細胞大小棘輪修正（adder 分裂規則）與第三次開跑 / Cell-size ratchet fix (adder division rule) and third launch",
+    "source": "platform",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-23 05:20 Asia/Taipei",
+    "summary": "ZH：M6 無突變祖先族群倍增 30 代內 6,315→6,383 s：舊分裂規則（面積達出生 2 倍）在 dt=10 s 有大小棘輪（出生面積每代 +0.027%）；改 adder 規則（Taheri-Araghi 2015, PMC4323405），30 代倍增 6,290–6,320 s 無趨勢；32 測試 OK；提交 ab1da90、1d8520a；停 run 20261123_0340（M4/M5/P8 PASS 保留比較），05:16 新 run 20261123_0516。EN: M6 mutation-free ancestral doubling drifted 6,315→6,383 s in 30 generations: the old division rule (area reaches 2× birth) ratchets size at dt=10 s (+0.027% birth area per generation); switched to the adder rule (Taheri-Araghi 2015, PMC4323405), 30 generations at 6,290–6,320 s with no trend; 32 tests OK; commits ab1da90, 1d8520a; run 20261123_0340 stopped (M4/M5/P8 PASS kept for comparison), new run 20261123_0516 at 05:16.",
+    "tags": [
+      "plan44",
+      "plan45",
+      "cell-sim",
+      "jetson",
+      "fix",
+      "adder"
+    ]
+  },
+  {
+    "path": "log/2026-11-23/artificial_cell_sim_adenylate_salvage_fix.md",
+    "title": "腺苷酸池不再生修正與 M4–M7 重新開跑 / Adenylate-pool regeneration fix and M4–M7 relaunch",
+    "source": "platform",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-23 03:45 Asia/Taipei",
+    "summary": "ZH：腺苷酸池（ATP+ADP）每次分裂減半且不再生，譜系每代變慢（M4 每代 6,420→9,240→11,760 s）；03:36 停舊 run 20261123_0215，加入核苷酸回收與平衡生長創始蛋白、k_lipid 重校 0.1258；3 譜系×8 代倍增 102.1–108.3 分、蛋白倍數 1.95–2.03；31 測試 OK；提交 e1ba630、3acf6ce；03:40 新 run 20261123_0340。EN: Adenylate pool (ATP+ADP) halved every division and never re-made, lineages slowed each generation (M4 6,420→9,240→11,760 s per gen); old run 20261123_0215 stopped 03:36; nucleotide salvage + balanced-growth founder proteome, k_lipid recalibrated 0.1258; 3 lineages × 8 gens doubled in 102.1–108.3 min, protein fold 1.95–2.03; 31 tests OK; commits e1ba630, 3acf6ce; new run 20261123_0340 at 03:40.",
+    "tags": [
+      "plan44",
+      "plan45",
+      "cell-sim",
+      "jetson",
+      "fix",
+      "adenylate"
+    ]
+  },
+  {
+    "path": "log/2026-11-23/artificial_cell_sim_m4_m7_start.md",
+    "title": "人工細胞模擬 M4–M7 開跑（Jetson, CPU+GPU 全頻）/ Artificial cell simulation M4–M7 run start (Jetson, CPU+GPU full load)",
+    "source": "platform",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-23 03:16 Asia/Taipei",
+    "summary": "ZH：Plan 44 M4–M7 與 Plan 45 在 Jetson 開跑（runs/cell_sim/20261123_0215）；新版 CUDA graph 引擎 GPU 平均 91.0%（舊版 31.3%）；M4 第一次嘗試小細胞死亡已修正根因並重跑；重跑後 CPU 99.5%、GPU 97.5%。EN: Plan 44 M4-M7 and Plan 45 started on the Jetson (runs/cell_sim/20261123_0215); new CUDA-graph engine 91.0% mean GPU load (old 31.3%); M4 attempt-1 minicell death root-caused and rerun; after restart CPU 99.5%, GPU 97.5%.",
+    "tags": [
+      "plan44",
+      "plan45",
+      "cell-sim",
+      "jetson",
+      "gpu",
+      "m4-m7"
+    ]
+  },
+  {
+    "path": "log/2026-11-22/artificial_cell_sim_m0_m3.md",
+    "title": "人工細胞模擬 M0–M3（Jetson, CPU+GPU 全頻）/ Artificial cell simulation M0–M3 on the Jetson (CPU+GPU full load)",
+    "source": "platform",
+    "summary": "Plan 44 M0-M3 on the Jetson Orin: JetPack 6.2.x / CUDA 12.6 / torch 2.8.0 jetson wheel, GPU proven (642.3 GFLOP/s fp32). Commits 626283b, a4ffdc1, 6765bd5 (pushed from the Mac: dd1b1ae..6765bd5). Suite 302 OK / 10 skipped; 20 new tests. M1 mRNA steady state error 1.12%, CV ratio 1.085; M2 ATP closure 0.0, 1 ATP/bp, shortfall 0; M3 4,336 cells median 105.1 min all within 88-112 min, 0.31 s wall per CPU cell cycle, 27.2 s per 4,096-cell GPU batch. Full load 50,052 cell cycles in 302.4 s: CPU 75.1% mean / 100% peak per core, GPU GR3D 32.6% mean / 99% peak, RAM peak 5,495 MB, tj 63.75 C, VDD_IN peak 18.3 W. k_lipid CALIBRATED to the cited 105 min, so M3 is a dispersion check, not an independent prediction. jetson_clocks not run (sudo password). Results in runs/cell_sim/20261122_1854 on both machines, 11/11 sha256 match.",
+    "tags": [
+      "plan44",
+      "cell-sim",
+      "jetson",
+      "cuda",
+      "gpu",
+      "gates",
+      "measured"
+    ]
+  },
+  {
+    "path": "log/2026-11-22/artificial_cell_survey_and_plan.md",
+    "title": "人工細胞流程文獻彙編、模擬計畫與生命體過程定義 / Artificial cell survey, simulation plan and life-form process definition",
+    "source": "platform",
+    "summary": "Plan 43 (lab process survey, 8 stages), Plan 44 (simulation plan for review, L0-L8, milestones M0-M7, decisions D1-D8), Plan 45 (life-form processes P1-P8, liveness criteria). 59 citations verified (47 local OA PDFs + 12 non-OA DOIs); 10 new OA PDFs (CATALOG 6130->6140, 4 off-topic removed same day); mirrored to Ubuntu, 11/11 sha256 match. No simulation code; nothing executed on the Jetson; no git commit of docs/ or log/.",
+    "tags": [
+      "plan43",
+      "plan44",
+      "plan45",
+      "artificial-cell",
+      "literature",
+      "simulation-plan",
+      "life-form"
+    ]
+  },
+  {
+    "path": "log/2026-10-05/gemma_web_ngram_filter_fix.md",
+    "title": "gemma_web Whisper 反重複 n-gram 過濾器修復 / gemma_web Whisper anti-repetition n-gram filter fix",
+    "source": "platform",
+    "summary": "修復固定 ngram=12：改掃週期 4..64；commit dd1b1ae；Ubuntu 282 OK(skip 9)；Mac 13 OK；61/61 折疊；zh 704→41、en 751→55；gemma_web PID 76452；transcribe+2-concurrent 煙測 PID 不變、0 .ips；原始 log runs/tests/gemma_web_ngram_fix_20261005_1559/ / Fix fixed-ngram=12: scan 4..64; dd1b1ae; Ubuntu 282 OK; Mac 13 OK; 61/61 collapse; zh 704→41 en 751→55; PID 76452; live smoke PID stable, 0 .ips.",
+    "tags": [
+      "gemma_web",
+      "whisper",
+      "fix",
+      "ngram",
+      "plan38"
+    ],
+    "source_kind": "platform_log"
+  },
+  {
+    "path": "log/2026-10-05/gemma_web_crash_fix_test_verification.md",
+    "title": "gemma_web 當機修復測試驗證 / gemma_web crash-fix test verification",
+    "source": "platform",
+    "summary": "Ubuntu 273 OK(skip 9)；Mac 目標 23 OK；真模型壓測 voice 16/16、chat 5/5、PID 31683 不變、0 .ips；MPS 8 執行緒 200/200，鎖等待 mean 0.558 s/p95 1.084 s；profile 0.002 s 回應、雅英 ack 106.6 s ready；長音 56.6/73.6 s 轉錄正常；collapse_repeated_ngrams 只折疊週期 4/6/12（FAIL，未改碼）；工具 84e8bb8；原始 log runs/tests/gemma_web_crash_fix_20261005_1459/ / 273 OK; Mac 23 OK; stress 16/16+5/5, PID stable, 0 .ips; MPS 8-thread lock wait mean 0.558 s; profile 0.002 s; long transcribe OK; ngram filter only collapses periods 4/6/12 (FAIL, no code change); harness 84e8bb8.",
+    "tags": [
+      "gemma_web",
+      "test",
+      "verification",
+      "torch-mps",
+      "whisper",
+      "plan38"
+    ]
+  },
+  {
+    "path": "log/2026-10-05/gemma_web_crash_fix_implementation.md",
+    "title": "gemma_web 當機修復實作（P0/P1/P2）/ gemma_web crash-fix implementation (P0/P1/P2)",
+    "source": "platform",
+    "summary": "MPS encode 鎖+faulthandler、mlx_worker、背景 ack、whisper 反重複；5c533d3/f8bd8e0；Ubuntu 273 OK；並行壓測 PID 不變；profile 切換 0.002–0.027 s。 / MPS lock+faulthandler, mlx_worker, async ack, whisper anti-rep; 273 OK; stress stable; fast profile switch.",
+    "tags": [
+      "gemma_web",
+      "incident",
+      "fix",
+      "mlx",
+      "torch-mps",
+      "plan38"
+    ]
+  },
+  {
+    "path": "log/2026-10-03/INDEX.md",
+    "title": "2026-10-03 工作紀錄索引 / Daily worklog index",
+    "source": "platform",
+    "summary": "01:30 檢查點導航。 / 01:30 checkpoint navigation.",
+    "tags": [
+      "index",
+      "plan39"
+    ]
+  },
+  {
+    "path": "log/2026-10-03/checkpoint_0130_literature_deepread_git_sync.md",
+    "title": "檢查點 01:30：文獻語料最終、精讀進度、Git、同步 / Checkpoint 01:30: final corpus, deep-read, git, sync",
+    "source": "platform",
+    "summary": "語料 6130 篇兩台一致（v2 新增 4178、被擋取回 33）；精讀 227 篇（tier 0 Lenia/NCA 完成）；gemma_web 01:31 以 daemon 重啟；commit 83d01ad、36e4efc，HEAD 36e4efc；測試 254×2。 / Final corpus 6130 on both; 227 deep-reads; gemma_web restarted via daemon; HEAD 36e4efc; 254 tests on both.",
+    "tags": [
+      "checkpoint",
+      "plan39",
+      "literature",
+      "deep-read",
+      "git",
+      "sync"
+    ]
+  },
+  {
+    "path": "log/2026-10-03/sync_stop_flag_incident_0215.md",
+    "title": "同步帶回舊 STOP 旗標、同步設定與驗證 / Stale STOP flag via sync; sync config and verification",
+    "source": "platform",
+    "summary": "Mac 發起同步 02:14 EXIT=0（docs 18972、log 227、runs 17828；LIVE-SKIP 20 皆為精讀/即時檔）；加排除 runs:deep_read/partial/*；22:36 的 STOP 經同步回到 Mac 致精讀中斷 02:10–02:15（已改名修復）；gemma_web 02:16 daemon 重啟。 / Sync EXIT=0; partial exclude; stale STOP incident fixed; gemma_web restarted via daemon.",
+    "tags": [
+      "sync",
+      "incident",
+      "deep-read",
+      "gemma_web",
+      "plan39"
+    ]
+  },
+  {
+    "path": "log/2026-10-03/gemma_web_leak_root_cause_fix.md",
+    "title": "gemma_web 死亡根因：NCA 記憶體洩漏 → macOS 低 swap 終止（已修復）/ gemma_web root cause: NCA memory leak → low-swap kill (fixed)",
+    "source": "platform",
+    "summary": "核心日誌 7/7 次死亡皆為 low swap 終止（~345 GB 壓縮）；substrates/nca.py NCA.step 加 @torch.no_grad()（dc76987）；daemon 每次啟動獨立日誌與結束紀錄（10957cc）；修正版運行 41 分 52 秒記憶體持平、端點全 200；測試 254×2。 / 7/7 deaths were kernel low-swap kills; no_grad fix; daemon instrumentation; 41m52s soak OK.",
+    "tags": [
+      "gemma_web",
+      "incident",
+      "memory-leak",
+      "nca",
+      "plan38"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/INDEX.md",
+    "title": "2026-10-02 工作紀錄索引 / Daily worklog index",
+    "source": "platform",
+    "summary": "Plan 37 啟動日導航。 / Plan 37 kick-off navigation.",
+    "tags": [
+      "index",
+      "plan37"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/plan38_j0j4_resume_1448.md",
+    "title": "Plan 38 J0–J4 恢復執行 / Plan 38 J0–J4 resume after Mac reconnect",
+    "source": "platform",
+    "summary": "435ed43 barge-in+MPS；50-turn TTFT p50 0.433；WS E2E ack 0.442 / barge 221 ms；單元測試 254；片段渲染。 / Barge-in+MPS, latency, WS E2E, 254 tests, clips.",
+    "tags": [
+      "plan38",
+      "j0",
+      "j1",
+      "j2",
+      "j3",
+      "j4",
+      "digiclone",
+      "voice",
+      "latency"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/state_and_plan37_kickoff.md",
+    "title": "現況盤點與 Plan 37 啟動 / State inventory and Plan 37 kick-off",
+    "source": "platform",
+    "summary": "兩機 git、基準測試、llama-cli banner 與 thinking 來源發現。 / Dual-machine state, baseline tests, leak root causes.",
+    "tags": [
+      "plan37",
+      "git",
+      "inventory",
+      "llama_cpp"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/g0_thinking_banner_leak_fix.md",
+    "title": "G0 Thinking/banner 外洩修正 / Leak fix",
+    "source": "platform",
+    "summary": "reasoning.py、截斷回顯、llama-cli 優先；真模型 0 外洩。 / Hygiene module; zero leaks on real model.",
+    "tags": [
+      "plan37",
+      "g0",
+      "llama_cpp",
+      "thinking",
+      "clone"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/digiclone_d2_real_revalidation.md",
+    "title": "DigiClone D2 真模型重驗 / Real-model revalidation",
+    "source": "platform",
+    "summary": "對話寫入、新程序回憶 4/4×4 seeds；web 重啟後回憶；跨 session 滲漏修正。 / Cross-process recall, web restart recall, memory scope fix.",
+    "tags": [
+      "plan37",
+      "clone",
+      "d2",
+      "real_model",
+      "mock_separated",
+      "memory"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/dna_genome_evolution_inheritance.md",
+    "title": "DNA 基因組演化與遺傳 / DNA genome evolution and inheritance",
+    "source": "platform",
+    "summary": "Genome/GA/Store/expression；Lenia 4 seeds；遺傳進 gemma_web。 / DNA package, Lenia evolution, clone inheritance.",
+    "tags": [
+      "plan37",
+      "dna",
+      "lenia",
+      "asal",
+      "evolution"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/voice_emotion_web_integration.md",
+    "title": "語音往返與情感對話 / Voice loop and emotional conversation",
+    "source": "platform",
+    "summary": "faster-whisper medium + macOS say；/api/voice_chat；情緒 5/5；語音 2/3（合成語音）。 / Offline voice loop and emotion modulation on the real model.",
+    "tags": [
+      "plan37",
+      "voice",
+      "stt",
+      "tts",
+      "emotion",
+      "gemma_web",
+      "openclip"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/plan38_digiclone_jarvis_plan.md",
+    "title": "Plan 38 DigiClone J.A.R.V.I.S. 規格書與落地實驗 / Plan 38 spec and hands-on experiments",
+    "source": "platform",
+    "summary": "18 組 Mac 真實實驗支撐 Plan 38 選型（LLM/STT/TTS/VAD/喚醒/記憶/認知迴圈/口型/外觀守門）。 / Real-model experiments behind the Plan 38 engineering spec.",
+    "tags": [
+      "plan38",
+      "digiclone",
+      "jarvis",
+      "llm",
+      "stt",
+      "tts",
+      "vad",
+      "wake",
+      "memory",
+      "lipsync",
+      "appearance"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/session_wrapup.md",
+    "title": "Plan 37 首輪收尾 / Wrap-up",
+    "source": "platform",
+    "summary": "commits、同步、gemma_web 狀態與待辦。 / Commits, sync, web status, open items.",
+    "tags": [
+      "plan37",
+      "git",
+      "sync",
+      "gemma_web"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/sync_live_file_verify.md",
+    "title": "私有同步驗證 live 檔案策略 / Sync live-file verify policy",
+    "source": "platform",
+    "summary": "只容忍 runs/ 內 3 分鐘內改寫的檔案；Mac sync exit 0；嚴格模式 exit 1。 / Tolerate only recently rewritten runs/ files.",
+    "tags": [
+      "plan37",
+      "sync"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/dna_r2_localized_fitness_ab.md",
+    "title": "DNA R2：Lenia 防作弊 fitness + 基因 A/B / Anti-gaming fitness + genome A/B",
+    "source": "platform",
+    "summary": "v2 fitness 局部化 3/4 seeds（靜態團塊，非滑翔體）；A/B 真模型 溫暖/好奇顯著、正式度未表達。 / Localized but static; traits change replies except formality.",
+    "tags": [
+      "plan37",
+      "dna",
+      "lenia",
+      "ab_test"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/digiclone_r2_e5_identity_eval.md",
+    "title": "DigiClone R2：人稱/事實/嵌入/32 題 / Perspective, facts, embeddings",
+    "source": "platform",
+    "summary": "e5 30/32×3 seeds；persona facts 未進 prompt 的根因修正；跨語言改 bge-m3。 / 30/32 x3; facts root cause; bge-m3.",
+    "tags": [
+      "plan37",
+      "clone",
+      "embedding",
+      "eval"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/voice_r2_stt_chunked_tts_mic_check.md",
+    "title": "Voice R2：Eddy STT、分段 TTS、喚醒度校準、mic_check / Voice R2",
+    "source": "platform",
+    "summary": "MLX large-v3 修正 Eddy；RAVDESS AUC 0.734→0.930；live 3/3 CER 0。 / Eddy fixed; arousal calibrated.",
+    "tags": [
+      "plan37",
+      "voice",
+      "stt",
+      "tts",
+      "arousal"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/emotion_r2_independent_eval.md",
+    "title": "Emotion R2：獨立評測 / Independent emotion eval",
+    "source": "platform",
+    "summary": "公開 zh-TW 集 lexicon 0.45 → LLM 0.83；hard 0.31 → 0.762；LLM 評審過寬。 / Lexicon 0.45 vs LLM 0.83.",
+    "tags": [
+      "plan37",
+      "emotion",
+      "eval",
+      "llm_judge"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/asal_d1_depth_r2.md",
+    "title": "D1 ASAL 深度（Ubuntu） / D1 ASAL depth",
+    "source": "platform",
+    "summary": "12 seeds：controlled strict 12/12、baseline 0/12；負對照拒絕；人工目視紀錄。 / 12 paired seeds + manual review.",
+    "tags": [
+      "plan37",
+      "asal",
+      "d1",
+      "ubuntu"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/round2_wrapup.md",
+    "title": "Plan 37 第二輪收尾 / Round-2 wrap-up",
+    "source": "platform",
+    "summary": "commits、雙機回歸、同步、gemma_web 狀態、阻礙。 / Commits, regression, sync, service, blockers.",
+    "tags": [
+      "plan37",
+      "wrapup"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/day_full_development_record.md",
+    "title": "2026-10-02 全日開發紀錄 / Full-day development record",
+    "source": "platform",
+    "summary": "Plan 37 R1/R2、Plan 38 規格 18 實驗、J0–J4、Mac 斷線 10:17–14:37、恢復（TTFT p50 0.433 FAIL、內容首句 2.513 FAIL、片段 3/3、254 OK @172821a 兩機重驗）、待辦與手測。 / Whole-day synthesis with open items and manual tests.",
+    "tags": [
+      "plan37",
+      "plan38",
+      "day_record",
+      "wrapup"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/ubuntu_unittest_172821a_1555.txt",
+    "title": "Ubuntu 單元測試 254 OK @172821a / Ubuntu regression",
+    "source": "platform",
+    "summary": "Ran 254 OK（skipped 9）。 / Raw output.",
+    "tags": [
+      "unittest",
+      "ubuntu",
+      "plan38"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/mac_unittest_172821a_1604.txt",
+    "title": "Mac 單元測試 254 OK @172821a / Mac regression",
+    "source": "platform",
+    "summary": "Ran 254 OK（skipped 1）。 / Raw output.",
+    "tags": [
+      "unittest",
+      "mac",
+      "plan38"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/literature_corpus_build.md",
+    "title": "文獻語料建置 / Literature corpus build",
+    "source": "platform",
+    "summary": "1964 OA PDFs (6.34 GB, 38 topics), 2068 trials, not-OA 143, OA-blocked 612, off-topic 167; PDFs excluded from LAN sync",
+    "tags": [
+      "literature",
+      "corpus",
+      "sync"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/literature_notes_gap_analysis_plan39.md",
+    "title": "逐篇筆記與 Plan 39 / Notes and Plan 39",
+    "source": "platform",
+    "summary": "1964 notes (1954 full-text, 10 abstract-only), 97 deep-read; Plan 39 written",
+    "tags": [
+      "literature",
+      "notes",
+      "plan39"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/literature_sync_result_1735.md",
+    "title": "文獻語料同步結果 / Literature sync result",
+    "source": "platform",
+    "summary": "Mac-initiated sync exit 0, VERIFY OK docs 2180/log 222/runs 17455; PDFs, text and off-topic quarantine excluded",
+    "tags": [
+      "sync",
+      "literature"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/literature_v2_mac_visibility_crawl_deepread.md",
+    "title": "文獻 v2：Mac 可見、深度爬取、LLM 全文精讀 / Literature v2: Mac visibility, deep crawl, LLM deep-read",
+    "source": "platform",
+    "summary": "移除 PDF 同步排除；合法來源爬取（21:10 目錄 5572、新增 3620、被擋取回 28）；Mac :8092 全文精讀 68 篇、抽查 10 篇；自動收尾腳本。 / PDF sync exclude removed; legal crawl; full-text LLM deep-read; self-finalizers.",
+    "tags": [
+      "literature",
+      "plan39",
+      "corpus",
+      "deep-read",
+      "sync"
+    ]
+  },
+  {
+    "path": "log/2026-10-02/deep_read_queue_priority_numcheck_v2_english.md",
+    "title": "精讀佇列優先序、數字檢查 v2、英文輸出 / Deep-read queue priority, numeric check v2, English output",
+    "source": "platform",
+    "summary": "核心主題（Lenia/NCA/Flow-Lenia/ASAL/開放式/QD/人工化學/語音情緒）優先、跳過隔離區；pdftohtml 上標偵測抓 2^13→213；強制英文並標記語言；回填 74 篇。 / Core-first queue, superscript-aware numeric check, English enforcement, backfill of 74 results.",
+    "tags": [
+      "deep-read",
+      "plan39",
+      "llm",
+      "quality"
+    ]
+  },
+  {
+    "path": "docs/PLAN/39_LITERATURE_GAP_ANALYSIS_AND_ACCELERATION_PLAN.md",
+    "title": "Plan 39 文獻差距分析與加速計畫",
+    "source": "platform",
+    "summary": "Gaps G1–G13, root causes R1–R6, roadmap L0–L9 + L2.6–L7.4, citing catalog ids",
+    "tags": [
+      "plan",
+      "literature"
+    ]
+  },
+  {
+    "path": "log/2026-09-21/INDEX.md",
+    "title": "2026-09-21 工作紀錄索引 / Daily worklog index",
+    "source": "platform",
+    "summary": "本日最新證據核對、較早清理紀錄與 STATUS／TASKS 入口。 / Navigation to today’s evidence audit, earlier cleanup and current status/tasks.",
+    "tags": [
+      "documentation",
+      "index",
+      "audit"
+    ]
+  },
+  {
+    "path": "log/2026-09-21/linux_local_docs_log_cleanup.md",
+    "title": "Linux Local Docs & Log Cleanup",
+    "summary": "本日較早文件整理及本機 Git 快照；完成聲明需搭配後續 progress_evidence_audit。 / Earlier cleanup and Git snapshot; read completion claims with the later audit.",
+    "tags": [
+      "plan25",
+      "evolution",
+      "clone",
+      "asal",
+      "cancer",
+      "heartbeat",
+      "git",
+      "linux",
+      "mac",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-21/plan_00_index_update.md",
+    "title": "Intentional change: docs/PLAN/00_INDEX.md",
+    "summary": "盤點期間另一項寫入新增的 PLAN 索引與紀錄規則說明；保留原文並納入索引。 / Concurrent PLAN-index and logging-rule note, preserved and cataloged.",
+    "tags": [
+      "plan",
+      "index",
+      "linux",
+      "intentional-change"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-21/progress_evidence_audit.md",
+    "title": "2026-09-21 本機文件、工作紀錄與進度核對 / Local documentation and progress audit",
+    "source": "platform",
+    "summary": "核對 101 tests、HTTP、ASAL；修正 Clone mock、LoRA 未完成與合成 live 狀態；同步文件與待辦。 / Audit saved results, correct provenance claims and synchronize documentation/tasks.",
+    "tags": [
+      "documentation",
+      "audit",
+      "plan25",
+      "clone",
+      "mock_gemma",
+      "asal",
+      "lora",
+      "live",
+      "git"
+    ]
+  },
+  {
+    "path": "log/2026-09-21/record_completeness_check.md",
+    "title": "2026-09-21 工作進度紀錄完整性檢查 / Progress-record completeness review",
+    "source": "platform",
+    "summary": "完整性複查：既有 79 日誌全索引，補 ASAL probe／Clone v2 部分結果、24 檔案路徑對照與歷史連結；驗收缺口仍列待辦。 / Coverage review adds artifact and file references while keeping acceptance gaps open.",
+    "tags": [
+      "documentation",
+      "completeness",
+      "audit",
+      "asal",
+      "clone",
+      "plan23"
+    ]
+  },
+  {
+    "path": "log/2026-09-20/INDEX.md",
+    "title": "log/2026-09-20 — Index / 當日索引",
+    "summary": "Plan 25、敘事實驗與啟動日誌導航；品質及 live 聲明見 9/21 更正。 / Plan 25, narrative and startup navigation; quality/live claims are qualified by the September 21 audit.",
+    "tags": [
+      "plan25",
+      "evolution",
+      "clone",
+      "asal",
+      "gemma",
+      "nca",
+      "lenia",
+      "git",
+      "linux",
+      "mac",
+      "unittest",
+      "prototype"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/daily_worklog.md",
+    "title": "Daily worklog 2026-09-20",
+    "summary": "原始日誌記錄 mock_gemma 與模擬回覆；其 100%／llama_cpp 標示不是真模型品質證明。 / Records mock_gemma responses; 100%/llama_cpp labels do not establish real-model quality.",
+    "tags": [
+      "plan25",
+      "clone",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/evolution_test_tonight.md",
+    "title": "Tonight first important evolution test / 今晚第一段重要演化測試",
+    "summary": "受控接觸轉化敘事 3/3 accepted；seed 21 narrative score 0.910，保存 GIF／MP4／PNG。 / Controlled narrative accepted for 3/3 seeds with saved media.",
+    "tags": [
+      "evolution",
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/full_project_start.md",
+    "title": "Full project start / 完整啟動",
+    "summary": "9/20 服務與展示啟動歷史；不能用作目前在線或持續 Gemma 推理證據。 / Historical startup notes, not proof of current uptime or continuous inference.",
+    "tags": [
+      "evolution",
+      "asal",
+      "heartbeat",
+      "prototype"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/linux_session_plan25_and_evolution_overview.md",
+    "title": "Linux Session Overview: Plan 25 + Evolution Test",
+    "summary": "Linux 當日彙整與跨機歷史筆記；E3 與 live／Mac 現況須依 9/21 核對限縮。 / Daily Linux overview; later audit qualifies E3, live and cross-machine status.",
+    "tags": [
+      "plan25",
+      "evolution",
+      "clone",
+      "asal",
+      "gemma",
+      "nca",
+      "lenia",
+      "cancer",
+      "heartbeat",
+      "git",
+      "linux",
+      "mac",
+      "unittest",
+      "prototype"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/plan25_created_and_relay_start.md",
+    "title": "Plan 25 created — relay development start",
+    "summary": "**Date / 日期**: 2026-09-20 (Asia/Taipei)",
+    "tags": [
+      "plan25"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/plan25_e1_service_http.md",
+    "title": "Plan 25 E1 — Service HTTP tests",
+    "summary": "**Date**: 2026-09-20 (Asia/Taipei)",
+    "tags": [
+      "plan25",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/plan25_e2_substrate_protocol.md",
+    "title": "Plan 25 E2 — ASAL NCA/Lenia multi-seed protocol",
+    "summary": "**Date**: 2026-09-20 (Asia/Taipei)",
+    "tags": [
+      "plan25",
+      "asal",
+      "nca",
+      "lenia"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/plan25_e3_clone_grounding_drift.md",
+    "title": "Plan 25 E3 — Clone grounding / drift measured re-eval",
+    "summary": "E3 原始完成敘述；較早真 subprocess 僅有限指標，目前 report 已是 mock，見 9/21 核對。 / Historical E3 claim; bounded real results and current mock report are distinguished in the later audit.",
+    "tags": [
+      "plan25",
+      "clone",
+      "gemma",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/plan25_final_acceptance.md",
+    "title": "Plan 25 Final Acceptance / 最終驗收包",
+    "summary": "保存 E1 HTTP 3/3、E2 4/4、101 tests OK 驗收包；E3 真模型品質聲明已於 9/21 限縮。 / Saved delivery pack; the September 21 audit qualifies E3 real-model quality claims.",
+    "tags": [
+      "plan25",
+      "clone",
+      "asal",
+      "nca",
+      "lenia",
+      "cancer",
+      "git",
+      "mac",
+      "unittest",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/prototype_ui_restored.md",
+    "title": "ALIFE Prototype UI restored / 網站與 CLI log 觀察復原",
+    "summary": "9/20 Prototype 展示復原紀錄；live 狀態來源限制見 9/21 核對。 / Historical prototype restoration; see the later audit for live-state provenance limits.",
+    "tags": [
+      "evolution",
+      "asal",
+      "gemma",
+      "heartbeat",
+      "prototype"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-20/reverify_all_features_then_docs.md",
+    "title": "Re-test → Develop → Verify → Docs / 全功能重測後文件",
+    "summary": "9/20 重測與修復紀錄；101 OK 保存，E3 all-True 需區分歷史真模型與後續 mock。 / Regression/fix log; distinguish historical real sessions from the later mock aggregate.",
+    "tags": [
+      "plan25",
+      "clone",
+      "asal",
+      "gemma",
+      "nca",
+      "lenia",
+      "cancer",
+      "git",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/cancer_cell_multicohort_run.md",
+    "title": "Multicohort cancer proliferation (1→2→3→4)",
+    "summary": "**Date**: 2026-09-17 (Asia/Taipei)",
+    "tags": [
+      "asal",
+      "cancer"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/cancer_cell_narrative_run.md",
+    "title": "Cancer cell complete-process narrative run",
+    "summary": "**Date / 日期**: 2026-09-17 (Asia/Taipei)",
+    "tags": [
+      "asal",
+      "cancer"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/cancer_infection_conversion_run.md",
+    "title": "Malignant contact-conversion narrative",
+    "summary": "**Date**: 2026-09-17 (Asia/Taipei)",
+    "tags": [
+      "asal",
+      "cancer"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/cell_gif_keyframes_packaging.md",
+    "title": "GIF / keyframes packaging under runs/asal",
+    "summary": "**Date / 日期**: 2026-09-17 (Asia/Taipei)",
+    "tags": [
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/cell_rerun_vs_q1_q2.md",
+    "title": "Cell rerun comparison — 目前 vs 先前（Q1 / Q2）",
+    "summary": "**Date / 日期**: 2026-09-17 (Asia/Taipei) **Protocol / 協定**: `configs/asal/target_cell_fusion_narrative.yaml` + profile `cpu_tiny` **Seeds this run / 本次**: 11, 21, 31",
+    "tags": [
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/clone_behavior_quality_validation.md",
+    "title": "Clone resumed behavioral validation / Clone 續作行為驗收",
+    "summary": "EN: Continued from the 2026-09-16 implementation checkpoint documented in `log/2026-09-16/clone_behavior_quality_delivery.md`. No prior work was reverted. The dummy preflight alrea…",
+    "tags": [
+      "clone",
+      "gemma",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/clone_lora_delivery.md",
+    "title": "2026-09-17 Clone LoRA delivery / Clone LoRA 完整交付",
+    "summary": "完整 LoRA 目標、pipeline 修改與 8 項前置測試；尚未追加完整訓練／test／export／reload 結果。 / Full-pipeline work and preflight tests, without completed model acceptance evidence.",
+    "tags": [
+      "clone",
+      "nca",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/daily_worklog.md",
+    "title": "2026-09-17 Daily Work Log / 當日工作日誌",
+    "summary": "**Date / 日期**: 2026-09-17 (Asia/Taipei) **Agent**: ALife Project - Andreeva **Scope / 範圍**: ALife-Platform ASAL cell narrative verification + cancer-process visual metaphors",
+    "tags": [
+      "asal",
+      "cancer"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-17/review_fixes_completion.md",
+    "title": "2026-09-17 Review Fixes Completion / 審查修復接續與收尾",
+    "summary": "ZH：接續 2026-09-16 修復進度，完成使用者已授權的修正、整合驗證與雙語文件。使用者最新指示逐字為「從中斷地方，繼續工作」。跨日後新增本日誌，不改写前一日或匯入的歷史日誌。",
+    "tags": [
+      "clone",
+      "asal",
+      "nca",
+      "lenia",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/asal_foundational_fixes.md",
+    "title": "2026-09-16 ASAL Foundational Fixes",
+    "summary": "This work implements and verifies the first three priority items on the ASAL roadmap to repair critical execution, reproducibility, and physical simulation issues:",
+    "tags": [
+      "evolution",
+      "asal",
+      "nca",
+      "lenia",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/asal_narrative_improvements.md",
+    "title": "2026-09-16 ASAL Narrative Acceptance Improvements",
+    "summary": "This work implements and verifies the fourth priority item on the ASAL roadmap: **Improving cell division/fusion narrative acceptance criteria**. Previously, the narrative evaluati…",
+    "tags": [
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/clone_behavior_quality_delivery.md",
+    "title": "Digital Clone behavioral quality delivery / Digital Clone 行為品質交付",
+    "summary": "EN: Replace wrapper-based self-scoring with evidence from actual model generation; verify cross-process memory recall, stable identity after rename, memory isolation, and resistanc…",
+    "tags": [
+      "clone",
+      "gemma",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/clone_memory_recovery.md",
+    "title": "2026-09-16 Digital Clone Memory Recovery and Isolation",
+    "summary": "This work implements and verifies the fifth priority item on the roadmap: **Repairing Digital Clone cross-session memory retrieval and persona data isolation**. Previously, there w…",
+    "tags": [
+      "clone",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/full_platform_delivery.md",
+    "title": "2026-09-16 Full Platform Delivery / 完整平台開發",
+    "summary": "ZH：依使用者全權授權開始計畫 24，完成驗收收尾、ASAL 品質、真實 Clone、tiny LoRA，並涵蓋環境／部署、真實圖像／語音與完整雙語文件。完成判定以實測為準。",
+    "tags": [
+      "clone",
+      "asal",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/latest_changes_validation.md",
+    "title": "2026-09-16 Latest Changes Validation / 最新修改測試與審查",
+    "summary": "ZH：核對最新開發日誌、實際修改與驗收結果，測試最新六項工作的行為，挑出可改進之處，保存可接續的進度節點。此文件是新審查總結，修正先前日誌中證據不足的完成判定；原始日誌與既有程式均保留。",
+    "tags": [
+      "clone",
+      "asal",
+      "git",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/latest_changes_validation_artifacts/README.md",
+    "title": "Latest changes validation artifacts / 最新修改驗證產物",
+    "summary": "ZH：此目錄保存 2026-09-16 審查的重現腳本、完整測試輸出、小型實驗產物及指紋。主紀錄位於 latest_changes_validation.md。既有程式、原始日誌與既有 runs 未覆寫。",
+    "tags": [
+      "gemma",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/next_milestone_plan_23.md",
+    "title": "2026-09-16 Next Milestone Plan 23 Added / 新增第 23 號下一里程碑計畫",
+    "summary": "ZH：在讀完 `docs/`（含 `PLAN/00–22`、`STATUS.md`、`MODEL_LINEAGE.md`、`WORKLOG_INDEX.md/.json`）、根目錄 `README.md`、`context/*`，以及 `log/READ_WORK_LOG.md` 規範後，依專案文件規則新增下一階段可執行計畫。",
+    "tags": [
+      "clone",
+      "asal",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/owned_model_engineering.md",
+    "title": "2026-09-16 Owned-Model Specialization Engineering",
+    "summary": "This work implements and verifies the sixth priority item on the roadmap: **Completing owned-model specialization engineering (M5-M9)**. Previously, while model specification schem…",
+    "tags": [
+      "evolution",
+      "clone",
+      "mac",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/plan23_q0_q5_completion_summary.md",
+    "title": "2026-09-16 PLAN 23 Q0–Q5 Completion Summary / 完成總結",
+    "summary": "ZH：使用者授權離席期間完成 PLAN 23 的 Q0→Q5；每項需測試與雙語真實日誌；禁止改寫舊實驗紀錄。",
+    "tags": [
+      "plan23",
+      "clone",
+      "gemma",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/plan23_q0_q5_final_delivery.md",
+    "title": "2026-09-16 PLAN 23 Q0-Q5 Final Delivery / PLAN 23 Q0-Q5 最終交付",
+    "summary": "ZH：依使用者授權完整執行 Q0→Q5；每項留存雙語日誌、真實測試與新增 artifacts；不改寫歷史實驗紀錄。",
+    "tags": [
+      "plan23",
+      "clone",
+      "asal",
+      "gemma",
+      "nca",
+      "unittest",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/project_state_review.md",
+    "title": "2026-09-16 Project State Review / 專案現況總結",
+    "summary": "ZH：本次依使用者要求，完整讀取 `docs/` 的 26 份文字文件及 `PLAN.zip`、根層 `log/` 原有的 23 份文件，並補讀 `research/asal_engine/history/log/` 的 10 份歷史文件。另對照 README、context、主要程式碼、現有測試、Git 狀態與實驗產物。本檔是新的綜合分析；未修改舊日誌、既…",
+    "tags": [
+      "asal",
+      "git",
+      "prototype",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q0_documentation_truth_sync.md",
+    "title": "2026-09-16 Q0 Documentation Truth Sync / Q0 文件真相同步",
+    "summary": "ZH：執行 PLAN 23 task group Q0：同步 docs/STATUS.md，消除與 2026-09-16 實測日誌矛盾的過期現況敘述；不修改歷史實驗日誌與舊 runs。",
+    "tags": [
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q0_q5_final_delivery.md",
+    "title": "2026-09-16 PLAN 23 Q0–Q5 Final Delivery / PLAN 23 Q0–Q5 最終交付",
+    "summary": "ZH：依使用者授權完成 PLAN 23 Q0–Q5。每項均需測試、雙語日誌與真實結論；舊實驗紀錄不覆寫。",
+    "tags": [
+      "clone",
+      "asal",
+      "gemma",
+      "unittest",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q1_multiseed_narrative_quality.md",
+    "title": "2026-09-16 Q1 Multi-Seed Narrative Quality Evidence / Q1 多 seed 敘事品質證據",
+    "summary": "ZH：執行 PLAN 23 Q1。在固定設定與等預算 `cpu_tiny` 下，對 5 個 search seed 收集敘事結構／驗收證據；區分「結構 phase_order_valid」與「narrative_accepted／視覺可信」。不修改舊 runs，只新增本次產物與本日誌。",
+    "tags": [
+      "asal",
+      "mac",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q2_dynamic_control_narrow.md",
+    "title": "2026-09-16 Q2 Narrow Dynamic Control / Q2 窄化動態控制",
+    "summary": "ZH：執行 PLAN 23 Q2。在不放寬 Q1 敘事驗收準則的前提下，降低碎裂與 centroid teleport，並用與 Q1 相同的 5-seed `cpu_tiny` 協議重測。",
+    "tags": [
+      "asal",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q3_clone_real_llm_validation.md",
+    "title": "2026-09-16 Q3 Clone Real-LLM Validation / Q3 Clone 真實 LLM 驗證",
+    "summary": "ZH：執行 PLAN 23 Q3。用真實 `llama_cpp` 路徑驗證跨 session 記憶檢索，並記錄漂移壓力案例；同時保留 dummy 對照與既有 ChromaDB 跨程序單元測試。不修改舊實驗日誌。",
+    "tags": [
+      "clone",
+      "unittest"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q4_clone_lora_smoke.md",
+    "title": "2026-09-16 Q4 Clone LoRA Smoke / Q4 Clone LoRA 冒煙訓練",
+    "summary": "ZH：執行 PLAN 23 Q4。使用版本化 synthetic clone dataset 進行第一條真實 LoRA SFT smoke，保存 adapter 與 lineage；不宣稱 production Clone 模型。",
+    "tags": [
+      "clone",
+      "gemma",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q4_clone_sft_lora_smoke.md",
+    "title": "2026-09-16 Q4 Clone SFT + LoRA Smoke / Q4 Clone 資料集與 LoRA smoke",
+    "summary": "ZH：執行 PLAN 23 Q4。驗證 `clone_smoke_v1` 資料契約，並跑真實（精簡）LoRA smoke，輸出 adapter 與 lineage。不宣稱這是 Gemma 正式 clone 權重。",
+    "tags": [
+      "clone",
+      "gemma",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/q5_environment_reproducibility.md",
+    "title": "2026-09-16 Q5 Environment Reproducibility / Q5 環境可重現",
+    "summary": "ZH：執行 PLAN 23 Q5。對齊 `requirements.txt` 與實際研究依賴，並在 STATUS 記錄已驗證環境；不宣稱單一 `pip install -r` 等於完整可重現。",
+    "tags": [
+      "gemma",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-09-16/review_fixes_implementation.md",
+    "title": "2026-09-16 Review Fixes Implementation / 審查問題修復",
+    "summary": "ZH：依最新驗證日誌修復敘事驗收、persona 記憶隔離、LLM prompt profile、NCA 亂數與無損重播，以及訓練資料規格；追加可重現測試並保留進度節點。原始審查日誌與歷史紀錄保持不變。",
+    "tags": [
+      "nca",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-28/asal_narrative_status_carryover.md",
+    "title": "2026-04-28 ASAL Narrative Status Carryover",
+    "summary": "本檔承接 2026-04-24 的 `ASAL narrative cell fusion` 工作， 把目前已經驗證過的結果、仍未解的技術問題、以及後續開發焦點 整理成新的日誌入口。",
+    "tags": [
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-24/new_architecture_rollout_alignment.md",
+    "title": "2026-04-24 New Architecture Rollout Alignment",
+    "summary": "本日主要工作分成兩條：",
+    "tags": [
+      "asal",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-23/llm_extractor_and_eval_followup.md",
+    "title": "2026-04-23 LLM Extractor And Eval Follow-up",
+    "summary": "EN: Create a new day-level work log that captures the current state of the Gemma 4 postprocess/extractor path, evaluation instrumentation, and the recommended manual verification w…",
+    "tags": [
+      "gemma"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/alife_platform_venv_cuda_repair.md",
+    "title": "2026-04-22 ALife-Platform Local Venv CUDA Repair / 2026-04-22 ALife-Platform 本地虛擬環境 CUDA 修復",
+    "summary": "Repair the Python environment used by `ALife-Platform` itself so ASAL can run from this repository without depending on the bare system interpreter, and verify that the local proje…",
+    "tags": [
+      "asal",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/asal_openclip_verification.md",
+    "title": "2026-04-22 ASAL OpenCLIP Target Search Verification",
+    "summary": "The user requested a verification run of the newly upgraded ASAL engine using the OpenCLIP foundation model to prove that the resulting image generation genuinely improves and conv…",
+    "tags": [
+      "evolution",
+      "asal",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/handover_summary.md",
+    "title": "2026-04-22 Handover Summary / 2026年4月22日交接總結",
+    "summary": "To provide a comprehensive handover summary of all completed tasks, architectural upgrades, and verification results from the current session (April 22, 2026), ensuring a smooth co…",
+    "tags": [
+      "clone",
+      "asal",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/llm_phase_a_execution.md",
+    "title": "2026-04-22 LLM Phase A Execution Log",
+    "summary": "Execute the LLM integration work according to: - `docs/PLAN/11_LLM_integration_execution_spec.md` - `docs/PLAN/12_Codex_TASKLIST_LLM_PHASE_A.md`",
+    "tags": [
+      "gemma"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/openclip_device_auto_fix.md",
+    "title": "2026-04-22 OpenCLIP Device Auto Fix",
+    "summary": "Record the diagnosis and fix for the ASAL target-search run that still showed mostly CPU activity even after the project `.venv` regained CUDA access on the Jetson Orin environment…",
+    "tags": [
+      "asal",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/phase0_completeness_and_algorithmic_upgrades.md",
+    "title": "Phase 0 Architecture Completeness and Algorithmic Upgrades Analysis / Phase 0 架構完整度與演算法升級分析",
+    "summary": "Based on the architecture assessment, the Phase 0 (ph0) foundation is approximately 75% complete. It successfully achieved \"module decoupling\" and \"interface unification\" (e.g., Re…",
+    "tags": [
+      "evolution",
+      "clone",
+      "asal",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/phase0_remaining_checklist_and_closure.md",
+    "title": "2026-04-22 Phase 0 Remaining Checklist and Closure",
+    "summary": "Re-check the remaining Phase 0 platform gaps against the actual repository state, convert the findings into a concrete closure checklist, implement the missing foundational pieces …",
+    "tags": [
+      "clone",
+      "asal"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/summary_schema_normalization.md",
+    "title": "2026-04-22 Summary Schema Normalization",
+    "summary": "Normalize output summary schema across ASAL, Digital Clone, and GenAI to ensure consistent experiment tracking and log generation.",
+    "tags": [
+      "clone",
+      "asal",
+      "gemma",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-22/worklog_query_workflow_update.md",
+    "title": "2026-04-22 Worklog Query Workflow Update",
+    "summary": "Upgrade `tools/query_worklog.py` into a fully usable log-aware workflow to ensure historical continuity and effective contextual searching.",
+    "tags": [
+      "asal",
+      "gemma",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/alife-platform_naming_and_structure_standard.md",
+    "title": "alife-platform 專案命名與目錄標準",
+    "summary": "**主專案 / 主 repo 名稱：`alife-platform`**",
+    "tags": [
+      "clone",
+      "asal",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/github_public_history_cleanup.md",
+    "title": "2026-04-21 GitHub Public History Cleanup",
+    "summary": "Clean the public GitHub repository state so sensitive or intentionally local-only paths are not present in the remote repository history.",
+    "tags": [
+      "asal",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/phase0_architecture_completeness_assessment.md",
+    "title": "2026-04-21 Phase 0 Architecture Completeness Assessment",
+    "summary": "Assess the current structural completeness of the `core/` foundation (Phase 0/0.5) against the project's original architectural plan (`docs/PLAN/02_PHASE0_FOUNDATION.md`) and docum…",
+    "tags": [
+      "clone",
+      "asal",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/phase1_real_modules_implementation.md",
+    "title": "2026-04-21 Phase 1 Real Modules Implementation",
+    "summary": "Accelerate the transition from Phase 0.5 to Phase 1 by implementing real logic for three core stubs across the platform, as requested: 1. Foundation Models: Real OpenCLIP Adapter.",
+    "tags": [
+      "evolution",
+      "clone",
+      "asal",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/project_naming_update.md",
+    "title": "2026-04-21 Project Naming Update",
+    "summary": "Apply the project naming standard defined in: - `log/2026-04-21/alife-platform_naming_and_structure_standard.md`",
+    "tags": [
+      "asal",
+      "gemma"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/project_state_summary.md",
+    "title": "2026-04-21 Project State Summary",
+    "summary": "Consolidate the current known repository state by combining: - `docs/PLAN/` architecture and roadmap documents - `docs/WORKLOG_INDEX.md` - imported ASAL historical logs under `rese…",
+    "tags": [
+      "clone",
+      "asal",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/substrate_registry_update.md",
+    "title": "2026-04-21 Substrate Registry Update",
+    "summary": "Create a unified registry for artificial life substrates as outlined in Phase 1 tasks. The goal is to move away from hardcoding `ReactionDiffusion` and allow dynamic loading of var…",
+    "tags": [
+      "asal",
+      "gemma",
+      "nca",
+      "lenia"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/2026-04-21/validation_rounds_summary.md",
+    "title": "2026-04-21 Validation Rounds Summary",
+    "summary": "Record the validation work completed today after the initial repository cleanup.",
+    "tags": [
+      "evolution",
+      "clone",
+      "asal",
+      "git",
+      "lora"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/READ_WORK_LOG.md",
+    "title": "How To Update Project Work Logs",
+    "summary": "This directory is the project-level work-log center for `alife-platform`. Use it as the default convention when adding or updating future project notes.",
+    "tags": [
+      "clone",
+      "asal",
+      "git"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/codex_log.md",
+    "title": "Codex 工作整理",
+    "summary": "截至 `2026-04-22`，這個 repo 的工作日誌可以分成兩段：",
+    "tags": [
+      "clone",
+      "asal",
+      "nca",
+      "lenia",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "log/gemini_log.md",
+    "title": "Gemini Agent Session Log: Handover Summary / Gemini 代理會話日誌：交接總結",
+    "summary": "The primary objective of this session was to advance the `alife-platform` project by addressing the identified gaps in its Phase 0 foundational architecture and integrating real al…",
+    "tags": [
+      "clone",
+      "asal",
+      "git",
+      "openclip"
+    ],
+    "source": "platform"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-13/latest_progress_update.md",
+    "title": "2026-04-13 Latest Progress Update",
+    "summary": "Read prior work logs without modifying them, then consolidate the current known",
+    "tags": [
+      "cuda",
+      "gpu",
+      "jetson",
+      "json",
+      "model",
+      "openclip",
+      "runtime",
+      "summary",
+      "warning",
+      "wrapper"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-13/previous_work_summary.md",
+    "title": "2026-04-13 Previous Work Summary",
+    "summary": "Summarize the key work already completed before today so the current ASAL",
+    "tags": [
+      "cuda",
+      "gpu",
+      "jetson",
+      "json",
+      "model",
+      "openclip",
+      "power",
+      "runtime",
+      "summary",
+      "warning",
+      "wrapper"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-03/aggressive.md",
+    "title": "2026-04-03 aggressive",
+    "summary": "› 系統出現 system throttled due to over-current",
+    "tags": [
+      "gpu",
+      "jetson",
+      "model",
+      "openclip",
+      "power"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-03/local_model.md",
+    "title": "2026-04-03 local model",
+    "summary": "• 本機目前快取到的是這個模型：",
+    "tags": [
+      "model"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-03/warning_fix_and_python_wrapper.md",
+    "title": "2026-04-03 Python Wrapper And Warning Fix",
+    "summary": "Restore the original plain command style:",
+    "tags": [
+      "cuda",
+      "openclip",
+      "warning",
+      "wrapper"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-02/json_runtime_field_update.md",
+    "title": "2026-04-02 Summary JSON Runtime Field Update",
+    "summary": "Record per-run wall-clock duration directly inside each generated `summary.json`.",
+    "tags": [
+      "json",
+      "runtime",
+      "summary"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-01/jetson_env_progress.md",
+    "title": "2026-04-01 Jetson Environment Progress Log",
+    "summary": "Goal:",
+    "tags": [
+      "cuda",
+      "gpu",
+      "jetson",
+      "json",
+      "model",
+      "openclip",
+      "runtime",
+      "summary",
+      "warning",
+      "wrapper"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-01/jetson_gpu_runtime_recovery.md",
+    "title": "2026-04-01 Jetson GPU Runtime Recovery Checklist",
+    "summary": "Resolve the remaining system-level Jetson GPU runtime failure after Python package repair.",
+    "tags": [
+      "cuda",
+      "gpu",
+      "jetson",
+      "openclip",
+      "runtime"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/2026-04-01/jetson_recovery_checklist.md",
+    "title": "2026-04-01 Jetson Recovery Checklist",
+    "summary": "Restore a usable Jetson Python/CUDA environment for ASAL on:",
+    "tags": [
+      "cuda",
+      "gpu",
+      "jetson",
+      "json",
+      "model",
+      "openclip",
+      "runtime",
+      "summary",
+      "warning"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "research/asal_engine/history/log/READ_WORK_LOG.md",
+    "title": "How To Update Work Logs",
+    "summary": "This file records the working rules for updating entries under `log/`.",
+    "tags": [
+      "jetson",
+      "runtime",
+      "summary"
+    ],
+    "source": "asal_history"
+  },
+  {
+    "path": "log/2026-10-03/yaying_clone_consent_ingest_voice_dataset.md",
+    "title": "雅英 DigiClone：同意、擷取、聲音資料集 / 雅英 DigiClone: consent, ingest, voice dataset",
+    "summary": "Consent recorded; 8/8 videos ingested; anchor-seeded WavLM selection 11 segments 52.9 s; voice and motion profiles measured.",
+    "tags": [
+      "digiclone",
+      "voice",
+      "consent",
+      "dataset"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-10-03/yaying_clone_tts_clips_integration.md",
+    "title": "雅英：聲音克隆量測、設定檔切換、動作片段 / 雅英: voice-clone eval, profile switch, motion clips",
+    "summary": "F5 beats Meijia/Sandy on ECAPA similarity (0.459 vs 0.342/0.386) but p50 38.7 s latency and lower UTMOS; default stays digiclone, 雅英 selectable; ArcFace-guarded LivePortrait clips.",
+    "tags": [
+      "digiclone",
+      "tts",
+      "voice-clone",
+      "avatar",
+      "plan40"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-10-03/yaying_demo_v2_original_footage.md",
+    "title": "雅英 demo v2：退件 LivePortrait、原影片＋克隆聲音 / 雅英 demo v2: LivePortrait rejected, original footage + clone voice",
+    "summary": "LivePortrait clips rejected by Lex and archived; manifest restored. Forward-only RIFE A2 (zero seams, ArcFace min 0.968); mouth-only MuseTalk B 237/237 gate PASS (ArcFace min 0.9011, SSIM outside min 0.99999).",
+    "tags": [
+      "digiclone",
+      "avatar",
+      "lipsync",
+      "rife",
+      "musetalk",
+      "plan40"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-10-03/yaying_v3_v6_generative.md",
+    "title": "雅英 demo v3–v5 退件與 v6 生成式路線 / 雅英 demo v3–v5 rejections and the v6 generative route",
+    "summary": "v3/v4/v5 rejected by Lex; v6 generative route on M1 MPS. EMV3 chained drifted (ArcFace min 0.348); EMV3 anchored 45-frame at 352x528 min 0.695-0.711; Wan2.2-TI2V-5B min 0.307 (rejected; export_to_video uint8 bug fixed); EMV3 native 464x688 21-frame double-anchored window PASS min 0.891 / median 0.939; 14:20 Mac outage from concurrent heavy models. Full anchored result (10-05): variant B (f0/f10 anchors) yaying_v6_emv3_anchB.mp4 ArcFace min 0.8547 / median 0.9525, 433/435 >=0.88; head sweep of ping-pong variant A removed; lip sync weak (LSE-C 0.41); LatentSync blocked by memory, MuseTalk pass rejected (identity drop).",
+    "tags": [
+      "digiclone",
+      "avatar",
+      "echomimic",
+      "wan22",
+      "arcface",
+      "plan40"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-11-23/mac_jetson_full_sync_result.md",
+    "title": "Mac↔Jetson 全量雙向同步完成 / Mac↔Jetson full bidirectional sync complete",
+    "summary": "ZH：7 個資料夾（共 35,357 檔）雙向同步完成，sha256 全部一致；耗時 2h06m03s；腳本 DIFF 為排序差異，已用 LC_ALL=C 重驗。EN: 7 folders (35,357 files) synced both ways, all sha256 identical; 2h06m03s; script DIFFs were sort-order artifacts, re-verified with LC_ALL=C.",
+    "tags": [
+      "sync",
+      "mac",
+      "jetson",
+      "sha256"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-11-26/mac_jetson_bidirectional_sync.md",
+    "title": "Mac↔Jetson 雙向全量同步 / Mac↔Jetson bidirectional full-project sync",
+    "summary": "ZH：全專案雙向同步完成。Mac→Jetson 149,136 檔、69.770 GiB、1h04m31s、結束碼 0；Jetson→Mac 獨有 0.992 GiB／46 秒，另 209 個較新檔內容相同、1 秒更新時間戳；sha256 MATCH 229,121 + 目錄符號連結 28，DIFF 2（有意保留的 chroma），類型不符 12，無缺檔；未刪檔、未提交。EN: Full-project bidirectional sync complete. Mac→Jetson 149,136 files, 69.770 GiB, 1h04m31s, rc 0; Jetson→Mac 0.992 GiB Jetson-only in 46s plus 209 newer identical files in 1s; sha256 MATCH 229,121 + 28 directory symlinks, DIFF 2 (chroma left untouched), 12 type mismatches, no missing files; no deletes, no commit.",
+    "tags": [
+      "sync",
+      "mac",
+      "jetson",
+      "sha256"
+    ],
+    "source": "platform_log"
+  },
+  {
+    "path": "log/2026-11-26/alife_recent_research_summary.md",
+    "title": "ALife 近期研究整理 / ALife recent research summary",
+    "source": "platform_log",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "written_at": "2026-11-26 15:05 Asia/Taipei",
+    "summary": "ZH：唯讀整理 11-15 至 11-26 的 ALife 近期研究（來源皆為檔案路徑）：細胞 run 20261123_0516 保存閘門 PASS 但嚴格原文 M4 不通過（最大體積偏差 0.924745、最大位點偏移 0.462373）；Plan 46–48 世界規格（1,347 行）與 Codex 的 Plan 49 草案（613 行）；文獻庫 181 筆（34 份新 PDF、797 頁）；Codex↔Andreeva 的 A–H、D1 兩 profile、預算凍結、體細胞基因治療移 D3 共識；Gemini T0001 尚未送達；4 組程式缺陷未修；等 Lex 決定 Q1–Q6、F1–F16（Plan 49 併為 U01–U19）；11-26 同步 sha256 MATCH 229,121。未改程式、未跑模擬、未 commit。 EN: Read-only consolidation of recent ALife research, 11-15 to 11-26 (every number sourced to a file path): cell run 20261123_0516 recorded gates PASS but strict original-wording M4 fails (max volume deviation 0.924745, max site offset 0.462373); Plans 46–48 world specification (1,347 lines) and Codex's Plan 49 draft (613 lines); literature library of 181 entries (34 new PDFs, 797 pages); Codex↔Andreeva agreements on A–H, two D1 profiles, frozen budgets, somatic gene therapy moved to D3; Gemini T0001 not yet delivered; 4 groups of code defects unfixed; Q1–Q6 and F1–F16 awaiting Lex (merged into U01–U19 by Plan 49); 11-26 sync sha256 MATCH 229,121. No code change, no simulation, no commit.",
+    "tags": [
+      "research-summary",
+      "cell-sim",
+      "world-spec",
+      "plan49",
+      "collaboration",
+      "sync"
+    ]
+  }
+]

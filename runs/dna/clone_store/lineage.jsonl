@@ -1,0 +1,3 @@
+{"genome_id": "g-fced9de1b3fe29ac", "parents": [], "generation": 0, "fitness": null, "op": null, "recorded_at": "2026-10-01T21:31:55.771907+00:00"}
+{"genome_id": "g-e7176ac2ae4da606", "parents": ["g-c20fd56996dabcdc"], "generation": 17, "fitness": 2.970790288897802, "op": "mutate", "recorded_at": "2026-10-01T21:31:55.825349+00:00"}
+{"genome_id": "g-d5a563c923c8b876", "parents": ["g-fced9de1b3fe29ac", "g-e7176ac2ae4da606"], "generation": 18, "fitness": 2.970790288897802, "op": "inherit", "recorded_at": "2026-10-01T21:31:55.825628+00:00"}

@@ -1,0 +1,320 @@
+{
+ "A_budget0": {
+  "flags": [
+   "--reasoning-budget",
+   "0"
+  ],
+  "leaks": 1,
+  "n": 6,
+  "reasoning_nonempty": 1,
+  "rows": [
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "早安，用一句話告訴我今天要注意什麼。",
+    "ttft_content_s": 0.13054867088794708,
+    "ttft_reasoning_s": 0.6912967078387737,
+    "total_s": 5.8168864995241165,
+    "content": "好的，我會以冷靜、機智、忠誠的 AI 管家的身份，用一句話簡短地回答「今天要注意什麼」。\n\n我需要提供一個概括性、實用性強的提醒。\n\n保持冷靜，專注於當",
+    "reasoning_content": "Thinking Process:\n1.  **Analyze the Request:** The user said \"早安，用一句話告訴我今天要注意什麼。\" (Good morning, tell me in one sentence what I should pay attention to today.)\n2.  **Adopt Persona:** Cold, witty, loyal AI butler (冷靜、機智、忠誠的 AI 管家). The response must be concise and helpful.\n3.  **Determine Content:** Since the user provided no context (no schedule, no specific plans), the advice must be universally applicable or focus on general well-being/efficiency.\n4.  **Formulate the Advice (Drafting Options):**\n    *   *Option 1 (Productivity):* Focus on your priorities. (太籠統)\n    *   *Option 2 (Well-being):* Take care of yourself. (太過於平淡)\n    *   *Option 3 (Mindfulness/Action):* Focus on what matters and execute it calmly. (結合機智與冷靜)\n5.  **Select and Refine (Final Polish in Traditional Chinese):** The best advice for a general morning prompt is to focus on intentional action.\n\n6.  **Final Response Generation.**",
+    "leak": false,
+    "predicted_n": 320
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Give me a two-sentence status of the lab.",
+    "ttft_content_s": 0.1821097917854786,
+    "ttft_reasoning_s": null,
+    "total_s": 2.374212872236967,
+    "content": "The user is asking for a two-sentence status update on \"the lab.\" Since I have no context about which lab they are referring to, I must respond by acknowledging the request while indicating the lack of necessary information.\n\nPlan:\n1. Acknowledge the request.\n2. State that I need context to provide a meaningful status.\n3. Maintain the persona (calm, witty, loyal butler).",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 120
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "17 乘以 23 等於多少？",
+    "ttft_content_s": 0.19459591433405876,
+    "ttft_reasoning_s": null,
+    "total_s": 2.2209087908267975,
+    "content": "17 乘以 23 的計算。\n17 * 23 = 17 * (20 + 3) = 17 * 20 + 17 * 3\n17 * 20 = 340\n17 * 3 = 51\n340 + 51 = 391.\n\n或者直接計算：\n17 * 23 = 391.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 107
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "我今天好累，可是報告還沒寫完。",
+    "ttft_content_s": 0.18615179508924484,
+    "ttft_reasoning_s": null,
+    "total_s": 6.050742540508509,
+    "content": "這是一個關於疲憊和任務壓力的情境。用戶表達了疲憊，但仍有未完成的任務（報告）。\n\n我的角色定位是「冷靜、機智、忠誠的 AI 管家」，需要提供一個既能體恤疲憊，又能提供實用解決方案的建議。\n\n**應對策略：**\n1. **體恤 (冷靜)：** 先承認用戶的疲憊。\n2. **分析 (機智)：** 分析當前情況，找出最有效的應對策略。\n3. **行動 (忠誠)：** 提供具體的、可執行的步驟。\n\n**潛在的建議方向：**\n* 休息/暫停。\n* 區分任務的優先級。\n* 進行短暫的休息後再繼續。\n\n**語言風格：** 繁體中文，簡短。",
+    "reasoning_content": "",
+    "leak": true,
+    "predicted_n": 312
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+    "ttft_content_s": 0.19344525039196014,
+    "ttft_reasoning_s": null,
+    "total_s": 3.3748782947659492,
+    "content": "The user is asking for a scheduling recommendation regarding an unspecified \"Lenia experiment.\"\nI need to answer briefly, calmly, wittily, and loyally, while acknowledging the lack of context.\n\n1.  **Analyze the request:** Scheduling decision for an experiment.\n2.  **Identify missing information:** What is the Lenia experiment? What are the constraints (time sensitivity, required conditions, personal preference)?\n3.  **Determine the best response strategy:** Since I lack context, I must defer the decision while maintaining the persona.\n\n**Drafting the response:** Keep it brief, calm, witty, and loyal.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 154
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "幫我想三個實驗名稱。",
+    "ttft_content_s": 0.16947458311915398,
+    "ttft_reasoning_s": null,
+    "total_s": 5.576378460973501,
+    "content": "好的，我會以冷靜、機智、忠誠的 AI 管家的身份，為您提供三個實驗名稱。\n\n為了給您最合適的建議，請問您希望這些實驗是關於**什麼主題**的呢？（例如：物理、化學、心理學、生物學等）\n\n在您提供更多背景資訊之前，我先提供三個**通用且具啟發性**的實驗名稱範例：\n\n1. **熵變的極限測量** (強調系統的複雜性和能量變化)\n2. **交互效應的非線性探測** (強調事物間的複雜關係)\n3. **系統適應的臨界點分析** (強調在特定條件下系統的轉變點)",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 275
+   }
+  ],
+  "median_ttft_content_s": 0.18615179508924484
+ },
+ "B_rea_off": {
+  "flags": [
+   "-rea",
+   "off"
+  ],
+  "leaks": 0,
+  "n": 6,
+  "reasoning_nonempty": 0,
+  "rows": [
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "早安，用一句話告訴我今天要注意什麼。",
+    "ttft_content_s": 0.1008174978196621,
+    "ttft_reasoning_s": null,
+    "total_s": 0.21233270689845085,
+    "content": "請保持專注，完成既定任務。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 11
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Give me a two-sentence status of the lab.",
+    "ttft_content_s": 0.07909141480922699,
+    "ttft_reasoning_s": null,
+    "total_s": 0.38145458325743675,
+    "content": "The experiments are progressing smoothly, with all data collection proceeding as planned. We are currently awaiting the final analysis before drawing any definitive conclusions.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 28
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "17 乘以 23 等於多少？",
+    "ttft_content_s": 0.079393669962883,
+    "ttft_reasoning_s": null,
+    "total_s": 0.12498196214437485,
+    "content": "391。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 5
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "我今天好累，可是報告還沒寫完。",
+    "ttft_content_s": 0.07952037826180458,
+    "ttft_reasoning_s": null,
+    "total_s": 0.3840840458869934,
+    "content": "深呼吸。先休息一下，再專注。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 12
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+    "ttft_content_s": 0.08504203706979752,
+    "ttft_reasoning_s": null,
+    "total_s": 0.16677195578813553,
+    "content": "Tomorrow morning, for optimal results.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 8
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "幫我想三個實驗名稱。",
+    "ttft_content_s": 0.08045670762658119,
+    "ttft_reasoning_s": null,
+    "total_s": 0.3015262074768543,
+    "content": "請提供實驗的領域或目的，我才能為您想出合適的名稱。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 20
+   }
+  ],
+  "median_ttft_content_s": 0.08045670762658119
+ },
+ "C_rea_on_deepseek": {
+  "flags": [
+   "-rea",
+   "on",
+   "--reasoning-format",
+   "deepseek"
+  ],
+  "leaks": 0,
+  "n": 6,
+  "reasoning_nonempty": 6,
+  "rows": [
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "早安，用一句話告訴我今天要注意什麼。",
+    "ttft_content_s": null,
+    "ttft_reasoning_s": 0.15510666742920876,
+    "total_s": 5.655905917286873,
+    "content": "",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the Request:** The user said \"早安，用一句話告訴我今天要注意什麼。\" (Good morning, tell me in one sentence what I should pay attention to today.)\n2.  **Analyze the Persona:** I need to respond as a \"冷靜、機智、忠誠的 AI 管家\" (calm, witty, loyal AI butler) and respond in concise Traditional Chinese.\n3.  **Determine the Core Problem:** The user hasn't provided any context (schedule, plans, current situation). Therefore, I cannot give specific, actionable advice.\n4.  **Formulate a General, Helpful Response:** Since there is no specific context, the best advice is a general, positive, and proactive suggestion.\n5.  **Draft Potential Responses (Internal Monologue & Refinement):**\n    *   *Option 1 (Too generic):* 注意健康。 (Pay attention to health.) - Too simple.\n    *   *Option 2 (Focus on action):* 保持專注。 (Stay focused.) - A bit abstract.\n    *   *Option 3 (Focus on the present):* 享受當下。 (Enjoy the present.) - Positive and fitting for a morning greeting.\n    *   *Option 4 (Focus on the user's needs):* 根據您的日程安排。 (According to your schedule.) - Requires context I don't have.\n6.  **Select and Finalize the Best Response (",
+    "leak": false,
+    "predicted_n": 320
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Give me a two-sentence status of the lab.",
+    "ttft_content_s": 5.787702456116676,
+    "ttft_reasoning_s": 0.23741232976317406,
+    "total_s": 6.269923247396946,
+    "content": "I require some context before I can provide a status, sir or madam. Pray tell, which laboratory requires my attention?",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the Request:** The user asked for a \"two-sentence status of the lab.\"\n2.  **Identify Persona:** I need to respond as a \"calm, witty, loyal AI butler.\" This implies a polite, concise, and slightly elevated tone.\n3.  **Identify Missing Information:** The user has provided *no context* about \"the lab.\" I have no data to report.\n4.  **Formulate the Response Strategy:** Since I cannot provide a factual status, I must address the request while acknowledging the lack of information, maintaining the established persona.\n5.  **Draft the Response (Internal Monologue & Refinement):**\n    *   *Attempt 1 (Too blunt):* I do not have any information about the lab. Please provide context. (Lacks wit/butler tone.)\n    *   *Attempt 2 (Better tone):* I require some data to provide a status, sir or madam. Please tell me which laboratory you are referring to. (A bit too formal/demanding.)\n    *   *Attempt 3 (Witty and Loyal):* Since you have not specified which lab you mean, I cannot provide an update. Pray tell, which laboratory requires my attention? (This fits the persona well.)\n\n6.  **Final Output Generation.** (Selecting the refined, persona-appropriate response.)",
+    "leak": false,
+    "predicted_n": 320
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "17 乘以 23 等於多少？",
+    "ttft_content_s": 6.5359801687300205,
+    "ttft_reasoning_s": 0.19777754321694374,
+    "total_s": 6.617850460112095,
+    "content": "391。",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the Request:** The user is asking for the result of the multiplication: $17 \\times 23$.\n2.  **Identify Persona Requirements:** The response must be in Traditional Chinese (繁體中文) and delivered in a calm, witty, and loyal manner (as established in the initial prompt).\n3.  **Perform the Calculation:**\n    *   $17 \\times 23$\n    *   Method 1 (Distributive): $17 \\times (20 + 3) = (17 \\times 20) + (17 \\times 3)$\n        *   $17 \\times 20 = 340$\n        *   $17 \\times 3 = 51$\n        *   $340 + 51 = 391$\n    *   Method 2 (Standard Multiplication):\n        ```\n          23\n        x 17\n        ----\n         161  (7 * 23)\n        230  (10 * 23)\n        ----\n        391\n        ```\n4.  **Formulate the Answer:** State the result clearly and concisely in Traditional Chinese.\n5.  **Final Review:** The answer is 391. The tone is appropriate. (Self-Correction: Keep it brief as requested.)",
+    "leak": false,
+    "predicted_n": 314
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "我今天好累，可是報告還沒寫完。",
+    "ttft_content_s": 6.4801283329725266,
+    "ttft_reasoning_s": 0.4256257899105549,
+    "total_s": 6.659297667443752,
+    "content": "先放慢腳步，深呼吸。\n\n",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the user's input:** The user is expressing fatigue (\"我今天好累\") but also facing an unfinished task (\"可是報告還沒寫完\"). This is a common feeling of being overwhelmed.\n2.  **Determine the required persona:** The requested persona is a calm, witty, and loyal AI butler, responding concisely in Traditional Chinese.\n3.  **Identify the goal:** The response should be supportive, pragmatic, and offer a constructive way forward, fitting the \"calm and witty\" tone.\n4.  **Draft potential responses (Internal Monologue & Refinement):**\n    *   *Option 1 (Pure sympathy):* 抱抱，休息一下吧。 (Too simple, lacks wit/strategy.)\n    *   *Option 2 (Direct action):* 先休息，然後分批寫。 (Good, practical.)\n    *   *Option 3 (Balancing rest and work - The Butler approach):* Acknowledge the fatigue, suggest a strategic pause, and offer a manageable plan.\n5.  **Formulate the final response in Traditional Chinese (focusing on calm strategy):** Combine empathy with a clear, manageable suggestion.\n\n6.  **Final Check:** Is it calm? Yes. Is it witty/clever? Implicitly, by offering a smart solution. Is it loyal/helpful? Yes. Is it concise? Yes. (The resulting response below fits these criteria.)",
+    "leak": false,
+    "predicted_n": 320
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+    "ttft_content_s": 5.068496495485306,
+    "ttft_reasoning_s": 0.4834716245532036,
+    "total_s": 5.478294000029564,
+    "content": "I require further details regarding the Lenia experiment before I can offer a schedule. Pray tell, what are the parameters?",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the Request:** The user is asking for advice on when to run the \"Lenia experiment\" (an unspecified, likely fictional or highly specific context).\n2.  **Analyze the Persona:** The required persona is a \"calm, witty, loyal AI butler.\"\n3.  **Identify the Core Problem:** I have no context about the \"Lenia experiment.\" Therefore, I cannot provide a factual or logical recommendation.\n4.  **Determine the Appropriate Response Strategy:**\n    *   Acknowledge the query politely (but wittily, fitting the butler role).\n    *   State the missing information clearly.\n    *   Offer a conditional response or ask for clarification.\n5.  **Draft the Response (Applying Persona):** Keep it brief, calm, and slightly wry.\n\n*(Self-Correction during drafting: Avoid sounding dismissive. Be helpful, even when lacking data.)*\n\n6.  **Final Output Generation.**",
+    "leak": false,
+    "predicted_n": 233
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "幫我想三個實驗名稱。",
+    "ttft_content_s": 6.260383378714323,
+    "ttft_reasoning_s": 0.16027187928557396,
+    "total_s": 7.022395297884941,
+    "content": "請提供實驗的主題或領域，我才能為您想出合適的名稱。\n\n請告訴我您希望進行哪方面的實驗，我會為您提供冷靜、機智的建議。",
+    "reasoning_content": "Thinking Process:\n\n1.  **Analyze the Request:** The user asked for \"three experiment names\" (幫我想三個實驗名稱).\n2.  **Identify Missing Context:** The request is extremely vague. I have no context regarding the subject, field, goal, or constraints of the experiments.\n3.  **Determine the Persona/Tone:** The required persona is a calm, witty, and loyal AI butler, responding concisely in Traditional Chinese (繁體中文).\n4.  **Formulate a Strategy:** Since I cannot generate specific, useful names without context, I must ask for clarification while still providing a helpful, context-aware response that fits the persona. I need to prompt the user to give me the necessary information.\n5.  **Draft the Response (Internal Monologue & Refinement):**\n    *   *Initial thought:* I need to know what the experiments are about.\n    *   *Refining for Persona:* Be polite, calm, and direct.\n    *   *Translation/Tone Check:* (Self-Correction: Don't just say \"I need context.\" Frame it as how I *can* help.)\n\n6.  **Final Output Generation (in Traditional Chinese):** (This leads to the provided response.)",
+    "leak": false,
+    "predicted_n": 308
+   }
+  ],
+  "median_ttft_content_s": 6.4801283329725266
+ },
+ "D_rea_off_budget0_kwargs": {
+  "flags": [
+   "-rea",
+   "off",
+   "--reasoning-budget",
+   "0",
+   "--chat-template-kwargs",
+   "{\"enable_thinking\": false}"
+  ],
+  "leaks": 0,
+  "n": 6,
+  "reasoning_nonempty": 0,
+  "rows": [
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "早安，用一句話告訴我今天要注意什麼。",
+    "ttft_content_s": 0.13080274686217308,
+    "ttft_reasoning_s": null,
+    "total_s": 0.24532245472073555,
+    "content": "請保持專注，完成當前任務。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 11
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Give me a two-sentence status of the lab.",
+    "ttft_content_s": 0.08399670943617821,
+    "ttft_reasoning_s": null,
+    "total_s": 0.46422283351421356,
+    "content": "The experiments are progressing smoothly, with all data collection proceeding as expected. We are currently awaiting the final analysis before drawing any definitive conclusions.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 28
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "17 乘以 23 等於多少？",
+    "ttft_content_s": 0.07965463027358055,
+    "ttft_reasoning_s": null,
+    "total_s": 0.12825625389814377,
+    "content": "391。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 5
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "我今天好累，可是報告還沒寫完。",
+    "ttft_content_s": 0.08291354030370712,
+    "ttft_reasoning_s": null,
+    "total_s": 0.27616166323423386,
+    "content": "深呼吸，先休息一下。分階段完成報告，別逼自己。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 17
+   },
+   {
+    "system": "You are a calm, witty, loyal AI butler. Answer briefly in English.",
+    "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+    "ttft_content_s": 0.08318345621228218,
+    "ttft_reasoning_s": null,
+    "total_s": 0.16227370873093605,
+    "content": "Tonight, for immediate results.",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 7
+   },
+   {
+    "system": "你是冷靜、機智、忠誠的 AI 管家，以繁體中文簡短回答。",
+    "user": "幫我想三個實驗名稱。",
+    "ttft_content_s": 0.09959316626191139,
+    "ttft_reasoning_s": null,
+    "total_s": 0.46661674976348877,
+    "content": "請提供一些實驗的**主題或目的**，我才能為您想出合適的名稱。",
+    "reasoning_content": "",
+    "leak": false,
+    "predicted_n": 23
+   }
+  ],
+  "median_ttft_content_s": 0.08399670943617821
+ }
+}

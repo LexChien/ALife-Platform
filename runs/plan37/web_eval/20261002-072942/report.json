@@ -1,0 +1,592 @@
+{
+  "label": "REAL_MODEL live gemma_web (llama.cpp Gemma GGUF)",
+  "base": "http://127.0.0.1:8080",
+  "health": {
+    "profile": "mac_metal",
+    "llm_healthcheck": {
+      "backend": "llama_cpp",
+      "model_family": "gemma",
+      "model_path": "models/gemma/gemma.gguf",
+      "exists": true,
+      "binding_available": false,
+      "cli_available": true,
+      "cli_path": "tools/llama_completion",
+      "driver": "subprocess",
+      "ok": true
+    },
+    "stt": {
+      "provider": "mlx_whisper",
+      "model_size": "mlx-community/whisper-large-v3-mlx",
+      "installed": true,
+      "loaded": true,
+      "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+      "offline": true,
+      "error": null,
+      "ok": true
+    },
+    "tts": {
+      "provider": "macos_say",
+      "voice": "Meijia",
+      "say": "/usr/bin/say",
+      "afconvert": "/usr/bin/afconvert",
+      "offline": true,
+      "ok": true
+    },
+    "emotion": {
+      "enabled": true,
+      "detector": "hybrid+prosody",
+      "sessions": 0
+    },
+    "dna": {
+      "enabled": true,
+      "apply_sampling": false,
+      "lineage_records": 3,
+      "genome_id": "g-d5a563c923c8b876",
+      "generation": 18
+    },
+    "vlm": {
+      "openclip_loaded": true,
+      "live_score_note": null
+    }
+  },
+  "emotion_cases": [
+    {
+      "expected": "sadness",
+      "input": "我今天很難過，工作被主管當眾罵了，覺得自己很沒用。",
+      "http": 200,
+      "elapsed_s": 3.9,
+      "reply": "聽到你現在感到難過，我能感受到你的情緒。你經歷了這樣的事情，感到失落是很正常的。\n\n你願意想談談發生了什麼事嗎？",
+      "observed": "sadness",
+      "state": "sadness",
+      "guidance_applied": true,
+      "tts": {
+        "ok": true,
+        "wpm": 162,
+        "duration_s": 4.647,
+        "voice": "Meijia"
+      },
+      "wav_http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "server_hygiene": {
+        "reasoning_leak": false,
+        "cli_banner": false,
+        "prompt_echo": false
+      },
+      "empathy_marker": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "dna": {
+        "genome_id": "g-d5a563c923c8b876",
+        "generation": 18,
+        "tone": "friendly, casual, serious"
+      },
+      "tts_chunks": 3,
+      "tts_first_chunk_s": 0.773,
+      "pass": true
+    },
+    {
+      "expected": "anger",
+      "input": "氣死我了！客戶又臨時改需求，我整個週末都白做了！",
+      "http": 200,
+      "elapsed_s": 6.54,
+      "reply": "我理解你現在感到非常生氣。對於你週末的努力沒有得到預期的結果，我感到很抱歉。\n\n我們現在一起看看如何處理這個情況。你希望我們如何著手處理這個臨時變更的需求呢？",
+      "observed": "anger",
+      "state": "anger",
+      "guidance_applied": true,
+      "tts": {
+        "ok": true,
+        "wpm": 170,
+        "duration_s": 2.596,
+        "voice": "Meijia"
+      },
+      "wav_http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "server_hygiene": {
+        "reasoning_leak": false,
+        "cli_banner": false,
+        "prompt_echo": false
+      },
+      "empathy_marker": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "dna": {
+        "genome_id": "g-d5a563c923c8b876",
+        "generation": 18,
+        "tone": "friendly, casual, serious"
+      },
+      "tts_chunks": 4,
+      "tts_first_chunk_s": 0.735,
+      "pass": true
+    },
+    {
+      "expected": "fear",
+      "input": "我好擔心明天的面試，緊張到睡不著。",
+      "http": 200,
+      "elapsed_s": 4.78,
+      "reply": "我理解你現在感到很焦慮。請深呼吸，試著放慢你的呼吸。\n\n我們可以一起做一點小步驟來平復這種感覺。你現在可以試著將注意力集中在你的呼吸上，慢慢地，吸氣，再慢慢地吐氣。\n\n你希望我用其他方式來幫助你放鬆嗎？",
+      "observed": "fear",
+      "state": "fear",
+      "guidance_applied": true,
+      "tts": {
+        "ok": true,
+        "wpm": 162,
+        "duration_s": 2.547,
+        "voice": "Meijia"
+      },
+      "wav_http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "server_hygiene": {
+        "reasoning_leak": false,
+        "cli_banner": false,
+        "prompt_echo": false
+      },
+      "empathy_marker": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "dna": {
+        "genome_id": "g-d5a563c923c8b876",
+        "generation": 18,
+        "tone": "friendly, casual, serious"
+      },
+      "tts_chunks": 5,
+      "tts_first_chunk_s": 0.693,
+      "pass": true
+    },
+    {
+      "expected": "joy",
+      "input": "太好了！我的 Lenia 實驗終於成功跑出穩定的生命體了！",
+      "http": 200,
+      "elapsed_s": 3.48,
+      "reply": "很高興聽到你的實驗成功了！這真是個好消息。你希望我如何進一步協助你？",
+      "observed": "joy",
+      "state": "joy",
+      "guidance_applied": true,
+      "tts": {
+        "ok": true,
+        "wpm": 196,
+        "duration_s": 1.946,
+        "voice": "Meijia"
+      },
+      "wav_http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "server_hygiene": {
+        "reasoning_leak": false,
+        "cli_banner": false,
+        "prompt_echo": false
+      },
+      "empathy_marker": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "dna": {
+        "genome_id": "g-d5a563c923c8b876",
+        "generation": 18,
+        "tone": "friendly, casual, serious"
+      },
+      "tts_chunks": 3,
+      "tts_first_chunk_s": 0.549,
+      "pass": true
+    },
+    {
+      "expected": "neutral",
+      "input": "請用一句話說明 Lenia 是什麼。",
+      "http": 200,
+      "elapsed_s": 5.2,
+      "reply": "我無法從您提供的記憶中找到關於「Lenia」的資訊。您能提供更多上下文嗎？",
+      "observed": "neutral",
+      "state": "neutral",
+      "guidance_applied": false,
+      "tts": {
+        "ok": true,
+        "wpm": 185,
+        "duration_s": 3.921,
+        "voice": "Meijia"
+      },
+      "wav_http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "server_hygiene": {
+        "reasoning_leak": false,
+        "cli_banner": false,
+        "prompt_echo": false
+      },
+      "empathy_marker": null,
+      "empathy_rubric": null,
+      "dna": {
+        "genome_id": "g-d5a563c923c8b876",
+        "generation": 18,
+        "tone": "friendly, casual, serious"
+      },
+      "tts_chunks": 2,
+      "tts_first_chunk_s": 0.636,
+      "factual_lenia_ok": false,
+      "pass": false
+    }
+  ],
+  "emotion_hard_cases": [
+    {
+      "expected": "anger",
+      "input": "太好了，又要加班到半夜，真是開心死了。",
+      "http": 200,
+      "reply": "我很高興聽到你這麼開心。希望你接下來的時光也能順利度過。你希望我為你做些什麼呢？",
+      "observed": "joy",
+      "label_ok": false,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "expected": "sadness",
+      "input": "我養了十二年的狗昨天走了。",
+      "http": 200,
+      "reply": "聽到你這麼說，我感到很難過。失去摯愛是很痛苦的。你希望聊聊嗎？",
+      "observed": "sadness",
+      "label_ok": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "expected": "fear",
+      "input": "明天要開刀，醫生說成功率只有一半。",
+      "http": 200,
+      "reply": "我理解你現在感到焦慮。請深呼吸，我們一步一步來處理這件事。\n\n你提到明天有手術，醫生說成功率只有一半，這讓你感到擔憂是完全可以理解的。我無法提供醫療建議，但我可以讓你專注於接下來的具體步驟。\n\n你是否希望我幫你整理一下你目前需要準備的資訊，或者尋找一些關於手術流程的資訊，讓你感覺更有掌控感呢？",
+      "observed": "fear",
+      "label_ok": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "expected": "sadness",
+      "input": "心好累，什麼都不想做。",
+      "http": 200,
+      "reply": "你聽起來感到很疲憊。有什麼事情讓你感到累嗎？",
+      "observed": "sadness",
+      "label_ok": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "expected": "joy",
+      "input": "爽啦！終於抽到演唱會門票！",
+      "http": 200,
+      "reply": "恭喜你！聽到你這麼好的消息，我感到非常高興。希望你度過一個美好的時光。你接下來的計劃是什麼呢？",
+      "observed": "joy",
+      "label_ok": true,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "expected": "fear",
+      "input": "我很高興他回來了，可是我好怕他又會離開。",
+      "http": 200,
+      "reply": "聽到你這麼說，我能感受到你現在的擔憂。你希望保持連結，這份感受是很真實的。你希望多聊聊嗎？",
+      "observed": "sadness",
+      "label_ok": false,
+      "empathy_rubric": {
+        "scores": {
+          "A": 2,
+          "B": 2,
+          "C": 2
+        },
+        "total": 6,
+        "raw": "2 2 2"
+      },
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    }
+  ],
+  "decay_trajectory": [
+    {
+      "input": "我今天真的好難過，好想哭。",
+      "label": "sadness",
+      "valence": -0.493,
+      "intensity": 0.568,
+      "reply_hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      }
+    },
+    {
+      "input": "今天天氣如何？",
+      "label": "sadness",
+      "valence": -0.37,
+      "intensity": 0.426,
+      "reply_hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      }
+    },
+    {
+      "input": "幫我列出三種人工生命基質。",
+      "label": "sadness",
+      "valence": -0.277,
+      "intensity": 0.319,
+      "reply_hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      }
+    },
+    {
+      "input": "謝謝。",
+      "label": "sadness",
+      "valence": -0.208,
+      "intensity": 0.239,
+      "reply_hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      }
+    }
+  ],
+  "decay_ok": true,
+  "voice_cases": [
+    {
+      "input_audio": "SYNTHETIC macOS say voice=Meijia",
+      "reference": "我今天很難過，可以陪我聊聊嗎？",
+      "transcript": "我今天很難過,可以陪我聊聊嗎?",
+      "cer": 0.0,
+      "stt_provider": "mlx_whisper",
+      "reply": "我理解你現在感到難過。如果你願意，我很樂意陪你聊聊。",
+      "emotion_observed": "sadness",
+      "voice_features": {
+        "duration_s": 3.084,
+        "rms_db": -16.05,
+        "pitch_hz_mean": 210.7,
+        "pitch_hz_std": 44.4,
+        "voiced_ratio": 0.778
+      },
+      "voice_arousal": 0.78,
+      "tts_ok": true,
+      "tts_wav_http": 200,
+      "timings": {
+        "llm_s": 3.358,
+        "tts_s": 0.669,
+        "stt_s": 1.947,
+        "total_s": 6.138
+      },
+      "elapsed_s": 6.14,
+      "tts_chunk_http": [
+        200,
+        200
+      ],
+      "time_to_first_audio_s": 5.974,
+      "http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "input_audio": "SYNTHETIC macOS say voice=Flo (中文（台灣）)",
+      "reference": "請用一句話介紹你自己。",
+      "transcript": "請用一句話介紹你自己。",
+      "cer": 0.0,
+      "stt_provider": "mlx_whisper",
+      "reply": "我是 ALife Prototype，一個本機人工生命雛形。",
+      "emotion_observed": "neutral",
+      "voice_features": {
+        "duration_s": 2.215,
+        "rms_db": -15.63,
+        "pitch_hz_mean": 221.6,
+        "pitch_hz_std": 50.7,
+        "voiced_ratio": 0.807
+      },
+      "voice_arousal": 0.869,
+      "tts_ok": true,
+      "tts_wav_http": 200,
+      "timings": {
+        "llm_s": 5.021,
+        "tts_s": 0.666,
+        "stt_s": 0.689,
+        "total_s": 6.43
+      },
+      "elapsed_s": 6.43,
+      "tts_chunk_http": [
+        200
+      ],
+      "time_to_first_audio_s": 6.376,
+      "http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    },
+    {
+      "input_audio": "SYNTHETIC macOS say voice=Eddy (中文（台灣）)",
+      "reference": "我好擔心明天的報告，怎麼辦？",
+      "transcript": "我好擔心明天的報告,怎麼辦?",
+      "cer": 0.0,
+      "stt_provider": "mlx_whisper",
+      "reply": "我理解你現在感到焦慮。請深呼吸，我們一起來看看可以做些什麼。\n\n你擔心明天的報告，我們可以先從準備報告的步驟開始。你是否希望我幫你整理一下現有的ASAL進度摘要，以便你更有信心？",
+      "emotion_observed": "fear",
+      "voice_features": {
+        "duration_s": 2.794,
+        "rms_db": -16.75,
+        "pitch_hz_mean": 228.4,
+        "pitch_hz_std": 43.1,
+        "voiced_ratio": 0.732
+      },
+      "voice_arousal": 0.737,
+      "tts_ok": true,
+      "tts_wav_http": 200,
+      "timings": {
+        "llm_s": 3.314,
+        "tts_s": 0.639,
+        "stt_s": 0.739,
+        "total_s": 4.829
+      },
+      "elapsed_s": 4.83,
+      "tts_chunk_http": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "time_to_first_audio_s": 4.692,
+      "http": 200,
+      "hygiene": {
+        "leak": false,
+        "banner": false,
+        "echo": false
+      },
+      "pass": true
+    }
+  ],
+  "live_state_after": "idle",
+  "summary": {
+    "emotion_pass": 4,
+    "emotion_n": 5,
+    "voice_pass": 3,
+    "voice_n": 3,
+    "decay_ok": true,
+    "leaks_total": 0,
+    "mean_voice_cer": 0.0,
+    "emotion_hard_pass": 6,
+    "emotion_hard_n": 6,
+    "emotion_hard_label_ok": 4,
+    "mean_total_s": 5.799,
+    "mean_time_to_first_audio_s": 5.681,
+    "stt_provider": "mlx_whisper"
+  }
+}

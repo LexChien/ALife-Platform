@@ -1,0 +1,20 @@
+defaults:
+  runtime_profile:
+    device: auto
+    precision: fp32
+    backend: local
+  tracking:
+    enabled: false
+  llm:
+    backend: dummy
+    model_family: dummy
+    temperature: 0.7
+    max_tokens: 256
+
+prompt: "Generate a futuristic AI cell organism concept"
+context: "prototype baseline"
+
+profiles:
+  cpu_smoke:
+    runtime_profile:
+      device: cpu

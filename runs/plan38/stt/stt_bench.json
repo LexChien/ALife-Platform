@@ -1,0 +1,5515 @@
+{
+ "started": "2026-10-02 06:24:32",
+ "n_clips": 49,
+ "source": "SYNTHETIC macOS say",
+ "engines": {
+  "fw:small": {
+   "load_s": 17.86,
+   "summary": {
+    "clean/zh": {
+     "n": 25,
+     "mean_err": 0.2018,
+     "median_latency_s": 1.234,
+     "rtf": 0.42
+    },
+    "clean/en": {
+     "n": 20,
+     "mean_err": 0.0611,
+     "median_latency_s": 1.114,
+     "rtf": 0.477
+    },
+    "clean/mixed": {
+     "n": 4,
+     "mean_err": 0.4311,
+     "median_latency_s": 1.728,
+     "rtf": 0.722
+    },
+    "noise10db/zh": {
+     "n": 25,
+     "mean_err": 0.4276,
+     "median_latency_s": 2.135,
+     "rtf": 0.941
+    },
+    "noise10db/en": {
+     "n": 20,
+     "mean_err": 0.1056,
+     "median_latency_s": 1.868,
+     "rtf": 0.72
+    },
+    "noise10db/mixed": {
+     "n": 4,
+     "mean_err": 0.5858,
+     "median_latency_s": 2.516,
+     "rtf": 1.335
+    },
+    "autolang": {
+     "accuracy": 0.9592,
+     "mean_err": 0.1652,
+     "by_lang": {
+      "zh": 1.0,
+      "en": 1.0,
+      "mixed": 0.5
+     }
+    }
+   },
+   "rows": [
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 1.111,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成",
+     "err": 0.0,
+     "latency_s": 1.684,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率,比昨天高了12%。",
+     "err": 0.2778,
+     "latency_s": 1.858,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,記得帶傘出門。",
+     "err": 0.0,
+     "latency_s": 1.157,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 1.446,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3点我要跟研究團隊开会",
+     "err": 0.0667,
+     "latency_s": 1.045,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將新營先個報告會來不及完成",
+     "err": 0.3333,
+     "latency_s": 1.048,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "就更不你的存活率比昨天高了12%",
+     "err": 0.5,
+     "latency_s": 2.317,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "晚點再下雨,記得再省出門。",
+     "err": 0.4545,
+     "latency_s": 1.234,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 1.417,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 2.415,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將先您先在報告會來不及完成",
+     "err": 0.3333,
+     "latency_s": 0.995,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "就跟模擬的存活率比多些高了12%",
+     "err": 0.5,
+     "latency_s": 1.261,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "关键在下雨,记得驾山出门。",
+     "err": 0.3636,
+     "latency_s": 0.961,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.988,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 1.139,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將新營業的報告會來不及完成",
+     "err": 0.2667,
+     "latency_s": 1.066,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "就更不明你的存活率比昨天高了12%",
+     "err": 0.5556,
+     "latency_s": 1.628,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "觀念在下雨,記得再閃出門。",
+     "err": 0.3636,
+     "latency_s": 1.083,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 1.145,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 1.481,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將先贏天證報告會來不及完成",
+     "err": 0.2667,
+     "latency_s": 2.647,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "整个模拟的存活率比昨天高了12%",
+     "err": 0.3333,
+     "latency_s": 1.563,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "萬念在下雨,記得再閃出門!",
+     "err": 0.3636,
+     "latency_s": 1.163,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 2.698,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.459,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 1.2,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.951,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 1.073,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.872,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 1.038,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.098,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 1.28,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.015,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 1.329,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.13,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 2.078,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.265,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "remind me to call the lab with 430.",
+     "err": 0.3333,
+     "latency_s": 2.047,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.023,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.934,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.054,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 0.999,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.067,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 1.701,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "帮我打开Linear的Dashboard",
+     "err": 0.1579,
+     "latency_s": 1.002,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把OpenClip的分数记录到log里面。",
+     "err": 0.0,
+     "latency_s": 0.928,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "我都很願意去找你",
+     "err": 0.9474,
+     "latency_s": 4.329,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把我们的分数记录到右边。",
+     "err": 0.619,
+     "latency_s": 2.455,
+     "dur_s": 3.513
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要分研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 2.17,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成",
+     "err": 0.0,
+     "latency_s": 2.454,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率畢端天高了12%",
+     "err": 0.3889,
+     "latency_s": 1.422,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,記得帶傘出門",
+     "err": 0.0,
+     "latency_s": 1.441,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "不過今天心情很好,因為實驗終於成功了。",
+     "err": 0.125,
+     "latency_s": 2.135,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天向午生年我要尊年優團隊開會",
+     "err": 0.4,
+     "latency_s": 1.569,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我老江新明先卻照照會來補習完成",
+     "err": 0.6,
+     "latency_s": 2.879,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 2.889,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "不然天再降雨 立刻再伸出门",
+     "err": 0.8182,
+     "latency_s": 13.28,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天先行很好因为学院终于成终了",
+     "err": 0.3125,
+     "latency_s": 2.646,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 2.203,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好用心明天就照照备来不及完成",
+     "err": 0.3333,
+     "latency_s": 12.335,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 1.812,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 2.132,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我更新新成本好今夜许练终于成终了",
+     "err": 0.625,
+     "latency_s": 11.266,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 1.868,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我奧章先贏 天空报告会来不及完成",
+     "err": 0.3333,
+     "latency_s": 1.486,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 2.184,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "晚點再下雨,記得再閃出門",
+     "err": 0.4545,
+     "latency_s": 1.554,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我先先先尋尋好因為實驗終於成功了",
+     "err": 0.3125,
+     "latency_s": 1.616,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 1.571,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我傲張先贏,將這個報告會來不及完成",
+     "err": 0.4667,
+     "latency_s": 2.401,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "就这么您的存活率比昨天高了12%",
+     "err": 0.5,
+     "latency_s": 2.567,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "晚點再下雨,記得再閃出門!",
+     "err": 0.4545,
+     "latency_s": 1.956,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我先先請NR,因為實驗終於存中了",
+     "err": 0.5,
+     "latency_s": 1.943,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.984,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 2.234,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.674,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 1.581,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.873,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 2.018,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 2.612,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 1.723,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.849,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 2.366,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.714,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 1.593,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning! What is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 2.318,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to follow the map with 4 turns.",
+     "err": 0.5556,
+     "latency_s": 1.863,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am only going to go to bed tomorrow.",
+     "err": 0.6667,
+     "latency_s": 2.079,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 2.055,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning! What is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 1.816,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 1.915,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 1.669,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 1.705,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "帮我打开Linux的 dashboard",
+     "err": 0.1579,
+     "latency_s": 3.137,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把OpenPlay的分数记录到脑里面。",
+     "err": 0.2857,
+     "latency_s": 1.57,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "我們要帶給人家玩玩",
+     "err": 0.9474,
+     "latency_s": 9.516,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "神馬多聖騎,成分速度要優點",
+     "err": 0.9524,
+     "latency_s": 1.895,
+     "dur_s": 3.513
+    }
+   ],
+   "lid": [
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.819
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.143
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 3.021
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.937
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.668
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 2.337
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 1.904
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.5,
+     "latency_s": 1.822
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.4545,
+     "latency_s": 3.457
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.47
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 3.068
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 1.881
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.5,
+     "latency_s": 2.176
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 2.296
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.51
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.244
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2667,
+     "latency_s": 2.949
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.5556,
+     "latency_s": 2.08
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 1.826
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.882
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.832
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2667,
+     "latency_s": 1.907
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 3.303
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 2.194
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.04
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.876
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.753
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.701
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.738
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.202
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 2.607
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.352
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.873
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.699
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.73
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.823
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 3.803
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.955
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 1.935
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.865
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.023
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.932
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 2.753
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.488
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.892
+    },
+    {
+     "lang": "mixed",
+     "detected": "en",
+     "ok": false,
+     "err_autolang": 0.3684,
+     "latency_s": 2.125
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 2.26
+    },
+    {
+     "lang": "mixed",
+     "detected": "sv",
+     "ok": false,
+     "err_autolang": 0.8421,
+     "latency_s": 5.768
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.619,
+     "latency_s": 3.839
+    }
+   ]
+  },
+  "fw:medium": {
+   "load_s": 6.15,
+   "summary": {
+    "clean/zh": {
+     "n": 25,
+     "mean_err": 0.1306,
+     "median_latency_s": 3.223,
+     "rtf": 1.055
+    },
+    "clean/en": {
+     "n": 20,
+     "mean_err": 0.0611,
+     "median_latency_s": 4.517,
+     "rtf": 1.724
+    },
+    "clean/mixed": {
+     "n": 4,
+     "mean_err": 0.3252,
+     "median_latency_s": 5.002,
+     "rtf": 1.632
+    },
+    "noise10db/zh": {
+     "n": 25,
+     "mean_err": 0.2698,
+     "median_latency_s": 9.283,
+     "rtf": 2.715
+    },
+    "noise10db/en": {
+     "n": 20,
+     "mean_err": 0.0794,
+     "median_latency_s": 5.484,
+     "rtf": 2.495
+    },
+    "noise10db/mixed": {
+     "n": 4,
+     "mean_err": 0.475,
+     "median_latency_s": 7.047,
+     "rtf": 4.044
+    },
+    "autolang": {
+     "accuracy": 0.9796,
+     "mean_err": 0.1181,
+     "by_lang": {
+      "zh": 1.0,
+      "en": 1.0,
+      "mixed": 0.75
+     }
+    }
+   },
+   "rows": [
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 3.825,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心明天的報告會來不及完成",
+     "err": 0.0,
+     "latency_s": 4.166,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 3.933,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,記得帶傘出門",
+     "err": 0.0,
+     "latency_s": 4.438,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了!",
+     "err": 0.0,
+     "latency_s": 4.627,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三点我要跟研究团队开会",
+     "err": 0.0,
+     "latency_s": 3.0,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心明天的報告會來不及完成",
+     "err": 0.0,
+     "latency_s": 3.031,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 3.219,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,记得带伞出门",
+     "err": 0.0,
+     "latency_s": 3.84,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了!",
+     "err": 0.0,
+     "latency_s": 3.422,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三点我要跟研究团队开会",
+     "err": 0.0,
+     "latency_s": 2.937,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好甘心您先生报告会来不及完成",
+     "err": 0.2667,
+     "latency_s": 3.023,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个魔力的存活率比多天高了12%",
+     "err": 0.4444,
+     "latency_s": 5.614,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "冠天带下雨,记得带伞出门。",
+     "err": 0.2727,
+     "latency_s": 4.032,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 3.121,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 2.877,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好瞻先迎天真報告會來不及完成",
+     "err": 0.2667,
+     "latency_s": 2.865,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 4.141,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,记得再上出门",
+     "err": 0.1818,
+     "latency_s": 2.947,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了!",
+     "err": 0.0,
+     "latency_s": 3.045,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三点我要跟研究团队开会",
+     "err": 0.0,
+     "latency_s": 2.73,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好瞻先迎天真報告會來不及完成",
+     "err": 0.2667,
+     "latency_s": 3.136,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 7.257,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "萬年再下雨 記得再上出門",
+     "err": 0.4545,
+     "latency_s": 3.223,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了!",
+     "err": 0.0,
+     "latency_s": 3.268,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 3.236,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 3.053,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 5.606,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 3.494,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 3.433,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 3.66,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 5.771,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 3.584,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 4.849,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "reminds me to call the lab at 430.",
+     "err": 0.3333,
+     "latency_s": 4.549,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 4.781,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 5.072,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 4.077,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 3.66,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 3.913,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 4.485,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 5.438,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 5.803,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 6.83,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 7.292,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開 Linear 的 Dashboard",
+     "err": 0.1579,
+     "latency_s": 5.489,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把OpenClip的分数记录到Log里面",
+     "err": 0.0,
+     "latency_s": 4.207,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 4.683,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把OpenTrip的分數記錄到blog裡面",
+     "err": 0.1429,
+     "latency_s": 5.32,
+     "dur_s": 3.513
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 4.452,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心明天的報告會來不及完成",
+     "err": 0.0,
+     "latency_s": 5.121,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 11.786,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,記得帶傘出門",
+     "err": 0.0,
+     "latency_s": 7.155,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 8.328,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟年輕團隊開會",
+     "err": 0.1333,
+     "latency_s": 8.653,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將星雲天賦造對奶土集完成",
+     "err": 0.6667,
+     "latency_s": 9.342,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這是模擬車輪迴轉體所建造的傘身32",
+     "err": 0.8333,
+     "latency_s": 11.777,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,一個在山出門",
+     "err": 0.3636,
+     "latency_s": 9.283,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 8.819,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三点我要跟年珠成片拍对",
+     "err": 0.4,
+     "latency_s": 9.703,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好高兴明天的教会来不及完成",
+     "err": 0.2667,
+     "latency_s": 8.154,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "各種微微的存活性和協調也改變A12",
+     "err": 0.8333,
+     "latency_s": 8.473,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "",
+     "err": 1.0,
+     "latency_s": 9.902,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,今天學院終於成功了!",
+     "err": 0.25,
+     "latency_s": 13.934,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 10.386,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好瞧千年,天真報告會來不及完成",
+     "err": 0.2667,
+     "latency_s": 14.499,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 5.383,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面在下雨,記得帶上出門",
+     "err": 0.0909,
+     "latency_s": 6.092,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 16.918,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 7.079,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好瞧先行先跟報告會來不及完成",
+     "err": 0.3333,
+     "latency_s": 10.064,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個盟友的存活率比昨天高了12%",
+     "err": 0.3889,
+     "latency_s": 9.32,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "觀念在下雨,記得再上出門",
+     "err": 0.3636,
+     "latency_s": 7.895,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 13.57,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 12.258,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 8.631,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 3.073,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 3.431,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 3.143,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 2.899,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 4.766,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 3.658,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 3.91,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 3.368,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 6.243,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great reload, thank you.",
+     "err": 0.1429,
+     "latency_s": 6.381,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 5.486,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the rad with 430.",
+     "err": 0.4444,
+     "latency_s": 25.672,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about her deadline tomorrow.",
+     "err": 0.1111,
+     "latency_s": 5.483,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you!",
+     "err": 0.0,
+     "latency_s": 3.477,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 8.141,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 430.",
+     "err": 0.2222,
+     "latency_s": 6.497,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 10.095,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 7.325,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開Linear的Dashboard",
+     "err": 0.1579,
+     "latency_s": 6.837,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把Auto-Clip的分数记录到Log里面",
+     "err": 0.1905,
+     "latency_s": 6.643,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我將開啟燃料的燒焦",
+     "err": 0.7895,
+     "latency_s": 28.092,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "懲罰郭正齊的分數進入照片裡面",
+     "err": 0.7619,
+     "latency_s": 7.257,
+     "dur_s": 3.513
+    }
+   ],
+   "lid": [
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 10.942
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.812
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 4.949
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 4.911
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.182
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.644
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.235
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 5.248
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.09
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.14
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.797
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2667,
+     "latency_s": 4.794
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.4444,
+     "latency_s": 4.757
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2727,
+     "latency_s": 5.039
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 4.876
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 4.775
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2667,
+     "latency_s": 5.003
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 6.336
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1818,
+     "latency_s": 5.912
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.785
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.213
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2667,
+     "latency_s": 6.532
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 6.367
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.4545,
+     "latency_s": 5.085
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.755
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.55
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 8.944
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 20.411
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.897
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 10.086
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 9.341
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 9.51
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 5.273
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 7.56
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 14.238
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 12.206
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.537
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 9.616
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 9.862
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 7.919
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 9.485
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 9.675
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 12.379
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 11.365
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 14.422
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1579,
+     "latency_s": 15.074
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 7.661
+    },
+    {
+     "lang": "mixed",
+     "detected": "en",
+     "ok": false,
+     "err_autolang": 1.0,
+     "latency_s": 6.617
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1429,
+     "latency_s": 7.371
+    }
+   ]
+  },
+  "fw:large-v3-turbo": {
+   "load_s": 4.08,
+   "summary": {
+    "clean/zh": {
+     "n": 25,
+     "mean_err": 0.14,
+     "median_latency_s": 7.087,
+     "rtf": 2.447
+    },
+    "clean/en": {
+     "n": 20,
+     "mean_err": 0.0611,
+     "median_latency_s": 9.488,
+     "rtf": 3.498
+    },
+    "clean/mixed": {
+     "n": 4,
+     "mean_err": 0.2494,
+     "median_latency_s": 8.63,
+     "rtf": 2.923
+    },
+    "noise10db/zh": {
+     "n": 25,
+     "mean_err": 0.3054,
+     "median_latency_s": 9.903,
+     "rtf": 3.434
+    },
+    "noise10db/en": {
+     "n": 20,
+     "mean_err": 0.0905,
+     "median_latency_s": 8.369,
+     "rtf": 3.561
+    },
+    "noise10db/mixed": {
+     "n": 4,
+     "mean_err": 0.6122,
+     "median_latency_s": 15.943,
+     "rtf": 9.402
+    },
+    "autolang": {
+     "accuracy": 1.0,
+     "mean_err": 0.1167,
+     "by_lang": {
+      "zh": 1.0,
+      "en": 1.0,
+      "mixed": 1.0
+     }
+    }
+   },
+   "rows": [
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 5.629,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成。",
+     "err": 0.0,
+     "latency_s": 5.445,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%。",
+     "err": 0.2778,
+     "latency_s": 5.051,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面再下雨,记得带伞出门。",
+     "err": 0.0909,
+     "latency_s": 5.049,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 6.268,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 8.104,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心营天赠报告会来不及完成。",
+     "err": 0.1333,
+     "latency_s": 6.512,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%。",
+     "err": 0.2778,
+     "latency_s": 7.496,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "观念在下雨,记得在上出门。",
+     "err": 0.3636,
+     "latency_s": 6.446,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 7.087,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 6.546,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心您现在报告会来不及完成",
+     "err": 0.2,
+     "latency_s": 6.59,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比多天高了12%",
+     "err": 0.3333,
+     "latency_s": 5.534,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "观念在下雨,记得在上出门。",
+     "err": 0.3636,
+     "latency_s": 5.284,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 11.352,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 12.223,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天这报告会来不及完成。",
+     "err": 0.0667,
+     "latency_s": 8.514,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 6.383,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "幻念在下雨,记得再上出门。",
+     "err": 0.3636,
+     "latency_s": 10.618,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 16.707,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 9.431,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成。",
+     "err": 0.0,
+     "latency_s": 8.34,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 18.291,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "幻念在下雨,记得在伞出门。",
+     "err": 0.2727,
+     "latency_s": 14.939,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 8.959,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 7.784,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 7.373,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 10.104,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 6.479,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 7.922,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 9.504,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 11.838,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 9.759,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 10.083,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 10.719,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 12.467,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 9.397,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 8.452,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Reminds me to call the lab at 4.30.",
+     "err": 0.3333,
+     "latency_s": 9.683,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 8.278,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 10.324,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 9.207,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 9.68,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 9.3,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 9.471,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開LINEA的Dashboard",
+     "err": 0.1053,
+     "latency_s": 9.315,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把OpenPlay的分数记录到Log里面。",
+     "err": 0.1429,
+     "latency_s": 10.546,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我到黑暗的Dashboard",
+     "err": 0.3684,
+     "latency_s": 7.946,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把 OpenStreet 的分數記錄到 Rok 裡面",
+     "err": 0.381,
+     "latency_s": 7.477,
+     "dur_s": 3.513
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 8.842,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心明天的報告會來不及完成",
+     "err": 0.0,
+     "latency_s": 9.971,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率必昨天高了12%",
+     "err": 0.3333,
+     "latency_s": 9.197,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面再下雨,記得再散出門",
+     "err": 0.2727,
+     "latency_s": 8.284,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 8.012,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟年纠传队开会",
+     "err": 0.2667,
+     "latency_s": 7.733,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我保將心靈天的教教會難不及完成",
+     "err": 0.4,
+     "latency_s": 7.96,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "有什麼名字?文博卓底卓先招了再登追十二",
+     "err": 0.8333,
+     "latency_s": 21.812,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面载效率,即刻载载出门",
+     "err": 0.6364,
+     "latency_s": 9.903,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 9.857,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟研究團隊開隊",
+     "err": 0.1333,
+     "latency_s": 9.391,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將心靈天下教教會來不及完成",
+     "err": 0.3333,
+     "latency_s": 10.309,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "就這麼一件神國在底座中招的掃增A12",
+     "err": 1.0,
+     "latency_s": 21.301,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "在下面下降雨,你叫大方不能",
+     "err": 0.9091,
+     "latency_s": 43.076,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,新月学院终于成终了。",
+     "err": 0.3125,
+     "latency_s": 9.963,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟年豬團隊開會",
+     "err": 0.1333,
+     "latency_s": 9.759,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心您先的報告會來不及完成",
+     "err": 0.1333,
+     "latency_s": 8.118,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率率率先高了12%",
+     "err": 0.4444,
+     "latency_s": 8.389,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "鍛鍊在下雨,記得在場出門",
+     "err": 0.3636,
+     "latency_s": 8.681,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 10.108,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 10.418,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我擔心您先的報告會來不及完成",
+     "err": 0.2,
+     "latency_s": 15.137,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "有个模拟的存活率率率高了12%",
+     "err": 0.5,
+     "latency_s": 11.086,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "观念在下雨,记得在桑出门。",
+     "err": 0.3636,
+     "latency_s": 10.499,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 10.747,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 23.625,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 10.515,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 9.721,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 9.957,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 8.66,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 7.221,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 7.205,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 6.265,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 7.73,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 11.838,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about your deadline tomorrow.",
+     "err": 0.1111,
+     "latency_s": 12.508,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great reload, thank you.",
+     "err": 0.1429,
+     "latency_s": 7.693,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 7.402,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me of all the labs before 30.",
+     "err": 0.6667,
+     "latency_s": 8.078,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 9.844,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 7.267,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 7.671,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 7.705,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 11.144,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 9.14,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開Linia的dashcode",
+     "err": 0.2632,
+     "latency_s": 72.485,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把Auto Click 的分數記錄到Nob裡面",
+     "err": 0.381,
+     "latency_s": 9.142,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "我猜我猜猜猜猜猜猜猜猜猜猜猜猜",
+     "err": 0.9474,
+     "latency_s": 20.023,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "全法郭盛奇的分數進入要多體驗",
+     "err": 0.8571,
+     "latency_s": 11.863,
+     "dur_s": 3.513
+    }
+   ],
+   "lid": [
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 22.39
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.923
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 10.506
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0909,
+     "latency_s": 15.035
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 13.824
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 14.567
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1333,
+     "latency_s": 11.74
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 8.512
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 11.096
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 12.835
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 13.605
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2,
+     "latency_s": 13.728
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 15.995
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 18.027
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 17.208
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 17.66
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 18.48
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 22.939
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 23.555
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 16.656
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 19.708
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 21.833
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 19.658
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2727,
+     "latency_s": 17.501
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 17.783
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 14.979
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 17.195
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 16.237
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 15.501
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 11.262
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 8.79
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.988
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.612
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.585
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 9.67
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 8.936
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 9.118
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.954
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 6.462
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.771
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.721
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.734
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 6.474
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.845
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 6.519
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1053,
+     "latency_s": 6.533
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1429,
+     "latency_s": 9.345
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3684,
+     "latency_s": 11.509
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.381,
+     "latency_s": 11.764
+    }
+   ]
+  },
+  "mlx:large-v3-turbo": {
+   "load_s": 5.98,
+   "summary": {
+    "clean/zh": {
+     "n": 25,
+     "mean_err": 0.1446,
+     "median_latency_s": 0.642,
+     "rtf": 0.19
+    },
+    "clean/en": {
+     "n": 20,
+     "mean_err": 0.0667,
+     "median_latency_s": 0.664,
+     "rtf": 0.252
+    },
+    "clean/mixed": {
+     "n": 4,
+     "mean_err": 0.215,
+     "median_latency_s": 0.754,
+     "rtf": 0.257
+    },
+    "noise10db/zh": {
+     "n": 25,
+     "mean_err": 0.4014,
+     "median_latency_s": 0.732,
+     "rtf": 0.36
+    },
+    "noise10db/en": {
+     "n": 20,
+     "mean_err": 0.0683,
+     "median_latency_s": 0.73,
+     "rtf": 0.273
+    },
+    "noise10db/mixed": {
+     "n": 4,
+     "mean_err": 0.6542,
+     "median_latency_s": 0.766,
+     "rtf": 0.657
+    },
+    "autolang": {
+     "accuracy": 1.0,
+     "mean_err": 0.1185,
+     "by_lang": {
+      "zh": 1.0,
+      "en": 1.0,
+      "mixed": 1.0
+     }
+    }
+   },
+   "rows": [
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3点我要跟研究团队开会。",
+     "err": 0.0667,
+     "latency_s": 0.377,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成。",
+     "err": 0.0,
+     "latency_s": 0.357,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%。",
+     "err": 0.2778,
+     "latency_s": 0.357,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面再下雨,记得带伞出门。",
+     "err": 0.0909,
+     "latency_s": 0.359,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.362,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 0.353,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心迎天这报告会来不及完成。",
+     "err": 0.1333,
+     "latency_s": 1.389,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%。",
+     "err": 0.2778,
+     "latency_s": 0.722,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "观念在下雨,记得在上出门。",
+     "err": 0.3636,
+     "latency_s": 0.834,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.693,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 0.82,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心您现在报告会来不及完成",
+     "err": 0.2,
+     "latency_s": 0.817,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比多天高了12%",
+     "err": 0.3333,
+     "latency_s": 0.731,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "观念在笑语,记得在上出门。",
+     "err": 0.5455,
+     "latency_s": 0.652,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.637,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 0.6,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成",
+     "err": 0.0,
+     "latency_s": 0.6,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了12%",
+     "err": 0.2778,
+     "latency_s": 0.614,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "幻念在下雨,记得在上出门。",
+     "err": 0.3636,
+     "latency_s": 0.619,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.642,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟研究團隊開會",
+     "err": 0.0,
+     "latency_s": 0.665,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好担心明天的报告会来不及完成。",
+     "err": 0.0,
+     "latency_s": 0.744,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率比昨天高了 12%",
+     "err": 0.2778,
+     "latency_s": 1.206,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "幻念在下雨,记得在伞出门。",
+     "err": 0.2727,
+     "latency_s": 0.71,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "clean",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.624,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.648,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.687,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.693,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.645,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.63,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.633,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.597,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.598,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.611,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.644,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.689,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.776,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.801,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Reminds me to call the lap at 4.30.",
+     "err": 0.4444,
+     "latency_s": 0.764,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.71,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.68,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.729,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.638,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.642,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "clean",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.691,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開LINEA的Dashboard",
+     "err": 0.1053,
+     "latency_s": 0.756,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "请把OpenPlay的分数记录到Log里面。",
+     "err": 0.1429,
+     "latency_s": 0.85,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我找黑黑的樣子Dashboard",
+     "err": 0.4211,
+     "latency_s": 0.753,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "clean",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把 OpenTrip 的分數記錄到 Rok 裡面",
+     "err": 0.1905,
+     "latency_s": 0.745,
+     "dur_s": 3.513
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午3點我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 0.7,
+     "dur_s": 3.48
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心明天的報告會來不及完成",
+     "err": 0.0,
+     "latency_s": 0.702,
+     "dur_s": 3.224
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率必昨天高了12%",
+     "err": 0.3333,
+     "latency_s": 0.729,
+     "dur_s": 3.691
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面再下雨,記得再傘出門",
+     "err": 0.1818,
+     "latency_s": 0.735,
+     "dur_s": 2.863
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Meijia",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因为实验终于成功了。",
+     "err": 0.0,
+     "latency_s": 0.818,
+     "dur_s": 3.816
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟年约传队开会",
+     "err": 0.2667,
+     "latency_s": 0.74,
+     "dur_s": 3.72
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我保將心靈天的教教會難不及完成",
+     "err": 0.4,
+     "latency_s": 0.722,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "有什麼移生 understanding the word天上的來真 scener",
+     "err": 1.9444,
+     "latency_s": 6.365,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "外面载效率,即刻载载出门。",
+     "err": 0.6364,
+     "latency_s": 0.443,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 0.48,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三天我要跟研究團隊開隊",
+     "err": 0.1333,
+     "latency_s": 0.613,
+     "dur_s": 3.692
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好將軍林現在到教會來不及完成",
+     "err": 0.4667,
+     "latency_s": 0.999,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "有什麼移行的成 honestly the next time you all are at the E7",
+     "err": 2.2778,
+     "latency_s": 4.749,
+     "dur_s": 3.657
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "以下那 também不能",
+     "err": 1.0,
+     "latency_s": 4.51,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Sandy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,新月学院终于成终了。",
+     "err": 0.3125,
+     "latency_s": 0.663,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三點我要跟年豬團隊開會",
+     "err": 0.1333,
+     "latency_s": 0.674,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我好擔心您先的報告會來不及完成",
+     "err": 0.1333,
+     "latency_s": 0.711,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "这个模拟的存活率率率先高了12%",
+     "err": 0.4444,
+     "latency_s": 0.737,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "鍛鍊在下雨,記得在場出門",
+     "err": 0.3636,
+     "latency_s": 0.751,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Eddy (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 0.763,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "今天下午三點我要跟研究團隊開會。",
+     "hyp": "今天下午三年我要跟研究團隊開會",
+     "err": 0.0667,
+     "latency_s": 0.784,
+     "dur_s": 3.721
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我好擔心明天的報告會來不及完成。",
+     "hyp": "我擔心明天的報告會來不及完成",
+     "err": 0.0667,
+     "latency_s": 0.733,
+     "dur_s": 3.278
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "這個模擬的存活率比昨天高了百分之十二。",
+     "hyp": "這個模擬的存活率率率高了12%",
+     "err": 0.4444,
+     "latency_s": 0.732,
+     "dur_s": 3.673
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "外面在下雨，記得帶傘出門。",
+     "hyp": "觀念在下雨,記得在場出門",
+     "err": 0.3636,
+     "latency_s": 0.706,
+     "dur_s": 2.846
+    },
+    {
+     "cond": "noise10db",
+     "lang": "zh",
+     "voice": "Reed (中文（台灣）)",
+     "ref": "我今天心情很好，因為實驗終於成功了。",
+     "hyp": "我今天心情很好,因為實驗終於成功了",
+     "err": 0.0,
+     "latency_s": 0.715,
+     "dur_s": 3.966
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.717,
+     "dur_s": 2.593
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.713,
+     "dur_s": 2.202
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.71,
+     "dur_s": 2.481
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Samantha",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.724,
+     "dur_s": 2.088
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.717,
+     "dur_s": 2.708
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.719,
+     "dur_s": 2.406
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.709,
+     "dur_s": 2.512
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Daniel",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result. Thank you.",
+     "err": 0.0,
+     "latency_s": 0.723,
+     "dur_s": 2.436
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.736,
+     "dur_s": 2.939
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.756,
+     "dur_s": 2.544
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.764,
+     "dur_s": 2.834
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Fred",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great reload, thank you.",
+     "err": 0.1429,
+     "latency_s": 0.759,
+     "dur_s": 2.375
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.747,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab before 30.",
+     "err": 0.3333,
+     "latency_s": 0.745,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.74,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Flo (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 0.744,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Good morning, what is on my calendar today?",
+     "hyp": "Good morning, what is on my calendar today?",
+     "err": 0.0,
+     "latency_s": 0.74,
+     "dur_s": 3.102
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "Remind me to call the lab at four thirty.",
+     "hyp": "Remind me to call the lab at 4.30.",
+     "err": 0.2222,
+     "latency_s": 0.731,
+     "dur_s": 3.022
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "I am a little worried about the deadline tomorrow.",
+     "hyp": "I am a little worried about the deadline tomorrow.",
+     "err": 0.0,
+     "latency_s": 0.721,
+     "dur_s": 3.103
+    },
+    {
+     "cond": "noise10db",
+     "lang": "en",
+     "voice": "Eddy (英文（美國）)",
+     "ref": "That was a great result, thank you.",
+     "hyp": "That was a great result, thank you.",
+     "err": 0.0,
+     "latency_s": 0.729,
+     "dur_s": 2.559
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "幫我打開欺瞭的dashcode",
+     "err": 0.4737,
+     "latency_s": 0.748,
+     "dur_s": 2.443
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Meijia",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把AutoClick的分數記錄到Nob裡面",
+     "err": 0.381,
+     "latency_s": 0.785,
+     "dur_s": 3.596
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "幫我打開 Lenia 的 dashboard。",
+     "hyp": "以後就然在家中在家中",
+     "err": 1.0,
+     "latency_s": 5.968,
+     "dur_s": 2.521
+    },
+    {
+     "cond": "noise10db",
+     "lang": "mixed",
+     "voice": "Flo (中文（台灣）)",
+     "ref": "請把 OpenCLIP 的分數記錄到 log 裡面。",
+     "hyp": "請把郭盛騎的分數進入要多體驗",
+     "err": 0.7619,
+     "latency_s": 0.434,
+     "dur_s": 3.513
+    }
+   ],
+   "lid": [
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 1.682
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.701
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 1.492
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0909,
+     "latency_s": 1.558
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.226
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.183
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1333,
+     "latency_s": 1.197
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 1.269
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 1.31
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.242
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 1.151
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2,
+     "latency_s": 1.115
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3333,
+     "latency_s": 1.146
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.5455,
+     "latency_s": 1.258
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.507
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0667,
+     "latency_s": 1.491
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.319
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 1.144
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.3636,
+     "latency_s": 1.129
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.173
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.187
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.166
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2778,
+     "latency_s": 1.258
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.2727,
+     "latency_s": 1.385
+    },
+    {
+     "lang": "zh",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.215
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.09
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.111
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.213
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.305
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.219
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.153
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.118
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.138
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.151
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.183
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.351
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.283
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.249
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.4444,
+     "latency_s": 1.473
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.432
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.171
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.107
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.2222,
+     "latency_s": 1.118
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.216
+    },
+    {
+     "lang": "en",
+     "detected": "en",
+     "ok": true,
+     "err_autolang": 0.0,
+     "latency_s": 1.36
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1053,
+     "latency_s": 1.216
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1429,
+     "latency_s": 1.079
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.4211,
+     "latency_s": 1.032
+    },
+    {
+     "lang": "mixed",
+     "detected": "zh",
+     "ok": true,
+     "err_autolang": 0.1905,
+     "latency_s": 1.179
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "kind": "REAL_MODELS_SYNTHETIC_AUDIO",
+ "ts": "20261002-083400",
+ "loadavg_start": [
+  13.31298828125,
+  12.94580078125,
+  11.36962890625
+ ],
+ "vad": {
+  "quiet": {
+   "f1": 0.962,
+   "precision": 0.928,
+   "recall": 1.0,
+   "segments": "20/20",
+   "endpoint_lag_s_p50": 0.405,
+   "endpoint_lag_s_p95": 0.44,
+   "rtf": 0.004
+  },
+  "white15db": {
+   "f1": 0.957,
+   "precision": 0.917,
+   "recall": 1.0,
+   "segments": "20/20",
+   "endpoint_lag_s_p50": 0.4547,
+   "endpoint_lag_s_p95": 0.5252,
+   "rtf": 0.0041
+  }
+ },
+ "loadavg_end": [
+  12.56689453125,
+  12.796875,
+  11.326171875
+ ]
+}

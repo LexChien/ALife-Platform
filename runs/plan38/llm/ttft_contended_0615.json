@@ -1,0 +1,199 @@
+{
+ "tag": "contended_0615",
+ "url": "http://127.0.0.1:8091",
+ "started": "2026-10-02 06:13:58",
+ "cases": [
+  {
+   "system_chars": 400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 0.4021255038678646,
+   "ttft_warm_median_s": 0.15976683422923088,
+   "prompt_n": [
+    246,
+    10,
+    11
+   ],
+   "prompt_ms": [
+    349.059,
+    74.731,
+    95.477
+   ],
+   "predicted_per_second": [
+    72.0173777932615,
+    42.870857703852934,
+    48.74075220384357
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    2.5888616256415844,
+    3.8118888325989246,
+    3.383425246924162
+   ],
+   "sample_reply": "早安。我需要根據用戶的請求，以一個冷靜、機智、忠誠的 AI 管家的身份，用一句話總結今天需要注意的事項。\n\n用戶的輸入是：「早安，用一句話告訴我今天要注意什麼。」\n這是一個非常開放的請求，因為我不知道用戶的具體生活、日程或當前情境。\n\n作為一個 AI 管家，在沒有上下文的情況下，最安全、最恰當的回應是提供一個通用、積極、或提醒性的總結，或者引導用戶提供更多資訊。\n\n鑑於我被設定為「冷靜、機智、忠誠」，我應該避免空泛的回答，而是提供一個有意義的提醒。\n\n**策略"
+  },
+  {
+   "system_chars": 400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.19319196045398712,
+   "ttft_warm_median_s": 0.17938179336488247,
+   "prompt_n": [
+    19,
+    25,
+    25
+   ],
+   "prompt_ms": [
+    114.267,
+    90.406,
+    113.848
+   ],
+   "predicted_per_second": [
+    45.035459795156214,
+    52.764079270114486,
+    49.69975137699373
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    3.6738107092678547,
+    3.131496373564005,
+    3.3414942510426044
+   ],
+   "sample_reply": "Thinking Process:\n\n1.  **Analyze the Request:** The user asked for a \"two-sentence status of the lab\" and specified the response should be in \"English.\"\n2.  **Analyze the Context:** The preceding text is a highly technical, repetitive set of research notes about an AI system named \"Lex\" and its inte"
+  },
+  {
+   "system_chars": 2400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 1.622488584369421,
+   "ttft_warm_median_s": 0.14041872881352901,
+   "prompt_n": [
+    1097,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    1546.9,
+    74.4,
+    74.969
+   ],
+   "predicted_per_second": [
+    46.16971699406286,
+    47.92070560842973,
+    49.474610557510836
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    5.017542082816362,
+    3.4202415011823177,
+    3.314981125295162
+   ],
+   "sample_reply": "好的，我理解了。我將以冷靜、機智、忠誠的 AI 管家的身份，根據Lex的研究筆記提供的信息，用一句話告訴您今天需要注意的事項。\n\n**分析：**\n用戶要求我用「一句話」告訴他「今天要注意什麼」。我需要從提供的「Lex 的研究筆記」中提煉出一個總結性的、具有指導性的建議。\n\n**研究筆記核心要素：**\nALife-Platform 結合 ASAL 人工生命搜尋、NCA、Lenia、Boids、DigiClone 記憶、DNA 基因組演化、Gemma 本機推理與語音互動。\n\n**提煉重點：**\n這筆記描述的是一個"
+  },
+  {
+   "system_chars": 2400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.18466279283165932,
+   "ttft_warm_median_s": 0.14645466580986977,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    107.273,
+    92.626,
+    75.033
+   ],
+   "predicted_per_second": [
+    51.662966306704945,
+    42.60498600825631,
+    51.11442218979296
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    3.218686457723379,
+    3.853803414851427,
+    3.2119061686098576
+   ],
+   "sample_reply": "Thinking Process:\n\n1.  **Analyze the Request:** The user is asking for a two-sentence status of \"the lab\" in English.\n2.  **Analyze the Context:** The context provided is a highly technical, dense set of research notes about an AI system named \"Lex\" and its integration of various complex concepts (A"
+  },
+  {
+   "system_chars": 6000,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 3.318956084549427,
+   "ttft_warm_median_s": 1.0633418150246143,
+   "prompt_n": [
+    1953,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    3243.833,
+    1688.737,
+    55.03
+   ],
+   "predicted_per_second": [
+    42.514724709186,
+    42.571125708277094,
+    46.46768622578706
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    7.06258387863636,
+    5.673937123268843,
+    3.5125832930207253
+   ],
+   "sample_reply": "好的，我理解了。作為一個冷靜、機智、忠誠的 AI 管家，我會根據您提供的「Lex 的研究筆記」來總結並提供一句重點提醒。\n\n**分析：**\n用戶要求我用一句話告訴他「今天要注意什麼」。我需要從提供的冗長、重複的「Lex 的研究筆記」中提煉出一個最核心、最實用的信息，或者根據這些信息暗示的「主題」來給出一個通用的、有意義的提醒。\n\n**研究筆記的核心主題：**\nALife-Platform 結合 ASAL 人工生命搜尋、NCA、Lenia、Boids、DigiClone 記憶、DNA 基因組演化、G"
+  },
+  {
+   "system_chars": 6000,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.19720887765288353,
+   "ttft_warm_median_s": 0.1477501057088375,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    125.222,
+    81.363,
+    73.169
+   ],
+   "predicted_per_second": [
+    46.62910886235757,
+    45.202170947265174,
+    46.79539299355979
+   ],
+   "predicted_n": [
+    160,
+    160,
+    160
+   ],
+   "total_s": [
+    3.5661835856735706,
+    3.6281325854361057,
+    3.501465205103159
+   ],
+   "sample_reply": "Thinking Process:\n\n1.  **Analyze the Request:** The user is asking for a \"two-sentence status of the lab\" in English, based on the preceding context (Lex's research notes).\n2.  **Analyze the Context (Lex's Research Notes):** The notes repeatedly list a complex theoretical framework: \"ALife-Platform "
+  }
+ ]
+}

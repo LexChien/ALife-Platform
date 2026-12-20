@@ -1,0 +1,165 @@
+{
+ "before_20261128_2120": {
+  "run": "runs/cell_sim/20261128_2120",
+  "M4": {
+   "status": "FAIL",
+   "status_plan44_original_criteria": "FAIL",
+   "consecutive_generations_without_collapse": 12,
+   "volume_deviation_max": 0.607739,
+   "n_divisions_dev_gt_10pct": 77,
+   "site_offset_max_of_length": 0.303869,
+   "n_sites_outside_centre_10pct": 26,
+   "n_divisions": 12288,
+   "fraction_divisions_dev_le_10pct": 0.993734,
+   "volume_deviation_p50": 0.013783,
+   "doubling_median_s": 6304.0,
+   "min_period_median_s": 39.828571,
+   "min_period_p10_p90_s": [
+    32.3,
+    44.333333
+   ],
+   "cells_needing_min_retry": 23,
+   "min_retries_total": 23,
+   "readout_fallbacks": 0,
+   "gate_generations": "PASS",
+   "gate_volume_deviation_every_division_le_10pct": "FAIL",
+   "gate_site_within_centre_10pct_every_division": "FAIL",
+   "gate_doubling_every_generation_88_112_min": "PASS",
+   "n_min_established_final": null,
+   "n_min_not_established_final": null,
+   "n_dev_gt_10pct_among_not_established": null,
+   "n_dev_gt_10pct_among_established": null,
+   "min_onset_s_median_p90_max": null,
+   "n_min_no_onset": null,
+   "min_retry_kinds_counts": null,
+   "min_readout_source_counts": null,
+   "min_period_signflip_median_s_legacy": null,
+   "secondary_unapproved_phase_sync_volume_deviation_max": null,
+   "secondary_unapproved_phase_sync_n_dev_gt_10pct": null,
+   "secondary_unapproved_phase_sync_n_missing": null,
+   "secondary_unapproved_volume_deviation_p95": 0.042592
+  },
+  "other_status": {
+   "M5": "PASS",
+   "M6": "NOT RUN",
+   "M6_dt_check": "PASS",
+   "P7": "MEASURED (Plan 45 sets no numeric gate for P7)",
+   "P8": "PASS",
+   "Plan45": null,
+   "frozen_params": null,
+   "fullload_v2": null,
+   "provenance": "PASS"
+  }
+ },
+ "after": {
+  "run": "runs/cell_sim/20261129_0941",
+  "M4": {
+   "status": "FAIL",
+   "status_plan44_original_criteria": "FAIL",
+   "consecutive_generations_without_collapse": 12,
+   "volume_deviation_max": 0.219223,
+   "n_divisions_dev_gt_10pct": 3,
+   "site_offset_max_of_length": 0.109612,
+   "n_sites_outside_centre_10pct": 1,
+   "n_divisions": 12288,
+   "fraction_divisions_dev_le_10pct": 0.999756,
+   "volume_deviation_p50": 0.016417,
+   "doubling_median_s": 6304.0,
+   "min_period_median_s": 40.289439,
+   "min_period_p10_p90_s": [
+    36.3367,
+    44.291744
+   ],
+   "cells_needing_min_retry": 974,
+   "min_retries_total": 2324,
+   "readout_fallbacks": 0,
+   "gate_generations": "PASS",
+   "gate_volume_deviation_every_division_le_10pct": "FAIL",
+   "gate_site_within_centre_10pct_every_division": "FAIL",
+   "gate_doubling_every_generation_88_112_min": "PASS",
+   "n_min_established_final": 12261,
+   "n_min_not_established_final": 27,
+   "n_dev_gt_10pct_among_not_established": 1,
+   "n_dev_gt_10pct_among_established": 2,
+   "min_onset_s_median_p90_max": [
+    37.0,
+    66.22,
+    498.4
+   ],
+   "n_min_no_onset": 8,
+   "min_retry_kinds_counts": {
+    "C": 272,
+    "CC": 54,
+    "CCF": 648,
+    "none": 11314
+   },
+   "min_readout_source_counts": {
+    "legacy_burnin": 11,
+    "onset": 12277
+   },
+   "min_period_signflip_median_s_legacy": 40.07,
+   "secondary_unapproved_phase_sync_volume_deviation_max": 0.37578,
+   "secondary_unapproved_phase_sync_n_dev_gt_10pct": 9,
+   "secondary_unapproved_phase_sync_n_missing": 12,
+   "secondary_unapproved_volume_deviation_p95": 0.045554
+  },
+  "other_status": {
+   "M5": "PASS",
+   "M6": "NOT RUN",
+   "M6_dt_check": "PASS",
+   "P7": "MEASURED (Plan 45 sets no numeric gate for P7)",
+   "P8": "PASS",
+   "Plan45": null,
+   "frozen_params": null,
+   "fullload_v2": null,
+   "provenance": "PASS"
+  }
+ },
+ "after_failing_divisions": [
+  {
+   "gen": 4,
+   "slot": 586,
+   "length_um": 4.067589282989502,
+   "site_fraction": 0.5515362620353699,
+   "min_established": true,
+   "min_onset_s": 92.2,
+   "min_amp95": 0.2093,
+   "min_period_s": 34.030555863853785,
+   "min_period_signflip_s": 34.91,
+   "min_avg_span_s": 88.0,
+   "min_retry_kinds": "",
+   "min_readout_source": "onset",
+   "site_phase_sync_secondary": 0.53136
+  },
+  {
+   "gen": 5,
+   "slot": 65,
+   "length_um": 4.0246710777282715,
+   "site_fraction": 0.5510843396186829,
+   "min_established": true,
+   "min_onset_s": 72.8,
+   "min_amp95": 0.278,
+   "min_period_s": 46.428922308491536,
+   "min_period_signflip_s": 36.63,
+   "min_avg_span_s": 107.4,
+   "min_retry_kinds": "",
+   "min_readout_source": "onset",
+   "site_phase_sync_secondary": 0.52167
+  },
+  {
+   "gen": 7,
+   "slot": 998,
+   "length_um": 4.015135288238525,
+   "site_fraction": 0.6096116900444031,
+   "min_established": false,
+   "min_onset_s": 395.6,
+   "min_amp95": 0.1275,
+   "min_period_s": NaN,
+   "min_period_signflip_s": 24.16,
+   "min_avg_span_s": 4.6,
+   "min_retry_kinds": "CCF",
+   "min_readout_source": "onset",
+   "site_phase_sync_secondary": null
+  }
+ ]
+}

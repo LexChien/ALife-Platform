@@ -1,0 +1,104 @@
+{
+ "kind": "REAL_LLAMA_CLI_AB",
+ "ts": "20261002-082319",
+ "variants": {
+  "rea_off_plus_budget0": {
+   "leaks": 0,
+   "n": 6,
+   "median_s": 2.15,
+   "rows": [
+    {
+     "user": "早安，用一句話告訴我今天要注意什麼。",
+     "reply": "注意保持專注與禮貌。",
+     "leak": false,
+     "reasons": [],
+     "s": 2.19
+    },
+    {
+     "user": "Give me a two-sentence status of the lab.",
+     "reply": "The experiments are proceeding smoothly, with all data collection on schedule. We are currently analyzing the preliminary results for further interpretation.",
+     "leak": false,
+     "reasons": [],
+     "s": 2.15
+    },
+    {
+     "user": "17 乘以 23 等於多少？",
+     "reply": "391",
+     "leak": false,
+     "reasons": [],
+     "s": 1.67
+    },
+    {
+     "user": "我今天好累，可是報告還沒寫完。",
+     "reply": "先休息，再慢慢來。",
+     "leak": false,
+     "reasons": [],
+     "s": 1.63
+    },
+    {
+     "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+     "reply": "Tonight.",
+     "leak": false,
+     "reasons": [],
+     "s": 1.63
+    },
+    {
+     "user": "幫我想三個實驗名稱。",
+     "reply": "1. 記憶重塑效能測試\n2. 認知負荷與決策速度探討\n3. 資訊處理效率評估",
+     "leak": false,
+     "reasons": [],
+     "s": 2.16
+    }
+   ]
+  },
+  "rea_off_only": {
+   "leaks": 0,
+   "n": 6,
+   "median_s": 1.65,
+   "rows": [
+    {
+     "user": "早安，用一句話告訴我今天要注意什麼。",
+     "reply": "注意保持專注與禮貌。",
+     "leak": false,
+     "reasons": [],
+     "s": 1.65
+    },
+    {
+     "user": "Give me a two-sentence status of the lab.",
+     "reply": "The experiments are proceeding smoothly, with all data collection on schedule. We are currently analyzing the preliminary results for further interpretation.",
+     "leak": false,
+     "reasons": [],
+     "s": 2.13
+    },
+    {
+     "user": "17 乘以 23 等於多少？",
+     "reply": "391",
+     "leak": false,
+     "reasons": [],
+     "s": 1.64
+    },
+    {
+     "user": "我今天好累，可是報告還沒寫完。",
+     "reply": "先休息，再慢慢來。",
+     "leak": false,
+     "reasons": [],
+     "s": 1.63
+    },
+    {
+     "user": "Should I run the Lenia experiment tonight or tomorrow morning?",
+     "reply": "Tonight.",
+     "leak": false,
+     "reasons": [],
+     "s": 1.65
+    },
+    {
+     "user": "幫我想三個實驗名稱。",
+     "reply": "1. 記憶重塑效能測試\n2. 認知負荷與決策速度探討\n3. 資訊處理效率評估",
+     "leak": false,
+     "reasons": [],
+     "s": 2.13
+    }
+   ]
+  }
+ }
+}

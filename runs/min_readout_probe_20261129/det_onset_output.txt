@@ -1,0 +1,10 @@
+# det_onset.py output (run on the Mac CPU, .venv python, 2026-11-29 ~08:57 Asia/Taipei; deterministic 1D model, 1% initial noise as in deterministic_profile)
+L=3.0 seed=7 steady_amp95=0.540 onset(50% amp, rolling40s)=156.93
+L=3.0 seed=1 steady_amp95=0.540 onset(50% amp, rolling40s)=156.93
+L=3.0 seed=2 steady_amp95=0.539 onset(50% amp, rolling40s)=177.57
+L=4.0 seed=7 steady_amp95=0.556 onset(50% amp, rolling40s)=136.30
+L=4.0 seed=1 steady_amp95=0.556 onset(50% amp, rolling40s)=139.08
+L=4.0 seed=2 steady_amp95=0.554 onset(50% amp, rolling40s)=173.20
+L=5.0 seed=7 steady_amp95=0.534 onset(50% amp, rolling40s)=132.33
+L=5.0 seed=1 steady_amp95=0.534 onset(50% amp, rolling40s)=134.52
+L=5.0 seed=2 steady_amp95=0.532 onset(50% amp, rolling40s)=145.03

@@ -1,0 +1,25 @@
+{
+  "clone": {
+    "rows": 1,
+    "serialization": [
+      "clone"
+    ]
+  },
+  "planner": {
+    "rows": 1,
+    "serialization": [
+      "planner"
+    ]
+  },
+  "judge": {
+    "rows": 1,
+    "serialization": [
+      "judge"
+    ]
+  },
+  "clone_smoke_splits": {
+    "train": 128,
+    "validation": 24,
+    "test": 24
+  }
+}

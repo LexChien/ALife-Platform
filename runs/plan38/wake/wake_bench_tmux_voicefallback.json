@@ -1,0 +1,1514 @@
+{
+ "model": "openWakeWord hey_jarvis (pretrained, onnx)",
+ "source": "SYNTHETIC say",
+ "per_80ms_frame_ms": 3.443,
+ "positives": [
+  {
+   "voice": "Samantha",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Samantha",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Samantha",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Samantha",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Samantha",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Samantha",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.991,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Samantha",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Samantha",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Daniel",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Daniel",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Daniel",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Daniel",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Daniel",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.996,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Daniel",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Daniel",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.989,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Daniel",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.991,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Fred",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Fred",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 17
+  },
+  {
+   "voice": "Fred",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 17
+  },
+  {
+   "voice": "Fred",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 17
+  },
+  {
+   "voice": "Fred",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.997,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Fred",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.993,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Fred",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.995,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Fred",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.992,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Kathy",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Kathy",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.342,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Kathy",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Kathy",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.897,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Kathy",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.95,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Kathy",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.27,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Kathy",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.904,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Kathy",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.364,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Albert",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.99,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Albert",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.993,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Albert",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.985,
+   "first_frame_over_0.5": 19
+  },
+  {
+   "voice": "Albert",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.892,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Albert",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.482,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Albert",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.34,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Albert",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.515,
+   "first_frame_over_0.5": 19
+  },
+  {
+   "voice": "Albert",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.623,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Ralph",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.971,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Ralph",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.743,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Ralph",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.995,
+   "first_frame_over_0.5": 19
+  },
+  {
+   "voice": "Ralph",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.918,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Ralph",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.506,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Ralph",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.428,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Ralph",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.871,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Ralph",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.419,
+   "first_frame_over_0.5": null
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.996,
+   "first_frame_over_0.5": 17
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.999,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.991,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Flo (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.995,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.951,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Shelley (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.996,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.869,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Sandy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.943,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.992,
+   "first_frame_over_0.5": 17
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.987,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Eddy (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.923,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.997,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.995,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.98,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Reed (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.999,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.993,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Rocko (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.995,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 16
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.987,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.999,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Grandma (英文（美國）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Meijia",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.996,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Meijia",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.871,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Meijia",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.996,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Meijia",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.904,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Meijia",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Meijia",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.945,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Meijia",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Meijia",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.926,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.996,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": null,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.899,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.996,
+   "first_frame_over_0.5": 18
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": null,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.666,
+   "first_frame_over_0.5": 20
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": 220,
+   "text": "Hey Jarvis",
+   "cond": "white15db",
+   "max": 0.923,
+   "first_frame_over_0.5": 15
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "clean",
+   "max": 0.998,
+   "first_frame_over_0.5": 14
+  },
+  {
+   "voice": "Flo (中文（台灣）)",
+   "rate": 220,
+   "text": "Hey Jarvis, what's the status?",
+   "cond": "white15db",
+   "max": 0.684,
+   "first_frame_over_0.5": 15
+  }
+ ],
+ "negatives_corpus": [
+  {
+   "src": "runs/plan38/audio/meijia_zh_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_04.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_06.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_08.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_zh_09.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_00.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_01.wav",
+   "max": 0.008
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_04.wav",
+   "max": 0.01
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_05.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_07.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_08.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_zh_09.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_00.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_01.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_02.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_03.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_04.wav",
+   "max": 0.011
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_05.wav",
+   "max": 0.003
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_06.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_08.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/sandy_tw_zh_09.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_00.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_01.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_08.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/eddy_tw_zh_09.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_00.wav",
+   "max": 0.003
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_01.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_02.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_03.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_04.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_07.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_08.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/reed_tw_zh_09.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_03.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/samantha_en_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/daniel_en_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_03.wav",
+   "max": 0.007
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/fred_en_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_us_en_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_03.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_04.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_05.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_06.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/eddy_us_en_07.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_mixed_00.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_mixed_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_mixed_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/meijia_mixed_03.wav",
+   "max": 0.001
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_mixed_00.wav",
+   "max": 0.002
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_mixed_01.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_mixed_02.wav",
+   "max": 0.0
+  },
+  {
+   "src": "runs/plan38/audio/flo_tw_mixed_03.wav",
+   "max": 0.0
+  }
+ ],
+ "confusers": [
+  {
+   "text": "Hey Travis",
+   "voice": "Samantha",
+   "max": 0.984
+  },
+  {
+   "text": "Hey Travis",
+   "voice": "Daniel",
+   "max": 0.341
+  },
+  {
+   "text": "Hey Travis",
+   "voice": "Meijia",
+   "max": 0.266
+  },
+  {
+   "text": "Hey Jarvis is a movie character",
+   "voice": "Samantha",
+   "max": 0.999
+  },
+  {
+   "text": "Hey Jarvis is a movie character",
+   "voice": "Daniel",
+   "max": 0.996
+  },
+  {
+   "text": "Hey Jarvis is a movie character",
+   "voice": "Meijia",
+   "max": 0.994
+  },
+  {
+   "text": "Hey Charles",
+   "voice": "Samantha",
+   "max": 0.992
+  },
+  {
+   "text": "Hey Charles",
+   "voice": "Daniel",
+   "max": 0.816
+  },
+  {
+   "text": "Hey Charles",
+   "voice": "Meijia",
+   "max": 0.63
+  },
+  {
+   "text": "Harvest",
+   "voice": "Samantha",
+   "max": 0.001
+  },
+  {
+   "text": "Harvest",
+   "voice": "Daniel",
+   "max": 0.0
+  },
+  {
+   "text": "Harvest",
+   "voice": "Meijia",
+   "max": 0.0
+  },
+  {
+   "text": "Hey, are you there?",
+   "voice": "Samantha",
+   "max": 0.002
+  },
+  {
+   "text": "Hey, are you there?",
+   "voice": "Daniel",
+   "max": 0.0
+  },
+  {
+   "text": "Hey, are you there?",
+   "voice": "Meijia",
+   "max": 0.087
+  },
+  {
+   "text": "嘿 賈維斯",
+   "voice": "Samantha",
+   "max": 0.0
+  },
+  {
+   "text": "嘿 賈維斯",
+   "voice": "Daniel",
+   "max": 0.0
+  },
+  {
+   "text": "嘿 賈維斯",
+   "voice": "Meijia",
+   "max": 0.48
+  },
+  {
+   "text": "Hey service",
+   "voice": "Samantha",
+   "max": 0.285
+  },
+  {
+   "text": "Hey service",
+   "voice": "Daniel",
+   "max": 0.08
+  },
+  {
+   "text": "Hey service",
+   "voice": "Meijia",
+   "max": 0.011
+  }
+ ],
+ "thr_0.3": {
+  "tpr": 0.992,
+  "tpr_clean": 1.0,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "false_accepts_confusers": [
+   "Hey Travis/Samantha",
+   "Hey Travis/Daniel",
+   "Hey Jarvis is a movie character/Samantha",
+   "Hey Jarvis is a movie character/Daniel",
+   "Hey Jarvis is a movie character/Meijia",
+   "Hey Charles/Samantha",
+   "Hey Charles/Daniel",
+   "Hey Charles/Meijia",
+   "嘿 賈維斯/Meijia"
+  ]
+ },
+ "thr_0.5": {
+  "tpr": 0.942,
+  "tpr_clean": 0.983,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "false_accepts_confusers": [
+   "Hey Travis/Samantha",
+   "Hey Jarvis is a movie character/Samantha",
+   "Hey Jarvis is a movie character/Daniel",
+   "Hey Jarvis is a movie character/Meijia",
+   "Hey Charles/Samantha",
+   "Hey Charles/Daniel",
+   "Hey Charles/Meijia"
+  ]
+ },
+ "thr_0.7": {
+  "tpr": 0.9,
+  "tpr_clean": 0.95,
+  "false_accepts_corpus": 0,
+  "corpus_minutes": 7.76,
+  "false_accepts_confusers": [
+   "Hey Travis/Samantha",
+   "Hey Jarvis is a movie character/Samantha",
+   "Hey Jarvis is a movie character/Daniel",
+   "Hey Jarvis is a movie character/Meijia",
+   "Hey Charles/Samantha",
+   "Hey Charles/Daniel"
+  ]
+ }
+}

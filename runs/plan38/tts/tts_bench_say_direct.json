@@ -1,0 +1,351 @@
+{
+ "started": "2026-10-02 07:07:36",
+ "voices": {
+  "say:Meijia": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 1.184,
+     "audio_s": 1.36,
+     "rtf": 0.871,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.59,
+     "audio_s": 6.196,
+     "rtf": 0.257,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 1.576,
+     "audio_s": 3.627,
+     "rtf": 0.435,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 1.184,
+   "median_rtf": 0.435,
+   "mean_roundtrip_err": 0.193
+  },
+  "say:Flo-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 1.603,
+     "audio_s": 1.471,
+     "rtf": 1.09,
+     "asr": "",
+     "err": 1.0
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 0.851,
+     "audio_s": 5.886,
+     "rtf": 0.145,
+     "asr": "我已经把今天的实验结果准备好了存活率比昨天高了12%",
+     "err": 0.25
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 0.839,
+     "audio_s": 3.769,
+     "rtf": 0.223,
+     "asr": "提醒你,3点的会议还有10分钟开始",
+     "err": 0.2
+    }
+   ],
+   "first_sentence_synth_s": 1.603,
+   "median_rtf": 0.223,
+   "mean_roundtrip_err": 0.483
+  },
+  "say:Flo-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 2.452,
+     "audio_s": 1.679,
+     "rtf": 1.461,
+     "asr": "of course, legs.",
+     "err": 0.333
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 1.848,
+     "audio_s": 6.031,
+     "rtf": 0.306,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 1.521,
+     "audio_s": 2.99,
+     "rtf": 0.509,
+     "asr": "Your three o'clock meeting starts in ten minutes.",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 2.452,
+   "median_rtf": 0.509,
+   "mean_roundtrip_err": 0.162
+  },
+  "say:Sandy-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 0.814,
+     "audio_s": 1.471,
+     "rtf": 0.554,
+     "asr": "好的,路行。",
+     "err": 0.6
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.003,
+     "audio_s": 5.886,
+     "rtf": 0.17,
+     "asr": "我已经把今天的实验结果准备好了存活率比昨天高了12%",
+     "err": 0.25
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 0.877,
+     "audio_s": 3.712,
+     "rtf": 0.236,
+     "asr": "提醒你,三年的会议还有十分钟开始。",
+     "err": 0.067
+    }
+   ],
+   "first_sentence_synth_s": 0.814,
+   "median_rtf": 0.236,
+   "mean_roundtrip_err": 0.306
+  },
+  "say:Sandy-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 0.823,
+     "audio_s": 1.679,
+     "rtf": 0.491,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 1.156,
+     "audio_s": 6.031,
+     "rtf": 0.192,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 1.024,
+     "audio_s": 2.99,
+     "rtf": 0.342,
+     "asr": "Your three o'clock meeting starts in ten minutes.",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 0.823,
+   "median_rtf": 0.342,
+   "mean_roundtrip_err": 0.051
+  },
+  "say:Shelley-zhTW": {
+   "engine": "say",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 0.746,
+     "audio_s": 1.471,
+     "rtf": 0.508,
+     "asr": "",
+     "err": 1.0
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 1.172,
+     "audio_s": 5.886,
+     "rtf": 0.199,
+     "asr": "我已经把今天的实验结果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 0.935,
+     "audio_s": 3.769,
+     "rtf": 0.248,
+     "asr": "提醒你,三年的会议还有十分钟开始",
+     "err": 0.067
+    }
+   ],
+   "first_sentence_synth_s": 0.746,
+   "median_rtf": 0.248,
+   "mean_roundtrip_err": 0.415
+  },
+  "say:Shelley-enUS": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 0.707,
+     "audio_s": 1.679,
+     "rtf": 0.421,
+     "asr": "of course, legs.",
+     "err": 0.333
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 0.827,
+     "audio_s": 6.031,
+     "rtf": 0.137,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 0.806,
+     "audio_s": 2.991,
+     "rtf": 0.27,
+     "asr": "Your 3 o'clock meeting starts in 10 minutes.",
+     "err": 0.222
+    }
+   ],
+   "first_sentence_synth_s": 0.707,
+   "median_rtf": 0.27,
+   "mean_roundtrip_err": 0.236
+  },
+  "say:Samantha": {
+   "engine": "say",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 1.068,
+     "audio_s": 1.401,
+     "rtf": 0.762,
+     "asr": "Of course, Lex.",
+     "err": 0.0
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 1.438,
+     "audio_s": 4.86,
+     "rtf": 0.296,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 1.078,
+     "audio_s": 2.431,
+     "rtf": 0.444,
+     "asr": "Your three o'clock meeting starts in 10 minutes.",
+     "err": 0.111
+    }
+   ],
+   "first_sentence_synth_s": 1.068,
+   "median_rtf": 0.444,
+   "mean_roundtrip_err": 0.088
+  }
+ },
+ "speaker_similarity_resemblyzer": {
+  "say:Meijia": {
+   "say:Meijia": 1.0,
+   "say:Flo-zhTW": 0.667,
+   "say:Flo-enUS": 0.555,
+   "say:Sandy-zhTW": 0.666,
+   "say:Sandy-enUS": 0.582,
+   "say:Shelley-zhTW": 0.667,
+   "say:Shelley-enUS": 0.602,
+   "say:Samantha": 0.736
+  },
+  "say:Flo-zhTW": {
+   "say:Meijia": 0.667,
+   "say:Flo-zhTW": 1.0,
+   "say:Flo-enUS": 0.861,
+   "say:Sandy-zhTW": 0.814,
+   "say:Sandy-enUS": 0.709,
+   "say:Shelley-zhTW": 0.953,
+   "say:Shelley-enUS": 0.89,
+   "say:Samantha": 0.66
+  },
+  "say:Flo-enUS": {
+   "say:Meijia": 0.555,
+   "say:Flo-zhTW": 0.861,
+   "say:Flo-enUS": 1.0,
+   "say:Sandy-zhTW": 0.711,
+   "say:Sandy-enUS": 0.702,
+   "say:Shelley-zhTW": 0.804,
+   "say:Shelley-enUS": 0.929,
+   "say:Samantha": 0.576
+  },
+  "say:Sandy-zhTW": {
+   "say:Meijia": 0.666,
+   "say:Flo-zhTW": 0.814,
+   "say:Flo-enUS": 0.711,
+   "say:Sandy-zhTW": 1.0,
+   "say:Sandy-enUS": 0.897,
+   "say:Shelley-zhTW": 0.8,
+   "say:Shelley-enUS": 0.696,
+   "say:Samantha": 0.545
+  },
+  "say:Sandy-enUS": {
+   "say:Meijia": 0.582,
+   "say:Flo-zhTW": 0.709,
+   "say:Flo-enUS": 0.702,
+   "say:Sandy-zhTW": 0.897,
+   "say:Sandy-enUS": 1.0,
+   "say:Shelley-zhTW": 0.678,
+   "say:Shelley-enUS": 0.638,
+   "say:Samantha": 0.462
+  },
+  "say:Shelley-zhTW": {
+   "say:Meijia": 0.667,
+   "say:Flo-zhTW": 0.953,
+   "say:Flo-enUS": 0.804,
+   "say:Sandy-zhTW": 0.8,
+   "say:Sandy-enUS": 0.678,
+   "say:Shelley-zhTW": 1.0,
+   "say:Shelley-enUS": 0.883,
+   "say:Samantha": 0.68
+  },
+  "say:Shelley-enUS": {
+   "say:Meijia": 0.602,
+   "say:Flo-zhTW": 0.89,
+   "say:Flo-enUS": 0.929,
+   "say:Sandy-zhTW": 0.696,
+   "say:Sandy-enUS": 0.638,
+   "say:Shelley-zhTW": 0.883,
+   "say:Shelley-enUS": 1.0,
+   "say:Samantha": 0.641
+  },
+  "say:Samantha": {
+   "say:Meijia": 0.736,
+   "say:Flo-zhTW": 0.66,
+   "say:Flo-enUS": 0.576,
+   "say:Sandy-zhTW": 0.545,
+   "say:Sandy-enUS": 0.462,
+   "say:Shelley-zhTW": 0.68,
+   "say:Shelley-enUS": 0.641,
+   "say:Samantha": 1.0
+  }
+ }
+}

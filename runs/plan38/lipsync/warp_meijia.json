@@ -1,0 +1,16 @@
+{
+ "wav": "runs/plan38/lipsync/meijia_sample.wav",
+ "frames": 193,
+ "fps": 25,
+ "ms_per_frame_median": 49.0,
+ "realtime_factor": 1.374,
+ "roi": [
+  144,
+  280,
+  269,
+  405
+ ],
+ "roi_fraction_of_image": 0.0489,
+ "mouth_width_px": 39.1,
+ "mp4": "runs/plan38/lipsync/warp_meijia.mp4"
+}

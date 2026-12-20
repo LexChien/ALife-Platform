@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "file_hashes_match": true,
+  "file_errors": [],
+  "source_matches": true,
+  "changed_sources": [],
+  "score_matches": true,
+  "component_matches": {
+    "semantic": true,
+    "morphology": true,
+    "narrative": true
+  },
+  "weights_match": true,
+  "narrative_matches": true,
+  "recomputed_score": 0.2606159601356715,
+  "recorded_score": 0.2606159601356715,
+  "absolute_difference": 0.0,
+  "absolute_tolerance": 1e-07,
+  "narrative_accepted": null
+}

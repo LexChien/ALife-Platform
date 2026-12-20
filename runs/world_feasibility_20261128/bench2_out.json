@@ -1,0 +1,11 @@
+{
+ "rss_MB_after_import_torch": 372.66796875,
+ "rss_MB_after_cuda_init": 489.984375,
+ "gpu_fp32_matmul_GFLOPs": 1093.4640629142682,
+ "gpu_fp64_matmul_GFLOPs": 23.15887959270695,
+ "diffusion_256x256x16_ms_fp32": 2.396825570031069,
+ "diffusion_256x256x16_ms_fp64": 3.858711500070058,
+ "diffusion_1024x1024x16_ms_fp32": 27.445939552853815,
+ "diffusion_1024x1024x16_ms_fp64": 45.89868549956009,
+ "rss_MB_end": 663.06640625
+}

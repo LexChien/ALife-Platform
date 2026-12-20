@@ -1,0 +1,91 @@
+{
+ "kind": "REAL_HEADLESS_CHROME_DOM_CHECK",
+ "url": "http://127.0.0.1:8094/",
+ "checks": {
+  "face_present": true,
+  "no_forbidden_filter_on_face": true,
+  "life_visual_not_in_viewport": true,
+  "face_not_covered": true,
+  "thought_toggle_default_off": true,
+  "mouth_keyframe_shown": true
+ },
+ "raw": {
+  "face": true,
+  "emotions": {
+   "neutral": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   },
+   "concerned": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   },
+   "reassuring": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   },
+   "calm": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   },
+   "smile": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   },
+   "attentive": {
+    "filters": [
+     {
+      "el": "avatarFace",
+      "filter": "contrast(1.1) brightness(0.85)"
+     }
+    ],
+    "forbidden": []
+   }
+  },
+  "life_visual_in_viewport": false,
+  "covering": [],
+  "thought_toggle": {
+   "exists": true,
+   "checked": false
+  },
+  "face_rect": {
+   "x": 139.35789489746094,
+   "y": 107.07235717773438,
+   "w": 326.2841796875,
+   "h": 407.8552551269531
+  },
+  "face_hit_index": 1,
+  "mouth": {
+   "ok": true,
+   "k": "6",
+   "opacity": "1",
+   "src": "http://127.0.0.1:8094/avatar/mouth/k6.jpg"
+  }
+ },
+ "ok": true
+}

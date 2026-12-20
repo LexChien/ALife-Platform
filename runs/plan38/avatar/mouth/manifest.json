@@ -1,0 +1,62 @@
+{
+ "avatar_sha256": "afa001b33a616e1bd64e5e9606d77849cf67700295bfdd47ada62cc49b25176d",
+ "K": 8,
+ "roi": [
+  144,
+  280,
+  269,
+  405
+ ],
+ "frames": [
+  {
+   "k": 0,
+   "openness": 0.0,
+   "file": "k0.jpg",
+   "changed_pixel_fraction": 0.0
+  },
+  {
+   "k": 1,
+   "openness": 0.143,
+   "file": "k1.jpg",
+   "changed_pixel_fraction": 0.0161
+  },
+  {
+   "k": 2,
+   "openness": 0.286,
+   "file": "k2.jpg",
+   "changed_pixel_fraction": 0.0204
+  },
+  {
+   "k": 3,
+   "openness": 0.429,
+   "file": "k3.jpg",
+   "changed_pixel_fraction": 0.0232
+  },
+  {
+   "k": 4,
+   "openness": 0.571,
+   "file": "k4.jpg",
+   "changed_pixel_fraction": 0.0249
+  },
+  {
+   "k": 5,
+   "openness": 0.714,
+   "file": "k5.jpg",
+   "changed_pixel_fraction": 0.0263
+  },
+  {
+   "k": 6,
+   "openness": 0.857,
+   "file": "k6.jpg",
+   "changed_pixel_fraction": 0.0275
+  },
+  {
+   "k": 7,
+   "openness": 1.0,
+   "file": "k7.jpg",
+   "changed_pixel_fraction": 0.0284
+  }
+ ],
+ "generated_at": "2026-10-02T08:41:41+0800",
+ "method": "2D piecewise-affine ROI warp (mouth/jaw only)"
+}

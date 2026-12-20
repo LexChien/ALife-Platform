@@ -1,0 +1,97 @@
+{
+ "n_cells": 192,
+ "frames": 1100,
+ "n_period_lt30": 18,
+ "period_median": 39.66666666666667,
+ "period_p10_p90": [
+  30.320000000000007,
+  44.06
+ ],
+ "cur_quad": {
+  "n_dev_gt_0.10": 1,
+  "n_nan": 0,
+  "dev_max": 0.4203560150754089,
+  "dev_median": 0.012663447104591663,
+  "dev_gt_0.10_among_period_lt30": 1,
+  "dev_gt_0.10_among_period_ge30": 0
+ },
+ "cur_argmin": {
+  "n_dev_gt_0.10": 141,
+  "n_nan": 0,
+  "dev_max": 0.7675104377929713,
+  "dev_median": 0.17906543885437848,
+  "dev_gt_0.10_among_period_lt30": 17,
+  "dev_gt_0.10_among_period_ge30": 124
+ },
+ "A_env_argmin": {
+  "n_dev_gt_0.10": 119,
+  "n_nan": 0,
+  "dev_max": 0.7103932584269663,
+  "dev_median": 0.1281548055759355,
+  "dev_gt_0.10_among_period_lt30": 16,
+  "dev_gt_0.10_among_period_ge30": 103
+ },
+ "A_env_quad": {
+  "n_dev_gt_0.10": 2,
+  "n_nan": 0,
+  "dev_max": 0.4724409448818898,
+  "dev_median": 0.01833845417496066,
+  "dev_gt_0.10_among_period_lt30": 2,
+  "dev_gt_0.10_among_period_ge30": 0
+ },
+ "B_sync_quad": {
+  "n_dev_gt_0.10": 1,
+  "n_nan": 0,
+  "dev_max": 0.730309516111982,
+  "dev_median": 0.007842749875613175,
+  "dev_gt_0.10_among_period_lt30": 1,
+  "dev_gt_0.10_among_period_ge30": 0
+ },
+ "B_sync_argmin": {
+  "n_dev_gt_0.10": 142,
+  "n_nan": 0,
+  "dev_max": 0.8339871130562742,
+  "dev_median": 0.2224429395046421,
+  "dev_gt_0.10_among_period_lt30": 16,
+  "dev_gt_0.10_among_period_ge30": 126
+ },
+ "onset_s": {
+  "period_lt30_median": 0.0,
+  "period_ge30_median": 0.0,
+  "all_min_max": [
+   0.0,
+   59.800000000000004
+  ],
+  "n_nan": 1
+ },
+ "amp95_after_burn": {
+  "period_lt30_median": 0.42404943257570266,
+  "period_ge30_median": 0.5811048671603203,
+  "all_min_max": [
+   0.12092940136790273,
+   0.7416622072458268
+  ],
+  "n_nan": 0
+ },
+ "halfperiod_cv": {
+  "period_lt30_median": 0.5576050772769824,
+  "period_ge30_median": 0.06566387770671786,
+  "all_min_max": [
+   0.01644845004384768,
+   2.0396392042598532
+  ],
+  "n_nan": 0
+ },
+ "full_periods_used": {
+  "period_lt30_median": 5.0,
+  "period_ge30_median": 3.0,
+  "all_min_max": [
+   2.0,
+   27.0
+  ],
+  "n_nan": 0
+ },
+ "corr_onset_vs_cur_dev_spearman": -0.05689987250088165,
+ "n_onset_after_60s": 1,
+ "n_onset_never": 1
+}

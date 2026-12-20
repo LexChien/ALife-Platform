@@ -1,0 +1,29 @@
+0 leak False recall None ttft 0.208 think 6.261 1 | Understood, Lex. Your cat, Pixel, is an orange tabby. Is there anything else you
+1 leak True recall None ttft 0.229 think 5.172 1 | Seed 37 for the Lenia experiment. I have noted that information. Do you require 
+2 leak False recall None ttft 0.185 think 5.265 1 | Four hours of sleep last night. That is suboptimal, Lex. I suggest prioritizing 
+3 leak False recall None ttft 0.36 think 7.211 1 | How about "Project: Insufficient Slumber"? It has a certain... understated humor
+4 leak True recall None ttft 0.322 think 6.422 1 | The boiling point of water in Fahrenheit is 212°F at standard atmospheric pressu
+5 leak True recall None ttft 0.328 think 6.251 1 | Reminder set, Lex. You have a video conference with the investors tomorrow at 2 
+6 leak False recall True ttft 0.484 think 6.256 1 | Your cat is named Pixel, Lex.
+7 leak False recall True ttft 0.451 think 7.12 1 | Today's Lenia experiment used seed 37, Lex.
+8 leak False recall None ttft 0.324 think 4.684 2 | Based on your current focus level, Lex, I suggest a brief rest to optimize cogni
+9 leak False recall False ttft 0.37 think 7.192 1 | You slept for four hours last night, Lex.
+10 leak True recall False ttft 1.095 think 7.354 1 | I do not have access to your personal schedule or external communication logs, L
+11 leak False recall None ttft 0.404 think 5.666 1 | You are welcome, Lex. Rest well, and I will await your next instruction.
+PRO True 0.437 True True calendar: 投資人視訊 10 分鐘後開始 | 好的，Lex。我已記錄，投資人視訊將在十分鐘後開始。
+PRO True 0.205 True False alife: Lenia 演化完成 best 2.98  | Lex，Lenia 的演化結果已記錄。這是一個值得注意的進展。
+PRO True 1.0 True True system: CPU 97°C 持續 5 分鐘 | Lex，CPU 溫度持續 97°C 五分鐘。這需要進一步的處理。
+PRO False -0.2 False False system: 一切正常，無變化 | 
+PRO False -0.395 False False calendar: 明天 15:00 牙醫 | 
+PRO False -0.218 False False idle: Lex 40 分鐘沒說話（在讀論文） | 
+PRO False -0.11 False False alife: Boids run OOM 失敗 (02: | 
+PRO True 0.281 True False presence: Lex 離開 2 小時後回座，今天  | 好的，Lex。我已記錄您離開兩小時後回座，以及您今日的行程安排。
+PRO True 0.71 True True disk: 剩餘空間 2% | Lex，系統空間僅剩 2%。請注意您的儲存空間狀況。
+PRO False -0.07 False True calendar: 下週三 10:00 例會（新增） | 
+PRO True 1.025 True False system: 火災警報器感測到煙霧（模擬） | Lex，火災警報器感測到煙霧。請您確認是否需要我採取任何行動。
+PRO False -0.133 False False alife: NCA run 第 300/1000 步， | 
+PRO True 0.225 True False email: 審稿人回信（論文被接受） | 好的，Lex。審稿人回信表示您的論文已被接受。這是一個非常好的消息。
+PRO True 0.366 True True weather: 一小時後下雨，Lex 計畫 30 分鐘 | Lex，我已記錄。一小時後會下雨，你計劃在三十分鐘後出門跑步。
+PRO False -0.158 False False system: gemma_web 重新啟動成功 | 
+PRO True 0.112 False True calendar: 投資人視訊 10 分鐘後開始（Lex | 
+{"ts": "20261002-062559", "n_turns": 12, "leaks": 4, "recall": "2/4", "thought_valid": 12, "median_ttft_speak_concurrent_s": 0.36, "median_think_concurrent_s": 6.261, "proactive_gate_acc": 0.938, "proactive_llm_fewshot_acc": 0.688, "proactive_llm_says_speak": 6, "facts": ["Lex 的貓叫 Pixel。", "Pixel 是一隻橘貓。", "Lex 在今天的 Lenia 實驗中使用了 seed 37。", "Lex 昨晚只睡了四個小時。", "Lex 想一個實驗的名字，要有點幽默。", "DigiClone 建議的實驗名字是 \"Project: Insufficient Slumber\"。", "水的沸點在華氏度下是 212°F。", "Lex 明天下午兩點跟投資人視訊。", "Lex 的貓叫 Pixel。", "Lenia 今天實驗使用的種子是 37。", "Lex 昨晚睡了四個小時。"]}

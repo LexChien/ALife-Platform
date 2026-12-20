@@ -1,0 +1,27 @@
+t=1440 h=24 alive=2263 inf=0 births=4710 deaths=[124, 0, 0] wall=0.6s
+t=2880 h=48 alive=5175 inf=0 births=11886 deaths=[800, 0, 0] wall=1.7s
+t=4320 h=72 alive=650 inf=5 births=17226 deaths=[939, 27, 7029] wall=2.6s
+t=5760 h=96 alive=1779 inf=19 births=23392 deaths=[943, 53, 8953] wall=3.6s
+t=7200 h=120 alive=2060 inf=2 births=25056 deaths=[1226, 102, 9172] wall=4.2s
+t=8640 h=144 alive=2372 inf=0 births=26414 deaths=[1454, 195, 9218] wall=4.8s
+t=10080 h=168 alive=3509 inf=0 births=28996 deaths=[1485, 296, 9240] wall=5.6s
+{"LC-G1": "PASS", "LC-G2": "PASS (same machine only; cross-machine pending)", "LC-G3": "PASS", "LC-G4": "PASS", "LC-G5": "PASS", "LC-G6": "PASS", "LC-G7": "PASS", "LC-G8": "PASS"}
+validate wall 12.9 s
+       13.03 real        12.47 user         0.20 sys
+           184451072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               11833  page reclaims
+                 273  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 203  voluntary context switches
+               11090  involuntary context switches
+        126563028996  instructions retired
+         39269160989  cycles elapsed
+           107120576  peak memory footprint

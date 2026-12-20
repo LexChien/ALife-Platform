@@ -1,0 +1,842 @@
+--- runs/cellfix_20261128/backup_before_edit/dna/store.py	2026-10-02 05:22:11.000000000 +0800
++++ dna/store.py	2026-11-28 21:11:09.000000000 +0800
+@@ -1,5 +1,6 @@
+ from __future__ import annotations
+ 
++import hashlib
+ import json
+ from datetime import datetime, timezone
+ from pathlib import Path
+@@ -14,21 +15,73 @@
+     def __init__(self, root: str | Path):
+         self.root = Path(root)
+         (self.root / "genomes").mkdir(parents=True, exist_ok=True)
++        self._load_index()
+ 
+     def path_for(self, genome_id: str) -> Path:
+         return self.root / "genomes" / f"{genome_id}.json"
+ 
+-    def put(self, genome: Genome) -> str:
+-        path = self.path_for(genome.genome_id)
+-        is_new = not path.exists()
+-        genome.save(path)
+-        if is_new:
+-            with (self.root / "lineage.jsonl").open("a", encoding="utf-8") as fh:
+-                fh.write(json.dumps({"genome_id": genome.genome_id, "parents": genome.parents,
+-                                     "generation": genome.generation, "fitness": genome.fitness,
+-                                     "op": genome.meta.get("op"), "recorded_at": datetime.now(timezone.utc).isoformat()},
+-                                    ensure_ascii=False) + "\n")
+-        return genome.genome_id
++    def put(self, genome: Genome, individual_id: Optional[str] = None) -> str:
++        """Store a genome and record one pedigree event for this individual.
++
++        ZH（2026-11-28 修正，Grok Bot ALife Project - Andreeva）：genome 檔以 genome_id（只雜湊可遺傳內容）
++        定址，首次出現時寫入、之後**不再覆蓋**（舊版會用第二個個體的 parents 覆蓋原檔）。lineage.jsonl
++        改為**每個個體都記一筆**（舊版只在 genome_id 首次出現時寫，基因型相同、父母不同的個體會丟失親代）。
++        同一個個體重送（individual_id 相同）是冪等的，不重複記錄。
++        EN (fix 2026-11-28): the genome file is content-addressed and written on first appearance only,
++        never overwritten (the old code overwrote it with a later individual's parents). lineage.jsonl now
++        gets one record per individual (the old code wrote it only on a genome_id's first appearance, so a
++        same-genotype individual with different parents lost its parent record). Re-putting the same
++        individual (same individual_id) is idempotent. Without individual_id the identity key is
++        (genome_id, parents, generation, op, created_at), so putting the same Genome object twice is a no-op.
++        """
++        gid = genome.genome_id
++        path = self.path_for(gid)
++        first = not path.exists()
++        if first:
++            genome.save(path)
++        iid = individual_id or self._default_individual_id(genome)
++        if iid in self._individual_ids():
++            return gid
++        rec = {"genome_id": gid, "individual_id": iid, "parents": list(genome.parents),
++               "generation": genome.generation, "fitness": genome.fitness, "op": genome.meta.get("op"),
++               "first_appearance_of_genome": first, "recorded_at": datetime.now(timezone.utc).isoformat()}
++        with (self.root / "lineage.jsonl").open("a", encoding="utf-8") as fh:
++            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
++        self._ids_cache.add(iid)
++        self._parents_cache.setdefault(gid, [])
++        for par in genome.parents:
++            if par not in self._parents_cache[gid]:
++                self._parents_cache[gid].append(par)
++        return gid
++
++    @staticmethod
++    def _default_individual_id(genome: Genome) -> str:
++        key = json.dumps([genome.genome_id, list(genome.parents), genome.generation,
++                          genome.meta.get("op"), genome.created_at], sort_keys=True)
++        return "i-" + hashlib.sha256(key.encode("utf-8")).hexdigest()[:16]
++
++    def _load_index(self) -> None:
++        self._ids_cache = set()
++        self._parents_cache = {}
++        for rec in self.lineage():
++            self._ids_cache.add(rec.get("individual_id") or f"legacy:{rec['genome_id']}")
++            lst = self._parents_cache.setdefault(rec["genome_id"], [])
++            for par in rec.get("parents") or []:
++                if par not in lst:
++                    lst.append(par)
++
++    def _individual_ids(self) -> set:
++        return self._ids_cache
++
++    def parents_of(self, genome_id: str) -> List[str]:
++        """Union of the parents recorded for every individual carrying this genome (pedigree, not file)."""
++        out = list(self._parents_cache.get(genome_id, []))
++        if not out and self.path_for(genome_id).exists():
++            out = list(self.get(genome_id).parents)
++        return out
++
++    def individuals(self, genome_id: str) -> List[Dict]:
++        return [r for r in self.lineage() if r["genome_id"] == genome_id]
+ 
+     def get(self, genome_id: str) -> Genome:
+         return Genome.load(self.path_for(genome_id))
+@@ -51,7 +104,8 @@
+         return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+ 
+     def ancestry(self, genome_id: str) -> List[str]:
+-        """Breadth-first list of ancestor ids present in the store."""
++        """Breadth-first list of ancestor ids present in the store (parents taken from every recorded
++        individual of a genome, so a second pedigree for the same genotype is not lost)."""
+         seen: List[str] = []
+         frontier = [genome_id]
+         while frontier:
+@@ -59,5 +113,5 @@
+             if gid in seen or not self.path_for(gid).exists():
+                 continue
+             seen.append(gid)
+-            frontier.extend(self.get(gid).parents)
++            frontier.extend(self.parents_of(gid))
+         return seen
+--- runs/cellfix_20261128/backup_before_edit/cell/population.py	2026-11-23 05:15:27.546650536 +0800
++++ cell/population.py	2026-11-28 21:12:29.000000000 +0800
+@@ -58,8 +58,9 @@
+             if theta is None else np.asarray(theta, dtype=np.float64)
+         self.theta = t.as_tensor(th, device=dev, dtype=f32).contiguous()
+         self.scale = theta_to_scale(self.theta).contiguous()
++        # Every random draw of this batch uses its own generator (fix 2026-11-28, Plan 49 G09): the global
++        # torch RNG is neither seeded nor consumed here, so other code cannot shift this batch's stream.
+         self.gen = t.Generator(device=dev); self.gen.manual_seed(seed)
+-        t.manual_seed(seed)
+         # state
+         self.mrna = t.poisson((self.k_tx / self.k_deg).contiguous(), generator=self.gen)
+         self.protein = t.tensor(balanced_protein(params, genes), device=dev, dtype=f32).unsqueeze(0).repeat(batch, 1)
+@@ -83,7 +84,19 @@
+         self.dead = t.zeros(batch, device=dev)
+         self.max_closure = t.zeros((), device=dev)
+         self.shortfall = t.zeros(batch, device=dev)
+-        self.salvaged = t.zeros(batch, device=dev)
++        # salvage ledger (fix 2026-11-28): float64 so the per-step bookings do not round away
++        f64 = t.float64
++        self.salvaged = t.zeros(batch, device=dev, dtype=f64)          # adenylates imported (= medium adenosine taken)
++        self.salvage_atp = t.zeros(batch, device=dev, dtype=f64)       # ATP spent on import + salvage
++        self.pi_released = t.zeros(batch, device=dev, dtype=f64)
++        from .metabolism import salvage_stoichiometry
++        st = salvage_stoichiometry(params)
++        self.salv_atp, self.salv_adp, self.salv_pi = -st["atp"], st["adp"], st["pi"]
++        # population adenylate ledger: sum(ATP+ADP) == initial + imported - removed (discarded daughters,
++        # washed-out Moran victims); checked by adenylate_ledger_residual()
++        self.ade_initial = (self.atp + self.adp).to(f64).sum()
++        self.ade_imported = t.zeros((), device=dev, dtype=f64)
++        self.ade_removed = t.zeros((), device=dev, dtype=f64)
+         self.generation = t.zeros(batch, device=dev)
+         # death criterion (Plan 45 E2): ATP < frac * initial for n consecutive steps
+         self.death_frac = t.full((batch,), params["death_atp_fraction"], device=dev)
+@@ -99,10 +112,11 @@
+         atp = self.atp
+         sat = atp / (p["atp_km"] + atp)
+         prime = atp / (p["glycolysis_atp_priming_km"] + atp)
+-        n_tx = t.poisson(self.k_tx * dt * lv)
+-        n_deg = t.minimum(t.poisson(self.mrna * (self.k_deg * dt) * lv), self.mrna + n_tx)
++        g = self.gen
++        n_tx = t.poisson(self.k_tx * dt * lv, generator=g)
++        n_deg = t.minimum(t.poisson(self.mrna * (self.k_deg * dt) * lv, generator=g), self.mrna + n_tx)
+         share = self.mrna / self.mrna.sum(1, keepdim=True).clamp(min=1.0)
+-        n_tl = t.poisson(self.per_rib * (self.ribosomes * dt) * share * lv)
++        n_tl = t.poisson(self.per_rib * (self.ribosomes * dt) * share * lv, generator=g)
+         self.mrna.add_(n_tx - n_deg)
+         self.protein.add_(n_tl)
+         atp_tx = (n_tx * self.L).sum(1) * p["atp_per_nt_transcription"]
+@@ -124,12 +138,21 @@
+         new_atp = t.minimum(t.clamp(new_atp, min=0.0), pool_before)
+         self.atp.copy_(new_atp)
+         self.adp.copy_(pool_before - new_atp)
+-        closure = ((self.atp + self.adp) - pool_before).abs() / pool_before
++        # nucleotide salvage (cell/metabolism.py salvage_adenylate, mass/energy conserving since 2026-11-28):
++        # each adenylate takes one medium adenosine and pays salv_atp ATP -> salv_adp ADP + salv_pi Pi;
++        # only living, growing cells salvage, and never more than their ATP can pay for.
++        deficit = t.clamp(self.pool_per_lipid * self.lipids - (self.atp + self.adp), min=0.0) * live
++        n_salv = t.minimum(deficit, self.atp / self.salv_atp)
++        self.atp.sub_(n_salv * self.salv_atp)
++        self.adp.add_(n_salv * self.salv_adp)
++        n64 = n_salv.to(t.float64)
++        self.salvaged.add_(n64)
++        self.salvage_atp.add_(n64 * self.salv_atp)
++        self.pi_released.add_(n64 * self.salv_pi)
++        self.ade_imported.add_(n64.sum())
++        # closure: the pool may only change by the booked import
++        closure = ((self.atp + self.adp) - (pool_before + n_salv)).abs() / pool_before
+         self.max_closure.copy_(t.maximum(self.max_closure, closure.max()))
+-        # nucleotide salvage (cell/metabolism.py salvage_adenylate): booked influx, outside the closure
+-        deficit = t.clamp(self.pool_per_lipid * self.lipids - (self.atp + self.adp), min=0.0)
+-        self.adp.add_(deficit)
+-        self.salvaged.add_(deficit)
+         self.t.add_(dt)
+         # death bookkeeping (absorbing state)
+         low = (self.atp < self.death_frac * self.atp0).float()
+@@ -152,31 +175,62 @@
+         """Advance K steps (one CUDA-graph replay when available)."""
+         t = self.torch
+         if self.use_graph and self.graph is None:
+-            s = t.cuda.Stream(); s.wait_stream(t.cuda.current_stream())
++            # warm-up and capture both run the physics; the snapshot (now including the RNG state, fix
++            # 2026-11-28) is restored after each, so the first replay starts from the untouched state.
+             snap = self._snapshot()
++            s = t.cuda.Stream(); s.wait_stream(t.cuda.current_stream())
+             with t.cuda.stream(s):
+                 for _ in range(2):
+                     self._step()
+             t.cuda.current_stream().wait_stream(s)
+             self._restore(snap)
+             self.graph = t.cuda.CUDAGraph()
++            self.graph.register_generator_state(self.gen)
+             with t.cuda.graph(self.graph):
+                 self._block()
++            t.cuda.synchronize()
+             self._restore(snap)
+         if self.graph is not None:
+             self.graph.replay()
+         else:
+             self._block()
+ 
+-    _STATE = ("mrna", "protein", "atp", "adp", "lipids", "repl", "t", "ready_t", "frozen",
+-              "low_atp_steps", "dead", "max_closure", "shortfall", "post_death_max_atp", "salvaged")
++    # Every per-cell dynamic tensor (fix 2026-11-28, Plan 49 G09: the old list missed theta, scale, k_tx,
++    # generation, glucose, birth_area, birth_t, lipids_founder and the death criterion).
++    _STATE = ("mrna", "protein", "atp", "adp", "lipids", "lipids_founder", "birth_area", "repl", "t",
++              "birth_t", "ready_t", "frozen", "glucose", "low_atp_steps", "dead", "death_frac", "death_steps",
++              "post_death_max_atp", "max_closure", "shortfall", "theta", "scale", "k_tx", "generation",
++              "salvaged", "salvage_atp", "pi_released", "ade_initial", "ade_imported", "ade_removed")
+ 
+     def _snapshot(self):
+-        return {k: getattr(self, k).clone() for k in self._STATE}
++        snap = {k: getattr(self, k).clone() for k in self._STATE}
++        snap["__rng__"] = self.gen.get_state()
++        return snap
+ 
+     def _restore(self, snap):
+         for k, v in snap.items():
+-            getattr(self, k).copy_(v)
++            if k == "__rng__":
++                self.gen.set_state(v)
++            else:
++                getattr(self, k).copy_(v)   # in place: captured CUDA graphs keep pointing at these tensors
++
++    def checkpoint(self):
++        """Full restart state (all dynamic tensors + RNG). Restoring it reproduces the same trajectory."""
++        if self.dev.type == "cuda":
++            self.torch.cuda.synchronize()
++        return self._snapshot()
++
++    def restore_checkpoint(self, snap):
++        self._restore(snap)
++        if self.dev.type == "cuda":
++            self.torch.cuda.synchronize()
++
++    def adenylate_ledger_residual(self) -> float:
++        """|sum(ATP+ADP) - (initial + imported - removed)| / sum(ATP+ADP), float64 ledger vs float32 state."""
++        t = self.torch
++        total = (self.atp + self.adp).to(t.float64).sum()
++        expect = self.ade_initial + self.ade_imported - self.ade_removed
++        return float((total - expect).abs() / total.clamp(min=1.0))
+ 
+     # ---------------------------------------------------------------- division
+     def divide(self, idx, frac, keep_left, mutate_theta=None):
+@@ -188,8 +242,8 @@
+         """
+         t, p = self.torch, self.p
+         f = frac.unsqueeze(1)
+-        m_l = t.binomial(self.mrna[idx], f.expand(-1, self.G).contiguous())
+-        pr_l = t.binomial(self.protein[idx], f.expand(-1, self.G).contiguous())
++        m_l = t.binomial(self.mrna[idx], f.expand(-1, self.G).contiguous(), generator=self.gen)
++        pr_l = t.binomial(self.protein[idx], f.expand(-1, self.G).contiguous(), generator=self.gen)
+         kl = keep_left.float()
+         kf = t.where(keep_left, frac, 1.0 - frac)
+         mrna_parent = self.mrna[idx].sum(1); prot_parent = self.protein[idx].sum(1)
+@@ -198,8 +252,11 @@
+         lip_parent = self.lipids[idx].clone()
+         self.lipids[idx] = lip_parent * kf
+         self.lipids_founder[idx] = self.lipids_founder[idx] * kf
++        ade_parent = (self.atp[idx] + self.adp[idx]).to(t.float64)
+         self.atp[idx] = self.atp[idx] * kf
+         self.adp[idx] = self.adp[idx] * kf
++        # the other daughter leaves the tracked population: book what it carries
++        self.ade_removed.add_((ade_parent - (self.atp[idx] + self.adp[idx]).to(t.float64)).sum())
+         self.repl[idx] = 0.0
+         self.birth_area[idx] = self.lipids[idx] * p["area_per_lipid_nm2"] / 2.0
+         doubling = self.ready_t[idx] - self.birth_t[idx]
+@@ -226,10 +283,11 @@
+         if frac is None:
+             frac = t.full((n,), 0.5, device=self.dev)
+         doubling = self.ready_t[idx] - self.birth_t[idx]
++        self.ade_removed.add_((self.atp[dst] + self.adp[dst]).to(t.float64).sum())   # washed-out victims
+         self.copy_slot(idx, dst)
+         f = frac.unsqueeze(1).expand(-1, self.G).contiguous()
+         m_parent, pr_parent = self.mrna[idx].clone(), self.protein[idx].clone()
+-        m_l = t.binomial(m_parent, f); pr_l = t.binomial(pr_parent, f)
++        m_l = t.binomial(m_parent, f, generator=self.gen); pr_l = t.binomial(pr_parent, f, generator=self.gen)
+         self.mrna[idx] = m_l; self.mrna[dst] = m_parent - m_l
+         self.protein[idx] = pr_l; self.protein[dst] = pr_parent - pr_l
+         for name in ("lipids", "lipids_founder", "atp", "adp"):
+@@ -250,8 +308,8 @@
+         """Per-locus mutation of theta for the given slots; returns the number of mutation events."""
+         t = self.torch
+         th = self.theta[slots]
+-        hit = (t.rand(th.shape, device=self.dev) < mu).float()
+-        th = (th + hit * sigma * t.randn(th.shape, device=self.dev)).clamp(0.0, 1.0)
++        hit = (t.rand(th.shape, device=self.dev, generator=self.gen) < mu).float()
++        th = (th + hit * sigma * t.randn(th.shape, device=self.dev, generator=self.gen)).clamp(0.0, 1.0)
+         self.theta[slots] = th
+         self.scale[slots] = theta_to_scale(th)
+         return hit.sum()
+--- runs/cellfix_20261128/backup_before_edit/cell/report.py	2026-11-23 03:40:04.008492355 +0800
++++ cell/report.py	2026-11-28 21:13:36.000000000 +0800
+@@ -52,10 +52,16 @@
+     out = {
+         "n_divisions": len(divs), "n_lineages": len({d["slot"] for d in divs}),
+         "consecutive_generations_without_collapse": ok_gens,
+-        "volume_deviation_p50": _r(np.percentile(dev, 50)), "volume_deviation_p95": _r(np.percentile(dev, 95)),
++        "volume_deviation_p50": _r(np.percentile(dev, 50)),
+         "volume_deviation_max": _r(dev.max()), "fraction_divisions_dev_le_10pct": _r((dev <= 0.10).mean()),
+-        "site_offset_p95_of_length": _r(np.percentile(centre, 95)), "site_offset_max_of_length": _r(centre.max()),
++        "n_divisions_dev_gt_10pct": int((dev > 0.10).sum()),
++        "site_offset_max_of_length": _r(centre.max()),
+         "fraction_sites_within_centre_10pct": _r((centre <= 0.10).mean()),
++        "n_sites_outside_centre_10pct": int((centre > 0.10).sum()),
++        # p95 values are SECONDARY information only: a p95 threshold was never approved by Lex and is not
++        # in Plan 44 section 7 / Plan 45 L-A3, so no gate below reads them (fix 2026-11-28).
++        "secondary_unapproved_volume_deviation_p95": _r(np.percentile(dev, 95)),
++        "secondary_unapproved_site_offset_p95_of_length": _r(np.percentile(centre, 95)),
+         "raw_argmin_readout_volume_deviation_p95": _r(np.percentile(np.abs(2.0 * np.array([d["site_argmin"] for d in divs]) - 1.0), 95)) if "site_argmin" in divs[0] else None,
+         "readout_fallbacks": int(sum(1 for d in divs if d.get("readout_fallback"))),
+         "cells_needing_min_retry": int(sum(1 for d in divs if d.get("min_retries", 0) > 0)),
+@@ -76,17 +82,27 @@
+     out["doubling_median_by_generation_s"] = {str(g): _r(v, 1) for g, v in gen_med.items()}
+     out["gate_doubling_every_generation_88_112_min"] = "PASS" if gen_med and all(
+         88 * 60 <= v <= 112 * 60 for v in gen_med.values()) else "FAIL"
++    # Plan 44 section 7 M4, read strictly (fix 2026-11-28): >= 10 consecutive generations without collapse,
++    # daughter volume deviation <= 10% and division site within centre +-10% -- for EVERY division.
++    out["criteria_source"] = "Plan 44 section 7 M4 (and Plan 45 L-A3): every division, no percentile"
+     out["gate_generations"] = "PASS" if ok_gens >= 10 else "FAIL"
+-    out["gate_volume_deviation_p95_le_10pct"] = "PASS" if out["volume_deviation_p95"] <= 0.10 else "FAIL"
+-    out["gate_site_within_centre_10pct_p95"] = "PASS" if out["site_offset_p95_of_length"] <= 0.10 else "FAIL"
+-    out["status"] = "PASS" if all(out[k] == "PASS" for k in ("gate_generations", "gate_volume_deviation_p95_le_10pct",
+-                                                               "gate_site_within_centre_10pct_p95",
+-                                                               "gate_doubling_every_generation_88_112_min")) else "FAIL"
++    out["gate_volume_deviation_every_division_le_10pct"] = "PASS" if dev.max() <= 0.10 else "FAIL"
++    out["gate_site_within_centre_10pct_every_division"] = "PASS" if centre.max() <= 0.10 else "FAIL"
++    strict = ("gate_generations", "gate_volume_deviation_every_division_le_10pct",
++              "gate_site_within_centre_10pct_every_division")
++    out["status_plan44_original_criteria"] = "PASS" if all(out[k] == "PASS" for k in strict) else "FAIL"
++    # the 88-112 min doubling gate (added 2026-11-23 from C0862) can only make M4 stricter, never looser
++    out["status"] = "PASS" if (out["status_plan44_original_criteria"] == "PASS"
++                               and out["gate_doubling_every_generation_88_112_min"] == "PASS") else "FAIL"
+     # Plan 45 P2 / P3 from the same records
+     out["p2_self_made_lipid_fraction_final"] = _r(gens[-1]["self_made_lipid_fraction_mean"]) if gens else None
+     sav = np.array([d["sa_v_at_division_um_inv"] for d in divs])
+     out["p2_sa_v_at_division_min_max"] = [_r(sav.min()), _r(sav.max())]
+     out["max_closure"] = _r(max(g["max_closure"] for g in gens)) if gens else None
++    if gens and "adenylate_ledger_residual" in gens[0]:
++        out["adenylate_ledger_residual_max"] = _r(max(g["adenylate_ledger_residual"] for g in gens), 12)
++        out["salvage_adenylate_imported_mean_final"] = _r(gens[-1]["salvage_adenylate_imported_mean"], 1)
++        out["salvage_atp_spent_mean_final"] = _r(gens[-1]["salvage_atp_spent_mean"], 1)
+     return out
+ 
+ 
+@@ -95,9 +111,12 @@
+     if not recs:
+         return {"status": "NOT RUN"}
+     from cell.heredity import verify_lineage
+-    from cell.params import load_params
++    from cell.params import load_frozen_params
++    frozen = load_frozen_params(run)
++    if frozen is None:   # fix 2026-11-28: never fall back to today's defaults
++        return {"status": "NOT VERIFIABLE (run has no frozen run_params.json)"}
+     v = verify_lineage(recs)
+-    mu = load_params()["m5_mutation_rate_per_locus"]
++    mu = frozen["m5_mutation_rate_per_locus"]
+     v.pop("errors", None)
+     v["mutation_rate_set"] = mu
+     v["mutation_rate_rel_error"] = _r(abs(v["mutation_rate_measured"] - mu) / mu) if v["mutation_rate_measured"] else None
+@@ -252,9 +271,11 @@
+     return rows[0] if rows else {"status": "NOT RUN"}
+ 
+ 
+-def provenance() -> Dict[str, Any]:
+-    from cell.params import load_params
+-    p = load_params()
++def provenance(run: Path) -> Dict[str, Any]:
++    from cell.params import load_frozen_params
++    p = load_frozen_params(run)   # fix 2026-11-28: the run's frozen parameters, not the current defaults
++    if p is None:
++        return {"status": "NOT VERIFIABLE (run has no frozen run_params.json)"}
+     rep = p.provenance_report()
+     rep["status"] = "PASS" if rep["fraction_estimate_unmeasured"] <= 0.40 else "FAIL (qualitative only, Plan 44 section 8)"
+     rep["table"] = {k: {"value": v["value"], "unit": v.get("unit"), "source": v["source"]} for k, v in p.constants.items()}
+@@ -263,7 +284,10 @@
+ 
+ def compute_gates(run: Path) -> Dict[str, Any]:
+     g = {"M4": gate_m4(run), "M5": gate_m5(run), "M6": gate_m6(run), "M6_dt_check": gate_dt(run),
+-         "P8": gate_p8(run), "P7": gate_p7(run), "fullload_v2": gate_fullload(run), "provenance": provenance()}
++         "P8": gate_p8(run), "P7": gate_p7(run), "fullload_v2": gate_fullload(run), "provenance": provenance(run)}
++    fp = run / "run_params.json"
++    g["frozen_params"] = ({"file": fp.name, "sha256": __import__("hashlib").sha256(fp.read_bytes()).hexdigest()}
++                          if fp.exists() else {"status": "MISSING (gates that need parameters are NOT VERIFIABLE)"})
+     m4, m5, m6, p8 = g["M4"], g["M5"], g["M6"], g["P8"]
+ 
+     def st_(cond):
+@@ -271,7 +295,7 @@
+     life = {
+         "P1_L-A1_atp_closure_le_1pct": st_(all((x.get("max_closure") is not None and x["max_closure"] <= 0.01) for x in (m4, m6))) if m4.get("max_closure") is not None and m6.get("max_closure") is not None else "NOT MEASURED",
+         "P2_L-A2_self_made_membrane_ge_50pct": st_(m4.get("p2_self_made_lipid_fraction_final", 0) >= 0.5) if m4.get("p2_self_made_lipid_fraction_final") is not None else "NOT MEASURED",
+-        "P3_L-A3_ge_3_generations_and_dev_le_10pct": st_(m4.get("consecutive_generations_without_collapse", 0) >= 3 and m4.get("volume_deviation_p95", 1) <= 0.10) if "volume_deviation_p95" in m4 else "NOT MEASURED",
++        "P3_L-A3_ge_3_generations_and_dev_le_10pct": st_(m4.get("consecutive_generations_without_collapse", 0) >= 3 and m4.get("volume_deviation_max", 1) <= 0.10) if "volume_deviation_max" in m4 else "NOT MEASURED",
+         "P4_L-A4_trace_and_mutation_rate": st_(m5.get("status") == "PASS") if m5.get("status") != "NOT RUN" else "NOT MEASURED",
+         "P5_development_multicellularity": "NOT IN SCOPE (Lex decision E1: no multicellular development)",
+         "P6_L-A5_fitness_rise_ge_2sd": m6.get("p6_L_A5_rise_ge_2sd_5_replicates", "NOT MEASURED"),
+--- runs/cellfix_20261128/backup_before_edit/cell/metabolism.py	2026-11-23 03:40:04.008492355 +0800
++++ cell/metabolism.py	2026-11-28 21:11:49.000000000 +0800
+@@ -51,17 +51,24 @@
+     new_atp = min(new_atp, pool_before)
+     state.atp = new_atp
+     state.adp = pool_before - new_atp
++    salv = salvage_adenylate(params, state)
++    # Closure (fix 2026-11-28): the only adenylate that may enter is the booked salvage import, so the
++    # ATP+ADP pool after the step must equal pool_before + imported; salvage ATP is part of the ledger.
+     pool_after = state.atp + state.adp
+-    closure_error = abs(pool_after - pool_before) / pool_before if pool_before else 0.0
+-    salvaged = salvage_adenylate(params, state)
++    expected = pool_before + salv["adenylate_imported"]
++    closure_error = abs(pool_after - expected) / pool_before if pool_before else 0.0
+     return {
+         "atp_produced": produced,
+-        "atp_consumed": consumed,
++        "atp_consumed": consumed + salv["salvage_atp_spent"],
+         "atp_maintenance": maintenance,
++        "atp_salvage": salv["salvage_atp_spent"],
+         "atp_shortfall": shortfall,
+         "atp": state.atp,
+         "closure_error": closure_error,
+-        "adenylate_salvaged": salvaged,
++        "adenylate_salvaged": salv["adenylate_imported"],
++        "medium_adenosine_taken": salv["medium_adenosine_taken"],
++        "pi_released": salv["pi_released"],
++        "salvage_atp_limited": salv["atp_limited"],
+     }
+ 
+ 
+@@ -70,22 +77,46 @@
+     return params["adenylate_pool"] * lipids / founder_lipids(params)
+ 
+ 
+-def salvage_adenylate(params: Params, state: CellState) -> float:
+-    """Nucleotide salvage keeps the adenylate pool in step with cell size (added 2026-11-23).
++def salvage_stoichiometry(params: Params) -> Dict[str, float]:
++    """Net change per adenylate salvaged (fix 2026-11-28, Grok Bot ALife Project - Andreeva).
+ 
+-    ZH：syn3A 沒有從頭合成核苷酸，只靠回收途徑（C0715）；C0862 的全細胞模擬中 ATP 在整個週期持續
+-    增加。舊版 ATP+ADP 總量固定，分裂時減半卻不再補，於是每代減半、譜系越來越慢。這裡把每個
+-    膜脂質對應的腺苷酸量維持在創始細胞的比例（以 ADP 形式補入，回收的 ATP 成本 ASSUMED 為 0）。
+-    是一個明確記帳的流入項，所以閉合誤差仍只量 ATP 帳本身。
+-    EN: syn3A has no de novo nucleotide synthesis, only salvage (C0715); in C0862's whole-cell runs
+-    ATP keeps rising across the cycle. The old version held ATP+ADP fixed, so it halved at every
+-    division and was never re-made, and lineages slowed every generation. Here the adenylate amount
+-    per membrane lipid is kept at the founder ratio (added as ADP; salvage ATP cost ASSUMED 0). It is
+-    an explicitly booked influx, so the closure error still measures the ATP ledger alone.
+-    Author: Grok Bot ALife Project - Andreeva, 2026-11-23.
++    Route (C0715, Breuer et al. 2019 eLife, JCVI-syn3A nucleotide metabolism):
++      import   adenosine(medium) + k ATP -> adenosine(cell) + k ADP + k Pi   (RNS ABC 0008-0011; k ASSUMED-TEXTBOOK)
++      PNP      adenosine + Pi -> adenine + ribose-1-P                         (punA/0747)
++      PGMT     ribose-1-P -> ribose-5-P                                       (deoB/0733)
++      PRPPS    ribose-5-P + ATP -> PRPP + AMP                                 (0831)
++      APRT     adenine + PRPP -> AMP + PPi                                    (apt/0413)
++      PPA      PPi + H2O -> 2 Pi                                              (0344)
++      ADK x2   2 AMP + 2 ATP -> 4 ADP                                         (adk/0651)
++    Net: adenosine(medium) + (k+3) ATP -> (k+4) ADP + (k+1) Pi. Adenine moieties, ribose and phosphate
++    all balance (checked in tests); the adenylate pool gains exactly one molecule per imported adenosine.
+     """
++    k = params["salvage_import_atp_per_nucleoside"]
++    return {"atp": -(k + 3.0), "adp": k + 4.0, "pi": k + 1.0, "medium_adenosine": -1.0, "adenylate": 1.0}
++
++
++def salvage_adenylate(params: Params, state: CellState) -> Dict[str, float]:
++    """Nucleotide salvage keeps the adenylate pool in step with cell size (added 2026-11-23, fixed 2026-11-28).
++
++    ZH：syn3A 沒有從頭合成核苷酸，只靠回收途徑（C0715）。11-23 版直接把缺額以 ADP 補進細胞、成本標
++    0，物質沒有來源。2026-11-28 起改為質量／能量守恆：每補 1 個腺苷酸，從培養基（開放邊界、記帳、
++    ASSUMED 不限量）取 1 個 adenosine，並依 salvage_stoichiometry 付 (k+3) ATP、得 (k+4) ADP 與 (k+1) Pi；
++    細胞沒有足夠 ATP 時只回收付得起的量。控制律仍是「每膜脂質的腺苷酸量回到創始比例」（ASSUMED）。
++    EN: 11-23 added the deficit as ADP from nothing (cost 0). Since 11-28 it is mass/energy conserving:
++    each adenylate made takes one adenosine from the medium (open, booked boundary, ASSUMED non-limiting)
++    and pays (k+3) ATP for (k+4) ADP and (k+1) Pi; a cell short of ATP salvages only what it can pay for.
++    The control law (adenylate per membrane lipid back to the founder ratio) is unchanged (ASSUMED).
++    """
++    zero = {"adenylate_imported": 0.0, "salvage_atp_spent": 0.0, "medium_adenosine_taken": 0.0,
++            "pi_released": 0.0, "atp_limited": False}
+     deficit = adenylate_target(params, state.lipids) - (state.atp + state.adp)
+-    if deficit > 0.0:
+-        state.adp += deficit
+-        return deficit
+-    return 0.0
++    if deficit <= 0.0:
++        return zero
++    s = salvage_stoichiometry(params)
++    n = min(deficit, state.atp / -s["atp"])
++    if n <= 0.0:
++        return dict(zero, atp_limited=True)
++    state.atp += s["atp"] * n
++    state.adp += s["adp"] * n
++    return {"adenylate_imported": n, "salvage_atp_spent": -s["atp"] * n, "medium_adenosine_taken": n,
++            "pi_released": s["pi"] * n, "atp_limited": n < deficit}
+--- runs/cellfix_20261128/backup_before_edit/cell/gpu.py	2026-11-23 05:15:27.546650536 +0800
++++ cell/gpu.py	2026-11-28 21:12:43.000000000 +0800
+@@ -59,6 +59,9 @@
+     mrna = torch.poisson(k_tx / k_deg, generator=g)
+     protein = torch.tensor(balanced_protein(params, genes), device=dev, dtype=dtype).unsqueeze(0).repeat(batch, 1)
+     pool_per_lipid = params["adenylate_pool"] / founder_lipids(params)   # salvage target (cell/metabolism.py)
++    from .metabolism import salvage_stoichiometry
++    _st = salvage_stoichiometry(params)
++    salv = {"atp_cost": -_st["atp"], "adp": _st["adp"]}
+     pool = params["adenylate_pool"]
+     atp = torch.full((batch,), pool * params["atp_initial_fraction"], device=dev, dtype=dtype)
+     adp = pool - atp
+@@ -104,9 +107,12 @@
+         atp = torch.clamp(atp + produced - consumed, min=0.0)
+         atp = torch.minimum(atp, pool_before)
+         adp = pool_before - atp
+-        closure = ((atp + adp) - pool_before).abs() / pool_before
++        # nucleotide salvage, mass/energy conserving since 2026-11-28 (cell/metabolism.py salvage_stoichiometry)
++        n_salv = torch.minimum(torch.clamp(pool_per_lipid * lipids - (atp + adp), min=0.0), atp / salv["atp_cost"])
++        atp = atp - n_salv * salv["atp_cost"]
++        adp = adp + n_salv * salv["adp"]
++        closure = ((atp + adp) - (pool_before + n_salv)).abs() / pool_before
+         max_closure = max(max_closure, float(closure.max().item()))
+-        adp = adp + torch.clamp(pool_per_lipid * lipids - (atp + adp), min=0.0)   # nucleotide salvage
+ 
+         t += dt
+         area = lipids * params["area_per_lipid_nm2"] / 2.0
+--- runs/cellfix_20261128/backup_before_edit/cell/heredity.py	2026-11-23 02:52:45.000000000 +0800
++++ cell/heredity.py	2026-11-28 21:14:13.000000000 +0800
+@@ -61,9 +61,13 @@
+                                           "mutated_loci": loci})
+ 
+ 
+-def run_tree(founder_index: int, depth: int, mu: float, sigma: float, seed: int) -> List[Dict[str, Any]]:
+-    """Simulate the complete division tree of one founder for `depth` generations of divisions."""
+-    base = load_params()
++def run_tree(founder_index: int, depth: int, mu: float, sigma: float, seed: int,
++             params_path: str | None = None) -> List[Dict[str, Any]]:
++    """Simulate the complete division tree of one founder for `depth` generations of divisions.
++
++    params_path: the run's frozen run_params.json (fix 2026-11-28); None = current defaults (tests only).
++    """
++    base = load_params(path=params_path) if params_path else load_params()
+     genes = build_gene_table(base)
+     rng = np.random.default_rng(seed)
+     founder = Genome(theta=neutral_theta(), substrate="cell",
+@@ -158,8 +162,8 @@
+         store = GenomeStore(store_root)
+         for r in sorted(records, key=lambda x: x["generation"]):
+             g = genomes[r["cell_uid"]]
+-            if not store.path_for(g.genome_id).exists():   # first occurrence only (identical genomes share an id)
+-                store.put(g)
++            # every individual is recorded (fix 2026-11-28): identical genomes share a file, not a pedigree
++            store.put(g, individual_id=r["cell_uid"])
+         leaves = [r for r in records if r["generation"] == max(x["generation"] for x in records)]
+         chains_ok = 0
+         for r in leaves:
+--- runs/cellfix_20261128/backup_before_edit/cell/experiments.py	2026-11-23 03:10:20.000000000 +0800
++++ cell/experiments.py	2026-11-28 21:13:02.000000000 +0800
+@@ -31,9 +31,9 @@
+ 
+ # --------------------------------------------------------------------------- M4 + P2/P3
+ def m4_lineages(out: Path, batch: int = 1024, generations: int = 12, seed: int = 4,
+-                min_dt: float = 1e-3, min_dx: float = 0.1, progress: Progress = _noop) -> Dict[str, Any]:
++                min_dt: float = 1e-3, min_dx: float = 0.1, progress: Progress = _noop, params=None) -> Dict[str, Any]:
+     import torch
+-    p = load_params(); genes = build_gene_table(p); mp = MinParams.from_params(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p); mp = MinParams.from_params(p)
+     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=60)
+     rng = torch.Generator(device=cb.dev); rng.manual_seed(seed + 1)
+     L_birth = p["rod_birth_length_um"]; area_ref = cb.area0
+@@ -99,6 +99,10 @@
+             self_made = 1.0 - float((cb.lipids_founder / cb.lipids).mean())
+             _jl(fg, {"gen": gen, "not_ready": not_ready, "sim_time_s": float(cb.t),
+                      "self_made_lipid_fraction_mean": self_made, "max_closure": float(cb.max_closure),
++                     "adenylate_ledger_residual": cb.adenylate_ledger_residual(),
++                     "salvage_adenylate_imported_mean": float(cb.salvaged.mean()),
++                     "salvage_atp_spent_mean": float(cb.salvage_atp.mean()),
++                     "salvage_pi_released_mean": float(cb.pi_released.mean()),
+                      "nan_state": bool(torch.isnan(cb.atp).any() or torch.isnan(cb.lipids).any()),
+                      "dead": int((cb.dead > 0.5).sum()), "grow_wall_s": grow_wall, "min_wall_s": min_wall})
+             fh.flush(); fg.flush()
+@@ -107,10 +111,10 @@
+             "grow_wall_s": grow_wall, "min_wall_s": min_wall}
+ 
+ 
+-def min_validation(out: Path, lengths=(2.0, 3.0, 4.0, 5.0, 6.0), seed: int = 7) -> Dict[str, Any]:
++def min_validation(out: Path, lengths=(2.0, 3.0, 4.0, 5.0, 6.0), seed: int = 7, params=None) -> Dict[str, Any]:
+     """Deterministic 1D reduction vs Huang 2003 (period ~40 s at L = 4 um, centre minimum)."""
+     from .min_system import deterministic_profile
+-    p = load_params(); mp = MinParams.from_params(p)
++    p = params if params is not None else load_params(); mp = MinParams.from_params(p)
+     rows = []
+     with (out / "m4_min_validation.jsonl").open("w") as fh:
+         for L in lengths:
+@@ -122,9 +126,9 @@
+ 
+ 
+ # --------------------------------------------------------------------------- dt check
+-def dt_validation(out: Path, batch: int = 4096, seed: int = 11) -> Dict[str, Any]:
++def dt_validation(out: Path, batch: int = 4096, seed: int = 11, params=None) -> Dict[str, Any]:
+     import torch
+-    p = load_params(); genes = build_gene_table(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p)
+     res = {}
+     with (out / "m6_dt_validation.jsonl").open("w") as fh:
+         for dt, K in ((1.0, 60), (10.0, 6)):
+@@ -144,9 +148,9 @@
+ def m6_evolution(out: Path, n_pop: int = 1024, replicates: int = 5, generations: int = 2000,
+                  mu: float = 0.005, sigma: float = 0.05, dt: float = 10.0, seed: int = 6,
+                  window_gen: int = 10, ancestral_gens: int = 30, garden_gens: int = 20,
+-                 progress: Progress = _noop) -> Dict[str, Any]:
++                 progress: Progress = _noop, params=None) -> Dict[str, Any]:
+     import torch
+-    p = load_params(); genes = build_gene_table(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p)
+     P = 2 * replicates; B = P * n_pop
+     weak_mult = p["weakened_class_tx_multiplier"]
+     tx = np.ones((B, len(genes)))
+@@ -169,7 +173,7 @@
+             ready = torch.nonzero(cb.frozen > 0.5).squeeze(1)
+             if ready.numel():
+                 pops = pop_of[ready]
+-                victims = pops * n_pop + torch.randint(0, n_pop, (ready.numel(),), device=dev)
++                victims = pops * n_pop + torch.randint(0, n_pop, (ready.numel(),), device=dev, generator=cb.gen)
+                 # victims are drawn from the whole population (any cell can be washed out, as in a
+                 # turbidostat); a ready cell that is itself someone's victim loses its division, and a
+                 # victim slot is used by one mother only. (A first version only allowed non-ready
+@@ -225,9 +229,9 @@
+ 
+ 
+ # --------------------------------------------------------------------------- P8 + P7
+-def p8_death(out: Path, per_cell: int = 64, seed: int = 8, progress: Progress = _noop) -> Dict[str, Any]:
++def p8_death(out: Path, per_cell: int = 64, seed: int = 8, progress: Progress = _noop, params=None) -> Dict[str, Any]:
+     import torch
+-    p = load_params(); genes = build_gene_table(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p)
+     durations = [0, 2, 5, 10, 20, 30, 60, 120, 600]
+     fracs = [0.01, 0.05, 0.10]
+     nsteps = [30, 60, 120]
+@@ -262,9 +266,9 @@
+     return {"cells": B, "combos": len(combos)}
+ 
+ 
+-def p7_response(out: Path, batch: int = 2048, seed: int = 9, progress: Progress = _noop) -> Dict[str, Any]:
++def p7_response(out: Path, batch: int = 2048, seed: int = 9, progress: Progress = _noop, params=None) -> Dict[str, Any]:
+     import torch
+-    p = load_params(); genes = build_gene_table(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p)
+     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=10)
+     t_step, t_total, level = 13000.0, 13000.0 + 4 * 6300.0, 0.5
+     with (out / "p7_response.jsonl").open("w") as fh:
+@@ -286,10 +290,10 @@
+ 
+ 
+ # --------------------------------------------------------------------------- full-load v2 benchmark
+-def fullload_v2(out: Path, batch: int = 32768, seed: int = 12, progress: Progress = _noop) -> Dict[str, Any]:
++def fullload_v2(out: Path, batch: int = 32768, seed: int = 12, progress: Progress = _noop, params=None) -> Dict[str, Any]:
+     """Same single-cycle benchmark as M0-M3 full load, with the CUDA-graph engine (dt = 1 s)."""
+     import torch
+-    p = load_params(); genes = build_gene_table(p)
++    p = params if params is not None else load_params(); genes = build_gene_table(p)
+     t0 = time.perf_counter()
+     cb = CellBatch(p, genes, batch, dt=1.0, seed=seed, steps_per_graph=60)
+     while not bool((cb.frozen > 0.5).all()) and float(cb.t) < 40000:
+--- runs/cellfix_20261128/backup_before_edit/cell/params.py	2026-11-23 02:52:45.000000000 +0800
++++ cell/params.py	2026-11-28 21:13:11.000000000 +0800
+@@ -55,11 +55,36 @@
+         }
+ 
+ 
+-def load_params(name: str = "syn3a_core") -> Params:
+-    path = PARAM_DIR / f"{name}.json"
++FROZEN_PARAMS_FILE = "run_params.json"
++
++
++def load_params(name: str = "syn3a_core", path: Path | str | None = None) -> Params:
++    path = Path(path) if path is not None else PARAM_DIR / f"{name}.json"
+     data = json.loads(path.read_text(encoding="utf-8"))
+     constants = data["constants"]
+     for key, entry in constants.items():
+         if "value" not in entry or "source" not in entry or not str(entry["source"]).strip():
+             raise ValueError(f"parameter {key} has no source; Plan 44 section 4 forbids unsourced parameters")
+     return Params(meta=data.get("meta", {}), constants=constants, gene_classes=data.get("gene_classes", {}))
++
++
++def freeze_params(run_dir: Path | str, name: str = "syn3a_core") -> Dict[str, Any]:
++    """Copy the parameter file byte-for-byte into the run directory (fix 2026-11-28, Plan 49 G10).
++
++    The run and its report then read only this frozen copy, never the current defaults. If the run
++    already holds a frozen copy (restart), it is kept and its hash returned.
++    """
++    import hashlib
++    run_dir = Path(run_dir)
++    dst = run_dir / FROZEN_PARAMS_FILE
++    if not dst.exists():
++        dst.write_bytes((PARAM_DIR / f"{name}.json").read_bytes())
++    raw = dst.read_bytes()
++    return {"file": FROZEN_PARAMS_FILE, "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
++            "source": str((PARAM_DIR / f"{name}.json").relative_to(PARAM_DIR.parents[1]))}
++
++
++def load_frozen_params(run_dir: Path | str) -> Params | None:
++    """The run's frozen parameters, or None if the run predates freezing (then gates must not guess)."""
++    f = Path(run_dir) / FROZEN_PARAMS_FILE
++    return load_params(path=f) if f.exists() else None
+--- runs/cellfix_20261128/backup_before_edit/cell/params/syn3a_core.json	2026-11-23 03:40:04.008492355 +0800
++++ cell/params/syn3a_core.json	2026-11-28 21:11:30.000000000 +0800
+@@ -121,7 +121,12 @@
+     "adenylate_pool": {
+       "value": 1500000.0,
+       "unit": "molecules",
+-      "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; salvage ATP cost ASSUMED 0)"
++      "source": "ESTIMATE-UNMEASURED (founder ATP+ADP; from 2026-11-23 kept proportional to membrane lipids by nucleotide salvage, C0715 salvage-only nucleotide metabolism; since 2026-11-28 salvage draws adenosine from the medium and pays ATP, see salvage_import_atp_per_nucleoside)"
++    },
++    "salvage_import_atp_per_nucleoside": {
++      "value": 2.0,
++      "unit": "ATP/nucleoside",
++      "source": "ASSUMED-TEXTBOOK (2 ATP per ABC-importer translocation); route from C0715 10.7554/elife.36842 nucleotide metabolism: ribonucleoside ABC importer rnsA-D/0008-0011 imports nucleosides, PNP punA/0747, PGMT deoB/0733, PRPPS 0831, APRT apt/0413, PPA 0344, ADK adk/0651; net per adenylate: adenosine(medium) + (2+3) ATP + 3 H2O -> (2+4) ADP + 3 Pi, stoichiometry DERIVED in cell/metabolism.py salvage_stoichiometry"
+     },
+     "atp_initial_fraction": {
+       "value": 0.8,
+--- runs/cellfix_20261128/backup_before_edit/tools/run_cell_m4_m7.py	2026-11-23 05:18:22.701858812 +0800
++++ tools/run_cell_m4_m7.py	2026-11-28 21:14:13.000000000 +0800
+@@ -83,6 +83,7 @@
+     """CPU side: M5 trees on all cores, then filler trees until the stop flag exists."""
+     from cell.heredity import _tree_worker
+     out = Path(run) / "m5_lineage.jsonl"
++    frozen_params = str(Path(run) / "run_params.json")   # fix 2026-11-28: CPU trees read the frozen copy
+     filler = Path(run) / "m5_filler_lineage.jsonl"
+     # one core is left to the GPU driver process (it launches graphs and syncs), so CPU workers +
+     # GPU feeder = all cores busy without starving the GPU feeder
+@@ -93,7 +94,7 @@
+         if not done_main:
+             n = 0
+             with out.open("w") as fh:
+-                for recs in pool.imap_unordered(_tree_worker, [(i, depth, mu, sigma, 5000 + i) for i in range(founders)]):
++                for recs in pool.imap_unordered(_tree_worker, [(i, depth, mu, sigma, 5000 + i, frozen_params) for i in range(founders)]):
+                     for r in recs:
+                         fh.write(json.dumps(r) + "\n")
+                     n += 1
+@@ -102,7 +103,7 @@
+         k = founders
+         with filler.open("a") as fh:
+             while not Path(stop_flag).exists():
+-                batch = [(k + i, depth, mu, sigma, 5000 + k + i) for i in range(procs)]
++                batch = [(k + i, depth, mu, sigma, 5000 + k + i, frozen_params) for i in range(procs)]
+                 for recs in pool.imap_unordered(_tree_worker, batch):
+                     for r in recs:
+                         fh.write(json.dumps(r) + "\n")
+@@ -121,14 +122,37 @@
+     ap.add_argument("--m5-founders", type=int, default=192)
+     ap.add_argument("--m5-depth", type=int, default=5)
+     ap.add_argument("--fullload-batch", type=int, default=32768)
++    ap.add_argument("--stages", default=",".join(GPU_STAGES),
++                    help="comma list of GPU stages to run (others are recorded as skipped, not as passed)")
+     a = ap.parse_args()
+     run = Path(a.run); run.mkdir(parents=True, exist_ok=True)
+     prog = Progress(run)
+     stamp = run / "stages.jsonl"
++    selected = [s for s in a.stages.split(",") if s]
++    unknown = sorted(set(selected) - set(GPU_STAGES))
++    if unknown:
++        raise SystemExit(f"unknown stages: {unknown}")
+ 
+     from cell import experiments as ex
+-    from cell.params import load_params
+-    p = load_params()
++    from cell.params import freeze_params, load_frozen_params
++    # fix 2026-11-28 (Plan 49 G10): freeze the parameter file into the run before anything runs; every
++    # stage and the report read this copy, so later edits of the defaults cannot change this run.
++    frozen = freeze_params(run)
++    p = load_frozen_params(run)
++    manifest = run / "run_manifest.json"
++    if not manifest.exists():
++        import hashlib
++        import subprocess
++        def _sha(f):
++            return hashlib.sha256((ROOT / f).read_bytes()).hexdigest()
++        code = sorted(str(f.relative_to(ROOT)) for d in ("cell", "dna") for f in (ROOT / d).rglob("*.py"))
++        code += ["tools/run_cell_m4_m7.py", "tools/cell_sim_supervisor.sh"]
++        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
++        dirty = subprocess.run(["git", "status", "--porcelain", "--", "cell", "dna", "tools/run_cell_m4_m7.py"],
++                               cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
++        manifest.write_text(json.dumps({"created": now(), "argv": sys.argv, "stages": selected,
++                                        "frozen_params": frozen, "git_head": head, "git_dirty_paths": dirty,
++                                        "code_sha256": {f: _sha(f) for f in code}}, indent=1))
+     stop_flag = run / "gpu_finished.flag"
+     if stop_flag.exists():
+         stop_flag.unlink()
+@@ -153,21 +177,24 @@
+         prog.stage(stage, frac, note)
+ 
+     jobs = {
+-        "min_validation": lambda: ex.min_validation(run),
+-        "fullload_v2": lambda: ex.fullload_v2(run, batch=a.fullload_batch, progress=cb),
+-        "dt_validation": lambda: ex.dt_validation(run),
+-        "m4": lambda: ex.m4_lineages(run, batch=a.m4_batch, generations=a.m4_generations, progress=cb),
+-        "p8": lambda: ex.p8_death(run, progress=cb),
+-        "p7": lambda: ex.p7_response(run, progress=cb),
++        "min_validation": lambda: ex.min_validation(run, params=p),
++        "fullload_v2": lambda: ex.fullload_v2(run, batch=a.fullload_batch, progress=cb, params=p),
++        "dt_validation": lambda: ex.dt_validation(run, params=p),
++        "m4": lambda: ex.m4_lineages(run, batch=a.m4_batch, generations=a.m4_generations, progress=cb, params=p),
++        "p8": lambda: ex.p8_death(run, progress=cb, params=p),
++        "p7": lambda: ex.p7_response(run, progress=cb, params=p),
+         "m6": lambda: ex.m6_evolution(run, n_pop=a.m6_npop, generations=a.m6_generations,
+                                       mu=p["mutation_rate_per_locus"], sigma=p["mutation_sigma"],
+-                                      dt=p["evolution_dt_s"], progress=cb),
++                                      dt=p["evolution_dt_s"], progress=cb, params=p),
+     }
+     rc = 0
+     for name in GPU_STAGES:
+         marker = run / f"stage_{name}.done"
+         if marker.exists():
+             continue
++        if name not in selected:
++            prog.stage(name, 0.0, "SKIPPED in this run (--stages); not run, not passed")
++            continue
+         prog.stage(name, 0.0, "started")
+         t0 = time.time()
+         with stamp.open("a") as fh:
+--- runs/cellfix_20261128/backup_before_edit/tests/test_cell_m4_m7.py	2026-11-23 05:15:27.546650536 +0800
++++ tests/test_cell_m4_m7.py	2026-11-28 21:15:14.000000000 +0800
+@@ -145,9 +145,12 @@
+         from cell.state import founder_lipids, initial_state
+         p = load_params(); g = build_gene_table(p)
+         st = initial_state(p, g, seed=0)
+-        st.lipids *= 2.0
+-        added = metabolism.salvage_adenylate(p, st)
+-        self.assertAlmostEqual(added, p["adenylate_pool"], delta=1.0)
++        # 2026-11-28: salvage now pays ATP (cell/metabolism.py salvage_stoichiometry), so the test grows the
++        # membrane by 10% (affordable) instead of doubling it at once; ATP-limited cases are in
++        # tests/test_cell_fixes_20261128.py.
++        st.lipids *= 1.1
++        added = metabolism.salvage_adenylate(p, st)["adenylate_imported"]
++        self.assertAlmostEqual(added, 0.1 * p["adenylate_pool"], delta=1.0)
+         self.assertAlmostEqual((st.atp + st.adp) / st.lipids, p["adenylate_pool"] / founder_lipids(p), places=6)
+ 
+     def test_lineage_doubling_is_stationary(self):
+new file tests/test_cell_fixes_20261128.py (275 lines)

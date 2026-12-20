@@ -1,0 +1,81 @@
+{
+ "started": "2026-10-02 07:13:11",
+ "voices": {
+  "say_x:Meijia-zh": {
+   "engine": "say_x",
+   "lang": "zh",
+   "rows": [
+    {
+     "text": "好的，Lex。",
+     "synth_s": 0.872,
+     "audio_s": 1.36,
+     "rtf": 0.641,
+     "asr": "好的, legs",
+     "err": 0.4
+    },
+    {
+     "text": "我已經把今天的實驗結果整理好了，存活率比昨天高了百分之十二。",
+     "synth_s": 0.848,
+     "audio_s": 6.196,
+     "rtf": 0.137,
+     "asr": "我已經把今天的實驗結果整理好了存活率比昨天高了12%",
+     "err": 0.179
+    },
+    {
+     "text": "提醒你，三點的會議還有十分鐘開始。",
+     "synth_s": 0.955,
+     "audio_s": 3.627,
+     "rtf": 0.263,
+     "asr": "提醒你,三點的會議還有十分鐘開始",
+     "err": 0.0
+    }
+   ],
+   "first_sentence_synth_s": 0.872,
+   "median_rtf": 0.263,
+   "mean_roundtrip_err": 0.193
+  },
+  "say_x:Meijia-en": {
+   "engine": "say_x",
+   "lang": "en",
+   "rows": [
+    {
+     "text": "Of course, Lex.",
+     "synth_s": 0.801,
+     "audio_s": 1.821,
+     "rtf": 0.44,
+     "asr": "of course, legs",
+     "err": 0.333
+    },
+    {
+     "text": "I have summarized today's experiment; survival is twelve percent higher than yesterday.",
+     "synth_s": 0.972,
+     "audio_s": 8.33,
+     "rtf": 0.117,
+     "asr": "I have summarized today's experiment. Survival is 12% higher than yesterday.",
+     "err": 0.154
+    },
+    {
+     "text": "Your three o'clock meeting starts in ten minutes.",
+     "synth_s": 0.73,
+     "audio_s": 4.188,
+     "rtf": 0.174,
+     "asr": "Your free o'clock meeting starts in 10 minutes.",
+     "err": 0.222
+    }
+   ],
+   "first_sentence_synth_s": 0.801,
+   "median_rtf": 0.174,
+   "mean_roundtrip_err": 0.236
+  }
+ },
+ "speaker_similarity_resemblyzer": {
+  "say_x:Meijia-zh": {
+   "say_x:Meijia-zh": 1.0,
+   "say_x:Meijia-en": 0.908
+  },
+  "say_x:Meijia-en": {
+   "say_x:Meijia-zh": 0.908,
+   "say_x:Meijia-en": 1.0
+  }
+ }
+}

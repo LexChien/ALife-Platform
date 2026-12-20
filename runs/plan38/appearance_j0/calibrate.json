@@ -1,0 +1,311 @@
+{
+ "tool": "tools/appearance_guard.py",
+ "mode": "calibrate",
+ "thresholds": {
+  "T_ID": 0.55,
+  "T_WARN": 0.7,
+  "T_CLIP": 0.78,
+  "T_NEG": 0.4
+ },
+ "reference": {
+  "path": "web/gemma_chat/avatar.jpg",
+  "sha256": "afa001b33a616e1bd64e5e9606d77849cf67700295bfdd47ada62cc49b25176d",
+  "det_rotation": -30,
+  "det_score": 0.8149299621582031
+ },
+ "video": {
+  "path": "web/gemma_chat/generated_video-3.mp4",
+  "sha256": "4635265b7d8dcae52e1892b4903465ee9ea45b1fdc06d77cc44aa3fc71e81daf"
+ },
+ "positive": {
+  "ref_video_frames": {
+   "n": 25,
+   "faces_found": 25,
+   "arcface": {
+    "min": 0.7357,
+    "median": 0.8529,
+    "max": 0.9966
+   },
+   "clip_full": {
+    "min": 0.8502,
+    "median": 0.9489,
+    "max": 0.9827
+   },
+   "clip_face": {
+    "min": 0.8432,
+    "median": 0.8944,
+    "max": 0.9917
+   },
+   "verdicts": {
+    "PASS": 25,
+    "WARN": 0,
+    "FAIL": 0
+   },
+   "verdict": "PASS",
+   "ok": true,
+   "rows": [
+    {
+     "arcface": 0.7624,
+     "clip_full": 0.8502,
+     "clip_face": 0.8432,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.7546,
+     "clip_full": 0.8849,
+     "clip_face": 0.8538,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.7357,
+     "clip_full": 0.8949,
+     "clip_face": 0.8934,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.7689,
+     "clip_full": 0.935,
+     "clip_face": 0.8748,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8002,
+     "clip_full": 0.9592,
+     "clip_face": 0.8851,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8917,
+     "clip_full": 0.9554,
+     "clip_face": 0.8922,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.9966,
+     "clip_full": 0.9737,
+     "clip_face": 0.9917,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.9052,
+     "clip_full": 0.9827,
+     "clip_face": 0.948,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8893,
+     "clip_full": 0.9381,
+     "clip_face": 0.9306,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8878,
+     "clip_full": 0.9748,
+     "clip_face": 0.952,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8801,
+     "clip_full": 0.9768,
+     "clip_face": 0.9389,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.899,
+     "clip_full": 0.9561,
+     "clip_face": 0.9447,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8622,
+     "clip_full": 0.9436,
+     "clip_face": 0.9455,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8333,
+     "clip_full": 0.9057,
+     "clip_face": 0.8596,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8456,
+     "clip_full": 0.9175,
+     "clip_face": 0.8705,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8099,
+     "clip_full": 0.8904,
+     "clip_face": 0.864,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8237,
+     "clip_full": 0.9376,
+     "clip_face": 0.8879,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8261,
+     "clip_full": 0.9489,
+     "clip_face": 0.8823,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8529,
+     "clip_full": 0.9609,
+     "clip_face": 0.8752,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8966,
+     "clip_full": 0.9581,
+     "clip_face": 0.9208,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8935,
+     "clip_full": 0.9529,
+     "clip_face": 0.9463,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8694,
+     "clip_full": 0.9317,
+     "clip_face": 0.9297,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8556,
+     "clip_full": 0.946,
+     "clip_face": 0.9324,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8188,
+     "clip_full": 0.9504,
+     "clip_face": 0.9034,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    },
+    {
+     "arcface": 0.8377,
+     "clip_full": 0.9523,
+     "clip_face": 0.8944,
+     "face_found": true,
+     "rot": -30,
+     "verdict": "PASS"
+    }
+   ]
+  }
+ },
+ "negative": {
+  "neg_other_woman_astronaut": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": -0.0328,
+    "median": -0.0328,
+    "max": -0.0328
+   },
+   "clip_full": {
+    "min": 0.2115,
+    "median": 0.2115,
+    "max": 0.2115
+   },
+   "clip_face": {
+    "min": 0.2921,
+    "median": 0.2921,
+    "max": 0.2921
+   },
+   "ok": true
+  },
+  "neg_cat": {
+   "n": 1,
+   "faces_found": 0,
+   "arcface": null,
+   "clip_full": {
+    "min": 0.3066,
+    "median": 0.3066,
+    "max": 0.3066
+   },
+   "clip_face": null,
+   "ok": true
+  },
+  "neg_blurred_face_avatar": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 0.049,
+    "median": 0.049,
+    "max": 0.049
+   },
+   "clip_full": {
+    "min": 0.7132,
+    "median": 0.7132,
+    "max": 0.7132
+   },
+   "clip_face": {
+    "min": 0.4963,
+    "median": 0.4963,
+    "max": 0.4963
+   },
+   "ok": true
+  }
+ },
+ "argv": [
+  "calibrate",
+  "--report",
+  "runs/plan38/appearance_j0/calibrate.json"
+ ],
+ "ok": true,
+ "elapsed_s": 21.12
+}

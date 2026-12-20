@@ -1,0 +1,126 @@
+{
+ "n_utterances": 20,
+ "source": "SYNTHETIC say clips + synthetic white noise",
+ "conditions": {
+  "quiet": {
+   "stream_s": 89.7,
+   "silero": {
+    "frame_precision": 0.955,
+    "frame_recall": 1.0,
+    "f1": 0.977,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 20,
+    "onset_err_ms_median": -30.2,
+    "offset_err_ms_median": 98.9,
+    "cpu_s": 0.476,
+    "rtf": 0.0053
+   },
+   "webrtc_aggr1": {
+    "frame_precision": 0.932,
+    "frame_recall": 1.0,
+    "f1": 0.965,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 21,
+    "onset_err_ms_median": -13.6,
+    "offset_err_ms_median": 180.2,
+    "cpu_s": 0.01,
+    "us_per_30ms_frame": 3.3
+   },
+   "webrtc_aggr3": {
+    "frame_precision": 0.962,
+    "frame_recall": 0.999,
+    "f1": 0.98,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 20,
+    "onset_err_ms_median": -6.0,
+    "offset_err_ms_median": 101.7,
+    "cpu_s": 0.009,
+    "us_per_30ms_frame": 3.1
+   },
+   "noise_only_30s_false_segments": {
+    "silero": 0,
+    "webrtc_aggr3": 0
+   }
+  },
+  "white15db": {
+   "stream_s": 89.7,
+   "silero": {
+    "frame_precision": 0.936,
+    "frame_recall": 1.0,
+    "f1": 0.967,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 20,
+    "onset_err_ms_median": -30.5,
+    "offset_err_ms_median": 170.5,
+    "cpu_s": 0.387,
+    "rtf": 0.0043
+   },
+   "webrtc_aggr1": {
+    "frame_precision": 0.945,
+    "frame_recall": 0.996,
+    "f1": 0.97,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 21,
+    "onset_err_ms_median": -3.9,
+    "offset_err_ms_median": 150.7,
+    "cpu_s": 0.01,
+    "us_per_30ms_frame": 3.3
+   },
+   "webrtc_aggr3": {
+    "frame_precision": 0.975,
+    "frame_recall": 0.956,
+    "f1": 0.965,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 24,
+    "onset_err_ms_median": 0.9,
+    "offset_err_ms_median": 62.7,
+    "cpu_s": 0.009,
+    "us_per_30ms_frame": 3.0
+   },
+   "noise_only_30s_false_segments": {
+    "silero": 0,
+    "webrtc_aggr3": 0
+   }
+  },
+  "white5db": {
+   "stream_s": 89.7,
+   "silero": {
+    "frame_precision": 0.925,
+    "frame_recall": 1.0,
+    "f1": 0.961,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 20,
+    "onset_err_ms_median": -28.0,
+    "offset_err_ms_median": 194.1,
+    "cpu_s": 0.416,
+    "rtf": 0.0046
+   },
+   "webrtc_aggr1": {
+    "frame_precision": 0.642,
+    "frame_recall": 1.0,
+    "f1": 0.782,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 1,
+    "onset_err_ms_median": -46280.6,
+    "offset_err_ms_median": 40654.2,
+    "cpu_s": 0.01,
+    "us_per_30ms_frame": 3.2
+   },
+   "webrtc_aggr3": {
+    "frame_precision": 0.642,
+    "frame_recall": 1.0,
+    "f1": 0.782,
+    "utterances_detected": "20/20",
+    "n_pred_segments": 1,
+    "onset_err_ms_median": -46280.6,
+    "offset_err_ms_median": 40654.2,
+    "cpu_s": 0.009,
+    "us_per_30ms_frame": 3.1
+   },
+   "noise_only_30s_false_segments": {
+    "silero": 0,
+    "webrtc_aggr3": 4
+   }
+  }
+ }
+}

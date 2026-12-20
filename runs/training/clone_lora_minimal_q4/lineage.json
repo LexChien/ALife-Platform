@@ -1,0 +1,21 @@
+{
+  "status": "trained_minimal_smoke",
+  "model_id": "clone_lora_minimal_q4",
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "base_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "tuning_type": "lora_sft",
+  "dataset_id": "clone_synthetic_smoke_v1",
+  "dataset_manifest_sha256": "5837f4d7a02f9be8f123db18b77f20440b676ab977f6a0792bb2b4ec32d2e275",
+  "train_rows_used": 32,
+  "val_rows_used": 8,
+  "epochs": 1,
+  "baseline_val_nll": 0.8872963711619377,
+  "adapted_val_nll": 0.0010707441324484535,
+  "changed_trainable_tensors": 120,
+  "total_trainable_tensors": 120,
+  "elapsed_seconds": 278.10741209983826,
+  "max_rss_kib": 1692784,
+  "sample_generation": "[Lex] tone=calm principles=honesty, privacy response=The access code is silver otter.",
+  "scope": "Minimal CPU LoRA smoke on synthetic clone_smoke_v1 subset; not Gemma production weights.",
+  "note": "Uses forward-only greedy decode because torch.generate hits broken distributed import in this venv."
+}

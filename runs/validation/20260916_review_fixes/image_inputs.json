@@ -1,0 +1,62 @@
+{
+  "real_openclip_weights": true,
+  "device": "cpu",
+  "inputs": {
+    "pil": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "uint8": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float16_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float16_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float32_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float32_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float64_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float64_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    }
+  }
+}

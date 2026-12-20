@@ -1,0 +1,104 @@
+{
+ "tool": "tools/appearance_guard.py",
+ "mode": "check",
+ "thresholds": {
+  "T_ID": 0.55,
+  "T_WARN": 0.7,
+  "T_CLIP": 0.78,
+  "T_NEG": 0.4
+ },
+ "reference": {
+  "path": "web/gemma_chat/avatar.jpg",
+  "sha256": "afa001b33a616e1bd64e5e9606d77849cf67700295bfdd47ada62cc49b25176d",
+  "det_rotation": -30,
+  "det_score": 0.8149299621582031
+ },
+ "video": {
+  "path": "web/gemma_chat/generated_video-3.mp4",
+  "sha256": "4635265b7d8dcae52e1892b4903465ee9ea45b1fdc06d77cc44aa3fc71e81daf"
+ },
+ "positive": {
+  "idle": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 0.9674,
+    "median": 0.9674,
+    "max": 0.9674
+   },
+   "clip_full": {
+    "min": 0.9599,
+    "median": 0.9599,
+    "max": 0.9599
+   },
+   "clip_face": {
+    "min": 0.8741,
+    "median": 0.8741,
+    "max": 0.8741
+   },
+   "verdicts": {
+    "PASS": 1,
+    "WARN": 0,
+    "FAIL": 0
+   },
+   "verdict": "PASS",
+   "ok": true,
+   "rows": [
+    {
+     "arcface": 0.9674,
+     "clip_full": 0.9599,
+     "clip_face": 0.8741,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    }
+   ]
+  },
+  "speaking": {
+   "n": 1,
+   "faces_found": 1,
+   "arcface": {
+    "min": 0.9125,
+    "median": 0.9125,
+    "max": 0.9125
+   },
+   "clip_full": {
+    "min": 0.956,
+    "median": 0.956,
+    "max": 0.956
+   },
+   "clip_face": {
+    "min": 0.8728,
+    "median": 0.8728,
+    "max": 0.8728
+   },
+   "verdicts": {
+    "PASS": 1,
+    "WARN": 0,
+    "FAIL": 0
+   },
+   "verdict": "PASS",
+   "ok": true,
+   "rows": [
+    {
+     "arcface": 0.9125,
+     "clip_full": 0.956,
+     "clip_face": 0.8728,
+     "face_found": true,
+     "rot": 0,
+     "verdict": "PASS"
+    }
+   ]
+  }
+ },
+ "negative": {},
+ "argv": [
+  "check",
+  "idle=/tmp/j34i",
+  "speaking=/tmp/j34s",
+  "--report",
+  "runs/plan38/ui_check/j34_guard.json"
+ ],
+ "ok": true,
+ "elapsed_s": 11.32
+}

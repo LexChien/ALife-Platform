@@ -1,0 +1,28 @@
+A_budget0 leaks 1 / 6 reasoning_nonempty 1 ttft 0.18615179508924484
+    '好的，我會以冷靜、機智、忠誠的 AI 管家的身份，用一句話簡短地回答「今天要注意什麼」。\n\n我需要提供一個概括性、實用性強的提醒。\n\n保持冷靜，專注於當'
+    'The user is asking for a two-sentence status update on "the lab." Since I have no context '
+    '17 乘以 23 的計算。\n17 * 23 = 17 * (20 + 3) = 17 * 20 + 17 * 3\n17 * 20 = 340\n17 * 3 = 51\n340 + 5'
+    '這是一個關於疲憊和任務壓力的情境。用戶表達了疲憊，但仍有未完成的任務（報告）。\n\n我的角色定位是「冷靜、機智、忠誠的 AI 管家」，需要提供一個既能體恤疲憊，又能提供實用解決方案的'
+    'The user is asking for a scheduling recommendation regarding an unspecified "Lenia experim'
+    '好的，我會以冷靜、機智、忠誠的 AI 管家的身份，為您提供三個實驗名稱。\n\n為了給您最合適的建議，請問您希望這些實驗是關於**什麼主題**的呢？（例如：物理、化學、心理學、生物學等'
+B_rea_off leaks 0 / 6 reasoning_nonempty 0 ttft 0.08045670762658119
+    '請保持專注，完成既定任務。'
+    'The experiments are progressing smoothly, with all data collection proceeding as planned. '
+    '391。'
+    '深呼吸。先休息一下，再專注。'
+    'Tomorrow morning, for optimal results.'
+    '請提供實驗的領域或目的，我才能為您想出合適的名稱。'
+C_rea_on_deepseek leaks 0 / 6 reasoning_nonempty 6 ttft 6.4801283329725266
+    ''
+    'I require some context before I can provide a status, sir or madam. Pray tell, which labor'
+    '391。'
+    '先放慢腳步，深呼吸。\n\n'
+    'I require further details regarding the Lenia experiment before I can offer a schedule. Pr'
+    '請提供實驗的主題或領域，我才能為您想出合適的名稱。\n\n請告訴我您希望進行哪方面的實驗，我會為您提供冷靜、機智的建議。'
+D_rea_off_budget0_kwargs leaks 0 / 6 reasoning_nonempty 0 ttft 0.08399670943617821
+    '請保持專注，完成當前任務。'
+    'The experiments are progressing smoothly, with all data collection proceeding as expected.'
+    '391。'
+    '深呼吸，先休息一下。分階段完成報告，別逼自己。'
+    'Tonight, for immediate results.'
+    '請提供一些實驗的**主題或目的**，我才能為您想出合適的名稱。'

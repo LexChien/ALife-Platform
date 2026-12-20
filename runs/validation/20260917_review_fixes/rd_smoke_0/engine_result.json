@@ -1,0 +1,48 @@
+{
+  "mode": "asal_target",
+  "prompt": "a microscopy image of a biological cell, phase contrast",
+  "best_score": 0.2606159601356715,
+  "best_theta": [
+    0.2124027276666867,
+    0.05508375566089535,
+    0.01,
+    0.011335552817871209,
+    1.0
+  ],
+  "num_frames": 24,
+  "seed": 7,
+  "foundation_model": "openclip",
+  "substrate": "reaction_diffusion",
+  "morphology_judge": null,
+  "morphology_weight": 0.0,
+  "search_iters": 4,
+  "search_pop": 6,
+  "search_keep": 6,
+  "gif": "best.gif",
+  "mp4": "best.mp4",
+  "mp4_error": null,
+  "raw_trajectory": "trajectory.npz",
+  "resolved_config": "resolved_config.json",
+  "simulation_states": null,
+  "substrate_stats": "substrate_stats.json",
+  "substrate_final_stats": {
+    "mean_v": 0.029918227344751358,
+    "std_v": 0.10522399842739105
+  },
+  "scores": "scores.json",
+  "replay_manifest": "replay_manifest.json",
+  "replay_matches": true,
+  "score_components": {
+    "semantic": 0.2606159601356715,
+    "morphology": null,
+    "narrative": null
+  },
+  "narrative_enabled": false,
+  "narrative_summary": null,
+  "trajectory_stats": null,
+  "narrative_keyframes": {},
+  "narrative_score": null,
+  "narrative_phase_order_valid": null,
+  "narrative_accepted": null,
+  "narrative_failure_reasons": []
+}

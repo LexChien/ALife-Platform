@@ -1,0 +1,199 @@
+{
+ "tag": "e4b_q4km_reaoff",
+ "url": "http://127.0.0.1:8092",
+ "started": "2026-10-02 06:37:11",
+ "cases": [
+  {
+   "system_chars": 400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 0.8310052491724491,
+   "ttft_warm_median_s": 0.4317316450178623,
+   "prompt_n": [
+    245,
+    10,
+    11
+   ],
+   "prompt_ms": [
+    817.092,
+    513.269,
+    245.76
+   ],
+   "predicted_per_second": [
+    28.07563143174922,
+    25.59288365366185,
+    26.172786191238004
+   ],
+   "predicted_n": [
+    26,
+    47,
+    40
+   ],
+   "total_s": [
+    1.756803248077631,
+    2.4132718332111835,
+    1.853115413337946
+   ],
+   "sample_reply": "早安。今日宜專注於您當前最優先的目標，並保持開放的心態迎接新的發現。"
+  },
+  {
+   "system_chars": 400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.367730088531971,
+   "ttft_warm_median_s": 0.24236733466386795,
+   "prompt_n": [
+    19,
+    25,
+    25
+   ],
+   "prompt_ms": [
+    354.548,
+    235.975,
+    213.758
+   ],
+   "predicted_per_second": [
+    19.69239838484219,
+    23.042246001626868,
+    25.744150196698623
+   ],
+   "predicted_n": [
+    62,
+    53,
+    58
+   ],
+   "total_s": [
+    3.5180291272699833,
+    2.551923207938671,
+    2.4764933325350285
+   ],
+   "sample_reply": "The lab is currently engaged in the intensive integration of the ALife-Platform, leveraging ASAL for artificial life search and incorporating advanced simulation frameworks like Lenia and Boids. We are actively developing the core functionalities, including DigiClone memory systems and DNA genomic e"
+  },
+  {
+   "system_chars": 2400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 3.907026667147875,
+   "ttft_warm_median_s": 0.1858164593577385,
+   "prompt_n": [
+    1097,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    3890.016,
+    185.842,
+    161.639
+   ],
+   "predicted_per_second": [
+    27.9476049866237,
+    24.13698428208204,
+    16.780447422663116
+   ],
+   "predicted_n": [
+    58,
+    56,
+    36
+   ],
+   "total_s": [
+    5.984448499977589,
+    2.518036499619484,
+    2.3316288329660892
+   ],
+   "sample_reply": "早安。鑑於您正在專注於 ALife-Platform 的複雜研究，今日最應注意的是**確保各模組（如 ASAL、Lenia、DigiClone）之間的數據流動和演化機制保持穩定與邏輯一致性**。"
+  },
+  {
+   "system_chars": 2400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.18854770436882973,
+   "ttft_warm_median_s": 0.4483500011265278,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    175.816,
+    145.78,
+    155.996
+   ],
+   "predicted_per_second": [
+    24.716019555667756,
+    16.38302397238255,
+    31.321712338837003
+   ],
+   "predicted_n": [
+    56,
+    53,
+    49
+   ],
+   "total_s": [
+    2.45943520963192,
+    3.637917999178171,
+    2.167887583374977
+   ],
+   "sample_reply": "The ALife-Platform is currently integrating various sophisticated modules, including ASAL for life search, NCA, Lenia, and Boids for complex simulations. This comprehensive system is further enriched by DigiClone memory, DNA evolution, and Gemma local reasoning for advanced artificial life experimen"
+  },
+  {
+   "system_chars": 6000,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 7.6082244627177715,
+   "ttft_warm_median_s": 0.15749310329556465,
+   "prompt_n": [
+    1953,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    7555.362,
+    119.172,
+    148.862
+   ],
+   "predicted_per_second": [
+    17.490013766333416,
+    24.428102496246723,
+    22.925736661233266
+   ],
+   "predicted_n": [
+    62,
+    72,
+    60
+   ],
+   "total_s": [
+    11.153975378721952,
+    3.084943000227213,
+    2.783922042697668
+   ],
+   "sample_reply": "早安。鑑於您正在探索 ALife-Platform 的複雜性，今日請務必在 **ASAL 人工生命搜尋** 與 **DNA 基因組演化** 的迭代過程中，保持極度的細緻與邏輯嚴謹性，以確保模擬的穩定性。"
+  },
+  {
+   "system_chars": 6000,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.3005554974079132,
+   "ttft_warm_median_s": 0.26014745980501175,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    269.417,
+    194.27,
+    264.516
+   ],
+   "predicted_per_second": [
+    25.032340890418244,
+    23.006377975690505,
+    24.624454271932407
+   ],
+   "predicted_n": [
+    56,
+    53,
+    54
+   ],
+   "total_s": [
+    2.540737744420767,
+    2.525489293038845,
+    2.4731258302927017
+   ],
+   "sample_reply": "The lab is currently engaged in the ambitious integration of the ALife-Platform, merging diverse simulation technologies like ASAL, Lenia, and Boids with advanced AI components. This complex system is designed to facilitate the study of emergent artificial life through genetic evolution and memory i"
+  }
+ ]
+}

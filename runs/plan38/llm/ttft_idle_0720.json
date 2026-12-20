@@ -1,0 +1,199 @@
+{
+ "tag": "idle_0720",
+ "url": "http://127.0.0.1:8091",
+ "started": "2026-10-02 07:21:20",
+ "cases": [
+  {
+   "system_chars": 400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 0.4759046249091625,
+   "ttft_warm_median_s": 0.05510006099939346,
+   "prompt_n": [
+    241,
+    10,
+    11
+   ],
+   "prompt_ms": [
+    371.398,
+    52.697,
+    48.334
+   ],
+   "predicted_per_second": [
+    86.23415447411537,
+    88.2687052899819,
+    88.27310932432691
+   ],
+   "predicted_n": [
+    24,
+    23,
+    23
+   ],
+   "total_s": [
+    0.762647207826376,
+    0.3186771236360073,
+    0.31282908469438553
+   ],
+   "sample_reply": "早安。今天請保持清晰的思維，並善用你已有的知識來探索新的連結。"
+  },
+  {
+   "system_chars": 400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.08418021351099014,
+   "ttft_warm_median_s": 0.07255260273814201,
+   "prompt_n": [
+    19,
+    25,
+    25
+   ],
+   "prompt_ms": [
+    65.563,
+    75.016,
+    63.172
+   ],
+   "predicted_per_second": [
+    85.43248833937419,
+    86.23167576889911,
+    84.49788755281118
+   ],
+   "predicted_n": [
+    47,
+    42,
+    39
+   ],
+   "total_s": [
+    0.6337041258811951,
+    0.5660924129188061,
+    0.52720120921731
+   ],
+   "sample_reply": "The lab is currently focused on integrating advanced concepts from Artificial Life (ALife) with sophisticated computational models. This research aims to explore emergent behaviors and complex systems through the application of genetic evolution, memory structures, and advanced AI reasoning."
+  },
+  {
+   "system_chars": 2400,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 0.9819647073745728,
+   "ttft_warm_median_s": 0.12743010558187962,
+   "prompt_n": [
+    1097,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    978.502,
+    113.304,
+    133.778
+   ],
+   "predicted_per_second": [
+    50.72099900079632,
+    23.992483634726913,
+    39.947200222314855
+   ],
+   "predicted_n": [
+    20,
+    25,
+    23
+   ],
+   "total_s": [
+    1.3759678304195404,
+    1.159034788608551,
+    0.7127754166722298
+   ],
+   "sample_reply": "早安。今天請保持專注與好奇心，探索新的連結與演化。"
+  },
+  {
+   "system_chars": 2400,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.12481541559100151,
+   "ttft_warm_median_s": 0.057170333340764046,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    120.11,
+    60.954,
+    45.11
+   ],
+   "predicted_per_second": [
+    61.51286023468776,
+    73.43030281910134,
+    80.14622233007331
+   ],
+   "predicted_n": [
+    38,
+    59,
+    36
+   ],
+   "total_s": [
+    0.7425701692700386,
+    0.8688862882554531,
+    0.49914145842194557
+   ],
+   "sample_reply": "The lab is currently engaged in a complex exploration of artificial life through the integration of various computational models. This research aims to simulate and understand the emergent behaviors and evolutionary pathways of complex systems."
+  },
+  {
+   "system_chars": 6000,
+   "question": "早安，用一句話告訴我今天要注意什麼。",
+   "ttft_cold_s": 1.6380866691470146,
+   "ttft_warm_median_s": 0.0634173322468996,
+   "prompt_n": [
+    1953,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    1631.488,
+    64.579,
+    52.54
+   ],
+   "predicted_per_second": [
+    67.54315163099824,
+    68.16388031857645,
+    69.73203528440986
+   ],
+   "predicted_n": [
+    20,
+    19,
+    18
+   ],
+   "total_s": [
+    1.934822041541338,
+    0.3483642525970936,
+    0.31530841812491417
+   ],
+   "sample_reply": "早安。今天請保持冷靜，並專注於你正在進行的任務。"
+  },
+  {
+   "system_chars": 6000,
+   "question": "Give me a two-sentence status of the lab, in English.",
+   "ttft_cold_s": 0.09660783037543297,
+   "ttft_warm_median_s": 0.06251891702413559,
+   "prompt_n": [
+    19,
+    10,
+    8
+   ],
+   "prompt_ms": [
+    91.275,
+    63.388,
+    53.28
+   ],
+   "predicted_per_second": [
+    67.93495676516808,
+    69.20824327850984,
+    66.50341151774728
+   ],
+   "predicted_n": [
+    53,
+    48,
+    62
+   ],
+   "total_s": [
+    0.8769192062318325,
+    0.7617106214165688,
+    0.9887687899172306
+   ],
+   "sample_reply": "The research focuses on integrating the ALife-Platform with various evolutionary and computational models, including artificial life search, genetic evolution, and advanced AI reasoning. This work aims to explore the emergent properties of complex systems by combining biological simulation with mach"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+  "profile": {
+    "profile": "life-ref-64",
+    "author": "Grok Bot ALife Project - Andreeva",
+    "proposal": "docs/proposals/world_life_cycle_v1_proposal.md",
+    "grid": {
+      "nx": 64,
+      "ny": 64,
+      "patch_um": 500.0,
+      "boundary": "bounded, zero-flux (W0 NumpyEnv kernel)"
+    },
+    "dt_s": 60.0,
+    "steps": 10080,
+    "commit_interval": 60,
+    "frame_interval": 30,
+    "params": {
+      "doubling_ref_s": {
+        "value": 6300.0,
+        "rule": "L01",
+        "type": "LIT+MEAS",
+        "source": "cell/params/syn3a_core.json doubling_time_experimental_s (C0715/C0862, 105 min); cell_sim median 6306 s"
+      },
+      "cell_doubling_sample": {
+        "value": "runs/cell_sim/20261129_1245/m4_divisions.jsonl:doubling_s",
+        "rule": "L02",
+        "type": "MEAS",
+        "source": "cell_sim M4 strict PASS run, n=12288"
+      },
+      "Ks": {
+        "value": 0.05,
+        "rule": "L04",
+        "type": "ASSUMED",
+        "source": "abstract substrate units; S_init 2.0 >> Ks"
+      },
+      "yield": {
+        "value": 0.5,
+        "rule": "L05",
+        "type": "ASSUMED",
+        "source": "Monod 1949: yield ~constant; value assumed"
+      },
+      "maintenance_frac_mu": {
+        "value": 0.05,
+        "rule": "L06",
+        "type": "FORM+ASSUMED",
+        "source": "Pirt 1965 q = mu/Y + m; m = 0.05*mu_max (per unit mass, substrate units)"
+      },
+      "division_mass": {
+        "value": 2.0,
+        "rule": "L07",
+        "type": "ASSUMED",
+        "source": "sizer: divide at twice newborn mass"
+      },
+      "partition_sample": {
+        "value": "runs/cell_sim/20261129_1245/m4_divisions.jsonl:volume_left_fraction",
+        "rule": "L08",
+        "type": "MEAS",
+        "source": "cell_sim M4, mean 0.5001 sd 0.0080"
+      },
+      "damage_lambda_per_min": {
+        "value": 0.0005242666666666667,
+        "rule": "L09",
+        "type": "LIT(scaled)",
+        "source": "Proenca 2019 lambda=0.0028/min, Pi=19.66 min; per-generation load kept, scaled to 105 min; intrinsic damage scaled by metabolic activity (uptake/max uptake), ASSUMED"
+      },
+      "damage_old_share": {
+        "value": 0.63,
+        "rule": "L10",
+        "type": "LIT",
+        "source": "Proenca 2019: old daughters inherit 63% (a=0.37)"
+      },
+      "senescence_arrest_min": {
+        "value": 210.0,
+        "rule": "L13",
+        "type": "ASSUMED",
+        "source": "dead after growth arrest (D>=1) for 2 reference doublings"
+      },
+      "toxin_lambda_center_per_min": {
+        "value": 0.003370285714285714,
+        "rule": "L14",
+        "type": "FORM+ASSUMED",
+        "source": "Proenca 2019 Fig 4C linear dose->lambda; threshold 0.009/min scaled to 105 min = 1.685e-3; hotspot = 2x threshold"
+      },
+      "toxin_box": {
+        "value": [
+          0,
+          12,
+          0,
+          12
+        ],
+        "rule": "L14",
+        "type": "ASSUMED",
+        "source": "fixed hotspot i0,i1,j0,j1"
+      },
+      "starvation_hazard_per_h": {
+        "value": 0.018,
+        "rule": "L15",
+        "type": "LIT",
+        "source": "Phaiboun 2015 Fig 1/3G mu0 = 0.018 hr^-1"
+      },
+      "starvation_mass_floor": {
+        "value": 0.5,
+        "rule": "L16",
+        "type": "ASSUMED",
+        "source": "half newborn mass"
+      },
+      "k_ads_per_particle_min": {
+        "value": 0.0005,
+        "rule": "L17",
+        "type": "ASSUMED",
+        "source": "abstract particle units; tuned on seed 20261130: 0.002 drove the population extinct by 60 h, 0.0002 gave almost no outbreak"
+      },
+      "latent_min_fast": {
+        "value": 21.0,
+        "rule": "L18",
+        "type": "LIT",
+        "source": "Hadas 1997 Fig 2/Table 1 (GC)"
+      },
+      "latent_min_slow": {
+        "value": 35.0,
+        "rule": "L18",
+        "type": "LIT",
+        "source": "Hadas 1997 Fig 2/Table 1 (Acet)"
+      },
+      "burst_fast": {
+        "value": 150,
+        "rule": "L19",
+        "type": "LIT",
+        "source": "Hadas 1997 Fig 2 (GC)"
+      },
+      "burst_slow": {
+        "value": 12,
+        "rule": "L19",
+        "type": "LIT",
+        "source": "Hadas 1997 Fig 2 (Acet)"
+      },
+      "pathogen_decay_per_min": {
+        "value": 0.01,
+        "rule": "L21",
+        "type": "ASSUMED",
+        "source": "lets outbreaks fade"
+      },
+      "pathogen_k_diff": {
+        "value": 0.2,
+        "rule": "L21",
+        "type": "ASSUMED",
+        "source": "same kernel as substrate"
+      },
+      "recycle_fraction": {
+        "value": 0.5,
+        "rule": "L22",
+        "type": "ASSUMED",
+        "source": "Plan 49 R08 resource return"
+      },
+      "substrate_k_diff": {
+        "value": 0.2,
+        "rule": "L23",
+        "type": "ASSUMED",
+        "source": "W0 kernel stability 4k+lam*dt<=1"
+      },
+      "substrate_init": {
+        "value": 2.0,
+        "rule": "L23",
+        "type": "ASSUMED",
+        "source": "initial per patch"
+      },
+      "substrate_supply_per_tick": {
+        "value": 0.001,
+        "rule": "L23",
+        "type": "ASSUMED",
+        "source": "per patch per tick"
+      },
+      "move_prob": {
+        "value": 0.02,
+        "rule": "L24",
+        "type": "ASSUMED",
+        "source": "per tick to a neighbour patch"
+      },
+      "mutation_rate": {
+        "value": 0.005,
+        "rule": "L25",
+        "type": "ASSUMED",
+        "source": "cell/params mutation_rate_per_locus"
+      },
+      "mutation_sigma": {
+        "value": 0.05,
+        "rule": "L25",
+        "type": "ASSUMED",
+        "source": "cell/params mutation_sigma (filled at load)"
+      },
+      "founders": {
+        "value": 64,
+        "rule": "L27",
+        "type": "ASSUMED",
+        "source": "8x8 centre patches"
+      }
+    },
+    "commands": [
+      {
+        "t": 2880,
+        "name": "seed_pathogen",
+        "args": {
+          "i": 40,
+          "j": 40,
+          "amount": 2000.0
+        }
+      },
+      {
+        "t": 5760,
+        "name": "supply_off",
+        "args": {
+          "i0": 32,
+          "i1": 64,
+          "j0": 0,
+          "j1": 64
+        }
+      },
+      {
+        "t": 8640,
+        "name": "supply_on",
+        "args": {
+          "i0": 32,
+          "i1": 64,
+          "j0": 0,
+          "j1": 64
+        }
+      }
+    ]
+  },
+  "seed": 20261130,
+  "steps": 10080,
+  "created": "2026-11-30T01:22:42+08:00",
+  "author": "Grok Bot ALife Project - Andreeva",
+  "code_sha256": {
+    "world/life/__init__.py": "99df68ffc455855239c9552352e21a116fd1df51608f44c699ce5532909c349c",
+    "world/life/gates.py": "6027cf614b6d65d554a5618cb681590c272c171a9e608e68fb275ec82ba93fee",
+    "world/life/model.py": "02b2bba35fe58dc36bd2ce7f5e90756c76d181c298cfecf4081c124cad15be68",
+    "world/life/run.py": "a19971533871ca046d65b846f2745e80bd77c1d4be82b4bec2c48c03c3c412e4",
+    "world/life/validate.py": "9b960f0293382df01e62a3c198d868b63302969bf1a7967206ab2b303e51b145",
+    "world/life/profiles/life-ref-64.json": "833b88a1b3f0f6e0926050981e4ff0198ce1e3d80e6db6453d1a3b214b792b31",
+    "world/backend.py": "7c7c58c623cf61dfd36d09b80d74d1667c17459526572235b4285c1ce968457a"
+  },
+  "cell_source": {
+    "path": "runs/cell_sim/20261129_1245/m4_divisions.jsonl",
+    "sha256": "9f41e7bf599b6ba7d560fa032fd4c1145be27e9a056c4d19239587f23b1c6c2d"
+  },
+  "host": "ubuntu",
+  "python": "3.10.12",
+  "numpy": "1.26.4"
+}

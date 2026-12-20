@@ -1,0 +1,176 @@
+{
+  "real_openclip_weights": true,
+  "device": "cpu",
+  "inputs": {
+    "pil": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "uint8": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float16_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float16_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float32_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float32_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float64_unit": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    },
+    "float64_byte": {
+      "shape": [
+        512
+      ],
+      "finite": true,
+      "max_abs_diff_from_pil": 0.0
+    }
+  },
+  "reaction_diffusion": {
+    "runs": [
+      {
+        "best_score": 0.2606159601356715,
+        "best_theta": [
+          0.2124027276666867,
+          0.05508375566089535,
+          0.01,
+          0.011335552817871209,
+          1.0
+        ],
+        "replay": {
+          "verified": true,
+          "file_hashes_match": true,
+          "file_errors": [],
+          "source_matches": true,
+          "changed_sources": [],
+          "score_matches": true,
+          "component_matches": {
+            "semantic": true,
+            "morphology": true,
+            "narrative": true
+          },
+          "weights_match": true,
+          "narrative_matches": true,
+          "recomputed_score": 0.2606159601356715,
+          "recorded_score": 0.2606159601356715,
+          "absolute_difference": 0.0,
+          "absolute_tolerance": 1e-07,
+          "narrative_accepted": null
+        },
+        "mp4": "best.mp4"
+      },
+      {
+        "best_score": 0.2606159601356715,
+        "best_theta": [
+          0.2124027276666867,
+          0.05508375566089535,
+          0.01,
+          0.011335552817871209,
+          1.0
+        ],
+        "replay": {
+          "verified": true,
+          "file_hashes_match": true,
+          "file_errors": [],
+          "source_matches": true,
+          "changed_sources": [],
+          "score_matches": true,
+          "component_matches": {
+            "semantic": true,
+            "morphology": true,
+            "narrative": true
+          },
+          "weights_match": true,
+          "narrative_matches": true,
+          "recomputed_score": 0.2606159601356715,
+          "recorded_score": 0.2606159601356715,
+          "absolute_difference": 0.0,
+          "absolute_tolerance": 1e-07,
+          "narrative_accepted": null
+        },
+        "mp4": "best.mp4"
+      }
+    ],
+    "identical_frames": true,
+    "identical_theta": true,
+    "identical_score": true
+  },
+  "boids": {
+    "seed": 11,
+    "steps": 48,
+    "best_score": 0.8143653304901833,
+    "narrative_accepted": true,
+    "failure_reasons": [],
+    "phase_order_valid": true,
+    "component_sequence": [
+      1,
+      2,
+      1
+    ],
+    "phase_sustain": [
+      1.0,
+      0.75,
+      0.6875
+    ],
+    "phase_consecutive": [
+      16,
+      12,
+      11
+    ],
+    "continuity_score": 1.0,
+    "replay": {
+      "verified": true,
+      "file_hashes_match": true,
+      "file_errors": [],
+      "source_matches": true,
+      "changed_sources": [],
+      "score_matches": true,
+      "component_matches": {
+        "semantic": true,
+        "morphology": true,
+        "narrative": true
+      },
+      "weights_match": true,
+      "narrative_matches": true,
+      "recomputed_score": 0.8143653304901833,
+      "recorded_score": 0.8143653304901833,
+      "absolute_difference": 0.0,
+      "absolute_tolerance": 1e-07,
+      "narrative_accepted": true
+    }
+  },
+  "elapsed_seconds": 56.382
+}

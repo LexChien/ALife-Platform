@@ -1,0 +1,1129 @@
+{
+  "schema_version": "1.0",
+  "title": "ARTIFICIAL LIFE EVOLUTIONARY HISTORY & HEARTBEAT LOG",
+  "run_dir": "runs/asal/20260920-204748",
+  "run_id": "20260920-204748",
+  "status": "completed",
+  "best_score": 0.833237242751364,
+  "narrative_score": 0.9101446421927001,
+  "phase_order_valid": true,
+  "engine": "llama_cpp / gemma",
+  "engine_state": "idle",
+  "phases": [
+    "healthy_tissue",
+    "malignant_seeding",
+    "contact_conversion",
+    "tissue_takeover"
+  ],
+  "keyframes": {
+    "healthy_tissue": "phase_keyframes/phase1_healthy_tissue.png",
+    "malignant_seeding": "phase_keyframes/phase2_malignant_seeding.png",
+    "contact_conversion": "phase_keyframes/phase3_contact_conversion.png",
+    "tissue_takeover": "phase_keyframes/phase4_tissue_takeover.png"
+  },
+  "artifacts": {
+    "gif": "best.gif",
+    "mp4": "best.mp4",
+    "png": "best.png"
+  },
+  "rows": [
+    {
+      "time_s": 0.0,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.1361,
+      "morphology": "4 / 451",
+      "components": 4,
+      "area": 451.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 0
+    },
+    {
+      "time_s": 0.906,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.1471,
+      "morphology": "3 / 228",
+      "components": 3,
+      "area": 228.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 1
+    },
+    {
+      "time_s": 1.812,
+      "state": "thinking",
+      "phase": "healthy_tissue",
+      "score": 0.1582,
+      "morphology": "4 / 149",
+      "components": 4,
+      "area": 149.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 2
+    },
+    {
+      "time_s": 2.719,
+      "state": "thinking",
+      "phase": "healthy_tissue",
+      "score": 0.1693,
+      "morphology": "3 / 140",
+      "components": 3,
+      "area": 140.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 3
+    },
+    {
+      "time_s": 3.625,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.1803,
+      "morphology": "1 / 297",
+      "components": 1,
+      "area": 297.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 4
+    },
+    {
+      "time_s": 4.531,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.1914,
+      "morphology": "3 / 143",
+      "components": 3,
+      "area": 143.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 5
+    },
+    {
+      "time_s": 5.438,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2025,
+      "morphology": "2 / 133",
+      "components": 2,
+      "area": 133.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 6
+    },
+    {
+      "time_s": 6.344,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2135,
+      "morphology": "2 / 126",
+      "components": 2,
+      "area": 126.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 7
+    },
+    {
+      "time_s": 7.25,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2246,
+      "morphology": "2 / 122",
+      "components": 2,
+      "area": 122.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 8
+    },
+    {
+      "time_s": 8.156,
+      "state": "thinking",
+      "phase": "healthy_tissue",
+      "score": 0.2356,
+      "morphology": "1 / 106",
+      "components": 1,
+      "area": 106.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 9
+    },
+    {
+      "time_s": 9.062,
+      "state": "thinking",
+      "phase": "healthy_tissue",
+      "score": 0.2467,
+      "morphology": "1 / 100",
+      "components": 1,
+      "area": 100.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 10
+    },
+    {
+      "time_s": 9.969,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2578,
+      "morphology": "1 / 86",
+      "components": 1,
+      "area": 86.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 11
+    },
+    {
+      "time_s": 10.875,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2688,
+      "morphology": "1 / 71",
+      "components": 1,
+      "area": 71.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 12
+    },
+    {
+      "time_s": 11.781,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.2799,
+      "morphology": "1 / 76",
+      "components": 1,
+      "area": 76.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 13
+    },
+    {
+      "time_s": 12.688,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.291,
+      "morphology": "1 / 73",
+      "components": 1,
+      "area": 73.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 14
+    },
+    {
+      "time_s": 13.594,
+      "state": "idle",
+      "phase": "healthy_tissue",
+      "score": 0.302,
+      "morphology": "1 / 78",
+      "components": 1,
+      "area": 78.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 15
+    },
+    {
+      "time_s": 14.5,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.3131,
+      "morphology": "1 / 90",
+      "components": 1,
+      "area": 90.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 16
+    },
+    {
+      "time_s": 15.406,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.3242,
+      "morphology": "1 / 101",
+      "components": 1,
+      "area": 101.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 17
+    },
+    {
+      "time_s": 16.312,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.3352,
+      "morphology": "2 / 104",
+      "components": 2,
+      "area": 104.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 18
+    },
+    {
+      "time_s": 17.219,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.3463,
+      "morphology": "2 / 119",
+      "components": 2,
+      "area": 119.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 19
+    },
+    {
+      "time_s": 18.125,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.3574,
+      "morphology": "3 / 109",
+      "components": 3,
+      "area": 109.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 20
+    },
+    {
+      "time_s": 19.031,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.3684,
+      "morphology": "2 / 108",
+      "components": 2,
+      "area": 108.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 21
+    },
+    {
+      "time_s": 19.938,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.3795,
+      "morphology": "3 / 93",
+      "components": 3,
+      "area": 93.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 22
+    },
+    {
+      "time_s": 20.844,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.3906,
+      "morphology": "2 / 75",
+      "components": 2,
+      "area": 75.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 23
+    },
+    {
+      "time_s": 21.75,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.4016,
+      "morphology": "3 / 83",
+      "components": 3,
+      "area": 83.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 24
+    },
+    {
+      "time_s": 22.656,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.4127,
+      "morphology": "2 / 175",
+      "components": 2,
+      "area": 175.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 25
+    },
+    {
+      "time_s": 23.562,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.4238,
+      "morphology": "1 / 171",
+      "components": 1,
+      "area": 171.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 26
+    },
+    {
+      "time_s": 24.469,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.4348,
+      "morphology": "1 / 245",
+      "components": 1,
+      "area": 245.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 27
+    },
+    {
+      "time_s": 25.375,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.4459,
+      "morphology": "1 / 258",
+      "components": 1,
+      "area": 258.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 28
+    },
+    {
+      "time_s": 26.281,
+      "state": "idle",
+      "phase": "malignant_seeding",
+      "score": 0.457,
+      "morphology": "1 / 237",
+      "components": 1,
+      "area": 237.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 29
+    },
+    {
+      "time_s": 27.188,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.468,
+      "morphology": "1 / 214",
+      "components": 1,
+      "area": 214.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 30
+    },
+    {
+      "time_s": 28.094,
+      "state": "thinking",
+      "phase": "malignant_seeding",
+      "score": 0.4791,
+      "morphology": "1 / 201",
+      "components": 1,
+      "area": 201.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 31
+    },
+    {
+      "time_s": 29.0,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.4902,
+      "morphology": "1 / 229",
+      "components": 1,
+      "area": 229.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 32
+    },
+    {
+      "time_s": 29.906,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5012,
+      "morphology": "1 / 237",
+      "components": 1,
+      "area": 237.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 33
+    },
+    {
+      "time_s": 30.812,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5123,
+      "morphology": "1 / 267",
+      "components": 1,
+      "area": 267.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 34
+    },
+    {
+      "time_s": 31.719,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5234,
+      "morphology": "1 / 289",
+      "components": 1,
+      "area": 289.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 35
+    },
+    {
+      "time_s": 32.625,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5344,
+      "morphology": "1 / 312",
+      "components": 1,
+      "area": 312.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 36
+    },
+    {
+      "time_s": 33.531,
+      "state": "thinking",
+      "phase": "contact_conversion",
+      "score": 0.5455,
+      "morphology": "1 / 360",
+      "components": 1,
+      "area": 360.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 37
+    },
+    {
+      "time_s": 34.438,
+      "state": "thinking",
+      "phase": "contact_conversion",
+      "score": 0.5566,
+      "morphology": "1 / 368",
+      "components": 1,
+      "area": 368.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 38
+    },
+    {
+      "time_s": 35.344,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5676,
+      "morphology": "1 / 399",
+      "components": 1,
+      "area": 399.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 39
+    },
+    {
+      "time_s": 36.25,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5787,
+      "morphology": "1 / 393",
+      "components": 1,
+      "area": 393.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 40
+    },
+    {
+      "time_s": 37.156,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.5898,
+      "morphology": "1 / 363",
+      "components": 1,
+      "area": 363.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 41
+    },
+    {
+      "time_s": 38.062,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.6008,
+      "morphology": "1 / 375",
+      "components": 1,
+      "area": 375.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 42
+    },
+    {
+      "time_s": 38.969,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.6119,
+      "morphology": "1 / 395",
+      "components": 1,
+      "area": 395.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 43
+    },
+    {
+      "time_s": 39.875,
+      "state": "thinking",
+      "phase": "contact_conversion",
+      "score": 0.623,
+      "morphology": "1 / 415",
+      "components": 1,
+      "area": 415.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 44
+    },
+    {
+      "time_s": 40.781,
+      "state": "thinking",
+      "phase": "contact_conversion",
+      "score": 0.634,
+      "morphology": "1 / 435",
+      "components": 1,
+      "area": 435.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 45
+    },
+    {
+      "time_s": 41.688,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.6451,
+      "morphology": "1 / 274",
+      "components": 1,
+      "area": 274.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 46
+    },
+    {
+      "time_s": 42.594,
+      "state": "idle",
+      "phase": "contact_conversion",
+      "score": 0.6562,
+      "morphology": "1 / 306",
+      "components": 1,
+      "area": 306.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 47
+    },
+    {
+      "time_s": 43.5,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.6672,
+      "morphology": "1 / 279",
+      "components": 1,
+      "area": 279.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 48
+    },
+    {
+      "time_s": 44.406,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.6783,
+      "morphology": "1 / 294",
+      "components": 1,
+      "area": 294.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 49
+    },
+    {
+      "time_s": 45.312,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.6894,
+      "morphology": "1 / 279",
+      "components": 1,
+      "area": 279.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 50
+    },
+    {
+      "time_s": 46.219,
+      "state": "thinking",
+      "phase": "tissue_takeover",
+      "score": 0.7004,
+      "morphology": "1 / 241",
+      "components": 1,
+      "area": 241.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 51
+    },
+    {
+      "time_s": 47.125,
+      "state": "thinking",
+      "phase": "tissue_takeover",
+      "score": 0.7115,
+      "morphology": "1 / 190",
+      "components": 1,
+      "area": 190.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 52
+    },
+    {
+      "time_s": 48.031,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.7226,
+      "morphology": "1 / 191",
+      "components": 1,
+      "area": 191.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 53
+    },
+    {
+      "time_s": 48.938,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.7336,
+      "morphology": "1 / 275",
+      "components": 1,
+      "area": 275.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 54
+    },
+    {
+      "time_s": 49.844,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.7447,
+      "morphology": "1 / 257",
+      "components": 1,
+      "area": 257.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 55
+    },
+    {
+      "time_s": 50.75,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.7558,
+      "morphology": "1 / 262",
+      "components": 1,
+      "area": 262.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 56
+    },
+    {
+      "time_s": 51.656,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.7668,
+      "morphology": "1 / 251",
+      "components": 1,
+      "area": 251.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 57
+    },
+    {
+      "time_s": 52.562,
+      "state": "thinking",
+      "phase": "tissue_takeover",
+      "score": 0.7779,
+      "morphology": "1 / 240",
+      "components": 1,
+      "area": 240.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 58
+    },
+    {
+      "time_s": 53.469,
+      "state": "thinking",
+      "phase": "tissue_takeover",
+      "score": 0.789,
+      "morphology": "1 / 242",
+      "components": 1,
+      "area": 242.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 59
+    },
+    {
+      "time_s": 54.375,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.8,
+      "morphology": "1 / 241",
+      "components": 1,
+      "area": 241.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 60
+    },
+    {
+      "time_s": 55.281,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.8111,
+      "morphology": "1 / 278",
+      "components": 1,
+      "area": 278.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 61
+    },
+    {
+      "time_s": 56.188,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.8222,
+      "morphology": "1 / 280",
+      "components": 1,
+      "area": 280.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 62
+    },
+    {
+      "time_s": 57.094,
+      "state": "idle",
+      "phase": "tissue_takeover",
+      "score": 0.9101,
+      "morphology": "1 / 289",
+      "components": 1,
+      "area": 289.0,
+      "dna_theta": [
+        1.8528,
+        1.7455,
+        2.0,
+        101.3769,
+        3.1638
+      ],
+      "frame_index": 63
+    }
+  ],
+  "capabilities": {
+    "asal_worklogs": true,
+    "morphology_narrative": true,
+    "boids_phase_control": true,
+    "cell_fusion_config": true,
+    "web_presentation": true,
+    "digital_clone": true,
+    "gemma_voice": true,
+    "formal_lora": false
+  }
+}
