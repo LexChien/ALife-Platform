@@ -1,0 +1,44 @@
+:root{--bg:#0f1419;--panel:#171e26;--line:#2a3542;--text:#e6edf3;--muted:#8b98a5;--accent:#4fb3ff;--ok:#3fb950;--warn:#d29922;--bad:#f85149;--gap:#a371f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,"PingFang TC","Noto Sans CJK TC",Segoe UI,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.title b{font-size:17px}.sub{color:var(--muted);margin-left:8px}.mode{color:var(--muted)}
+main{padding:14px 16px;max-width:1500px;margin:0 auto}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px;padding:10px 16px;border-top:1px solid var(--line)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
+.badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:700;border:1px solid currentColor}
+.LIVE{color:var(--ok)}.STALE,.PAUSED,.INITIALIZING{color:var(--warn)}.ERROR,.FAILED{color:var(--bad)}.STOPPED{color:var(--muted)}
+.gap{color:var(--gap)}.muted{color:var(--muted)}.err{color:var(--bad)}
+.statusbar{display:flex;flex-wrap:wrap;gap:6px 18px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:10px}
+.statusbar div span{color:var(--muted);margin-right:4px}
+.tabs{display:flex;gap:4px;margin:8px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.tabs a{padding:6px 12px;border-radius:6px 6px 0 0;color:var(--muted)}.tabs a.on{background:var(--panel);color:var(--text);border:1px solid var(--line);border-bottom:none}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:12px}
+canvas{width:100%;display:block;background:#0b0f14;border-radius:6px}
+.disabled-box{border:1px dashed var(--gap);color:var(--gap);border-radius:8px;padding:18px;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.banner{background:#3a1d1d;color:#ffb4ac;padding:8px 16px;border-bottom:1px solid var(--bad)}
+pre{white-space:pre-wrap;word-break:break-word;background:#0b0f14;border:1px solid var(--line);border-radius:6px;padding:8px;max-height:420px;overflow:auto;font-size:12px}
+.legend span{display:inline-block;margin-right:10px}.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.kv td:first-child{color:var(--muted);width:42%}
+
+/* records tables: scroll instead of clipping (Andreeva 03:38) */
+.panel { overflow-x: auto; }
+
+/* 2026-12-05 UI fix, Andreeva, per Lex 20:09/20:10 「Ui 調整 遮住文字」: no text clipped at panel edges.
+   Value cells wrap; organism/lineage ids stay whole (monospace, nowrap) and their tables get room;
+   state_hash is shown in full (wrapping monospace, click selects all, full value in title). */
+header{flex-wrap:wrap;gap:4px 16px}
+.title,.mode{min-width:0;overflow-wrap:anywhere}
+.grid2>*,.grid-lineage>*,.charts>*{min-width:0}
+.grid2{grid-template-columns:minmax(0,1fr) minmax(340px,400px)}
+.grid-lineage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px}
+.charts{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}
+.panel td,.panel th{overflow-wrap:break-word}
+.kv td{overflow-wrap:anywhere}
+.kv{table-layout:fixed}.kv td:first-child{width:50%}
+.panel td.oid,.oid{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:12px;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
+.panel td.hash{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:12px;word-break:break-all;user-select:all}
+.panel table td,.panel table th{padding:5px 6px}
+@media (max-width:1100px){.grid-lineage{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}

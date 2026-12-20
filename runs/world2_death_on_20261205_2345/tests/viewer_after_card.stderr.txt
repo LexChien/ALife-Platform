@@ -1,0 +1,73 @@
+test_seal_commit_mismatch_rejected (tests.test_world2_viewer.ArchiveTests) ... ok
+test_sealed_run_archived_escaped_with_sums (tests.test_world2_viewer.ArchiveTests) ... ok
+test_sums_exclude_live_files_and_all_lines_verify (tests.test_world2_viewer.ArchiveTests) ... ok
+test_tampered_seal_rejected (tests.test_world2_viewer.ArchiveTests) ... ok
+test_unsealed_run_not_archived (tests.test_world2_viewer.ArchiveTests) ... ok
+test_measure_conflicting_duplicate_reports_error (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_measure_pinned_to_state_snapshot (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_telemetry_endpoint_pinned_and_tail_safe (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_bad_complete_line_is_error (tests.test_world2_viewer.ViewerTests) ... ok
+test_conflicting_duplicate_is_error (tests.test_world2_viewer.ViewerTests) ... ok
+test_cursor_bound_to_run_and_stream (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/events?cursor=eyJyIjoiMjAyNjEyMDVfMDMwMF9maXh0dXJlXzAxMjNhYmNkIiwicyI6Im1ldHJpY3MiLCJ0Ijo1LCJsIjoxfQ HTTP/1.1" 400 -
+ok
+test_events_ignore_incomplete_tail_and_limit_bound (tests.test_world2_viewer.ViewerTests) ... ok
+test_metrics_pinned_and_paged (tests.test_world2_viewer.ViewerTests) ... ok
+test_pages_served (tests.test_world2_viewer.ViewerTests) ... ok
+test_partial_json_keeps_last_good (tests.test_world2_viewer.ViewerTests) ... ok
+test_projection_lag_not_mixed (tests.test_world2_viewer.ViewerTests) ... ok
+test_read_only_and_no_journal_or_traversal (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "POST /api/runs HTTP/1.1" 405 -
+127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /runs/world2/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /../serve.py HTTP/1.1" 404 -
+127.0.0.1 "GET /%2e%2e/%2e%2e/etc/passwd HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/..%2F20261205_0300_fixture_0123abcd/state HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/not_a_run/state HTTP/1.1" 404 -
+ok
+test_refuses_all_interfaces (tests.test_world2_viewer.ViewerTests) ... ok
+test_runs_and_state (tests.test_world2_viewer.ViewerTests) ... ok
+test_sequence_regression_is_error (tests.test_world2_viewer.ViewerTests) ... ok
+test_state_header_and_payload_same_snapshot (tests.test_world2_viewer.ViewerTests) ... ok
+test_stopped_status (tests.test_world2_viewer.ViewerTests) ... ok
+test_symlink_run_rejected (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "GET /api/runs/20261205_0301_link_0123abce/state HTTP/1.1" 404 -
+ok
+test_adjacent_identical_duplicates_still_deduplicate (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_declared_zero_mismatch_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_identical_row_regression_is_error (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_ignores_bytes_after_published_bound (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_index_identity_mismatch_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_requires_every_canonical_identity (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_archive_valid_zero_and_nonzero (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_checksum_scope_ignores_log_append_but_detects_static_change (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_conflicting_overlap_before_cursor_is_error (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_exact_historical_overlap_across_segments_is_explicitly_allowed (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_commit_gap_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_delta_mismatch_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_empty_events_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_event_derived_totals_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_identical_row_regression_is_error (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_other_run_metric_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_terminal_counts_mismatch_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_terminal_hash_mismatch_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_measure_valid_fixture (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_metadata_skipped_segment_still_validated (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_pinned_cursor_stays_bounded (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_sparse_conflicting_duplicate_before_cursor_errors (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_sparse_regression_before_after_errors (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_unknown_life_event_type_rejected (tests.test_world2_viewer_integrity.PreparedTests) ... ok
+test_artificial_death_card_exists_below_existing_charts (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_artificial_death_off_says_not_enabled_and_does_not_draw_a_zero_curve (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_artificial_death_on_draws_cumulative_simulated_deaths (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_biological_death_card_text_is_unchanged (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_events_tab_does_not_invent_alive_or_page_local_counts (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_events_tab_lists_artificial_death_fields (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_every_id_column_uses_the_whole_id_cell (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_grids_shrink_and_collapse (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_header_wraps (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_process_status_table_gets_the_full_row (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_state_hash_is_full_with_tooltip (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+test_value_cells_wrap_and_commit_table_is_fixed (tests.test_world2_viewer_layout.ObserverLayout) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 8.903s
+
+OK

@@ -1,0 +1,143 @@
+--- a/web/world2_observer/app.js
++++ b/web/world2_observer/app.js
+@@ -130,10 +130,12 @@
+     ${kvGap("流出 outflow_total", c.outflow_total, s, ["outflow"])}
+     ${c.simulated_deaths_total === undefined ? "" : kv("模擬死亡 simulated_deaths_total（人工測試規則 ARTIFICIAL_TEST_RULE，非生物學；與分裂退役分開記帳）", c.simulated_deaths_total)}
+     ${kv("畫面個體 / organisms in snapshot", orgs.length)}${kv("族群上限 population_cap", s.population_cap)}
+-    ${kv("state_hash", (s.state_hash || "").slice(0, 16) + "…")}</table>
++    <tr><td>state_hash</td><td class="hash" title="${esc(s.state_hash || "")}">${esc(s.state_hash || "")}</td></tr></table>
+     <div class="legend" id="legend"></div></div></div>`;
+   drawMap($("#map"), s);
+ }
++// Organism/lineage ids are shown whole in monospace, never broken inside the id (Lex 20:10 UI fix).
++function oidCell(v) { return `<td class="oid" title="${esc(v)}">${esc(v)}</td>`; }
+ function kv(k, v) { return `<tr><td>${esc(k)}</td><td>${typeof v === "number" ? fmt(v, 4) : esc(v)}</td></tr>`; }
+ function procStatus(ps, names) { for (const n of names) if (ps[n]) return ps[n].measurement_status || ""; return ""; }
+ function kvGap(k, v, s, names) { const ps = s.process_status || {}, d = procDisabled(ps, names); return d === true || v === null || v === undefined ? `<tr><td>${esc(k)}</td><td class="gap">${DISABLED}（${esc(procStatus(ps, names) || "no process_status")}）</td></tr>` : kv(k, v); }
+@@ -162,7 +164,7 @@
+     ctx.beginPath(); ctx.arc((o.x + 0.5) * sx, (o.y + 0.5) * sy, r, 0, 6.2832); ctx.fill();
+   }
+   const top = Object.entries(lin).sort((a, b) => b[1] - a[1]).slice(0, 12);
+-  const lg = $("#legend"); if (lg) lg.innerHTML = `<h3>譜系（前 12）/ Lineages (top 12)</h3>` + top.map(([l, n]) => `<span><i class="sw" style="background:${lineageColor(l)}"></i>${esc(l)}: ${n}</span>`).join("") + `<p class="muted">灰色＝停滯 arrested</p>`;
++  const lg = $("#legend"); if (lg) lg.innerHTML = `<h3>譜系（前 12）/ Lineages (top 12)</h3>` + top.map(([l, n]) => `<span><i class="sw" style="background:${lineageColor(l)}"></i><span class="oid">${esc(l)}</span>: ${n}</span>`).join("") + `<p class="muted">灰色＝停滯 arrested</p>`;
+ }
+ 
+ // ---------------- charts ----------------
+@@ -225,13 +227,13 @@
+   for (const o of s.organisms || []) { const L = by[o.lineage_id] || (by[o.lineage_id] = {n: 0, gmax: 0, mass: 0, arrested: 0}); L.n++; L.gmax = Math.max(L.gmax, o.gen || 0); L.mass += +o.mass || 0; if (o.growth_state === "arrested") L.arrested++; }
+   const rows = Object.entries(by).sort((a, b) => b[1].n - a[1].n);
+   const unit = ((s.organisms || [])[0] || {}).mass_unit || "relative_biomass";
+-  box.innerHTML = `<div class="grid2"><div class="panel"><h3>譜系 / Lineages（目前存活 ${rows.length} 個）</h3><table><tr><th>lineage_id</th><th>存活</th><th>停滯</th><th>最大世代</th><th>平均質量 (${esc(unit)})</th></tr>
+-    ${rows.slice(0, 300).map(([l, L]) => `<tr><td><i class="sw" style="background:${lineageColor(l)}"></i>${esc(l)}</td><td>${L.n}</td><td>${L.arrested}</td><td>${L.gmax}</td><td>${fmt(L.mass / L.n, 4)}</td></tr>`).join("")}</table>
++  box.innerHTML = `<div class="grid-lineage"><div class="panel"><h3>譜系 / Lineages（目前存活 ${rows.length} 個）</h3><table><tr><th>lineage_id</th><th>存活</th><th>停滯</th><th>最大世代</th><th>平均質量 (${esc(unit)})</th></tr>
++    ${rows.slice(0, 300).map(([l, L]) => `<tr><td class="oid"><i class="sw" style="background:${lineageColor(l)}"></i>${esc(l)}</td><td>${L.n}</td><td>${L.arrested}</td><td>${L.gmax}</td><td>${fmt(L.mass / L.n, 4)}</td></tr>`).join("")}</table>
+     ${rows.length > 300 ? `<p class="muted">只列前 300 / first 300 only</p>` : ""}</div>
+     <div class="panel"><h3>最近分裂 / Recent divisions</h3><div id="recent" class="muted">載入中…</div></div></div>`;
+   const ev = await recentEvents(id, 400, s);
+   const div = ev.filter(e => e.type === "division" || e.type === "birth" || e.type === "daughter_birth").slice(-60).reverse();
+-  $("#recent").innerHTML = div.length ? `<table><tr><th>event</th><th>h</th><th>type</th><th>id</th><th>parent</th><th>lineage</th></tr>${div.map(e => `<tr><td>${esc(e.event_seq)}</td><td>${fmt(e.sim_time_s / 3600, 3)}</td><td>${esc(e.type)}</td><td>${esc(e.id)}</td><td>${esc(e.parent_id)}</td><td>${esc(e.lineage_id)}</td></tr>`).join("")}</table>` : "尚無分裂事件 / none yet";
++  $("#recent").innerHTML = div.length ? `<table><tr><th>event</th><th>h</th><th>type</th><th>id</th><th>parent</th><th>lineage</th></tr>${div.map(e => `<tr><td>${esc(e.event_seq)}</td><td>${fmt(e.sim_time_s / 3600, 3)}</td><td>${esc(e.type)}</td>${oidCell(e.id)}${oidCell(e.parent_id)}${oidCell(e.lineage_id)}</tr>`).join("")}</table>` : "尚無分裂事件 / none yet";
+ }
+ // Same frame: every tab uses the snapshot renderRun() already fetched (never re-reads state). Codex review 19:42Z.
+ async function recentEvents(id, n, s) {
+@@ -250,7 +252,7 @@
+   box.innerHTML = `<div class="panel"><h3>事件時間線 / Event timeline</h3>
+    <p><a href="#run=${enc(id)}&tab=events&after=0">⇤ 最早</a> · <a href="#run=${enc(id)}&tab=events&after=${Math.max(0, after - 200)}">◂ 前 200</a> · <a href="#run=${enc(id)}&tab=events&after=${next}">後 200 ▸</a> · <span class="muted">after_event_seq=${after}，本頁 ${rows.length} 筆；固定於 commit ${esc(s.commit_seq)} / pinned to the header snapshot</span></p>
+    <table><tr><th>event_seq</th><th>commit</th><th>tick</th><th>模擬 h</th><th>type</th><th>id</th><th>parent</th><th>lineage</th><th>cause</th></tr>
+-   ${rows.map(e => `<tr><td>${esc(e.event_seq)}</td><td>${esc(e.commit_seq)}</td><td>${esc(e.tick)}</td><td>${fmt(e.sim_time_s / 3600, 4)}</td><td>${esc(e.type)}</td><td>${esc(e.id)}</td><td>${esc(e.parent_id)}</td><td>${esc(e.lineage_id)}</td><td>${esc(e.cause)}</td></tr>`).join("")}</table>
++   ${rows.map(e => `<tr><td>${esc(e.event_seq)}</td><td>${esc(e.commit_seq)}</td><td>${esc(e.tick)}</td><td>${fmt(e.sim_time_s / 3600, 4)}</td><td>${esc(e.type)}</td>${oidCell(e.id)}${oidCell(e.parent_id)}${oidCell(e.lineage_id)}<td>${esc(e.cause)}</td></tr>`).join("")}</table>
+    ${MODE !== "live" && ARCH && ARCH.events_note ? `<p class="muted">${esc(ARCH.events_note)}</p>` : ""}</div>`;
+ }
+ 
+@@ -259,7 +261,7 @@
+   const [m, lg] = await Promise.all([src.manifest(id), src.log(id)]);
+   const ps = s.process_status || {};
+   box.innerHTML = `<div class="charts">
+-   <div class="panel"><h3>過程狀態 / Process status</h3><table><tr><th>過程</th><th>啟用</th><th>分類</th><th>來源</th><th>量測狀態</th></tr>
++   <div class="panel" style="grid-column:1/-1"><h3>過程狀態 / Process status</h3><table><tr><th>過程</th><th>啟用</th><th>分類</th><th>來源</th><th>量測狀態</th></tr>
+    ${Object.entries(ps).map(([k, p]) => `<tr><td>${esc(k)}</td><td class="${p.enabled ? "" : "gap"}">${p.enabled ? "是" : DISABLED}</td><td>${esc(p.classification)}</td><td>${esc(p.source)}</td><td>${esc(p.measurement_status)}</td></tr>`).join("") || `<tr><td colspan="5" class="muted">核心未提供 process_status</td></tr>`}</table>
+    <h3>預算 / Budgets</h3><pre>${esc(JSON.stringify(s.budgets || null, null, 1))}</pre>
+    ${st.stopped ? `<h3>終態收據 STOPPED</h3><pre>${esc(JSON.stringify(st.stopped, null, 1))}</pre>` : ""}
+--- a/web/world2_observer/style.css
++++ b/web/world2_observer/style.css
+@@ -24,3 +24,21 @@
+ 
+ /* records tables: scroll instead of clipping (Andreeva 03:38) */
+ .panel { overflow-x: auto; }
++
++/* 2026-12-05 UI fix, Andreeva, per Lex 20:09/20:10 「Ui 調整 遮住文字」: no text clipped at panel edges.
++   Value cells wrap; organism/lineage ids stay whole (monospace, nowrap) and their tables get room;
++   state_hash is shown in full (wrapping monospace, click selects all, full value in title). */
++header{flex-wrap:wrap;gap:4px 16px}
++.title,.mode{min-width:0;overflow-wrap:anywhere}
++.grid2>*,.grid-lineage>*,.charts>*{min-width:0}
++.grid2{grid-template-columns:minmax(0,1fr) minmax(340px,400px)}
++.grid-lineage{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px}
++.charts{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}
++.panel td,.panel th{overflow-wrap:break-word}
++.kv td{overflow-wrap:anywhere}
++.kv{table-layout:fixed}.kv td:first-child{width:50%}
++.panel td.oid,.oid{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:12px;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}
++.panel td.hash{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:12px;word-break:break-all;user-select:all}
++.panel table td,.panel table th{padding:5px 6px}
++@media (max-width:1100px){.grid-lineage{grid-template-columns:minmax(0,1fr)}}
++@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+--- a/tests/test_world2_viewer_layout.py
++++ b/tests/test_world2_viewer_layout.py
+@@ -0,0 +1,56 @@
++"""Observer page layout guards (Andreeva 2026-12-05, Lex 20:09/20:10 「Ui 調整 遮住文字」).
++
++Static checks on web/world2_observer: no truncated state_hash, organism/lineage ids rendered whole through
++the monospace nowrap cell, value cells wrap, the commit table uses a fixed layout, the side-by-side
++grids give minmax(0, …) tracks and collapse to one column on narrow viewports. Visual proof is in the
++before/after headless screenshots referenced by the UI log; these tests keep the rules from regressing.
++"""
++from pathlib import Path
++import re
++import unittest
++
++PAGE = Path(__file__).resolve().parents[1] / "web" / "world2_observer"
++
++
++class ObserverLayout(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.js = (PAGE / "app.js").read_text(encoding="utf-8")
++        cls.css = (PAGE / "style.css").read_text(encoding="utf-8")
++
++    def test_state_hash_is_full_with_tooltip(self):
++        self.assertNotIn("state_hash || \"\").slice(", self.js)
++        self.assertRegex(self.js, r'class="hash" title="\$\{esc\(s\.state_hash')
++        self.assertRegex(self.css, r"td\.hash\{[^}]*word-break:break-all")
++
++    def test_every_id_column_uses_the_whole_id_cell(self):
++        for col in ("e.id", "e.parent_id", "e.lineage_id"):
++            self.assertNotIn("<td>${esc(%s)}</td>" % col, self.js, col)
++            self.assertIn("oidCell(%s)" % col, self.js)
++        self.assertIn('<td class="oid" title="${esc(v)}">', self.js)
++        self.assertRegex(self.css, r"\.oid\{[^}]*monospace[^}]*white-space:nowrap")
++
++    def test_value_cells_wrap_and_commit_table_is_fixed(self):
++        # break-word keeps each word's min width (wide tables scroll inside .panel on narrow screens instead of
++        # being crushed to one character per line); the fixed-layout commit table may break anywhere.
++        self.assertIn(".panel td,.panel th{overflow-wrap:break-word}", self.css)
++        self.assertIn(".kv td{overflow-wrap:anywhere}", self.css)
++        self.assertIn(".panel { overflow-x: auto; }", self.css)
++        self.assertIn(".kv{table-layout:fixed}", self.css)
++
++    def test_grids_shrink_and_collapse(self):
++        self.assertIn(".grid2>*,.grid-lineage>*,.charts>*{min-width:0}", self.css)
++        self.assertIn("grid-template-columns:minmax(0,2fr) minmax(0,3fr)", self.css)
++        self.assertIn("minmax(min(440px,100%),1fr)", self.css)
++        self.assertTrue(re.search(r"@media \(max-width:900px\)\{\.grid2\{grid-template-columns:minmax\(0,1fr\)\}\}", self.css))
++        self.assertIn('class="grid-lineage"', self.js)
++
++    def test_process_status_table_gets_the_full_row(self):
++        self.assertIn('<div class="panel" style="grid-column:1/-1"><h3>過程狀態 / Process status</h3>', self.js)
++
++    def test_header_wraps(self):
++        self.assertIn("header{flex-wrap:wrap", self.css)
++
++
++if __name__ == "__main__":
++    unittest.main()

@@ -1,0 +1,88 @@
+{
+  "status": "PREPARED_PATCH_ONLY",
+  "installed": false,
+  "created_taipei": "2026-12-05T04:59:39.677883+08:00",
+  "current_patch": "prepared_reader_fixes_04.patch",
+  "patch_sha256": "30828983e818ba86aa56a30e4eedc49c9960d143119e839ebd0c93c2acae9908",
+  "supersedes": "03 remains immutable history.04 changes only test fixture alignment/installable integrity-test name; three prepared reader tools unchanged from03.",
+  "source_versions": [
+    {
+      "path": "tools/world2_viewer/serve.py",
+      "base_sha256": "9eae93ba0618e66214a578b167b54d7f91d15e1589dcb10be1b6b76a22b06794",
+      "prepared_sha256": "b92a1d46903790902dca49c554dc84c8160c15b350875b206b05db4de929174e"
+    },
+    {
+      "path": "tools/world2_viewer/build_archive.py",
+      "base_sha256": "43c020e3611e46d69791d0928afba83631dc379c98dfe63fc2519ec4895f6fa7",
+      "prepared_sha256": "82b2e4bf9f051166258daf53095ba63661a28efb9276a4933c6afcf2b0a1f5d0"
+    },
+    {
+      "path": "tools/world2_viewer/measure_run.py",
+      "base_sha256": "f314fe3d1f20611b563232035fed30e831992307f8aaef6ca08cf8d224c19ec3",
+      "prepared_sha256": "3751f2a89165bc218fc1199b1c2908a8b99ea7ba913e16d52220cd9e2a287ce3"
+    },
+    {
+      "path": "tests/test_world2_viewer.py",
+      "base_sha256": "241d4e2e4679555a6c341061303c0cbcc2f717cd2d32316533d3884a20e42064",
+      "prepared_sha256": "3ba75cfbb318aa2210c0f0693c564b48df7d5b84d3fd4b1ca4107a4cb1edfa10"
+    },
+    {
+      "path": "tests/test_world2_viewer_integrity.py",
+      "base_sha256": null,
+      "prepared_sha256": "72468d8deb7a98aad6b7e934050f6714aced637eddb6c3d04c3f0865560cb517"
+    }
+  ],
+  "synthetic_regression": {
+    "prepared_source_result": "PASS",
+    "tests": 46,
+    "aligned_original_cases": 22,
+    "new_integrity_cases": 24,
+    "elapsed_seconds": 8.891,
+    "exit_code": 0,
+    "old_test_names_preserved": true,
+    "original_assert_calls": 60,
+    "prepared_assert_calls": 60,
+    "stdout": "synthetic_suite_04_stdout.txt",
+    "stderr": "synthetic_suite_04_stderr.txt",
+    "result": "synthetic_suite_04_result.json",
+    "installed_or_scientific_acceptance": "NOT_PERFORMED"
+  },
+  "fixture_changes": [
+    {
+      "change": "Include metrics commit0 with correct initial zero deltas; preserve commits1..5",
+      "reason": "Core journal begins at0 and one metric per committed state is required."
+    },
+    {
+      "change": "Add two founder events atcommit0 and division_parent_retired per division; every event has schema/run",
+      "reason": "Founders and parent retirement are separate canonical life ledger events, not daughter births/deaths."
+    },
+    {
+      "change": "last_event_seq=2+4*seq, alive/growing=2+seq, snapshot wall_time matches its metric",
+      "reason": "Snapshot watermarks/counts/time must match the same synthetic committed frame."
+    },
+    {
+      "change": "Metrics retain hash and add process_status; commit_ms null, initial steps_per_s null",
+      "reason": "Match F1 core wire semantics and terminal snapshot equality."
+    },
+    {
+      "change": "Seal snapshot STOPPED, full terminal receipt, canonical index sealed=true and whole-segment SHA",
+      "reason": "Archive strict checks must receive real contract-shaped synthetic sealed evidence."
+    },
+    {
+      "change": "Three expected numeric values updated: eventseq1..22, archive22events, metrics6commits0..5",
+      "reason": "Assertions retain exact coverage strength; their expected values follow corrected fixture contents."
+    },
+    {
+      "change": "New24 suite copied as test_world2_viewer_integrity.py, supports prepared/project root",
+      "reason": "Installable test name; discover test_world2_viewer*.py selects precisely22+24, without historical duplicate test file."
+    }
+  ],
+  "static_web_fixture_sha256": {
+    "index.html": "a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834",
+    "app.js": "911506614bd63d0fe93ff15ac5da89003d9306700ad037941504d9d80c285313",
+    "style.css": "052dcb6289db6ef4bbad3077706bc5bfc06fb685d0bce6e5b610c65c584c7df6"
+  },
+  "scope_zh": "只在專屬audit準備副本及小型temp假資料/loopback HTTP測試；沒有改原tools/web/tests、沒有啟實際viewer/core、沒有讀active DB/WAL、沒有SSH/sync。",
+  "scope_en": "Prepared audit copies, tiny temp fixtures and temporary loopback HTTP tests only; original tools/web/tests unchanged, no actual viewer/core startup, active DB/WAL access, SSH or sync.",
+  "finalsync_status": "PREPARED_NOT_SYNCED"
+}

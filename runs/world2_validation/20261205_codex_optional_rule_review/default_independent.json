@@ -1,0 +1,32 @@
+{
+  "default": {
+    "run_id": "20261205_1142_default_cba5403f",
+    "commits": 66,
+    "ticks": 64,
+    "events": {
+      "founder": 16,
+      "division": 2,
+      "division_parent_retired": 2,
+      "daughter_birth": 4
+    },
+    "final_alive": 18,
+    "ids_retired": [
+      "org-000000000004",
+      "org-000000000014"
+    ],
+    "ids_simulated_death": [],
+    "both_categories": 0,
+    "last_state_hash": "25f138615a0fff30b0d519498fe7b1be9b75faa180617139ebabd5c6ebcf6928",
+    "seed": 1729,
+    "source_digest": "dcb92295aca3c73ac25329f890b6bb70b7be3549c0b24a54d7559051e4795be3",
+    "disabled_biological_death": "GAP_DISABLED",
+    "readout_violations": 0,
+    "legacy_metrics_matched": 65,
+    "legacy_events_matched": 24,
+    "full_state_after_normalizing_provenance": {
+      "0": "da19cf9103e7aaab5ae3959e3d27790a5e77f8ec651e74360b417da8900ee43a",
+      "60": "274d3a90e24d5654d21acd8d8f9e99c8d319fa973f9903329d04092c668062da",
+      "64": "49b4cf8af05cf7ce272810a42c41201d47e914ebe3ac7b8555308dc2a3c15b29"
+    }
+  }
+}

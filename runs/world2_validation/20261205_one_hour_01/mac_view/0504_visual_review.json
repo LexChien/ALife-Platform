@@ -1,0 +1,17 @@
+{
+  "reviewed_at": "2026-12-05T05:07:49.355766+08:00",
+  "scope": "Actual Mac headless Chrome offline viewing, not native foreground capture/FPS",
+  "sha256": "afa07249f2d3a261330ab2ed8ca2e05f0dcbabbef6a7dd6b6c0b231ed6cb3c50",
+  "screenshot": "runs/world2_validation/20261205_one_hour_01/mac_view/0504_mac_ARCHIVE_population.png",
+  "observed": {
+    "run_id": "20261205_0358_live_530c07fe",
+    "commit_seq": 3661,
+    "tick": 3660,
+    "sim_time_h_display": 10.167,
+    "metrics_rows_display": 3662,
+    "view_status": "STOPPED",
+    "reason": "requested_wall_duration",
+    "scientific_status": "UNASSESSED"
+  },
+  "peer_file_sha_verification": "pending final full-tree audit; preview16 static pages already directly verified"
+}

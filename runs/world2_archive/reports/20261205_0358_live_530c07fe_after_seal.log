@@ -1,0 +1,16 @@
+start 2026-12-05T04:00:39+08:00 waiting for runs/world2/20261205_0358_live_530c07fe/STOPPED and sealed/SEALED_MANIFEST.json
+sealed seen 2026-12-05T04:59:40+08:00
+{"run_id": "20261205_0358_live_530c07fe", "commits_measured": 3662, "population": {"first_alive": 16, "final_alive": 896, "max_alive": 896, "final_growing": 896, "final_arrested": 0}, "count_identity_violation_total": 0}
+measure rc=0 2026-12-05T04:59:41+08:00
+{"built": ["20261205_0358_live_530c07fe", "20261205_0335_readers_0849f44d", "20261205_0333_smoke_f27636ce"], "rejected": []}
+archive rc=0 2026-12-05T04:59:42+08:00
+947b2ee4c26dca6a6eb74eb662338e43e7bffcab7522c6dba6466860980de56c  reports/20261205_0358_live_530c07fe_measure.json
+c854b9a3eecc1a9df0074e27dbb44938d5fa150140c320b7232db8f78fac110b  reports/20261205_0358_live_530c07fe_measure.md
+a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834  index.html
+5cc308feedefc4faeaf3d4513ab122087cdbaefd50a60d0d56ec192c5e8a8f2c  data.js
+372989d9e6945f6e1ff5fe699937162df59482530d0410dfe8b2d1e54850652d  SHA256SUMS
+911506614bd63d0fe93ff15ac5da89003d9306700ad037941504d9d80c285313  20261205_0358_live_530c07fe/app.js
+3aa855dc6c441167929097f3d6813ec65ec09a1cb5dde274d485c434c62158a9  20261205_0358_live_530c07fe/data.js
+a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834  20261205_0358_live_530c07fe/index.html
+052dcb6289db6ef4bbad3077706bc5bfc06fb685d0bce6e5b610c65c584c7df6  20261205_0358_live_530c07fe/style.css
+done 2026-12-05T04:59:42+08:00

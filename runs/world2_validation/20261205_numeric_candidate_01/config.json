@@ -1,0 +1,24 @@
+{
+  "D_m2_s": 0.00023148148148148146,
+  "backend": "cpu-numpy-fp64",
+  "dx_m": 10.0,
+  "field_seed": 12345,
+  "frozen_substeps": 16,
+  "gate_scope": "W0 V03a-d only; full original physical cases including 256 grid",
+  "halving_duration_days": 1000,
+  "lambda_s_inv": 1.1574074074074074e-08,
+  "legacy_substeps": 1,
+  "macro_dt_s": 86400.0,
+  "method": "paired-face-forward-euler-fp64",
+  "original_margin": 0.01,
+  "refinement": [
+    "h",
+    "h/2",
+    "h/4"
+  ],
+  "thread_limits": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,10 @@
+test_invalid_complete_conflicting_duplicate_regression_and_gap_are_errors (__main__.self_test.<locals>.SyntheticTests) ... ok
+test_path_traversal_and_nonfinite_or_duplicate_json_are_errors (__main__.self_test.<locals>.SyntheticTests) ... ok
+test_population_ols_known_synthetic_exponential_and_fixed_window (__main__.self_test.<locals>.SyntheticTests) ... ok
+test_visible_complete_rows_identical_duplicates_and_incomplete_tail (__main__.self_test.<locals>.SyntheticTests) ... ok
+test_zero_slope_and_empty_window_are_descriptive_not_green (__main__.self_test.<locals>.SyntheticTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK

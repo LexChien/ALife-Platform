@@ -1,0 +1,12 @@
+{
+  "profile_id": "wcm_run_export",
+  "run_label": "run8-B",
+  "model_scope": "[run8-B] EXPORT_ONLY：單次 WCM run 的獨立資料檔，不是 world2 run / single WCM run export",
+  "seed": null,
+  "host": "jetson",
+  "started_utc": null,
+  "commit_cadence": null,
+  "who": "GrokBot ALife (Andreeva)",
+  "writer": "third_party/wcm/full/prep_observe/observe_run_r4.py",
+  "note": "EXPORT_ONLY: not a world2 simulation run / 僅狀態匯出，不是 world2 run"
+}

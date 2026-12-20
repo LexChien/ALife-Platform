@@ -1,0 +1,109 @@
+{
+  "schema_version": "world2.calibration_descriptive.v1",
+  "run_id": "20261205_0358_live_530c07fe",
+  "sealed_commit_seq": 3661,
+  "last_event_seq": 3536,
+  "state_hash": "82508eab460df925bd97275f8f56081e31eb1efea456f41f85ad3cac859057bb",
+  "source_digest": "8e35e4a18002c731fa2471cce71f7bc70c94acfdbc5677b84a6ae21a12a3695a",
+  "config_hash": "7ce83d9e951f4acb80a54b7196ab538721132e10991e15e8e7e5c3670b3db8e6",
+  "analysis_source_sha256": "3343baef311c91dc922a39af1b744957c3a0c0a5630021903d91721de01f45db",
+  "created_at_utc": "2026-12-04T21:03:12.788619Z",
+  "scientific_status": "UNASSESSED",
+  "tolerance": null,
+  "ci": null,
+  "scope": {
+    "classification": "CAL_OUTPUT_DESCRIPTION_NOT_INDEPENDENT_VALIDATION",
+    "window_definition": "IN_RUN_DEFINED_DESCRIPTIVE",
+    "preregistered_gate": false,
+    "seed_selection_or_parameter_tuning": false,
+    "reference": "Breuer 2019 Fig14, population DNA fluorescence, 105 min; no published single-cell CV",
+    "calibration_input_s": 6300.0,
+    "limitation": "105 min is the model CAL input; neither agreement nor model CV provides biological validation"
+  },
+  "data_integrity": {
+    "verified_sealed_files": 30,
+    "watermarks_coherent": true,
+    "hash_comparison": "SEALED_MANIFEST.state_hash equals state/latest.state_hash and final metric.state_hash",
+    "index_hash_note": "index binds commit/event watermarks; no separate state_hash field is required by world2.v1",
+    "streams": {
+      "metrics": {
+        "complete_rows": 3662,
+        "unique_rows": 3662,
+        "identical_duplicates": 0,
+        "incomplete_visible_tail_bytes_ignored": 0
+      },
+      "events": {
+        "complete_rows": 3536,
+        "unique_rows": 3536,
+        "identical_duplicates": 0,
+        "incomplete_visible_tail_bytes_ignored": 0
+      }
+    }
+  },
+  "timing": {
+    "tick_seconds": 10,
+    "population_sampling_s": 10,
+    "event_time_policy": "macrostep_start + within_step_offset_s; not rounded to 10 seconds",
+    "sealed_sim_time_s": 36600,
+    "unique_running_ticks": 3661
+  },
+  "population_doubling": {
+    "estimator": "OLS(log(alive) ~ sim_time_s)",
+    "n": 2971,
+    "requested_window_s": [
+      6300.0,
+      36000.0
+    ],
+    "observed_fit_window_s": [
+      6300.0,
+      36000.0
+    ],
+    "window_definition": "IN_RUN_DEFINED_DESCRIPTIVE",
+    "preregistered_gate": false,
+    "slope_per_s": 0.00010958478707120832,
+    "intercept_log_count": 2.784453930228254,
+    "r_squared": 0.9981532455567927,
+    "doubling_time_s": 6325.213554592549,
+    "doubling_time_min": 105.42022590987582,
+    "reference_s": 6300.0,
+    "reference_observable": "Breuer 2019 Fig14 population DNA fluorescence",
+    "model_observable": "simulated living individual count; not equivalent to DNA fluorescence",
+    "observable_equivalence_established": false,
+    "ci": null,
+    "tolerance": null,
+    "status": "DESCRIPTIVE_ESTIMATE",
+    "scientific_status": "UNASSESSED",
+    "estimate_minus_cal_reference_s": 25.21355459254937
+  },
+  "complete_daughter_cycles": {
+    "estimator": "actual division.sim_time_s minus actual daughter_birth.sim_time_s",
+    "n": 864,
+    "mean_s": 6300.000000000002,
+    "median_s": 6300.000000000004,
+    "sample_sd_s": 1.1173740370353274e-11,
+    "cv": 1.7736095825957574e-15,
+    "min_s": 6299.9999999999745,
+    "max_s": 6300.000000000029,
+    "excluded_founder_divisions_left_truncated": 16,
+    "founders_not_divided_before_seal": 0,
+    "daughter_cycles_right_censored": 896,
+    "payload_age_diagnostic_only": {
+      "n": 864,
+      "missing": 0,
+      "max_absolute_residual_s": 4.547473508864641e-12,
+      "mean_residual_s": -3.5158707221314587e-13
+    },
+    "event_type_counts": {
+      "founder": 16,
+      "division": 880,
+      "division_parent_retired": 880,
+      "daughter_birth": 1760
+    },
+    "within_step_time_max_error_s": 0.0,
+    "cv_is_experimental_P04_measurement": false,
+    "ci": null,
+    "ci_reason": "single run with related descendants; no independent sampling unit plan",
+    "tolerance": null,
+    "scientific_status": "UNASSESSED"
+  }
+}

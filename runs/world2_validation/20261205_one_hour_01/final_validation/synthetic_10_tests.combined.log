@@ -1,0 +1,15 @@
+test_exact_partition_identity_and_event_account (__main__.self_test.<locals>.Synthetic) ... ok
+test_full_synthetic_sealed_sqlite_and_checkpoint_end_to_end (__main__.self_test.<locals>.Synthetic) ... ok
+test_identity_reuse_and_unknown_event_fail (__main__.self_test.<locals>.Synthetic) ... ok
+test_latest_rejects_process_roster_and_array_config_divergence (__main__.self_test.<locals>.Synthetic) ... ok
+test_missing_daughter_and_false_biological_death_fail (__main__.self_test.<locals>.Synthetic) ... ok
+test_projection_sqlite_divergence_not_hidden_by_resealed_hashes (__main__.self_test.<locals>.Synthetic) ... ok
+test_sqlite_latest_scientific_hash_recomputed_not_trusted (__main__.self_test.<locals>.Synthetic) ... ok
+test_terminal_commit_must_preserve_clock_and_hash (__main__.self_test.<locals>.Synthetic) ... ok
+test_wrong_delta_total_and_population_equation_fail (__main__.self_test.<locals>.Synthetic) ... ok
+test_wrong_event_offset_and_partition_mass_fail (__main__.self_test.<locals>.Synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.470s
+
+OK

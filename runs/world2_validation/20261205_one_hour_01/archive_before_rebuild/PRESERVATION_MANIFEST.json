@@ -1,0 +1,73 @@
+{
+  "observed_at": "2026-12-05T04:34:17.601788+08:00",
+  "status": "PRESERVED_GENERATED_VIEW_BEFORE_AFTER_SEAL_REBUILD",
+  "source": "runs/world2_archive",
+  "scope": "Only current generated static index and existing per-run pages; excludes reports/screens and active core run. Original files not changed. This is a historical observed copy, not a new run result.",
+  "files": [
+    {
+      "path": "20261205_0333_smoke_f27636ce/app.js",
+      "sha256": "911506614bd63d0fe93ff15ac5da89003d9306700ad037941504d9d80c285313",
+      "size": 24724
+    },
+    {
+      "path": "20261205_0333_smoke_f27636ce/data.js",
+      "sha256": "6cf91544cef0c6551f1f07e22e88e8568400d9eb4b0521413749db282ba89b7f",
+      "size": 690589
+    },
+    {
+      "path": "20261205_0333_smoke_f27636ce/index.html",
+      "sha256": "a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834",
+      "size": 916
+    },
+    {
+      "path": "20261205_0333_smoke_f27636ce/style.css",
+      "sha256": "052dcb6289db6ef4bbad3077706bc5bfc06fb685d0bce6e5b610c65c584c7df6",
+      "size": 2907
+    },
+    {
+      "path": "20261205_0335_readers_0849f44d/app.js",
+      "sha256": "911506614bd63d0fe93ff15ac5da89003d9306700ad037941504d9d80c285313",
+      "size": 24724
+    },
+    {
+      "path": "20261205_0335_readers_0849f44d/data.js",
+      "sha256": "40595073815d38df26f2541f298a4132efce343b51d3091f74511a7bd83a423d",
+      "size": 577187
+    },
+    {
+      "path": "20261205_0335_readers_0849f44d/index.html",
+      "sha256": "a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834",
+      "size": 916
+    },
+    {
+      "path": "20261205_0335_readers_0849f44d/style.css",
+      "sha256": "052dcb6289db6ef4bbad3077706bc5bfc06fb685d0bce6e5b610c65c584c7df6",
+      "size": 2907
+    },
+    {
+      "path": "SHA256SUMS",
+      "sha256": "d76143876c81755a67d62ad57d777e00ab0731a722376b6a23d9b4fb5e634f69",
+      "size": 3341
+    },
+    {
+      "path": "app.js",
+      "sha256": "911506614bd63d0fe93ff15ac5da89003d9306700ad037941504d9d80c285313",
+      "size": 24724
+    },
+    {
+      "path": "data.js",
+      "sha256": "dbd86f73f871017e2ab29a8420a9bc9d8bd22e22271c2693690489cd9cb8bfed",
+      "size": 1698
+    },
+    {
+      "path": "index.html",
+      "sha256": "a5894c7cc5c0aa3b88dce36ca7b28d526d9c4e6b754fc98dfb41847a1d129834",
+      "size": 916
+    },
+    {
+      "path": "style.css",
+      "sha256": "052dcb6289db6ef4bbad3077706bc5bfc06fb685d0bce6e5b610c65c584c7df6",
+      "size": 2907
+    }
+  ]
+}

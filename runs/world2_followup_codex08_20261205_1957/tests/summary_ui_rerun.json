@@ -1,0 +1,39 @@
+{
+ "started_local": "2026-12-05 20:18:45 +0800",
+ "runs": [
+  {
+   "name": "ui_rerun_full_test_world2",
+   "cmd": ".venv/bin/python -m unittest discover -v -s tests -p test_world2*.py",
+   "rc": 0,
+   "wall_s": 60.26,
+   "result": [
+    "Ran 180 tests in 59.707s",
+    "OK"
+   ],
+   "stderr_sha256": "b5501164223a18800ced73206486d7c67ea991a943456e44b337f333c0bf85cf"
+  },
+  {
+   "name": "ui_rerun_viewer_only",
+   "cmd": ".venv/bin/python -m unittest -v tests.test_world2_viewer tests.test_world2_viewer_integrity tests.test_world2_viewer_layout",
+   "rc": 0,
+   "wall_s": 9.1,
+   "result": [
+    "Ran 53 tests in 8.917s",
+    "OK"
+   ],
+   "stderr_sha256": "5f9cd3eef4412769b9a8bd1ee8fe5464a14ce2878bbe2c6c8327d70bd6e5a9ae"
+  },
+  {
+   "name": "ui_rerun_death_readers_only",
+   "cmd": ".venv/bin/python -m unittest -v tests.test_world2_artificial_death_readers tests.test_world2_artificial_death",
+   "rc": 0,
+   "wall_s": 45.21,
+   "result": [
+    "Ran 44 tests in 44.863s",
+    "OK"
+   ],
+   "stderr_sha256": "e28db63fceb64b48f96b8d1333936bf76a63e213ad48bc20faf9c396cd972803"
+  }
+ ],
+ "finished_local": "2026-12-05 20:20:39 +0800"
+}

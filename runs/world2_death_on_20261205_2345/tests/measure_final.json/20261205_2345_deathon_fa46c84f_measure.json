@@ -1,0 +1,371 @@
+{
+ "who": "ALife Project - Andreeva (tools/world2_viewer/measure_run.py)",
+ "measured_at_utc": "2026-12-05T16:48:34Z",
+ "run_id": "20261205_2345_deathon_fa46c84f",
+ "state_status": "STOPPED",
+ "scientific_status": "UNASSESSED",
+ "model_scope": "seeded saturating CAL growth; engineered division; uncoupled numeric environment",
+ "coupling_status": "uncoupled_saturating",
+ "pinned_commit_seq": 3661,
+ "status": "OK",
+ "commits_measured": 3662,
+ "events_measured": 899,
+ "event_types": {
+  "founder": 16,
+  "division": 198,
+  "division_parent_retired": 198,
+  "daughter_birth": 396,
+  "simulated_death": 91
+ },
+ "projection_head": 3661,
+ "wall_span": [
+  "2026-12-05T15:45:57.750546Z",
+  "2026-12-05T16:46:57.821416Z"
+ ],
+ "wall_span_s": 3660.070869922638,
+ "sim_span_h": [
+  0.0,
+  10.166666666666666
+ ],
+ "ticks": [
+  0,
+  3660
+ ],
+ "population": {
+  "first_alive": 16,
+  "final_alive": 123,
+  "max_alive": 123,
+  "final_growing": 123,
+  "final_arrested": 0
+ },
+ "births_and_deaths": {
+  "founders_total": 16,
+  "daughter_births_total": 396,
+  "divisions_total": 198,
+  "division_parent_retired_total": 198,
+  "biological_deaths_total_ledger": 0,
+  "biological_death": {
+   "enabled": false,
+   "measurement_status": "GAP_DISABLED",
+   "label": "未啟用 / disabled"
+  },
+  "outflow_total_ledger": 0,
+  "outflow": {
+   "enabled": false,
+   "measurement_status": "ENG_DISABLED",
+   "label": "未啟用 / disabled"
+  },
+  "simulated_deaths_total_ledger": 91,
+  "artificial_simulated_death": {
+   "enabled": true,
+   "measurement_status": "ARTIFICIAL_NOT_BIOLOGY",
+   "label": "enabled"
+  }
+ },
+ "step_rate": {
+  "core_steps_per_s": {
+   "n": 3660,
+   "mean": 1.0033298117151415,
+   "median": 0.9998846592253756,
+   "p5": 0.9930579916325335,
+   "p95": 1.0077980056037648,
+   "min": 0.9810232290436105,
+   "max": 13.140073843800076
+  },
+  "independent_ticks_per_wall_s": 0.9999806370080917,
+  "commit_ms": {
+   "median": null,
+   "p95": null,
+   "max": null,
+   "note": "atomic metrics commit_ms (null by design in core v1)"
+  },
+  "sqlite_commit_ms_postcommit_audit": {
+   "status": "POSTCOMMIT_AUDIT_ONLY",
+   "n": 3662,
+   "median": 27.49136241618544,
+   "p95": 35.759656690061085,
+   "max": 91.3646649569273
+  }
+ },
+ "count_identity_violations": [],
+ "count_identity_violation_total": 0,
+ "budgets": {
+  "disk_limit_bytes": 2147483648,
+  "min_disk_free_bytes": 10737418240,
+  "min_mem_available_bytes": 536870912,
+  "population_cap": 4096,
+  "rss_limit_bytes": 268435456,
+  "run_bytes_sampled": 47764922,
+  "usage": {
+   "MemAvailable_bytes": 2047365120,
+   "MemTotal_bytes": 7990001664,
+   "SwapFree_bytes": 379854848,
+   "SwapTotal_bytes": 3994976256,
+   "disk_free_bytes": 614480412672,
+   "peak_rss_bytes": 38031360,
+   "rss_bytes": 37269504
+  }
+ },
+ "series_sample": [
+  {
+   "commit_seq": 0,
+   "sim_time_h": 0.0,
+   "wall_time": "2026-12-05T15:45:57.750546Z",
+   "alive": 16,
+   "growing": 16,
+   "arrested": 0,
+   "daughter_births_total": 0,
+   "divisions_total": 0
+  },
+  {
+   "commit_seq": 152,
+   "sim_time_h": 0.4222,
+   "wall_time": "2026-12-05T15:48:28.829812Z",
+   "alive": 20,
+   "growing": 20,
+   "arrested": 0,
+   "daughter_births_total": 8,
+   "divisions_total": 4
+  },
+  {
+   "commit_seq": 304,
+   "sim_time_h": 0.8444,
+   "wall_time": "2026-12-05T15:51:00.824274Z",
+   "alive": 20,
+   "growing": 20,
+   "arrested": 0,
+   "daughter_births_total": 10,
+   "divisions_total": 5
+  },
+  {
+   "commit_seq": 456,
+   "sim_time_h": 1.2667,
+   "wall_time": "2026-12-05T15:53:32.826970Z",
+   "alive": 23,
+   "growing": 23,
+   "arrested": 0,
+   "daughter_births_total": 18,
+   "divisions_total": 9
+  },
+  {
+   "commit_seq": 608,
+   "sim_time_h": 1.6889,
+   "wall_time": "2026-12-05T15:56:04.828010Z",
+   "alive": 26,
+   "growing": 26,
+   "arrested": 0,
+   "daughter_births_total": 30,
+   "divisions_total": 15
+  },
+  {
+   "commit_seq": 760,
+   "sim_time_h": 2.1111,
+   "wall_time": "2026-12-05T15:58:36.830571Z",
+   "alive": 29,
+   "growing": 29,
+   "arrested": 0,
+   "daughter_births_total": 40,
+   "divisions_total": 20
+  },
+  {
+   "commit_seq": 912,
+   "sim_time_h": 2.5333,
+   "wall_time": "2026-12-05T16:01:08.830471Z",
+   "alive": 28,
+   "growing": 28,
+   "arrested": 0,
+   "daughter_births_total": 46,
+   "divisions_total": 23
+  },
+  {
+   "commit_seq": 1064,
+   "sim_time_h": 2.9556,
+   "wall_time": "2026-12-05T16:03:40.831137Z",
+   "alive": 26,
+   "growing": 26,
+   "arrested": 0,
+   "daughter_births_total": 54,
+   "divisions_total": 27
+  },
+  {
+   "commit_seq": 1216,
+   "sim_time_h": 3.3778,
+   "wall_time": "2026-12-05T16:06:12.831308Z",
+   "alive": 31,
+   "growing": 31,
+   "arrested": 0,
+   "daughter_births_total": 66,
+   "divisions_total": 33
+  },
+  {
+   "commit_seq": 1368,
+   "sim_time_h": 3.8,
+   "wall_time": "2026-12-05T16:08:44.831896Z",
+   "alive": 33,
+   "growing": 33,
+   "arrested": 0,
+   "daughter_births_total": 76,
+   "divisions_total": 38
+  },
+  {
+   "commit_seq": 1520,
+   "sim_time_h": 4.2222,
+   "wall_time": "2026-12-05T16:11:16.832110Z",
+   "alive": 36,
+   "growing": 36,
+   "arrested": 0,
+   "daughter_births_total": 86,
+   "divisions_total": 43
+  },
+  {
+   "commit_seq": 1672,
+   "sim_time_h": 4.6444,
+   "wall_time": "2026-12-05T16:13:48.829468Z",
+   "alive": 34,
+   "growing": 34,
+   "arrested": 0,
+   "daughter_births_total": 92,
+   "divisions_total": 46
+  },
+  {
+   "commit_seq": 1824,
+   "sim_time_h": 5.0667,
+   "wall_time": "2026-12-05T16:16:20.835197Z",
+   "alive": 43,
+   "growing": 43,
+   "arrested": 0,
+   "daughter_births_total": 116,
+   "divisions_total": 58
+  },
+  {
+   "commit_seq": 1976,
+   "sim_time_h": 5.4889,
+   "wall_time": "2026-12-05T16:18:52.832422Z",
+   "alive": 40,
+   "growing": 40,
+   "arrested": 0,
+   "daughter_births_total": 126,
+   "divisions_total": 63
+  },
+  {
+   "commit_seq": 2128,
+   "sim_time_h": 5.9111,
+   "wall_time": "2026-12-05T16:21:24.828058Z",
+   "alive": 43,
+   "growing": 43,
+   "arrested": 0,
+   "daughter_births_total": 136,
+   "divisions_total": 68
+  },
+  {
+   "commit_seq": 2280,
+   "sim_time_h": 6.3333,
+   "wall_time": "2026-12-05T16:23:56.828685Z",
+   "alive": 43,
+   "growing": 43,
+   "arrested": 0,
+   "daughter_births_total": 144,
+   "divisions_total": 72
+  },
+  {
+   "commit_seq": 2432,
+   "sim_time_h": 6.7556,
+   "wall_time": "2026-12-05T16:26:28.839427Z",
+   "alive": 50,
+   "growing": 50,
+   "arrested": 0,
+   "daughter_births_total": 170,
+   "divisions_total": 85
+  },
+  {
+   "commit_seq": 2584,
+   "sim_time_h": 7.1778,
+   "wall_time": "2026-12-05T16:29:00.828042Z",
+   "alive": 57,
+   "growing": 57,
+   "arrested": 0,
+   "daughter_births_total": 188,
+   "divisions_total": 94
+  },
+  {
+   "commit_seq": 2736,
+   "sim_time_h": 7.6,
+   "wall_time": "2026-12-05T16:31:32.835895Z",
+   "alive": 64,
+   "growing": 64,
+   "arrested": 0,
+   "daughter_births_total": 208,
+   "divisions_total": 104
+  },
+  {
+   "commit_seq": 2888,
+   "sim_time_h": 8.0222,
+   "wall_time": "2026-12-05T16:34:04.833811Z",
+   "alive": 65,
+   "growing": 65,
+   "arrested": 0,
+   "daughter_births_total": 218,
+   "divisions_total": 109
+  },
+  {
+   "commit_seq": 3040,
+   "sim_time_h": 8.4444,
+   "wall_time": "2026-12-05T16:36:36.832894Z",
+   "alive": 79,
+   "growing": 79,
+   "arrested": 0,
+   "daughter_births_total": 258,
+   "divisions_total": 129
+  },
+  {
+   "commit_seq": 3192,
+   "sim_time_h": 8.8667,
+   "wall_time": "2026-12-05T16:39:08.836335Z",
+   "alive": 87,
+   "growing": 87,
+   "arrested": 0,
+   "daughter_births_total": 288,
+   "divisions_total": 144
+  },
+  {
+   "commit_seq": 3344,
+   "sim_time_h": 9.2889,
+   "wall_time": "2026-12-05T16:41:40.840871Z",
+   "alive": 96,
+   "growing": 96,
+   "arrested": 0,
+   "daughter_births_total": 312,
+   "divisions_total": 156
+  },
+  {
+   "commit_seq": 3496,
+   "sim_time_h": 9.7111,
+   "wall_time": "2026-12-05T16:44:12.837662Z",
+   "alive": 99,
+   "growing": 99,
+   "arrested": 0,
+   "daughter_births_total": 332,
+   "divisions_total": 166
+  },
+  {
+   "commit_seq": 3648,
+   "sim_time_h": 10.1333,
+   "wall_time": "2026-12-05T16:46:44.842307Z",
+   "alive": 113,
+   "growing": 113,
+   "arrested": 0,
+   "daughter_births_total": 374,
+   "divisions_total": 187
+  },
+  {
+   "commit_seq": 3661,
+   "sim_time_h": 10.1667,
+   "wall_time": "2026-12-05T16:46:57.821416Z",
+   "alive": 123,
+   "growing": 123,
+   "arrested": 0,
+   "daughter_births_total": 396,
+   "divisions_total": 198
+  }
+ ]
+}

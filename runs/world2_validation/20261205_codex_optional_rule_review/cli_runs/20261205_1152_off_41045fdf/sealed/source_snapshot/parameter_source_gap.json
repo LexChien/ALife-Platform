@@ -1,0 +1,27 @@
+{
+  "schema": "world2.param_source_gap.v1",
+  "who": "ALife Project - Andreeva (Grok Bot)",
+  "when": "2026-12-05T03:14+08:00",
+  "derived_from": ["docs/proposals/world_life_cycle_v2_proposal.md sha256 dc4f8d72862244669f40b93a457f5089d2fb52da54e9f29e38d4f5cae3efb16a", "docs/workflow/codex_app_redo_20261205/02_contract_final.md sha256 a0265760687112eaf2c315a073919be8a6a91f183ae5f12ec61d18fbb9be98ed"],
+  "note_zh": "只列首版 world2 需要的項。EXP=該菌株實驗；CAL=只作校準目標，不算驗證；ENG=工程選擇，非生物學宣稱；GAP=無可用 syn3A 實驗，過程關閉，UI 顯示「未啟用」。書目於 2026-11-30 經 Crossref 核對（見 v2 企劃 §3、§8）。",
+  "note_en": "First world2 scope only. EXP=strain experiment; CAL=calibration target only, not validation; ENG=engineering choice, not a biological claim; GAP=no usable syn3A experiment, process disabled, UI shows 未啟用 (disabled).",
+  "items": [
+    {"id": "P01", "item": "species", "classification": "EXP", "enabled": true, "value": "JCVI-syn3A (NCBI CP016816.2)", "source": "Breuer et al. 2019 eLife 8:e36842 doi:10.7554/eLife.36842; Pelletier et al. 2021 Cell doi:10.1016/j.cell.2021.03.008"},
+    {"id": "P02", "item": "geometry", "classification": "EXP (reference only)", "enabled": false, "value": "spherical, diameter 400-500 nm", "unit": "nm", "source": "Breuer 2019 introduction (~400 nm); Pelletier, Glass & Strychalski 2022 Trends Cell Biol doi:10.1016/j.tcb.2022.06.009 (400-500 nm cryo-EM)", "world2_status": "geometry=not_mechanistic/GAP unless modelled; never clamp to range and self-validate; do not derive grid spacing from it"},
+    {"id": "P03", "item": "population doubling time, rich medium (saturating)", "classification": "CAL", "enabled": true, "value": 105, "unit": "min", "source": "Breuer 2019 Fig 14 (DNA fluorescence vs time, syn3A 105 min, R2=0.9976)", "world2_status": "calibration target; report estimate from events with fit window, n, dt quantization; scientific_status=UNASSESSED until Lex sets tolerance (T-E1-02)"},
+    {"id": "P04", "item": "single-cell doubling CV", "classification": "GAP", "enabled": false, "value": null, "source": "Fig 14 gives no single-cell distribution", "world2_status": "report measured CV only; no gate"},
+    {"id": "P05", "item": "nutrient -> growth coupling (yield Y, Ks, maintenance)", "classification": "GAP", "enabled": false, "value": null, "source": "Breuer 2019 states no measured flux constraints for syn3A; FBA uptake borrowed from M. pneumoniae", "world2_status": "coupling_status=uncoupled_saturating"},
+    {"id": "P06", "item": "division placement (MinCDE)", "classification": "GAP", "enabled": false, "value": null, "source": "syn3A has no Min system (cell/params/syn3a_core.json note); Huang 2003 E. coli constants forbidden"},
+    {"id": "P07", "item": "FtsZ/SepF kinetics", "classification": "GAP (quantitative)", "enabled": false, "value": null, "source": "Pelletier 2021: 7 genes incl. ftsZ, sepF required for normal morphology (qualitative only)"},
+    {"id": "P08", "item": "damage / ageing / old pole", "classification": "GAP", "enabled": false, "value": null, "forbidden_sources": ["Proenca 2019 doi:10.1371/journal.pbio.3000266", "Stewart 2005 doi:10.1371/journal.pbio.0030045"]},
+    {"id": "P09", "item": "starvation death hazard", "classification": "GAP", "enabled": false, "value": null, "forbidden_sources": ["Phaiboun 2015 doi:10.1371/journal.pcbi.1004198"]},
+    {"id": "P10", "item": "infection / phage", "classification": "GAP", "enabled": false, "value": null, "forbidden_sources": ["Hadas 1997 doi:10.1099/00221287-143-1-179"]},
+    {"id": "P11", "item": "immunity / treatment", "classification": "GAP", "enabled": false, "value": null, "source": "no syn3A data; Plan 49 R06/R07 await sources"},
+    {"id": "P12", "item": "mutation rate / evolution", "classification": "GAP", "enabled": false, "value": null, "source": "cell mutation_rate_per_locus is ASSUMED; Moger-Reischer 2023 doi:10.1038/s41586-023-06288-x rates not extracted"},
+    {"id": "P13", "item": "biological death (any cause)", "classification": "GAP", "enabled": false, "value": null, "world2_status": "GAP_DISABLED; UI shows 未啟用, never measured=0"},
+    {"id": "P14", "item": "outflow (chemostat dilution)", "classification": "ENG", "enabled": false, "value": null, "world2_status": "default disabled per contract C4; if ever enabled: named boundary setting, frozen D with unit, cause=outflow, never a death"},
+    {"id": "P15", "item": "time step dt", "classification": "ENG", "enabled": true, "value": "core-chosen", "world2_status": "must not dominate 105 min calibration; quantization reported"},
+    {"id": "P16", "item": "conservation, determinism, unique IDs, diffusion numerics", "classification": "ENG", "enabled": true, "world2_status": "engineering gates only; V03c keeps original 0.01 metric and historical FAIL"},
+    {"id": "P17", "item": "founder count, grid size, placement layout, scenario timing", "classification": "ENG/demo", "enabled": true, "world2_status": "demo scenario only; layout coordinates are not measured motility or density"}
+  ]
+}

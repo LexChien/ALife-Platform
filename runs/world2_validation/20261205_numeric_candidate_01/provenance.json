@@ -1,0 +1,17 @@
+{
+  "config_sha256": "9754f0a7863a86759e0c29a9f8df3fcb33a4928becb5b7e41b3f70f5e47b1a02",
+  "host": "ubuntu",
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 .venv/bin/python; world2.numerics.run_numerical_validation(output_path)",
+  "lock_run_id": "world2_numeric_validation",
+  "pid": 188209,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "sources": {
+    "tests/test_world2_core_codec.py": "f39f39831c597a57a93d70fc5c0b60e63d434db1e52037a482c7d2f1467fad29",
+    "tests/test_world2_core_numerics.py": "7d396fb0e1d1af8318619da97e8dd7c9197945f1c4b6fe1d50661ffb8db44307",
+    "world2/codec.py": "53f423ad7f6576a3f6a4642cd237bc4083dd442b75973a5ceddf73b810fea697",
+    "world2/environment.py": "c4423ec1f0fe2145d5f179cda7e97050b1767024ee372fcf2a0c86702a3fa933",
+    "world2/lock.py": "0ab459774bf7bb7d07f36c4d93afc912119a1b40a9b50cd9d225c02841e58d12",
+    "world2/numerics.py": "7b7b227f0a0843e8eed328ce9cedbe7d070823a44d764bc56ce8d353075b1de3"
+  },
+  "started_utc": "2026-12-04T19:25:44.184336+00:00"
+}

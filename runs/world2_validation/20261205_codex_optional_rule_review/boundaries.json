@@ -1,0 +1,26 @@
+{
+  "host": "ubuntu",
+  "architecture": "aarch64",
+  "protected_archives": {
+    "20261205_0333_smoke_f27636ce": {
+      "files": 30,
+      "sha256": "3c96719c22a5c69ae7528a795601ff62f0efd4277ed57e60322248255717195c"
+    },
+    "20261205_0358_live_530c07fe": {
+      "files": 30,
+      "sha256": "456bf1242baa3109addd3001ecc79662a902f10378e28ea1b4cc440463daa89a"
+    },
+    "20261205_0335_readers_0849f44d": {
+      "files": 30,
+      "sha256": "337a4f0795c731bcc69886a7ad26605aa78e37e8d093893760447ed862f30e33"
+    }
+  },
+  "test_run_seals": {
+    "default": "17646b62a8e4290e684019c6a00705737c7a34562bc576d2f08ae14912d1a1a2",
+    "off": "2c62d89436a69bda54e39652eb41f487810a2ac80eac80b0f36316c42f670963",
+    "on": "4dcd0c1d5625f3a82f09e85732f3f5f048b82b943a86657b60cfb6a3356782fc"
+  },
+  "candidate_files_verified": 16,
+  "viewer": "199183 Sat Dec  5 03:59:22 2026 python",
+  "boot_id_at_close": "9d795794-3000-4051-a2e7-4542b070516c"
+}

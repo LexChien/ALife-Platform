@@ -1,0 +1,14 @@
+test_close_resume_matches_uninterrupted_scientific_head_and_events (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_impossible_grid_is_rejected_before_any_field_or_founder_allocation (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_population_budget_stops_without_a_half_division_or_rng_clock_change (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_postcommit_projection_failure_recovers_authoritative_head_without_duplicate_events (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_precommit_storage_failure_rolls_back_science_history_and_sequences (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_resource_stop_preserves_complete_committed_science (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_returned_snapshot_has_no_mutable_alias_into_scientific_state (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_same_seed_and_observer_file_activity_leave_scientific_hash_unchanged (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+test_sealed_files_and_count_event_metrics_agree_parent_retirement_is_not_death (tests.test_world2_core_runner.TestWorld2RunnerEngineering) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.830s
+
+OK

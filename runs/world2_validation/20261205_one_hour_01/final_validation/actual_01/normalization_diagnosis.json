@@ -1,0 +1,42 @@
+{
+  "record_type": "READ_ONLY_DIAGNOSIS_OF_PRESERVED_ACTUAL_01_ERROR",
+  "created_at_utc": "2026-12-04T21:01:23.551513Z",
+  "original_error": "AnalysisError: mismatch: scientific life config / manifest",
+  "scientific_life_config": {
+    "doubling_time_s": 6300.0,
+    "enabled_processes": [
+      "binary_division",
+      "calibrated_growth"
+    ],
+    "founder_phase_mode": "uniform",
+    "founders": 16,
+    "grid": {
+      "h": 64,
+      "w": 64
+    },
+    "population_cap": 4096
+  },
+  "manifest_life_config": {
+    "doubling_time_s": 6300,
+    "enabled_processes": [
+      "calibrated_growth",
+      "binary_division"
+    ],
+    "founder_phase_mode": "uniform",
+    "founders": 16,
+    "grid": {
+      "h": 64,
+      "w": 64
+    },
+    "population_cap": 4096
+  },
+  "diagnosis_zh": "驗證器未計入 frozen world2/life.py _config 的 float 及 sorted 正規化；這兩個差異不改6300秒CAL或enabled process集合。首次ERROR保留，不是正式PASS。",
+  "diagnosis_en": "Verifier omitted frozen world2/life.py _config float conversion and sorted process normalization; these representation differences do not change the 6300 s CAL or enabled process set. Original ERROR is retained and is not a real-run PASS.",
+  "frozen_source_contract": "world2/life.py _config lines83-113; return doubling_time_s=float input and enabled_processes=sorted input",
+  "current_life_source_sha256": "5c16781aa21de2e9d3c34391366ed0b97e94cb01841f7e458b16cd2b0e95052d",
+  "data_read": "sealed/journal.sqlite3 mode=ro&immutable=1, latest_state body; sealed/manifest.json",
+  "engine_modified": false,
+  "biological_parameters_or_acceptance_thresholds_changed": false,
+  "calibration_analysis_executed": false,
+  "scientific_status": "UNASSESSED"
+}

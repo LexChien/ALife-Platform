@@ -1,0 +1,77 @@
+{
+ "run_id": "20261205_2007_ruleon_c0990a25",
+ "metrics_n": 152,
+ "events_n": 38,
+ "event_types": {
+  "founder": 16,
+  "division": 3,
+  "division_parent_retired": 3,
+  "daughter_birth": 6,
+  "simulated_death": 10
+ },
+ "first_alive": 16,
+ "final_alive": 9,
+ "max_alive": 17,
+ "retirements": 3,
+ "divisions": 3,
+ "births": 6,
+ "simulated_deaths": 10,
+ "invariant_violation_total": 0
+}
+{
+ "run_id": "20261205_2007_ruleoff_7d95e63f",
+ "metrics_n": 152,
+ "events_n": 32,
+ "event_types": {
+  "founder": 16,
+  "division": 4,
+  "division_parent_retired": 4,
+  "daughter_birth": 8
+ },
+ "first_alive": 16,
+ "final_alive": 20,
+ "max_alive": 20,
+ "retirements": 4,
+ "divisions": 4,
+ "births": 8,
+ "simulated_deaths": 0,
+ "invariant_violation_total": 0
+}
+{
+ "run_id": "20261205_2007_ruleon_c0990a25",
+ "metrics_n": 152,
+ "events_n": 38,
+ "event_types": {
+  "founder": 16,
+  "division": 3,
+  "division_parent_retired": 3,
+  "daughter_birth": 6,
+  "simulated_death": 10
+ },
+ "first_alive": 16,
+ "final_alive": 9,
+ "max_alive": 17,
+ "retirements": 3,
+ "divisions": 3,
+ "births": 6,
+ "simulated_deaths": 10,
+ "invariant_violation_total": 0
+}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death org-000000000006: must be labelled non-biological artificial test rule", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death org-000000000006: must be labelled non-biological artificial test rule", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "metrics must completely cover commits 0..snapshot", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "commit 3: event-derived simulated_deaths_total mismatch", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "commit 19: event-derived simulated_deaths_delta mismatch", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "unknown life event type 'simulated_death'", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death of id org-000000000014 already removed by division_parent_retired", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death of never-born id never_born_id", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "commit 151: event-derived simulated_deaths_total mismatch", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death of id org-000000000006 already removed by simulated_death", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "commit 19: event-derived simulated_deaths_total mismatch", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "metrics commit_seq regressed 5 -> 4 within segment", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "events event_seq=21: conflicting duplicate rows", "measured_at_utc": "2026-12-05T12:07:42Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death org-000000000006: cause must be artificial_test_rule", "measured_at_utc": "2026-12-05T12:07:43Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "simulated_death org-000000000006: classification must be ARTIFICIAL_TEST_RULE", "measured_at_utc": "2026-12-05T12:07:43Z"}
+{"run_id": "20261205_2007_ruleon_9db6edbe", "status": "ERROR", "error": "artificial_simulated_death process_status must be enabled/ARTIFICIAL_TEST_RULE/ARTIFICIAL_NOT_BIOLOGY", "measured_at_utc": "2026-12-05T12:07:43Z"}
+{"run_id": "20261205_2007_ruleoff_64523918", "commits_measured": 152, "population": {"first_alive": 16, "final_alive": 20, "max_alive": 20, "final_growing": 20, "final_arrested": 0}, "count_identity_violation_total": 0}
+{"run_id": "20261205_2007_ruleon_ab6d7445", "commits_measured": 152, "population": {"first_alive": 16, "final_alive": 9, "max_alive": 17, "final_growing": 9, "final_arrested": 0}, "count_identity_violation_total": 0}

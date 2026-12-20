@@ -1,0 +1,33 @@
+launch_local=2026-12-05 23:45:56 +0800
+== loadavg/uptime ==
+ 23:45:56 up 12 days,  5:12,  1 user,  load average: 2.17, 2.08, 1.56
+== mem ==
+               total        used        free      shared  buff/cache   available
+Mem:            7619        5988         377         132        1254        1266
+Swap:           3809        3570         239
+== disk ==
+/dev/nvme0n1p1  915G  296G  573G  35% /
+== thermal ==
+cpu-thermal 50C
+gpu-thermal 49C
+== git head ==
+60c10b3bbad6177aed73c2b730ff50c8a65b0962
+== code sha256 ==
+214618b7e63d7593390f51a46c20985e60dc94e4a2c93552a057711e7c5fa307  world2/artificial_death.py
+e1123df10484587ca38938642fc841d16b97953bae5046e474e7d07ebf4ee3e6  world2/life.py
+a879258f3ab3827f5a52d68bd5ad93b99df9b2b8d4606cf715720af87af1b257  world2/contracts.py
+c3a15eb77900a68aff0d814cf1ea6356067dae60be0da30614dfaf5e10735f9e  world2/run.py
+a926a503bd5154c2e0c2222010e049420e108f77ede0f2d1bbf6d08261049810  world2/projection.py
+6dc0dee5f5b3890d443d34bd3760bc5646a027b0bad420bd54735a229314a593  world2/journal.py
+54ec79bc91e6dbc7aab325ee6040c97759e26e3b9f3d8d5fd7c4433f4a074624  configs/world2/syn3a_sat_cal_v1.json
+af8196a21f50c6a781f4e7cd130302fe165d6ec1f9fd95540dbae74d841ab207  tools/world2_artificial_death_check.py
+b92a1d46903790902dca49c554dc84c8160c15b350875b206b05db4de929174e  tools/world2_viewer/serve.py
+166aacfb23bb7ffff48e3784ad618b55d9f370dddc54259c85a6ad39975e9a8f  tools/world2_viewer/build_archive.py
+e38b0256870de7a97fb48d073a8d2a032b705f8e97c532df539c1ee0996cb439  tools/world2_viewer/measure_run.py
+46ca561c45e9ad07b02cbaa461f7b2417930e2eb9274feac62ce8b78c1b9a0f9  web/world2_observer/app.js
+772b5aca4c343f7a8cd32afd27e0283be4477318837cff4791605780b01a2d26  web/world2_observer/style.css
+== python ==
+3.10.12 1.26.4
+== observer ==
+    PID                  STARTED CMD
+ 445680 Sat Dec  5 23:05:58 2026 .venv/bin/python tools/world2_viewer/serve.py

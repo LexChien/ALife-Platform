@@ -1,0 +1,11 @@
+{
+  "status": "OBSERVED_COPY_NOT_LAUNCH_PREREGISTRATION",
+  "observed_at": "2026-12-05T04:27:39.719176+08:00",
+  "source": "/tmp/andreeva_shots/after_seal.sh",
+  "preserved_copy": "runs/world2_validation/20261205_one_hour_01/andreeva_after_seal_observed_042739.sh",
+  "sha256": "6c6319f1763e7901b97c9e7b0205090278c4ab362886045f6c228e7ec797ed86",
+  "source_mtime": "2026-12-05T04:00:39.232196+08:00",
+  "pid": 199729,
+  "proc_cmdline_observed": "/bin/bash /tmp/andreeva_shots/after_seal.sh ",
+  "scope": "Preserves current board wait/measure/archive script without editing or signaling its process; runtime inputs will be sealed only."
+}

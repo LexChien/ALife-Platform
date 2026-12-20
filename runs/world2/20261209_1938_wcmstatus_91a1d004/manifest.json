@@ -1,0 +1,11 @@
+{
+  "profile_id": "wcm_status_export",
+  "model_scope": "EXPORT_ONLY：WCM run 目錄（每筆指向獨立資料檔），不是 world2 run / WCM catalog, NOT a world2 run",
+  "seed": null,
+  "host": "jetson",
+  "started_utc": null,
+  "commit_cadence": null,
+  "who": "ALife Project - Andreeva",
+  "writer": "tools/wcm_viewer/export_wcm_run5.py",
+  "note": "EXPORT_ONLY: not a world2 simulation run / 僅狀態匯出，不是 world2 run"
+}

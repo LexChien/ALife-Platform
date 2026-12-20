@@ -1,0 +1,17 @@
+{
+  "captured_at_utc": "2026-12-04T21:01:36.118180+00:00",
+  "tool_session_id": 80327,
+  "tool_completion_exit_code": 143,
+  "core_subprocess_result": {
+    "exit_code": 0,
+    "finished_at_utc": "2026-12-04T20:59:15.115420+00:00",
+    "major_faults": 1234,
+    "minor_faults": 22780,
+    "peak_child_rss_bytes": 51675136,
+    "scope": "OS resource statistics for sole core subprocess and descendants, including seal phase; not browser or entire board RSS",
+    "system_cpu_s": 20.341532,
+    "user_cpu_s": 288.65064,
+    "wall_s": 3661.1643119429937
+  },
+  "scope": "Tool shell session reported143 while wrapper stdout and durable subprocess result report core exit0. Cause of outer-shell status is UNDETERMINED; preserve both, never relabel it as core exit143 or tool exit0."
+}

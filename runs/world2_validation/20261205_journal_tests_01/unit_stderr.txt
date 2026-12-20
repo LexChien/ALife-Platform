@@ -1,0 +1,26 @@
+test_acquisition_failure_cleans_only_just_created_inode (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_context_releases_after_body_exception (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_metadata_exclusive_acquisition_and_owner_release (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_process_exit_leaves_stale_heavy_lock_for_explicit_reconciliation (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_replaced_inode_and_modified_token_are_never_unlinked (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_stale_malformed_and_symlink_locks_never_auto_reclaimed (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_wrong_process_or_reused_pid_identity_cannot_release (test_world2_core_journal.TestHeavyJobLock) ... ok
+test_actual_sigkill_before_and_after_commit_recovers_only_durable_head (test_world2_core_journal.TestJournal) ... ok
+test_backup_is_standalone_consistent_cutpoint_and_never_overwrites (test_world2_core_journal.TestJournal) ... ok
+test_context_close_and_postclose_guard (test_world2_core_journal.TestJournal) ... ok
+test_empty_journal_and_verified_sqlite_settings (test_world2_core_journal.TestJournal) ... ok
+test_fault_after_commit_is_durable_and_retry_cannot_duplicate_effects (test_world2_core_journal.TestJournal) ... ok
+test_fault_before_commit_rolls_back_all_state_events_and_metrics (test_world2_core_journal.TestJournal) ... ok
+test_first_event_is_one_and_empty_event_commits_keep_watermark (test_world2_core_journal.TestJournal) ... ok
+test_full_head_roundtrip_includes_arrays_rng_and_commands_without_aliases (test_world2_core_journal.TestJournal) ... ok
+test_inherited_object_and_callback_reentry_refused (test_world2_core_journal.TestJournal) ... ok
+test_iter_records_streams_bounded_pinned_history (test_world2_core_journal.TestJournal) ... ok
+test_nonfinite_or_unserializable_input_never_publishes_a_commit (test_world2_core_journal.TestJournal) ... ok
+test_ordered_records_pin_watermark_and_keep_only_one_full_head (test_world2_core_journal.TestJournal) ... ok
+test_second_writer_refused_and_closed_writer_allows_recovery (test_world2_core_journal.TestJournal) ... ok
+test_sequence_watermarks_reject_gaps_repeats_and_mismatched_rows_atomically (test_world2_core_journal.TestJournal) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.536s
+
+OK

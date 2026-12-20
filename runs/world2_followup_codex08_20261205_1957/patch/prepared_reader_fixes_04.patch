@@ -1,0 +1,942 @@
+--- a/tools/world2_viewer/serve.py
++++ b/tools/world2_viewer/serve.py
+@@ -12,6 +12,7 @@
+ import argparse
+ import base64
+ import bisect
++import heapq
+ import http.server
+ import json
+ import os
+@@ -60,12 +61,16 @@
+         self.sparse_offs: list = []
+         self.bad_lines = 0
+         self.bad_at = None
++        self.bad_error = None
++        self.last_key, self.last_payload = None, None
+ 
+     def _index_to(self, limit_bytes: int):
+         st = self.path.stat()
+         if st.st_ino != self.ino or st.st_size < self.pos:
+             self.ino, self.pos, self.count, self.sparse_keys, self.sparse_offs, self.bad_lines = st.st_ino, 0, 0, [], [], 0
+             self.bad_at = None
++            self.bad_error = None
++            self.last_key, self.last_payload = None, None
+         end = min(limit_bytes, st.st_size)
+         if end <= self.pos:
+             return
+@@ -77,19 +82,36 @@
+                 if not raw.endswith(b"\n") or off + len(raw) > end:
+                     break
+                 try:
+-                    k = int(json.loads(raw)[self.key])
++                    row = json.loads(raw)
++                    k = int(row[self.key])
+                 except Exception:
+                     self.bad_lines += 1
+                     k = None
+                     if self.bad_at is None:
+                         self.bad_at = off
++                        self.bad_error = "unparsable complete line"
+                 if k is not None:
++                    error = None
++                    if self.last_key is not None and k < self.last_key:
++                        error = f"{self.key} regressed {self.last_key} -> {k}"
++                    elif k == self.last_key and row != self.last_payload:
++                        error = f"conflicting duplicate {self.key}={k}"
++                    if error and self.bad_at is None:
++                        self.bad_at, self.bad_error = off, error
++                    self.last_key, self.last_payload = k, row
+                     if self.count % SPARSE_EVERY == 0:
+                         self.sparse_keys.append(k)
+                         self.sparse_offs.append(off)
+                     self.count += 1
+                 off += len(raw)
+             self.pos = off
++
++    def validate(self, limit_bytes):
++        """Validate the entire published prefix, including rows skipped by a cursor."""
++        with self.lock:
++            self._index_to(limit_bytes)
++            if self.bad_at is not None and self.bad_at < min(self.pos, limit_bytes):
++                raise SegmentError(f"{self.path.name}: {self.bad_error} at byte {self.bad_at}")
+ 
+     def rows_after(self, after: int, limit_bytes: int):
+         """Yield parsed rows with key > after, in file order, within the visible byte bound.
+@@ -103,7 +125,7 @@
+             start = self.sparse_offs[i] if i >= 0 else 0
+             end = min(self.pos, limit_bytes)
+         if bad_at is not None and bad_at < end:
+-            raise SegmentError(f"{self.path.name}: unparsable complete line at byte {bad_at}")
++            raise SegmentError(f"{self.path.name}: {self.bad_error} at byte {bad_at}")
+         prev = None
+         with open(self.path, "rb") as f:
+             f.seek(start)
+@@ -160,6 +182,7 @@
+         self.state_error = None     # {"projection_error":..., "at":...}
+         self.manifest = None
+         self.segments: dict = {}
++        self.validated_views = {}
+ 
+     # ---- projection index (core-written, atomic) ----
+     def read_index(self):
+@@ -203,6 +226,35 @@
+             return {"status": "PROJECTION_LAG", "rows": [], "has_more": True, "through_commit_seq": through,
+                     "projection_head": head}
+         segs = idx.get(f"{stream}_segments") or []
++        # Validate before metadata/after skips. Single-segment validation is
++        # incremental; overlapping segments use a bounded merge, cached by view.
++        readers, signature = [], []
++        try:
++            first_key = None
++            for seg in segs:
++                bound = int(_first(seg, "visible_bytes", "byte_upper_bound", "bytes", default=0))
++                rdr = self._segment(seg, key)
++                rdr.validate(bound)
++                st = rdr.path.stat()
++                signature.append((str(rdr.path), st.st_ino, st.st_size, st.st_mtime_ns, bound))
++                if rdr.sparse_keys:
++                    current_first = rdr.sparse_keys[0]
++                    if first_key is not None and current_first < first_key:
++                        raise SegmentError(f"{key} regressed across ordered segments")
++                    first_key = current_first
++                readers.append((rdr, bound))
++            signature = tuple(signature)
++            if len(readers) > 1 and self.validated_views.get(stream) != signature:
++                prior_key, prior_row = None, None
++                merged = heapq.merge(*(rdr.rows_after(-1, bound) for rdr, bound in readers), key=lambda x: x[0])
++                for seq, row in merged:
++                    if seq == prior_key and row != prior_row:
++                        raise SegmentError(f"conflicting duplicate {key}={seq} across segments")
++                    prior_key, prior_row = seq, row
++                self.validated_views[stream] = signature
++        except SegmentError as e:
++            return {"status": "ERROR", "error": str(e), "rows": [], "has_more": False,
++                    "through_commit_seq": through, "projection_head": head}
+         rows, seen_last, seen_payload, conflict = [], after, None, None
+         for seg in segs:
+             last_in_seg = _first(seg, f"last_{key}", default=None)  # Codex wire format 04: last_commit_seq / last_event_seq
+--- a/tools/world2_viewer/build_archive.py
++++ b/tools/world2_viewer/build_archive.py
+@@ -14,6 +14,7 @@
+ import hashlib
+ import json
+ import os
++import re
+ import shutil
+ import sys
+ import time
+@@ -47,27 +48,44 @@
+ 
+ 
+ def find_sealed_manifest(sealed: Path) -> tuple[Path, dict]:
+-    for n in MANIFEST_NAMES:
+-        p = sealed / n
+-        if p.is_file():
+-            return p, json.loads(p.read_text(encoding="utf-8"))
+-    raise SealError(f"no sealed manifest ({', '.join(MANIFEST_NAMES)}) in {sealed}")
++    p = sealed / "SEALED_MANIFEST.json"
++    if sealed.is_symlink() or p.is_symlink() or not p.is_file():
++        raise SealError("canonical SEALED_MANIFEST.json missing or unsafe")
++    try:
++        return p, json.loads(p.read_text(encoding="utf-8"))
++    except (ValueError, OSError) as e:
++        raise SealError(f"sealed manifest unreadable: {e}")
++
++
++def nonnegative_int(value):
++    return isinstance(value, int) and not isinstance(value, bool) and value >= 0
+ 
+ 
+ def verify_sealed(sealed: Path) -> tuple[dict, dict[str, Path]]:
+     mpath, man = find_sealed_manifest(sealed)
++    if man.get("schema_version") != "world2.sealed.v1":
++        raise SealError("canonical sealed schema required")
++    if man.get("run_id") != sealed.parent.name:
++        raise SealError("sealed run_id does not match run directory")
++    for key in ("commit_seq", "last_event_seq"):
++        if not nonnegative_int(man.get(key)):
++            raise SealError(f"sealed {key} must be a nonnegative integer")
++    if not isinstance(man.get("state_hash"), str) or not re.fullmatch(r"[0-9a-f]{64}", man["state_hash"]):
++        raise SealError("sealed state_hash required")
+     files = man.get("files")
+-    if isinstance(files, dict):
+-        files = [{"path": k, "sha256": v if isinstance(v, str) else v.get("sha256")} for k, v in files.items()]
+-    if not files:
++    if not isinstance(files, list) or not files:
+         raise SealError("sealed manifest lists no files")
+     out = {}
+     root = sealed.resolve()
+     for f in files:
+         rel, want = f.get("path"), f.get("sha256")
+-        if not rel or not want or rel.startswith("/") or ".." in rel.split("/"):
++        if (not isinstance(rel, str) or not rel or rel.startswith("/") or
++                any(part in ("", ".", "..") for part in rel.split("/")) or
++                not isinstance(want, str) or not re.fullmatch(r"[0-9a-f]{64}", want)):
+             raise SealError(f"bad entry {f!r}")
+-        p = (sealed / rel)
++        if rel in out or rel == "SEALED_MANIFEST.json":
++            raise SealError(f"duplicate/self manifest entry {rel}")
++        p = sealed / rel
+         if p.is_symlink() or not p.resolve().is_relative_to(root):
+             raise SealError(f"entry escapes sealed dir: {rel}")
+         if not p.is_file():
+@@ -76,15 +94,13 @@
+         if got != want:
+             raise SealError(f"sha256 mismatch {rel}: manifest {want} file {got}")
+         out[rel] = p
+-    if man.get("schema_version") not in (None, "world2.sealed.v1"):
+-        raise SealError(f"unknown sealed schema {man.get('schema_version')!r}")
+-    if man.get("run_id") not in (None, sealed.parent.name):
+-        raise SealError("sealed run_id does not match run directory")
+-    return {"sealed_manifest": mpath.name, "sealed_schema": man.get("schema_version"), "run_id": man.get("run_id"), "sealed_manifest_sha256": sha256(mpath),
+-            "sealed_at_utc": man.get("sealed_at_utc") or man.get("created_utc"),
+-            "cut_commit_seq": man.get("commit_seq") or man.get("cut_commit_seq"),
+-            "cut_event_seq": man.get("last_event_seq") or man.get("cut_event_seq"),
+-            "state_hash": man.get("state_hash"), "file_count": len(out)}, out
++    for required in ("manifest.json", "state/latest.json", "projection/index.json"):
++        if required not in out:
++            raise SealError(f"missing canonical sealed payload {required}")
++    return {"sealed_manifest": mpath.name, "sealed_schema": man["schema_version"], "run_id": man["run_id"],
++            "sealed_manifest_sha256": sha256(mpath), "sealed_at_utc": man.get("sealed_at_utc"),
++            "cut_commit_seq": man["commit_seq"], "cut_event_seq": man["last_event_seq"],
++            "state_hash": man["state_hash"], "file_count": len(out)}, out
+ 
+ 
+ def pick(files: dict[str, Path], *names):
+@@ -97,41 +113,53 @@
+     return None
+ 
+ 
+-def read_jsonl_rows(paths: list[Path], key: str) -> list[dict]:
+-    rows, last = [], None
+-    for p in paths:
++def read_jsonl_rows(paths: list[tuple[Path, int]], key: str) -> list[dict]:
++    rows, seen, last = [], {}, None
++    for p, bound in paths:
++        segment_last = None  # Same-segment regression is never a deduplication.
+         with open(p, "rb") as f:
+-            for raw in f:
++            while f.tell() < bound:
++                raw = f.readline(bound - f.tell())
+                 if not raw.endswith(b"\n"):
+-                    break
++                    raise SealError(f"sealed visible bound is not a complete line in {p.name}")
+                 try:
+                     r = json.loads(raw)
+-                    k = int(r[key])
++                    k = r[key]
++                    if not nonnegative_int(k):
++                        raise ValueError("invalid sequence")
+                 except Exception:
+                     raise SealError(f"unparsable complete line in sealed {p.name}")
+-                if last is not None and k <= last:
+-                    if k == last and r != rows[-1]:
++                if segment_last is not None and k < segment_last:
++                    raise SealError(f"{key} regressed {segment_last} -> {k} within sealed {p.name}")
++                segment_last = k
++                # Cross-segment historical overlap may deduplicate only exact
++                # previously seen payloads; a regression within one segment cannot.
++                if k in seen:
++                    if r != seen[k]:
+                         raise SealError(f"conflicting duplicate {key}={k} in {p.name}")
+-                    if k < last:
+-                        raise SealError(f"{key} regressed {last} -> {k} in sealed {p.name}")
+                     continue
+-                rows.append(r)
+-                last = k
++                if last is not None and k < last:
++                    raise SealError(f"{key} regressed {last} -> {k} in sealed {p.name}")
++                rows.append(r); seen[k] = r; last = k
+     return rows
+ 
+ 
+-def stream_paths(files: dict[str, Path], index: dict | None, stream: str, default: str) -> list[Path]:
+-    if index:
+-        segs = index.get(f"{stream}_segments") or []
+-        out = []
+-        for s in segs:
+-            p = files.get(s.get("path"))
+-            if p is None:
+-                raise SealError(f"index names {s.get('path')} not in sealed manifest")
+-            out.append(p)
+-        return out
+-    p = pick(files, default)
+-    return [p] if p else []
++def stream_paths(files: dict[str, Path], index: dict, stream: str, default: str) -> list[tuple[Path, int]]:
++    segs = index.get(f"{stream}_segments")
++    if not isinstance(segs, list):
++        raise SealError(f"missing {stream} segment list")
++    out = []
++    for s in segs:
++        p = files.get(s.get("path"))
++        if p is None:
++            raise SealError(f"index names {s.get('path')} not in sealed manifest")
++        bound = s.get("visible_bytes")
++        if not nonnegative_int(bound) or bound > p.stat().st_size:
++            raise SealError(f"invalid visible_bytes for {s.get('path')}")
++        if s.get("sealed") is not True or s.get("sha256") != sha256(p):
++            raise SealError(f"sealed segment SHA/status mismatch for {s.get('path')}")
++        out.append((p, bound))
++    return out
+ 
+ 
+ def build_run(run_dir: Path, out_root: Path, page_dir: Path) -> dict:
+@@ -141,23 +169,34 @@
+     seal_info, files = verify_sealed(sealed)
+     load = lambda *n: (lambda p: json.loads(p.read_text(encoding="utf-8")) if p else None)(pick(files, *n))
+     manifest = load("manifest.json")
+-    state = load("state/latest.json", "latest.json")
+-    if not state or state.get("schema_version") != SCHEMA:
+-        raise SealError("sealed latest.json missing or wrong schema")
+-    if seal_info.get("cut_commit_seq") is not None and state.get("commit_seq") != seal_info["cut_commit_seq"]:
+-        raise SealError(f"sealed commit_seq {seal_info['cut_commit_seq']} != latest.json {state.get('commit_seq')}")
+-    if seal_info.get("state_hash") and state.get("state_hash") != seal_info["state_hash"]:
++    state = load("state/latest.json")
++    index = load("projection/index.json")
++    for name, payload in (("manifest", manifest), ("latest.json", state), ("projection index", index)):
++        if not payload or payload.get("schema_version") != SCHEMA or payload.get("run_id") != run_dir.name:
++            raise SealError(f"sealed {name} schema/run identity mismatch")
++    cut = seal_info["cut_commit_seq"]
++    event_cut = seal_info["cut_event_seq"]
++    if state.get("commit_seq") != cut or state.get("seq") != cut:
++        raise SealError(f"sealed commit_seq {cut} != latest.json {state.get('commit_seq')}")
++    if state.get("state_hash") != seal_info["state_hash"]:
+         raise SealError("sealed state_hash != latest.json state_hash")
+-    if state.get("run_id") != run_dir.name:
+-        raise SealError("latest.json run_id does not match run directory")
+-    index = load("projection/index.json", "index.json")
+-    if index and int(index.get("committed_through_commit_seq") or 0) < int(state.get("commit_seq") or 0):
+-        raise SealError("sealed projection index ends before the sealed snapshot")
++    if state.get("last_event_seq") != event_cut:
++        raise SealError("sealed event watermark != latest.json")
++    if index.get("committed_through_commit_seq") != cut or index.get("last_event_seq") != event_cut:
++        raise SealError("sealed projection index watermark != sealed snapshot")
+     metrics = read_jsonl_rows(stream_paths(files, index, "metrics", "metrics.jsonl"), "commit_seq")
+     events = read_jsonl_rows(stream_paths(files, index, "events", "events.jsonl"), "event_seq")
+-    cut = state.get("commit_seq")
+-    metrics = [m for m in metrics if cut is None or m.get("commit_seq", 0) <= cut]
+-    events = [e for e in events if cut is None or e.get("commit_seq", 0) <= cut]
++    for row in metrics + events:
++        if row.get("schema_version") != SCHEMA or row.get("run_id") != run_dir.name:
++            raise SealError("sealed row schema/run identity mismatch")
++        if not nonnegative_int(row.get("commit_seq")) or row["commit_seq"] > cut:
++            raise SealError("sealed row commit outside snapshot")
++    if len(metrics) != cut + 1 or any(m["commit_seq"] != n for n, m in enumerate(metrics)):
++        raise SealError("sealed metrics do not cover commits 0..cut")
++    if len(events) != event_cut or any(e["event_seq"] != n for n, e in enumerate(events, 1)):
++        raise SealError("sealed events do not cover event watermark")
++    if metrics[-1].get("state_hash") != state["state_hash"]:
++        raise SealError("sealed terminal metric hash != snapshot")
+     # Slim rows for the offline page: per-row process_status duplicates the sealed state's (kept in state).
+     metrics = [{k: v for k, v in m.items() if k != "process_status"} for m in metrics]
+     metrics_note = None
+@@ -214,12 +253,24 @@
+     return summary
+ 
+ 
+-def write_sums(out_root: Path):
++def write_sums(out_root: Path, run_ids=()):
++    """Hash only pages emitted by this build; operational logs are outside scope."""
++    names = ("index.html", "app.js", "style.css", "data.js")
++    relative = list(names)
++    for run_id in sorted(set(run_ids)):
++        if not isinstance(run_id, str) or not run_id or "/" in run_id or run_id in (".", ".."):
++            raise SealError("unsafe archive checksum run id")
++        relative.extend(f"{run_id}/{name}" for name in names)
+     lines = []
+-    for p in sorted(out_root.rglob("*")):
+-        if p.is_file() and p.name != "SHA256SUMS":
+-            lines.append(f"{sha256(p)}  {p.relative_to(out_root).as_posix()}")
++    for rel in sorted(relative):
++        p = out_root / rel
++        if p.is_symlink() or not p.is_file():
++            raise SealError(f"missing/unsafe static archive payload {rel}")
++        lines.append(f"{sha256(p)}  {rel}")
+     (out_root / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8")
++    return {"manifest": "SHA256SUMS", "scope": "builder-generated static archive pages only",
++            "payload_count": len(relative), "payloads": sorted(relative),
++            "outside_scope": "reports/, viewer_logs/, screenshots, operational logs and other non-page evidence; final full-tree sync hashes them separately"}
+ 
+ 
+ def main(argv=None):
+@@ -242,8 +293,8 @@
+         shutil.copyfile(page_dir / n, out_root / n)
+     idx = {"runs": built, "rejected": rejected, "built_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+     (out_root / "data.js").write_text(js_embed("W2_ARCHIVE_INDEX", idx), encoding="utf-8")
+-    write_sums(out_root)
+-    print(json.dumps({"built": [b["run_id"] for b in built], "rejected": rejected}, ensure_ascii=False))
++    sha_scope = write_sums(out_root, [b["run_id"] for b in built])
++    print(json.dumps({"built": [b["run_id"] for b in built], "rejected": rejected, "sha256_scope": sha_scope}, ensure_ascii=False))
+     return 0 if built or not rejected else 1
+ 
+ 
+--- a/tools/world2_viewer/measure_run.py
++++ b/tools/world2_viewer/measure_run.py
+@@ -10,6 +10,7 @@
+ 
+ import argparse
+ import json
++import re
+ import statistics
+ import sys
+ import time
+@@ -30,21 +31,36 @@
+     Only an incomplete tail after the last newline (still being written) is ignored."""
+     out, seen = [], {}
+     for seg in idx.get(f"{stream}_segments") or []:
+-        p = run / seg["path"]
+-        bound = int(seg.get("visible_bytes") or 0)
++        segment_last = None  # Same-segment regression is always an error.
++        rel = seg.get("path")
++        if not isinstance(rel, str) or rel.startswith("/") or any(x in ("", ".", "..") for x in rel.split("/")):
++            raise MeasureError("unsafe projection segment path")
++        p = run / rel
++        if p.is_symlink() or not p.resolve().is_relative_to(run.resolve()) or p.name.endswith((".sqlite3", "-wal", "-shm")):
++            raise MeasureError("unsafe projection segment")
++        bound = seg.get("visible_bytes")
++        if not nonnegative_int(bound) or bound > p.stat().st_size:
++            raise MeasureError("invalid projection visible byte bound")
+         with open(p, "rb") as f:
+             data = f.read(bound)
+-        lines = data.split(b"\n")[:-1]  # drop incomplete tail (no trailing newline)
++        if data and not data.endswith(b"\n"):
++            raise MeasureError("published visible byte bound ends inside a line")
++        lines = data.split(b"\n")[:-1]
+         for n, raw in enumerate(lines, 1):
+-            if not raw.strip():
+-                continue
+             try:
+                 r = json.loads(raw)
+-                k, c = int(r[key]), int(r["commit_seq"])
++                k, c = r[key], r["commit_seq"]
++                if not nonnegative_int(k) or not nonnegative_int(c):
++                    raise ValueError("invalid sequence")
+             except Exception as e:
+                 raise MeasureError(f"{seg['path']} line {n}: unparsable/keyless row ({e})")
+             if c > through:
+                 continue
++            if segment_last is not None and k < segment_last:
++                raise MeasureError(f"{stream} {key} regressed {segment_last} -> {k} within segment")
++            segment_last = k
++            # Historical overlap across different segments can deduplicate an
++            # exact payload; that exception never masks same-segment regression.
+             if k in seen:
+                 if seen[k] != r:
+                     raise MeasureError(f"{stream} {key}={k}: conflicting duplicate rows")
+@@ -84,6 +100,66 @@
+     return datetime.fromisoformat(t.replace("Z", "+00:00")).timestamp()
+ 
+ 
++def nonnegative_int(value):
++    return isinstance(value, int) and not isinstance(value, bool) and value >= 0
++
++
++def validate_evidence(run, state, idx, metrics, events):
++    """Cross-check event-derived per-commit ledgers and the pinned terminal state."""
++    for name, payload in (("snapshot", state), ("index", idx)):
++        if payload.get("schema_version") != "world2.v1" or payload.get("run_id") != run.name:
++            raise MeasureError(f"{name} schema/run identity mismatch")
++    pin, last_event = state.get("commit_seq"), state.get("last_event_seq")
++    if not nonnegative_int(pin) or not nonnegative_int(last_event) or state.get("seq") != pin:
++        raise MeasureError("snapshot sequence identity mismatch")
++    if len(metrics) != pin + 1 or any(m["commit_seq"] != n for n, m in enumerate(metrics)):
++        raise MeasureError("metrics must completely cover commits 0..snapshot")
++    if len(events) != last_event or any(e["event_seq"] != n for n, e in enumerate(events, 1)):
++        raise MeasureError("events do not completely cover snapshot last_event_seq")
++    if not nonnegative_int(idx.get("last_event_seq")) or idx["last_event_seq"] < last_event:
++        raise MeasureError("index event watermark ends before snapshot")
++    event_for_total = {"founders": "founder", "daughter_births": "daughter_birth", "divisions": "division",
++                       "division_parent_retired": "division_parent_retired", "biological_deaths": "biological_death", "outflow": "outflow"}
++    cumulative = {prefix: 0 for prefix in event_for_total}
++    per_commit = {}
++    prior_event_commit = -1
++    for event in events:
++        if event.get("schema_version") != "world2.v1" or event.get("run_id") != run.name:
++            raise MeasureError("event schema/run identity mismatch")
++        commit = event["commit_seq"]
++        if commit < prior_event_commit or commit > pin:
++            raise MeasureError("event commit order/bound mismatch")
++        prior_event_commit = commit
++        counts = per_commit.setdefault(commit, {})
++        kind = event.get("type")
++        if kind not in event_for_total.values():
++            raise MeasureError(f"unknown life event type {kind!r}")
++        counts[kind] = counts.get(kind, 0) + 1
++    for metric in metrics:
++        commit = metric["commit_seq"]
++        if metric.get("schema_version") != "world2.v1" or metric.get("run_id") != run.name:
++            raise MeasureError("metric schema/run identity mismatch")
++        if not isinstance(metric.get("state_hash"), str) or not re.fullmatch(r"[0-9a-f]{64}", metric["state_hash"]):
++            raise MeasureError("metric state_hash required")
++        for prefix, kind in event_for_total.items():
++            amount = per_commit.get(commit, {}).get(kind, 0)
++            cumulative[prefix] += amount
++            total = prefix + "_total"
++            if not nonnegative_int(metric.get(total)) or metric[total] != cumulative[prefix]:
++                raise MeasureError(f"commit {commit}: event-derived {total} mismatch")
++            if prefix != "founders":
++                delta = prefix + "_delta"
++                if not nonnegative_int(metric.get(delta)) or metric[delta] != amount:
++                    raise MeasureError(f"commit {commit}: event-derived {delta} mismatch")
++    terminal = metrics[-1]
++    for key in ("state_hash", "tick", "sim_time_s", "process_status"):
++        if key not in state or terminal.get(key) != state[key]:
++            raise MeasureError(f"terminal metric/snapshot {key} mismatch")
++    for key in tuple(prefix + "_total" for prefix in event_for_total) + ("alive", "growing", "arrested"):
++        if key not in (state.get("counts") or {}) or terminal.get(key) != state["counts"][key]:
++            raise MeasureError(f"terminal metric/snapshot {key} mismatch")
++
++
+ def measure(run: Path):
+     # Pin: one snapshot bound for state, metrics and events (state is published last by the core).
+     state = json.loads((run / "state" / "latest.json").read_text())
+@@ -95,6 +171,7 @@
+     events = rows_from(run, idx, "events", "event_seq", pin)
+     if not metrics or int(metrics[-1]["commit_seq"]) != pin:
+         raise MeasureError(f"metrics do not reach the pinned snapshot commit {pin}")
++    validate_evidence(run, state, idx, metrics, events)
+     tele = telemetry_from(run, pin)
+     ps = state.get("process_status") or {}
+     viol = []
+@@ -102,7 +179,7 @@
+             "outflow_total", "alive", "growing", "arrested", "divisions_total", "tick", "sim_time_s", "wall_time")
+     missing = sorted({k for m in metrics for k in need if k not in m})
+     if missing:
+-        raise SystemExit(f"metrics rows missing contract F1 keys: {missing}")
++        raise MeasureError(f"metrics rows missing contract F1 keys: {missing}")
+     for m in metrics:
+         exp = (m["founders_total"] + m["daughter_births_total"] - m["division_parent_retired_total"]
+                - m["biological_deaths_total"] - m["outflow_total"])
+@@ -112,6 +189,8 @@
+             viol.append({"commit_seq": m["commit_seq"], "issue": "binary division identity"})
+         if m["growing"] + m["arrested"] != m["alive"]:
+             viol.append({"commit_seq": m["commit_seq"], "issue": "growing+arrested != alive"})
++    if viol:
++        raise MeasureError(f"metric count identities violated: {viol[:5]}")
+     sps = [m["steps_per_s"] for m in metrics if isinstance(m.get("steps_per_s"), (int, float))]
+     cms = [m["commit_ms"] for m in metrics if isinstance(m.get("commit_ms"), (int, float))]
+     # independent cross-check: ticks per wall second between first and last commit (wall_time is UTC ISO from core)
+--- a/tests/test_world2_viewer.py
++++ b/tests/test_world2_viewer.py
+@@ -30,11 +30,12 @@
+     return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+ 
+ 
+-def state(seq, alive=4, extra=None):
++def state(seq, alive=None, extra=None):
++    alive = 2 + seq if alive is None else alive
+     s = {"schema_version": "world2.v1", "run_id": RUN, "profile_id": "FIXTURE", "model_scope": "TEST FIXTURE ONLY",
+          "enabled_processes": ["division"], "coupling_status": "uncoupled_saturating", "scientific_status": "UNASSESSED",
+-         "commit_seq": seq, "seq": seq, "last_event_seq": seq * 3, "tick": seq * 10, "sim_time_s": seq * 600.0,
+-         "tick_seconds": 60.0, "status": "RUNNING", "wall_time": "2026-12-04T19:00:00Z", "state_hash": "ab" * 32,
++         "commit_seq": seq, "seq": seq, "last_event_seq": 2 + seq * 4, "tick": seq * 10, "sim_time_s": seq * 600.0,
++         "tick_seconds": 60.0, "status": "RUNNING", "wall_time": "2026-12-04T19:%02d:%02dZ" % (seq // 60, seq % 60), "state_hash": "ab" * 32,
+          "hash_schema_version": 1, "grid": {"w": 4, "h": 4, "spacing": {"value": 1, "unit": "grid_cell"},
+          "coordinate_system": "grid_cell", "fields": {"nutrient": [1.0] * 16}, "field_units": {"nutrient": "relative"}},
+          "organisms": [{"id": i, "x": i % 4, "y": i // 4, "mass": 1.0, "mass_unit": "relative_biomass", "age_s": 0,
+@@ -54,16 +55,18 @@
+                                                  "model_scope": "TEST FIXTURE ONLY", "seed": 1}))
+     m = [json.dumps({"schema_version": "world2.v1", "run_id": RUN, "commit_seq": c, "tick": c * 10, "sim_time_s": c * 600.0,
+                      "alive": 2 + c, "growing": 2 + c, "arrested": 0, "founders_total": 2, "daughter_births_total": 2 * c,
+-                     "daughter_births_delta": 2, "divisions_total": c, "divisions_delta": 1, "division_parent_retired_total": c,
+-                     "division_parent_retired_delta": 1, "wall_time": "2026-12-04T19:%02d:%02dZ" % (c // 60, c % 60), "biological_deaths_total": 0,
+-                     "biological_deaths_delta": 0, "outflow_total": 0, "outflow_delta": 0, "steps_per_s": 100.0,
+-                     "commit_ms": 1.0, "state_hash": "ab" * 32}) for c in range(1, commits + 1)]
+-    ev = []
+-    n = 0
++                     "daughter_births_delta": 2 if c else 0, "divisions_total": c, "divisions_delta": 1 if c else 0, "division_parent_retired_total": c,
++                     "division_parent_retired_delta": 1 if c else 0, "wall_time": "2026-12-04T19:%02d:%02dZ" % (c // 60, c % 60), "biological_deaths_total": 0,
++                     "biological_deaths_delta": 0, "outflow_total": 0, "outflow_delta": 0, "steps_per_s": 100.0 if c else None,
++                     "commit_ms": None, "state_hash": "ab" * 32, "process_status": PS}) for c in range(0, commits + 1)]
++    ev = [{"schema_version": "world2.v1", "run_id": RUN, "event_seq": i + 1, "commit_seq": 0,
++           "tick": 0, "sim_time_s": 0.0, "type": "founder", "id": i, "parent_id": None, "lineage_id": i}
++          for i in range(2)]
++    n = len(ev)
+     for c in range(1, commits + 1):
+-        for t in ("division", "daughter_birth", "daughter_birth"):
++        for t in ("division", "division_parent_retired", "daughter_birth", "daughter_birth"):
+             n += 1
+-            ev.append({"event_seq": n, "commit_seq": c, "tick": c * 10, "sim_time_s": c * 600.0, "type": t, "id": 10 + n,
++            ev.append({"schema_version": "world2.v1", "run_id": RUN, "event_seq": n, "commit_seq": c, "tick": c * 10, "sim_time_s": c * 600.0, "type": t, "id": 10 + n,
+                        "parent_id": 1, "lineage_id": 0, "cause": None, "payload": "</script><script>alert(1)</script>"})
+     lines = [json.dumps(e) for e in ev]
+     if dup_conflict:
+@@ -74,9 +77,9 @@
+     idx = {"schema_version": "world2.v1", "run_id": RUN, "projection_version": 1, "committed_through_commit_seq": commits,
+            "last_event_seq": n,
+            "metrics_segments": [{"path": "metrics.jsonl", "visible_bytes": (d / "metrics.jsonl").stat().st_size,
+-                                 "first_commit_seq": 1, "last_commit_seq": commits, "sealed": False, "sha256": None}],
++                                 "first_commit_seq": 0, "last_commit_seq": commits, "sealed": False, "sha256": None}],
+            "events_segments": [{"path": "events.jsonl", "visible_bytes": len(("\n".join(lines) + "\n").encode()),
+-                                "first_commit_seq": 1, "last_commit_seq": commits, "first_event_seq": 1,
++                                "first_commit_seq": 0, "last_commit_seq": commits, "first_event_seq": 1,
+                                 "last_event_seq": n, "sealed": False, "sha256": None}]}
+     (d / "projection" / "index.json").write_text(json.dumps(idx))
+     (d / "state" / "latest.json").write_text(json.dumps(state(commits)))
+@@ -91,14 +94,24 @@
+     (s / "projection").mkdir()
+     for rel in ("manifest.json", "state/latest.json", "projection/index.json", "metrics.jsonl", "events.jsonl", "run.log"):
+         (s / rel).write_bytes((d / rel).read_bytes())
+-    (s / "STOPPED").write_text(json.dumps({"status": "STOPPED", "reason": "fixture end", "final_commit_seq": 5}))
++    snapshot = json.loads((s / "state/latest.json").read_text())
++    snapshot["status"] = "STOPPED"
++    (s / "state/latest.json").write_text(json.dumps(snapshot))
++    idx = json.loads((s / "projection/index.json").read_text())
++    for stream in ("metrics", "events"):
++        for segment in idx[stream + "_segments"]:
++            segment.update(sealed=True, sha256=sha(s / segment["path"]))
++    (s / "projection/index.json").write_text(json.dumps(idx))
++    (s / "STOPPED").write_text(json.dumps({"schema_version": "world2.v1", "run_id": RUN, "status": "STOPPED",
++        "reason": "fixture end", "commit_seq": snapshot["commit_seq"], "final_commit_seq": snapshot["commit_seq"],
++        "last_event_seq": snapshot["last_event_seq"], "state_hash": snapshot["state_hash"], "wall_time": "2026-12-04T19:30:00Z"}))
+     files = [{"path": rel, "sha256": sha(s / rel)} for rel in
+              ("manifest.json", "state/latest.json", "projection/index.json", "metrics.jsonl", "events.jsonl", "run.log", "STOPPED")]
+     if tamper:
+         files[3]["sha256"] = "0" * 64
+     (s / "SEALED_MANIFEST.json").write_text(json.dumps({"schema_version": "world2.sealed.v1", "run_id": RUN,
+                                                         "state_hash": "ab" * 32, "files": files, "sealed_at_utc": "2026-12-04T19:30:00Z",
+-                                                        "commit_seq": 5, "last_event_seq": 15}))
++                                                        "commit_seq": snapshot["commit_seq"], "last_event_seq": snapshot["last_event_seq"]}))
+ 
+ 
+ class Srv:
+@@ -167,7 +180,7 @@
+     def test_events_ignore_incomplete_tail_and_limit_bound(self):
+         st, j = self.srv.get(f"/api/runs/{RUN}/events?after_event_seq=0&limit=100000")
+         seqs = [r["event_seq"] for r in j["rows"]]
+-        self.assertEqual(seqs, list(range(1, 16)))
++        self.assertEqual(seqs, list(range(1, 23)))
+         self.assertNotIn(999, seqs)
+         self.assertEqual(serve.MAX_LIMIT, 1000)
+ 
+@@ -274,7 +287,7 @@
+         d = make_run(self.root); add_ahead_rows(d)
+         self.assertIsNone(measure_run.main([str(d), "--out", str(self.out)]))
+         r = json.loads((self.out / f"{RUN}_measure.json").read_text())
+-        self.assertEqual((r["status"], r["pinned_commit_seq"], r["commits_measured"]), ("OK", 5, 5))
++        self.assertEqual((r["status"], r["pinned_commit_seq"], r["commits_measured"]), ("OK", 5, 6))
+         self.assertEqual(r["population"]["max_alive"], 7)  # the ahead row (alive 999) is excluded
+         self.assertEqual(r["count_identity_violation_total"], 0)
+         self.assertEqual(r["step_rate"]["sqlite_commit_ms_postcommit_audit"]["n"], 5)
+@@ -327,7 +340,7 @@
+         self.assertNotIn("</script>", js)
+         self.assertIn("\\u003c/script\\u003e", js)
+         obj = json.loads(js[js.index("=") + 1:].strip().rstrip(";"))
+-        self.assertEqual(len(obj["events"]), 15)
++        self.assertEqual(len(obj["events"]), 22)
+         self.assertEqual(obj["state"]["process_status"]["biological_death"]["measurement_status"], "GAP_DISABLED")
+         self.assertIn("未啟用", (self.out / "app.js").read_text())
+         self.assertNotIn("journal.sqlite3", "".join(p.name for p in self.out.rglob("*")))
+--- /dev/null
++++ b/tests/test_world2_viewer_integrity.py
+@@ -0,0 +1,309 @@
++"""PREPARED_PATCH_ONLY: tiny synthetic fixtures; no installed code or live run access."""
++import copy
++import hashlib
++import json
++from pathlib import Path
++import sys
++import tempfile
++import unittest
++
++PATCH = Path(__file__).resolve().parents[1]
++PROJECT = PATCH if (PATCH / "web/world2_observer").is_dir() else PATCH.parents[3]
++sys.path.insert(0, str(PATCH / "tools/world2_viewer"))
++import serve
++import build_archive as archive
++import measure_run as measure
++
++RUN = "20261205_0300_fixture_0123abcd"
++HASH = "ab" * 32
++PREFIXES = ("daughter_births", "divisions", "division_parent_retired", "biological_deaths", "outflow")
++
++
++def write_json(path, obj):
++    path.write_text(json.dumps(obj))
++
++
++def digest(path):
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def read_rows(path):
++    return [json.loads(raw) for raw in path.read_text().splitlines()]
++
++
++def write_rows(path, rows):
++    path.write_text("".join(json.dumps(row) + "\n" for row in rows))
++
++
++def fixture(root, commits=2):
++    run = root / RUN
++    (run / "state").mkdir(parents=True)
++    (run / "projection").mkdir()
++    write_json(run / "manifest.json", {"schema_version": "world2.v1", "run_id": RUN})
++    events, metrics = [], []
++    for commit in range(commits + 1):
++        kinds = ["founder", "founder"] if commit == 0 else (["division", "division_parent_retired", "daughter_birth", "daughter_birth"] if commit == 1 else [])
++        for kind in kinds:
++            events.append({"schema_version": "world2.v1", "run_id": RUN, "event_seq": len(events) + 1,
++                           "commit_seq": commit, "type": kind, "tick": commit, "sim_time_s": 60 * commit})
++        division = int(commit >= 1)
++        counts = {"founders_total": 2, "daughter_births_total": 2 * division, "divisions_total": division,
++                  "division_parent_retired_total": division, "biological_deaths_total": 0, "outflow_total": 0,
++                  "alive": 2 + division, "growing": 2 + division, "arrested": 0}
++        metric = {"schema_version": "world2.v1", "run_id": RUN, "commit_seq": commit, "tick": commit,
++                  "sim_time_s": 60 * commit, "wall_time": f"2026-12-04T19:00:{commit:02d}Z",
++                  "state_hash": HASH, "process_status": {}, "steps_per_s": None, "commit_ms": None, **counts}
++        previous = metrics[-1] if metrics else {}
++        metric.update({prefix + "_delta": metric[prefix + "_total"] - previous.get(prefix + "_total", 0) for prefix in PREFIXES})
++        metrics.append(metric)
++    write_rows(run / "metrics.jsonl", metrics)
++    write_rows(run / "events.jsonl", events)
++    write_json(run / "state/latest.json", {"schema_version": "world2.v1", "run_id": RUN, "commit_seq": commits,
++        "seq": commits, "last_event_seq": len(events), "state_hash": HASH, "tick": commits, "sim_time_s": 60 * commits,
++        "process_status": {}, "counts": counts, "status": "STOPPED"})
++    index = {"schema_version": "world2.v1", "run_id": RUN, "committed_through_commit_seq": commits,
++             "last_event_seq": len(events), "projection_version": 1}
++    for stream, rows in (("metrics", metrics), ("events", events)):
++        index[stream + "_segments"] = [{"path": stream + ".jsonl", "visible_bytes": (run / (stream + ".jsonl")).stat().st_size,
++            "first_commit_seq": rows[0]["commit_seq"], "last_commit_seq": rows[-1]["commit_seq"],
++            **({"first_event_seq": 1, "last_event_seq": len(events)} if stream == "events" else {}),
++            "sealed": False, "sha256": None}]
++    write_json(run / "projection/index.json", index)
++    return run
++
++
++def seal(run):
++    target = run / "sealed"
++    (target / "state").mkdir(parents=True)
++    (target / "projection").mkdir()
++    index = json.loads((run / "projection/index.json").read_text())
++    for stream in ("metrics", "events"):
++        for segment in index[stream + "_segments"]:
++            segment.update(sealed=True, sha256=digest(run / segment["path"]))
++    payloads = ("manifest.json", "state/latest.json", "metrics.jsonl", "events.jsonl")
++    for name in payloads:
++        (target / name).write_bytes((run / name).read_bytes())
++    write_json(target / "projection/index.json", index)
++    state = json.loads((run / "state/latest.json").read_text())
++    write_json(target / "SEALED_MANIFEST.json", {"schema_version": "world2.sealed.v1", "run_id": RUN,
++        "commit_seq": state["commit_seq"], "last_event_seq": state["last_event_seq"], "state_hash": state["state_hash"],
++        "sealed_at_utc": "2026-12-04T19:00:00Z", "files": [{"path": name, "sha256": digest(target / name)}
++        for name in payloads + ("projection/index.json",)]})
++
++
++class PreparedTests(unittest.TestCase):
++    def setUp(self):
++        self.temp = tempfile.TemporaryDirectory(prefix="prepared_reader_tests_")
++        self.root = Path(self.temp.name)
++
++    def tearDown(self):
++        self.temp.cleanup()
++
++    def archive_build(self, run):
++        return archive.build_run(run, self.root / "archive", PROJECT / "web/world2_observer")
++
++    def test_sparse_regression_before_after_errors(self):
++        p = self.root / "events.jsonl"
++        rows = [{"event_seq": n} for n in range(1, 1025)]
++        rows[299]["event_seq"] = 10
++        write_rows(p, rows)
++        with self.assertRaisesRegex(serve.SegmentError, "regressed"):
++            list(serve.SegmentReader(p, "event_seq").rows_after(800, p.stat().st_size))
++
++    def test_sparse_conflicting_duplicate_before_cursor_errors(self):
++        p = self.root / "events.jsonl"
++        rows = [{"event_seq": n} for n in range(1, 1025)]
++        rows.insert(300, {"event_seq": 300, "payload": "conflict"})
++        write_rows(p, rows)
++        with self.assertRaisesRegex(serve.SegmentError, "conflicting duplicate"):
++            list(serve.SegmentReader(p, "event_seq").rows_after(800, p.stat().st_size))
++
++    def test_metadata_skipped_segment_still_validated(self):
++        run = fixture(self.root)
++        rows = read_rows(run / "events.jsonl")
++        rows[4]["event_seq"] = 1
++        write_rows(run / "events.jsonl", rows)
++        result = serve.RunCache(run).page("events", 100, 2, 10)
++        self.assertEqual(result["status"], "ERROR")
++
++    def test_conflicting_overlap_before_cursor_is_error(self):
++        run = fixture(self.root)
++        row = dict(read_rows(run / "events.jsonl")[0], payload="conflict")
++        write_rows(run / "events2.jsonl", [row])
++        index = json.loads((run / "projection/index.json").read_text())
++        index["events_segments"].append({"path": "events2.jsonl", "visible_bytes": (run / "events2.jsonl").stat().st_size,
++                                         "first_event_seq": 1, "last_event_seq": 1})
++        write_json(run / "projection/index.json", index)
++        result = serve.RunCache(run).page("events", 100, 2, 10)
++        self.assertEqual(result["status"], "ERROR")
++        self.assertIn("conflicting duplicate", result["error"])
++
++    def test_pinned_cursor_stays_bounded(self):
++        run = fixture(self.root)
++        cache = serve.RunCache(run)
++        first = cache.page("metrics", -1, 1, 1)
++        through, after = serve.read_cursor(first["next_cursor"], RUN, "metrics")
++        second = cache.page("metrics", after, through, 10)
++        self.assertEqual([row["commit_seq"] for row in first["rows"] + second["rows"]], [0, 1])
++
++    def test_archive_valid_zero_and_nonzero(self):
++        for commit in (0, 2):
++            with self.subTest(commit=commit):
++                run = fixture(self.root / str(commit), commit)
++                seal(run)
++                self.assertEqual(self.archive_build(run)["committed_head"], commit)
++
++    def test_archive_requires_every_canonical_identity(self):
++        for key in ("schema_version", "run_id", "commit_seq", "last_event_seq", "state_hash"):
++            with self.subTest(key=key):
++                run = fixture(self.root / key)
++                seal(run)
++                p = run / "sealed/SEALED_MANIFEST.json"
++                man = json.loads(p.read_text()); del man[key]; write_json(p, man)
++                with self.assertRaises(archive.SealError):
++                    self.archive_build(run)
++
++    def test_archive_declared_zero_mismatch_rejected(self):
++        run = fixture(self.root); seal(run)
++        p = run / "sealed/SEALED_MANIFEST.json"
++        man = json.loads(p.read_text()); man["commit_seq"] = 0; write_json(p, man)
++        with self.assertRaisesRegex(archive.SealError, "commit_seq"):
++            self.archive_build(run)
++
++    def test_archive_index_identity_mismatch_rejected(self):
++        run = fixture(self.root)
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["run_id"] = "other"; write_json(p, index)
++        seal(run)
++        with self.assertRaisesRegex(archive.SealError, "identity"):
++            self.archive_build(run)
++
++    def test_archive_ignores_bytes_after_published_bound(self):
++        run = fixture(self.root)
++        with (run / "events.jsonl").open("a") as f:
++            f.write("not valid JSON outside bound\n")
++        seal(run)
++        self.assertEqual(self.archive_build(run)["committed_head"], 2)
++
++    def test_measure_valid_fixture(self):
++        report = measure.measure(fixture(self.root))
++        self.assertEqual((report["status"], report["events_measured"], report["commits_measured"]), ("OK", 6, 3))
++
++    def test_measure_empty_events_rejected(self):
++        run = fixture(self.root)
++        (run / "events.jsonl").write_bytes(b"")
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["events_segments"][0]["visible_bytes"] = 0; write_json(p, index)
++        with self.assertRaisesRegex(measure.MeasureError, "last_event_seq"):
++            measure.measure(run)
++
++    def mutate_metric(self, mutate):
++        run = fixture(self.root)
++        rows = read_rows(run / "metrics.jsonl"); mutate(rows); write_rows(run / "metrics.jsonl", rows)
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["metrics_segments"][0]["visible_bytes"] = (run / "metrics.jsonl").stat().st_size
++        write_json(p, index)
++        return run
++
++    def test_measure_commit_gap_rejected(self):
++        run = self.mutate_metric(lambda rows: rows.pop(1))
++        with self.assertRaisesRegex(measure.MeasureError, "completely cover"):
++            measure.measure(run)
++
++    def test_measure_delta_mismatch_rejected(self):
++        run = self.mutate_metric(lambda rows: rows[1].update(daughter_births_delta=0))
++        with self.assertRaisesRegex(measure.MeasureError, "daughter_births_delta"):
++            measure.measure(run)
++
++    def test_measure_event_derived_totals_rejected(self):
++        run = self.mutate_metric(lambda rows: rows[1].update(daughter_births_total=0))
++        with self.assertRaisesRegex(measure.MeasureError, "daughter_births_total"):
++            measure.measure(run)
++
++    def test_measure_terminal_hash_mismatch_rejected(self):
++        run = self.mutate_metric(lambda rows: rows[-1].update(state_hash="cd" * 32))
++        with self.assertRaisesRegex(measure.MeasureError, "terminal metric/snapshot state_hash"):
++            measure.measure(run)
++
++    def test_measure_terminal_counts_mismatch_rejected(self):
++        run = fixture(self.root)
++        p = run / "state/latest.json"
++        state = json.loads(p.read_text()); state["counts"]["alive"] = 999; write_json(p, state)
++        with self.assertRaisesRegex(measure.MeasureError, "terminal metric/snapshot alive"):
++            measure.measure(run)
++
++    def test_measure_other_run_metric_rejected(self):
++        run = self.mutate_metric(lambda rows: rows[1].update(run_id="other"))
++        with self.assertRaisesRegex(measure.MeasureError, "metric schema/run"):
++            measure.measure(run)
++
++    def test_archive_identical_row_regression_is_error(self):
++        p = self.root / "regression.jsonl"
++        rows = [{"event_seq": n} for n in (1, 2, 3, 1)]
++        write_rows(p, rows)
++        with self.assertRaisesRegex(archive.SealError, "regressed"):
++            archive.read_jsonl_rows([(p, p.stat().st_size)], "event_seq")
++
++    def test_measure_identical_row_regression_is_error(self):
++        run = fixture(self.root)
++        rows = read_rows(run / "events.jsonl")
++        write_rows(run / "events.jsonl", rows + [rows[0]])
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["events_segments"][0]["visible_bytes"] = (run / "events.jsonl").stat().st_size
++        write_json(p, index)
++        with self.assertRaisesRegex(measure.MeasureError, "regressed"):
++            measure.measure(run)
++
++    def test_unknown_life_event_type_rejected(self):
++        run = fixture(self.root)
++        rows = read_rows(run / "events.jsonl"); rows[0]["type"] = "UNKNOWN"
++        write_rows(run / "events.jsonl", rows)
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["events_segments"][0]["visible_bytes"] = (run / "events.jsonl").stat().st_size
++        write_json(p, index)
++        with self.assertRaisesRegex(measure.MeasureError, "unknown life event type"):
++            measure.measure(run)
++
++    def test_adjacent_identical_duplicates_still_deduplicate(self):
++        run = fixture(self.root)
++        rows = read_rows(run / "events.jsonl")
++        write_rows(run / "events.jsonl", [rows[0]] + rows)
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text()); index["events_segments"][0]["visible_bytes"] = (run / "events.jsonl").stat().st_size
++        write_json(p, index)
++        self.assertEqual(measure.measure(run)["events_measured"], 6)
++        self.assertEqual(len(archive.read_jsonl_rows([(run / "events.jsonl", (run / "events.jsonl").stat().st_size)], "event_seq")), 6)
++
++    def test_exact_historical_overlap_across_segments_is_explicitly_allowed(self):
++        run = fixture(self.root)
++        write_rows(run / "events2.jsonl", read_rows(run / "events.jsonl")[:2])
++        p = run / "projection/index.json"
++        index = json.loads(p.read_text())
++        index["events_segments"].append({"path": "events2.jsonl", "visible_bytes": (run / "events2.jsonl").stat().st_size})
++        write_json(p, index)
++        self.assertEqual(measure.measure(run)["events_measured"], 6)
++        paths = [(run / seg["path"], seg["visible_bytes"]) for seg in index["events_segments"]]
++        self.assertEqual(len(archive.read_jsonl_rows(paths, "event_seq")), 6)
++
++    def test_checksum_scope_ignores_log_append_but_detects_static_change(self):
++        root = self.root / "static_archive"; root.mkdir()
++        for prefix in ("", RUN + "/"):
++            for name in ("index.html", "app.js", "style.css", "data.js"):
++                p = root / (prefix + name); p.parent.mkdir(exist_ok=True); p.write_text("synthetic page")
++        for rel in ("reports/run_after_seal.log", "viewer_logs/serve.log"):
++            p = root / rel; p.parent.mkdir(exist_ok=True); p.write_text("before")
++        scope = archive.write_sums(root, [RUN])
++        entries = [line.split("  ", 1) for line in (root / "SHA256SUMS").read_text().splitlines()]
++        self.assertEqual(scope["payload_count"], 8)
++        self.assertEqual(len(entries), 8)
++        self.assertTrue(all(not rel.endswith(".log") for _, rel in entries))
++        for rel in ("reports/run_after_seal.log", "viewer_logs/serve.log"):
++            with (root / rel).open("a") as out: out.write("after")
++        self.assertTrue(all(archive.sha256(root / rel) == expected for expected, rel in entries))
++        with (root / RUN / "app.js").open("a") as out: out.write("changed static page")
++        changed = [rel for expected, rel in entries if archive.sha256(root / rel) != expected]
++        self.assertEqual(changed, [RUN + "/app.js"])
++
++
++if __name__ == "__main__":
++    unittest.main(verbosity=2)

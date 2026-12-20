@@ -1,0 +1,146 @@
+{
+  "created_at": "2026-12-05T04:26:05.777184+08:00",
+  "status": "MID_RUN_NOT_FINAL",
+  "run_id": "20261205_0358_live_530c07fe",
+  "scientific_status": "UNASSESSED",
+  "core_source_unchanged": true,
+  "source_count": 17,
+  "source_hashes": {
+    "tests/test_world2_core_codec.py": "f39f39831c597a57a93d70fc5c0b60e63d434db1e52037a482c7d2f1467fad29",
+    "tests/test_world2_core_contracts.py": "74a27eee69f98231d187452c15cd3c8cee034cb216c327e62f0563f28925fa9d",
+    "tests/test_world2_core_journal.py": "612462d790a690766bd2a873a83ecb977a13758f2d565ee1340e9ea3a0e30552",
+    "tests/test_world2_core_life.py": "d2a9b8841042d2561b11e13e27efcf65aa59ea8f3aba4dcc99ab823888a88dad",
+    "tests/test_world2_core_numerics.py": "7d396fb0e1d1af8318619da97e8dd7c9197945f1c4b6fe1d50661ffb8db44307",
+    "tests/test_world2_core_projection.py": "34be0d0a2cb80b612199a3a5a74540163e6ad83c389e3a9208a072981525a8f6",
+    "tests/test_world2_core_runner.py": "d57e8446ae8c9c6900d65c86814d83d3c16faa29bceee03bf0a0f53b3c09391f",
+    "world2/__init__.py": "5c5961a24acfc8e56dce310839da886c047422a4c35d3f6c8b3caca2e50693b5",
+    "world2/codec.py": "53f423ad7f6576a3f6a4642cd237bc4083dd442b75973a5ceddf73b810fea697",
+    "world2/contracts.py": "cba08e09210f3dd79fc17284bf9eaa1f4e5f132443a49bd262878e6a6ccc2921",
+    "world2/environment.py": "c4423ec1f0fe2145d5f179cda7e97050b1767024ee372fcf2a0c86702a3fa933",
+    "world2/journal.py": "6dc0dee5f5b3890d443d34bd3760bc5646a027b0bad420bd54735a229314a593",
+    "world2/life.py": "5c16781aa21de2e9d3c34391366ed0b97e94cb01841f7e458b16cd2b0e95052d",
+    "world2/lock.py": "0ab459774bf7bb7d07f36c4d93afc912119a1b40a9b50cd9d225c02841e58d12",
+    "world2/numerics.py": "7b7b227f0a0843e8eed328ce9cedbe7d070823a44d764bc56ce8d353075b1de3",
+    "world2/projection.py": "a926a503bd5154c2e0c2222010e049420e108f77ede0f2d1bbf6d08261049810",
+    "world2/run.py": "5c4f7b2b69bd845dd52cc20edc7f47cd15f3d7133e572016796c289f10dc72a3"
+  },
+  "sample": {
+    "budget_violations": [],
+    "elapsed_s": 1612.0010393139673,
+    "errors": [],
+    "filesystem": {
+      "disk_available_bytes": 626898825216,
+      "disk_free_bytes": 676847763456,
+      "disk_total_bytes": 981814759424
+    },
+    "memory": {
+      "MemAvailable_bytes": 1110921216,
+      "MemTotal_bytes": 7990001664,
+      "SwapFree_bytes": 122880,
+      "SwapTotal_bytes": 3994976256,
+      "SwapUsed_bytes": 3994853376
+    },
+    "monotonic_s": 985958.446913834,
+    "process": {
+      "Threads": 6,
+      "VmHWM_bytes": 35790848,
+      "VmRSS_bytes": 31756288,
+      "VmSwap_bytes": 0,
+      "start_time_ticks": 98428752,
+      "state": "S"
+    },
+    "run_disk_usage": null,
+    "sample": 1612,
+    "sampling_work_s": 0.01580109598580748,
+    "snapshot": {
+      "commit_seq": 1671,
+      "finite_json_numbers": true,
+      "last_event_seq": 336,
+      "reason": null,
+      "run_id": "20261205_0358_live_530c07fe",
+      "sim_time_s": 16710,
+      "snapshot_age_s": 0.3552842140197754,
+      "state_hash": "a939ac47723084891fad3dfc214bd11cdf478b27c1587ce887e29eacfc32d9d4",
+      "status": "RUNNING",
+      "tick": 1671,
+      "wall_time": "2026-12-04T20:26:04.533118Z"
+    },
+    "thermal_zones": [
+      {
+        "temp_mC": 52531,
+        "temperature_C": 52.531,
+        "type": "cpu-thermal",
+        "zone": "thermal_zone0"
+      },
+      {
+        "temp_mC": 51812,
+        "temperature_C": 51.812,
+        "type": "gpu-thermal",
+        "zone": "thermal_zone1"
+      },
+      {
+        "temp_mC": null,
+        "temperature_C": null,
+        "type": "cv0-thermal",
+        "zone": "thermal_zone2"
+      },
+      {
+        "temp_mC": null,
+        "temperature_C": null,
+        "type": "cv1-thermal",
+        "zone": "thermal_zone3"
+      },
+      {
+        "temp_mC": null,
+        "temperature_C": null,
+        "type": "cv2-thermal",
+        "zone": "thermal_zone4"
+      },
+      {
+        "temp_mC": 51156,
+        "temperature_C": 51.156,
+        "type": "soc0-thermal",
+        "zone": "thermal_zone5"
+      },
+      {
+        "temp_mC": 51625,
+        "temperature_C": 51.625,
+        "type": "soc1-thermal",
+        "zone": "thermal_zone6"
+      },
+      {
+        "temp_mC": 50281,
+        "temperature_C": 50.281,
+        "type": "soc2-thermal",
+        "zone": "thermal_zone7"
+      },
+      {
+        "temp_mC": 52531,
+        "temperature_C": 52.531,
+        "type": "tj-thermal",
+        "zone": "thermal_zone8"
+      }
+    ],
+    "utc": "2026-12-04T20:26:04.872857Z"
+  },
+  "snapshot_summary": {
+    "tick": 1672,
+    "commit_seq": 1672,
+    "last_event_seq": 336,
+    "counts": {
+      "alive": 96,
+      "arrested": 0,
+      "biological_deaths_total": 0,
+      "daughter_births_total": 160,
+      "division_parent_retired_total": 80,
+      "divisions_total": 80,
+      "founders_total": 16,
+      "growing": 96,
+      "outflow_total": 0
+    },
+    "status": "RUNNING",
+    "state_hash": "57f6b6a4850a61c6e2a036d9a7766051ecec6c85d4931fa72c751ef377efc1f7"
+  },
+  "monitor_checker_sha256": "60b1316e9d790b201d31498d64f1802347a904660c089c95ce6b9ea33763dfcb",
+  "review_repro_sha256": "403c90412b8fdf152bbe84c52d26b83f417f16cb9c163f0d756663d8ec0b639b"
+}

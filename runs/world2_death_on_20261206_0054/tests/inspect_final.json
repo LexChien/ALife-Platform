@@ -1,0 +1,46 @@
+{
+ "events_sha256": "0ab279ebd274cee26a15dd942f8c583c839f7a70e74dbe74838cd42ccaf134c7",
+ "metrics_sha256": "4d6c0a0df579275228d69b4721d24754a62a07e6e12aec62aa7552c12cae3e37",
+ "science_sha256_excl_source_and_config_hash": "af9fdd780c62d000758b11fff612f52684dcdb8fc617eee43f296a1f2d95760a",
+ "events_n": 3139,
+ "metrics_n": 3662,
+ "event_types": {
+  "founder": 16,
+  "division": 772,
+  "division_parent_retired": 772,
+  "daughter_birth": 1544,
+  "simulated_death": 35
+ },
+ "first_alive": 16,
+ "final_alive": 753,
+ "max_alive": 753,
+ "final_counts": {
+  "alive": 753,
+  "arrested": 0,
+  "biological_deaths_total": 0,
+  "daughter_births_total": 1544,
+  "division_parent_retired_total": 772,
+  "divisions_total": 772,
+  "founders_total": 16,
+  "growing": 753,
+  "outflow_total": 0,
+  "sim_time_s": 36600,
+  "simulated_deaths_total": 35,
+  "tick": 3660
+ },
+ "invariant_violations": [],
+ "invariant_violation_total": 0,
+ "retirements": 772,
+ "divisions": 772,
+ "births": 1544,
+ "simulated_deaths": 35,
+ "run_id": "20261206_0054_deathon5e6_79f8ebd8",
+ "status": "OK",
+ "final_status": "STOPPED",
+ "reason": "requested_wall_duration",
+ "rule": {
+  "enabled": true,
+  "hazard_per_s": 5e-06,
+  "label": "ARTIFICIAL_TEST_RULE"
+ }
+}

@@ -1,0 +1,13 @@
+OFF fingerprint before: f8138ce4ccc86c6aae73a1c95962e96a1dec2791816dfa22f3f58fc6f131da7d
+ON fingerprint before: 691a1d532b87633200fbfa10e2462309a12e9111486c6add9cc859a6bbd5cedd
+old 20261205_0358_live_530c07fe rc=0
+new 20261205_0358_live_530c07fe rc=0
+old 20261205_1149_ruleon_035046e5 rc=0
+new 20261205_1149_ruleon_035046e5 rc=0
+20261205_0358_live_530c07fe_measure.json status_old= OK status_new= OK differing_top_keys= []
+20261205_1149_ruleon_035046e5_measure.json status_old= OK status_new= OK differing_top_keys= ['measured_at_utc']
+   measured_at_utc old= "2026-12-05T12:09:20Z" new= "2026-12-05T12:09:21Z"
+inspect 20261205_1149_ruleon_035046e5 rc=0 fingerprint_before=691a1d532b87633200fbfa10e2462309a12e9111486c6add9cc859a6bbd5cedd after=691a1d532b87633200fbfa10e2462309a12e9111486c6add9cc859a6bbd5cedd same=yes
+inspect 20261205_0358_live_530c07fe rc=0 fingerprint_before=f8138ce4ccc86c6aae73a1c95962e96a1dec2791816dfa22f3f58fc6f131da7d after=f8138ce4ccc86c6aae73a1c95962e96a1dec2791816dfa22f3f58fc6f131da7d same=yes
+OFF fingerprint after: f8138ce4ccc86c6aae73a1c95962e96a1dec2791816dfa22f3f58fc6f131da7d
+ON fingerprint after: 691a1d532b87633200fbfa10e2462309a12e9111486c6add9cc859a6bbd5cedd

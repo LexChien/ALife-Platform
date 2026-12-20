@@ -1,0 +1,39 @@
+test_seal_commit_mismatch_rejected (tests.test_world2_viewer.ArchiveTests) ... ok
+test_sealed_run_archived_escaped_with_sums (tests.test_world2_viewer.ArchiveTests) ... ok
+test_tampered_seal_rejected (tests.test_world2_viewer.ArchiveTests) ... ok
+test_unsealed_run_not_archived (tests.test_world2_viewer.ArchiveTests) ... ok
+test_measure_conflicting_duplicate_reports_error (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_measure_pinned_to_state_snapshot (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_telemetry_endpoint_pinned_and_tail_safe (tests.test_world2_viewer.MeasureAndTelemetryTests) ... ok
+test_conflicting_duplicate_is_error (tests.test_world2_viewer.ViewerTests) ... ok
+test_cursor_bound_to_run_and_stream (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/events?cursor=eyJyIjoiMjAyNjEyMDVfMDMwMF9maXh0dXJlXzAxMjNhYmNkIiwicyI6Im1ldHJpY3MiLCJ0Ijo1LCJsIjoxfQ HTTP/1.1" 400 -
+ok
+test_events_ignore_incomplete_tail_and_limit_bound (tests.test_world2_viewer.ViewerTests) ... ok
+test_metrics_pinned_and_paged (tests.test_world2_viewer.ViewerTests) ... ok
+test_pages_served (tests.test_world2_viewer.ViewerTests) ... ok
+test_partial_json_keeps_last_good (tests.test_world2_viewer.ViewerTests) ... ok
+test_projection_lag_not_mixed (tests.test_world2_viewer.ViewerTests) ... ok
+test_read_only_and_no_journal_or_traversal (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "POST /api/runs HTTP/1.1" 405 -
+127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /runs/world2/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /../serve.py HTTP/1.1" 404 -
+127.0.0.1 "GET /%2e%2e/%2e%2e/etc/passwd HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/..%2F20261205_0300_fixture_0123abcd/state HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/not_a_run/state HTTP/1.1" 404 -
+ok
+test_refuses_all_interfaces (tests.test_world2_viewer.ViewerTests) ... ok
+test_runs_and_state (tests.test_world2_viewer.ViewerTests) ... ok
+test_stopped_status (tests.test_world2_viewer.ViewerTests) ... ok
+test_symlink_run_rejected (tests.test_world2_viewer.ViewerTests) ... 127.0.0.1 "GET /api/runs/20261205_0301_link_0123abce/state HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 7.209s
+
+OK
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "sealed commit_seq 4 != latest.json 5"}]}
+{"built": ["20261205_0300_fixture_0123abcd"], "rejected": []}
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "sha256 mismatch metrics.jsonl: manifest 0000000000000000000000000000000000000000000000000000000000000000 file 7102a3c38c4eebda3504e711596db636b472f342cdfed24d71e59c101aee5083"}]}
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "no sealed/ cut point yet"}]}
+{"run_id": "20261205_0300_fixture_0123abcd", "status": "ERROR", "error": "events event_seq=2: conflicting duplicate rows", "measured_at_utc": "2026-12-04T19:41:12Z"}
+{"run_id": "20261205_0300_fixture_0123abcd", "commits_measured": 5, "population": {"first_alive": 3, "final_alive": 7, "max_alive": 7, "final_growing": 7, "final_arrested": 0}, "count_identity_violation_total": 0}

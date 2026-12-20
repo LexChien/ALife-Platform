@@ -1,0 +1,11 @@
+{
+  "profile_id": "wcm_status_export",
+  "model_scope": "EXPORT_ONLY：WCM 每一次 run 的驗收結果，不是 world2 run / per-run WCM acceptance results, NOT a world2 run",
+  "seed": null,
+  "host": "jetson",
+  "started_utc": null,
+  "commit_cadence": null,
+  "who": "ALife Project - Andreeva",
+  "writer": "tools/wcm_viewer/export_wcm_runs_split.py",
+  "note": "EXPORT_ONLY: not a world2 simulation run / 僅狀態匯出，不是 world2 run"
+}

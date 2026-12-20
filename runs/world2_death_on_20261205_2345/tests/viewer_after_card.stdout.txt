@@ -1,0 +1,7 @@
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "sealed commit_seq 4 != latest.json 5"}]}
+{"built": ["20261205_0300_fixture_0123abcd"], "rejected": []}
+{"built": ["20261205_0300_fixture_0123abcd"], "rejected": []}
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "sha256 mismatch metrics.jsonl: manifest 0000000000000000000000000000000000000000000000000000000000000000 file 023f59b6057c6d0db166de7a27f8d04a9676eb52b9376105ff62027fbf831c61"}]}
+{"built": [], "rejected": [{"run_id": "20261205_0300_fixture_0123abcd", "reason": "no sealed/ cut point yet"}]}
+{"run_id": "20261205_0300_fixture_0123abcd", "status": "ERROR", "error": "events event_seq=2: conflicting duplicate rows", "measured_at_utc": "2026-12-05T15:56:53Z"}
+{"run_id": "20261205_0300_fixture_0123abcd", "commits_measured": 6, "population": {"first_alive": 2, "final_alive": 7, "max_alive": 7, "final_growing": 7, "final_arrested": 0}, "count_identity_violation_total": 0}

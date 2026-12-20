@@ -1,0 +1,16 @@
+[
+  {
+    "phase": "before_commit",
+    "child_exit": -9,
+    "expected_commit_seq": 0,
+    "recovered_commit_seq": 0,
+    "duplicate_events": 0
+  },
+  {
+    "phase": "after_commit",
+    "child_exit": -9,
+    "expected_commit_seq": 1,
+    "recovered_commit_seq": 1,
+    "duplicate_events": 0
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "schema_version": "world2.one_hour_scope.v1",
+  "author": "Codex local App",
+  "frozen_at_utc": "2026-12-04T19:50:24.464573+00:00",
+  "experiment_status": "NOT_STARTED",
+  "scope": "small CPU engineering workload monitoring only; not complete D0/D1 release",
+  "planned_core_wall_s": 3660,
+  "required_monitor_monotonic_span_s": 3600,
+  "sample_interval_s": 1,
+  "sample_gap_diagnostic_max_s": 2,
+  "config_path": "configs/world2/syn3a_sat_cal_v1.json",
+  "config_sha256": "54ec79bc91e6dbc7aab325ee6040c97759e26e3b9f3d8d5fd7c4433f4a074624",
+  "budgets": {
+    "population_cap": 4096,
+    "rss_limit_bytes": 268435456,
+    "disk_limit_bytes": 2147483648,
+    "min_disk_free_bytes": 10737418240,
+    "min_mem_available_bytes": 536870912
+  },
+  "required": [
+    "one uninterrupted full monitoring window >=3600 actual monotonic seconds",
+    "no early terminal/core failure",
+    "positive tick progress with no sequence regressions",
+    "all measured RSS/HWM, available RAM and disk within frozen budgets",
+    "finite valid snapshots and no sample errors",
+    "all complete event/metric/counter identities agree",
+    "sealed backup and file SHA verification after terminal commit"
+  ],
+  "resource_caveat": "Plan49 proposed max(1GiB,20%RAM) reserve remains unmet/not certified; exploratory candidate floor512MiB is not a replacement PASS",
+  "not_certified": [
+    "browser FPS>=10 and lag envelope",
+    "physical power-cut/storage durability",
+    "arbitrary historical state replay",
+    "individual picking and complete product workflow",
+    "external commands/branch/intervention",
+    "nutrient-to-biomass coupling",
+    "independent biological validation, tolerance for CAL105min",
+    "complete D0/D1/world release"
+  ],
+  "prior_negative_evidence": [
+    "runs/world2_validation/20261205_observer_invariance_01/result.json",
+    "runs/world2_validation/20261205_observer_invariance_01/prefix_diagnosis.json"
+  ],
+  "interpretation": "Resource early stop => FAIL/INCOMPLETE, never lower thresholds; completed monitoring does not imply all release gates PASS."
+}

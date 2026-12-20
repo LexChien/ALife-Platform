@@ -1,0 +1,49 @@
+test_commit_zero_mismatch (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_missing_sealed_required_fields (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_missing_sealed_required_payload (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_reseal_helper_alone_keeps_run_valid (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_sealed_death_event_dropped (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_sealed_sequence_backward (tests.test_world2_artificial_death_readers.ArchiveRejectsCorruptSealedOnRun) ... ok
+test_inspect_creates_and_modifies_nothing_in_the_run (tests.test_world2_artificial_death_readers.InspectIsReadOnly) ... ok
+test_inspect_refuses_output_inside_run (tests.test_world2_artificial_death_readers.InspectIsReadOnly) ... ok
+test_inspect_refuses_tampered_or_unsealed_journal (tests.test_world2_artificial_death_readers.InspectIsReadOnly) ... ok
+test_inspect_works_on_a_read_only_tree (tests.test_world2_artificial_death_readers.InspectIsReadOnly) ... ok
+test_biological_label (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_commit_zero_missing (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_counter_missing_on_a_commit (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_delta_mismatch (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_event_in_off_run_is_unknown_type (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_of_retired_id (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_of_unknown_id (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_death_total_mismatch (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_duplicate_death (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_missing_death_event (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_sequence_backward (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_sequence_conflict (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_wrong_cause (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_wrong_event_classification (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_wrong_process_status_classification (tests.test_world2_artificial_death_readers.MeasureRejectsCorruptOnRun) ... ok
+test_build_archive_accepts_both_sealed_runs (tests.test_world2_artificial_death_readers.ValidFixtures) ... ok
+test_measure_accepts_off_run_without_artificial_keys (tests.test_world2_artificial_death_readers.ValidFixtures) ... ok
+test_measure_accepts_on_run_and_reports_artificial_counter (tests.test_world2_artificial_death_readers.ValidFixtures) ... ok
+test_measure_cli_writes_ok_reports_for_both (tests.test_world2_artificial_death_readers.ValidFixtures) ... ok
+test_on_fixture_really_has_simulated_deaths (tests.test_world2_artificial_death_readers.ValidFixtures) ... ok
+test_off_still_rejects_death_counters_in_state (tests.test_world2_artificial_death.TestLifeOffIdentity) ... ok
+test_off_variants_are_state_event_and_rng_identical (tests.test_world2_artificial_death.TestLifeOffIdentity) ... ok
+test_death_events_are_labelled_artificial_and_not_biological (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_deterministic_for_same_seed_and_different_for_other_seed (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_every_step_reconciles_and_keeps_two_retirement_ledgers_separate (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_input_state_not_mutated_and_tampering_is_rejected (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_rule_state_cannot_be_driven_with_a_config_that_drops_the_rule (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_total_extinction_is_accounted (tests.test_world2_artificial_death.TestLifeOnAccounting) ... ok
+test_absent_and_disabled_are_off (tests.test_world2_artificial_death.TestRuleContract) ... ok
+test_contract_accepts_opt_in_key_only_when_valid (tests.test_world2_artificial_death.TestRuleContract) ... ok
+test_default_config_file_has_no_rule_and_still_validates (tests.test_world2_artificial_death.TestRuleContract) ... ok
+test_enabled_requires_explicit_artificial_label_and_sane_hazard (tests.test_world2_artificial_death.TestRuleContract) ... ok
+test_runner_off_with_and_without_disabled_key_gives_identical_events_and_counts (tests.test_world2_artificial_death.TestRunnerOnAndOff) ... ok
+test_runner_on_reconciles_every_commit_and_resume_matches (tests.test_world2_artificial_death.TestRunnerOnAndOff) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 44.863s
+
+OK

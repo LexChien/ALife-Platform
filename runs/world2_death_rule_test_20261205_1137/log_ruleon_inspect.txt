@@ -1,0 +1,20 @@
+{
+ "run_id": "20261205_1149_ruleon_035046e5",
+ "metrics_n": 3002,
+ "events_n": 566,
+ "event_types": {
+  "founder": 16,
+  "division": 122,
+  "division_parent_retired": 122,
+  "daughter_birth": 244,
+  "simulated_death": 62
+ },
+ "first_alive": 16,
+ "final_alive": 76,
+ "max_alive": 76,
+ "retirements": 122,
+ "divisions": 122,
+ "births": 244,
+ "simulated_deaths": 62,
+ "invariant_violation_total": 0
+}

@@ -1,0 +1,14 @@
+.........................................................................................................................................127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/events?cursor=eyJyIjoiMjAyNjEyMDVfMDMwMF9maXh0dXJlXzAxMjNhYmNkIiwicyI6Im1ldHJpY3MiLCJ0Ijo1LCJsIjoxfQ HTTP/1.1" 400 -
+......127.0.0.1 "POST /api/runs HTTP/1.1" 405 -
+127.0.0.1 "GET /api/runs/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /runs/world2/20261205_0300_fixture_0123abcd/journal.sqlite3 HTTP/1.1" 404 -
+127.0.0.1 "GET /../serve.py HTTP/1.1" 404 -
+127.0.0.1 "GET /%2e%2e/%2e%2e/etc/passwd HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/..%2F20261205_0300_fixture_0123abcd/state HTTP/1.1" 404 -
+127.0.0.1 "GET /api/runs/not_a_run/state HTTP/1.1" 404 -
+......127.0.0.1 "GET /api/runs/20261205_0301_link_0123abce/state HTTP/1.1" 404 -
+.........................................
+----------------------------------------------------------------------
+Ran 190 tests in 59.676s
+
+OK

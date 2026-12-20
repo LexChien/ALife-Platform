@@ -1,0 +1,13 @@
+test_corrupt_index_is_preserved_and_does_not_block_authoritative_recovery (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_missing_projection_watermark_cannot_publish_a_false_head (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_new_segment_directories_synced_before_index_publication (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_orphan_checkpoint_preserved_and_valid_pair_reused (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_orphan_recovery_version_is_skipped_without_deletion (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_seal_manifest_published_last_and_excludes_itself_with_real_sqlite_backup (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_sealed_segments_reject_append_and_remain_hash_identical (tests.test_world2_core_projection.ProjectionTests) ... ok
+test_snapshot_publish_failure_keeps_last_good_and_recovery_preserves_segments (tests.test_world2_core_projection.ProjectionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.324s
+
+OK

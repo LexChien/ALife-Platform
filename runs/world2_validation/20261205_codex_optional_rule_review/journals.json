@@ -1,0 +1,32 @@
+{
+  "default": {
+    "run": "20261205_1142_default_cba5403f",
+    "matching_records": {
+      "metrics": 66,
+      "events": 24
+    },
+    "final_commit": 65,
+    "sealed_scientific_hash": "25f138615a0fff30b0d519498fe7b1be9b75faa180617139ebabd5c6ebcf6928",
+    "sqlite_quick_check": "ok"
+  },
+  "off": {
+    "run": "20261205_1152_off_41045fdf",
+    "matching_records": {
+      "metrics": 66,
+      "events": 24
+    },
+    "final_commit": 65,
+    "sealed_scientific_hash": "c378ec308bba645903c554b59feef12c9d8e09c4cecb787f22bbd9dd09abb7f0",
+    "sqlite_quick_check": "ok"
+  },
+  "on": {
+    "run": "20261205_1152_on_1dcd0432",
+    "matching_records": {
+      "metrics": 66,
+      "events": 33
+    },
+    "final_commit": 65,
+    "sealed_scientific_hash": "9fd2471ff256814ac279ef5b5564595e2a18288b26e569f0fca05ab87d5f2ee1",
+    "sqlite_quick_check": "ok"
+  }
+}

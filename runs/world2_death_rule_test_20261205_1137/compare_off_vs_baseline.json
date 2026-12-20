@@ -1,0 +1,74 @@
+{
+ "identical": true,
+ "compared": {
+  "events_sha256": {
+   "a": "670419648d600fb0f22bdb40479dc15afbc0d47baa469fb98483a118f8decf4d",
+   "b": "670419648d600fb0f22bdb40479dc15afbc0d47baa469fb98483a118f8decf4d",
+   "equal": true
+  },
+  "metrics_sha256": {
+   "a": "e125354ad9422cd70a86ceea0af0c49c3641051f25633549f55fff91176db189",
+   "b": "e125354ad9422cd70a86ceea0af0c49c3641051f25633549f55fff91176db189",
+   "equal": true
+  },
+  "science_sha256_excl_source_and_config_hash": {
+   "a": "5b77bb8ab8953edacb453679f75a884683399f81dd65a1e4abe5be69d24cc070",
+   "b": "5b77bb8ab8953edacb453679f75a884683399f81dd65a1e4abe5be69d24cc070",
+   "equal": true
+  },
+  "events_n": {
+   "a": 1680,
+   "b": 1680,
+   "equal": true
+  },
+  "metrics_n": {
+   "a": 3001,
+   "b": 3001,
+   "equal": true
+  },
+  "event_types": {
+   "a": {
+    "founder": 16,
+    "division": 416,
+    "division_parent_retired": 416,
+    "daughter_birth": 832
+   },
+   "b": {
+    "founder": 16,
+    "division": 416,
+    "division_parent_retired": 416,
+    "daughter_birth": 832
+   },
+   "equal": true
+  },
+  "final_counts": {
+   "a": {
+    "alive": 432,
+    "arrested": 0,
+    "biological_deaths_total": 0,
+    "daughter_births_total": 832,
+    "division_parent_retired_total": 416,
+    "divisions_total": 416,
+    "founders_total": 16,
+    "growing": 432,
+    "outflow_total": 0,
+    "sim_time_s": 30000,
+    "tick": 3000
+   },
+   "b": {
+    "alive": 432,
+    "arrested": 0,
+    "biological_deaths_total": 0,
+    "daughter_births_total": 832,
+    "division_parent_retired_total": 416,
+    "divisions_total": 416,
+    "founders_total": 16,
+    "growing": 432,
+    "outflow_total": 0,
+    "sim_time_s": 30000,
+    "tick": 3000
+   },
+   "equal": true
+  }
+ }
+}

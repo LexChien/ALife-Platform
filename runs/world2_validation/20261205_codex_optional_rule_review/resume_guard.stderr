@@ -1,0 +1,5 @@
+usage: run.py [-h] [--config CONFIG] [--resume RESUME] [--tag TAG]
+              [--ticks TICKS] [--wall-seconds WALL_SECONDS]
+              [--period-s PERIOD_S] [--runs-root RUNS_ROOT]
+              [--artificial-death-test-rule-hazard-per-s ARTIFICIAL_DEATH_TEST_RULE_HAZARD_PER_S]
+run.py: error: the artificial death rule is frozen at creation; it cannot be set with --resume

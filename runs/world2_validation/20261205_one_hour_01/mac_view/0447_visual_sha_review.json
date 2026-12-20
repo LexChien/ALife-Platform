@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-05T04:48:07.402688+08:00",
+  "local_sha256": "89154b04a44efcbb9d0a9e3bae4a4db7b5f75ed654e5d49eebb5e43e1f614d35",
+  "mac_sha256": "89154b04a44efcbb9d0a9e3bae4a4db7b5f75ed654e5d49eebb5e43e1f614d35",
+  "match": true,
+  "screenshot": "runs/world2_validation/20261205_one_hour_01/mac_view/0447_mac_LIVE_population.png",
+  "actual_visual_observation": {
+    "run_id": "20261205_0358_live_530c07fe",
+    "commit_seq": 2962,
+    "tick": 2962,
+    "sim_time_h_display": 8.228,
+    "metrics_rows_display": 2963,
+    "view_status": "LIVE",
+    "core_status": "RUNNING",
+    "scientific_status": "UNASSESSED",
+    "biological_death": "GAP_DISABLED",
+    "outflow": "disabled"
+  },
+  "scope": "Actual Mac headless Chrome viewing screenshot; not native foreground capture or browser FPS measurement; simulation remains on board."
+}
