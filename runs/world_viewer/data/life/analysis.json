@@ -1,0 +1,34 @@
+{
+  "n_born": 28996,
+  "n_ended": 25487,
+  "n_alive_end": 3509,
+  "integrity_errors": [],
+  "n_integrity_errors": 0,
+  "div_age_mean_s": {
+    "old": 39510.53841839596,
+    "new": 37409.208672835244,
+    "founder": 6686.25
+  },
+  "div_age_n": {
+    "old": 7132,
+    "new": 7241,
+    "founder": 64
+  },
+  "damage_gain_per_generation_outside_toxin": 0.06638258606358662,
+  "old_share_of_damage": 0.6299999885607732,
+  "old_share_n": 14466,
+  "senescence_by_pole": {
+    "old": 149,
+    "new": 147,
+    "founder": 0
+  },
+  "senescence_in_toxin_box": 228,
+  "latent_s_min": 1315.2846121692764,
+  "latent_s_max": 2100.0,
+  "burst_min": 12,
+  "burst_max": 141,
+  "n_infections": 9242,
+  "starvation_hazard_fit_per_h": 0.018244159865683535,
+  "starve_hazard_deaths": 1480,
+  "starve_exposure_agent_h": 81121.85
+}

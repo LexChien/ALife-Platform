@@ -1,0 +1,13 @@
+{
+ "author": "Grok Bot ALife Project - Andreeva",
+ "frozen_sha256": "858fd487b24696b01daac6ecb34d43298f8e3791937aadc2403b87307997cb9a",
+ "limits": {
+  "max_disk_mib": 0.05,
+  "max_gpu_alloc_mib": 0,
+  "max_rss_mib": 1024,
+  "max_steps": 3650,
+  "max_wall_seconds": 600
+ },
+ "profile": "tiny-enforcement-test",
+ "source": "deliberately too small (test of enforcement, gate D0-V11b)"
+}

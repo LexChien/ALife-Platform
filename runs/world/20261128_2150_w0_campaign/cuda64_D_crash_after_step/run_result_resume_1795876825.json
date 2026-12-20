@@ -1,0 +1,73 @@
+{
+ "admission": {
+  "MemAvailable_mib": 4136.5,
+  "MemTotal_mib": 7619.859375,
+  "admitted": true,
+  "checked": true,
+  "need_mib": 882.0,
+  "reserve_mib": 1523.9718750000002
+ },
+ "backend": {
+  "backend": "cuda-torch-fp64",
+  "cuda": "12.6",
+  "device": "Orin",
+  "numpy": "1.26.4",
+  "torch": "2.8.0"
+ },
+ "event_chain": "f7a0c212bd5e5be3a4a270da34c381ca501504762c98902df8e77f68f8c6f1e9",
+ "final_committed_tick": 3650,
+ "final_state_hash": "845f4a89586995fa968f545249ccd50314a4d90d631b277f475e63c9d7659214",
+ "final_tick": 3650,
+ "finished_at_taipei": "2026-11-28T22:40:25.672+08:00",
+ "last_seq": 560,
+ "ledger": {
+  "atol": 0.0,
+  "max_cum_rel_residual": 1.2956313688347337e-13,
+  "max_step_rel_residual": 6.894479622509533e-16,
+  "rtol": 1e-09,
+  "violations": 0
+ },
+ "ledger_chain": "20b5ac88b3dca51db852179b38d3c5c542b3a35ac512c58bac59028cbf7f728b",
+ "peaks_this_process": {
+  "disk_mib": 11.308306694030762,
+  "gpu_alloc_mib": 0.2294921875,
+  "rss_mib": 586.3671875,
+  "wall_seconds": 15.745580233982764
+ },
+ "resume_info": {
+  "from_checkpoint_tick": 1500,
+  "last_committed_tick": 1770,
+  "orphan_files_ignored": []
+ },
+ "resumed": true,
+ "sealed": {
+  "events": {
+   "complete": true,
+   "file": "events.jsonl",
+   "last_key": 560,
+   "row_count": 560,
+   "sha256": "54d0df4b0b2f8b0f85535a6cfaac960f08da94583c23d942bfcf23dcbfe5f785"
+  },
+  "ledger": {
+   "complete": true,
+   "file": "ledger.jsonl",
+   "last_key": 3650,
+   "row_count": 3650,
+   "sha256": "45427d0abf1696a9a0445dbf547b2ff4b61a83d7a6e587dc9ed7c5d06d10fa83"
+  }
+ },
+ "status": "COMPLETE",
+ "stop_reason": null,
+ "timing_ms_this_process": {
+  "commit_max": 67.3291870043613,
+  "commit_p50": 4.556033498374745,
+  "commit_p95": 6.633286888245498,
+  "step_max": 81.04188804281875,
+  "step_mean": 6.804104404507725,
+  "step_p50": 5.6353320251218975,
+  "step_p95": 12.217699995380826,
+  "steps": 2150
+ },
+ "verified_resimulated_commits": 27,
+ "wall_seconds_this_process": 18.11345862504095
+}

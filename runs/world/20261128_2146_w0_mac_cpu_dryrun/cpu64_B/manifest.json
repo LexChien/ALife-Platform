@@ -1,0 +1,57 @@
+{
+ "author": "Grok Bot ALife Project - Andreeva",
+ "backend": {
+  "backend": "cpu-numpy-fp64",
+  "numpy": "2.3.4"
+ },
+ "budget_frozen_sha256": "3217214965d11eb57f52d7a29c5063fefb38eae49aa5e6d70db9c60f935cb22d",
+ "code": {
+  "dirty_note": "world/ is untracked (not committed, by Lex rule); world_digest identifies the source",
+  "files_sha256": {
+   "__init__.py": "3f34a1602eee4fa5a58da7e9eee0d69630d2e6d5f54a10fd454d980403d1fd00",
+   "backend.py": "7c7c58c623cf61dfd36d09b80d74d1667c17459526572235b4285c1ce968457a",
+   "budget.py": "96c8e804242fad5c9d89bf67df868f9ee0bcad453cba5820d972acb2c41d809c",
+   "campaign_w0.py": "3c69c3ed5026474c5817f28c6c5d44c76f9649a558a926978d88989632e17195",
+   "canonical.py": "f07a434423b014ba93eda4cce2756ed5c6c1c913cba09f905c0d928eb40ea26e",
+   "clock.py": "845c890cd046c92bd843e74ee1ee4e1c2d4ace8ac72b233782378bdedd71f73e",
+   "contracts.py": "ed04d74c775e4f1d6a9b1aab55e5e21fe49efb1ff006eed50c84575e4d860343",
+   "journal.py": "d73300a5a3fd606aaeba06b0358fa51ddd17c65d204856dee78129f061d70261",
+   "kernel.py": "5dff9d4e53ac8e67adca05c7e0681f35e37f1aa3091dfd8baa45785255e668db",
+   "ledger.py": "1ae083aab75b8e0fe2eac043956ffe5839bc05877ab84582f549dde77c90a09c",
+   "library_check.py": "8e15ebcebf28a34c2678b68635d33f41589eee6abac37c07b37875ab79c0f04c",
+   "numerics.py": "647c46ab206bf93c6f129180dc534255894a19385a89bde8449d7ba41e2b5cec",
+   "registry.py": "11c5f603959dca1305f9649d5d0f67e803bfdfd6f5734fb41bd7c07852356a9d",
+   "report.py": "0da8603161cd776f3f8bd3bfe9ab9064ec57f89d8e1814f48fa9f7e780f43c2e",
+   "rng.py": "9fbedc08c87a6969924b605980eb9ff1a5375d9e88de69b52ffd64842153f762",
+   "run.py": "4dc9017fefd0fca8e86fd53dcf56d24982e84a2b4c8c133e723ca5fbf1eaf6e9",
+   "units.py": "02aaca0521d26b529ea71e0012896143e1b4aa52d676867d486d6a4e64ca6923"
+  },
+  "git_head": "60c10b3bbad6177aed73c2b730ff50c8a65b0962",
+  "world_code_version": "w0-p0-d0core-0.1.0",
+  "world_digest": "35a6c5cc1591e8746ca7015e32937d514aec61f65593752ed631a0ff2d491755"
+ },
+ "config_canonical_sha256": "035ad92e1e2b119a530df1c1f074b45e188b7a72b7c7504a8bcc8ac614d3dece",
+ "config_sha256": "5923e75ecf24b5bfe76830465ce040776a373a3ac8bd0571a0e0421d2cdf5150",
+ "created_at_taipei": "2026-11-28T21:46:42.279+08:00",
+ "host": "MacBookPro",
+ "phases_enabled": {
+  "1": "commands",
+  "2": "environment",
+  "3": null,
+  "4": null,
+  "5": null,
+  "6": null,
+  "7": "validate_commit",
+  "8": "checkpoint"
+ },
+ "pid": 83753,
+ "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+ "python": "3.14.0 (main, Nov  7 2025, 04:48:59) [Clang 16.0.0 (clang-1600.0.26.6)]",
+ "recovery_mode": "certified_resimulation (claimed for this profile only if V04/V05 gates PASS; otherwise state_delta required)",
+ "rng": {
+  "algorithm": "numpy.Philox4x64-10/key=sha256(seed|domain)[:16]/counter=(c,0,0,0)",
+  "seed": 20261128
+ },
+ "run_dir": "/tmp/w0_dry/cpu64_B",
+ "schema_hash": "88ea02e6f5bf7c8d6fe5d187fc4982b2515c2b23c115cc0262cf018479d36196"
+}

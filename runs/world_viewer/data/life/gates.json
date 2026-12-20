@@ -1,0 +1,79 @@
+{
+  "generated": "2026-11-30T01:23:14+08:00",
+  "gates": {
+    "LC-G1": {
+      "criterion": "material and pathogen ledgers close every tick, max relative error <= 1e-9",
+      "measured": {
+        "material": 1.2614642554684988e-15,
+        "pathogen": 5.8133886593481066e-11
+      },
+      "status": "PASS"
+    },
+    "LC-G2": {
+      "criterion": "same seed twice -> same final state hash; Mac and Jetson CPU identical",
+      "measured": {
+        "main": "958e695523dad45aa6ce8a9cf0310c3cab4ddd4901374b0fd7798f4384fda382",
+        "repeat_same_machine": "958e695523dad45aa6ce8a9cf0310c3cab4ddd4901374b0fd7798f4384fda382",
+        "other_machine": "958e695523dad45aa6ce8a9cf0310c3cab4ddd4901374b0fd7798f4384fda382"
+      },
+      "status": "PASS"
+    },
+    "LC-G3": {
+      "criterion": "ids unique, every death has a cause, no event after an individual ends, parents alive at division",
+      "measured": {
+        "errors": 0,
+        "examples": []
+      },
+      "status": "PASS"
+    },
+    "LC-G4": {
+      "criterion": "calibration run (no damage, saturating substrate): median doubling within 6306 s +/- 5%",
+      "measured": {
+        "median_s": 6300.0,
+        "n": 16320
+      },
+      "status": "PASS"
+    },
+    "LC-G5": {
+      "criterion": "old-pole daughters divide slower than new-pole (outside toxin box); old share of damage = 0.63 +/- 1%",
+      "measured": {
+        "old_mean_doubling_s": 39510.53841839596,
+        "new_mean_doubling_s": 37409.208672835244,
+        "old_share": 0.6299999885607732
+      },
+      "status": "PASS"
+    },
+    "LC-G6": {
+      "criterion": "starvation hazard fit within 0.018/h +/- 25% (self-consistency, not independent validation)",
+      "measured": {
+        "fit_per_h": 0.018244159865683535,
+        "deaths": 1480,
+        "exposure_agent_h": 81121.85
+      },
+      "status": "PASS"
+    },
+    "LC-G7": {
+      "criterion": "all latent periods in 21-35 min and bursts in 12-150 (self-consistency)",
+      "measured": {
+        "latent_s_min": 1315.2846121692764,
+        "latent_s_max": 2100.0,
+        "burst_min": 12,
+        "burst_max": 141,
+        "n_infections": 9242
+      },
+      "status": "PASS"
+    },
+    "LC-G8": {
+      "criterion": "births, all three death causes and infections all observed",
+      "measured": {
+        "births": 28996,
+        "divisions": 14466,
+        "infections": 9242,
+        "death_starvation": 1485,
+        "death_senescence": 296,
+        "death_lysis": 9240
+      },
+      "status": "PASS"
+    }
+  }
+}

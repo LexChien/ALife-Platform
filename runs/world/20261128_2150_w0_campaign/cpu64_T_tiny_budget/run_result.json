@@ -1,0 +1,65 @@
+{
+ "admission": {
+  "MemAvailable_mib": 4210.39453125,
+  "MemTotal_mib": 7619.859375,
+  "admitted": true,
+  "checked": true,
+  "need_mib": 1024.0,
+  "reserve_mib": 1523.9718750000002
+ },
+ "backend": {
+  "backend": "cpu-numpy-fp64",
+  "numpy": "1.26.4"
+ },
+ "event_chain": "68d43561981c6a435b012f8c5af2a99d79095befe99235c93a9be3b4101d0371",
+ "final_committed_tick": 0,
+ "final_state_hash": "82f007e13720b068d20b4a66d568de90c4189ea5e4c076f80b10acc4c103559a",
+ "final_tick": 0,
+ "finished_at_taipei": "2026-11-28T22:43:35.317+08:00",
+ "last_seq": 9,
+ "ledger": {
+  "atol": 0.0,
+  "max_cum_rel_residual": 0.0,
+  "max_step_rel_residual": 0.0,
+  "rtol": 1e-09,
+  "violations": 0
+ },
+ "ledger_chain": "0000000000000000000000000000000000000000000000000000000000000000",
+ "peaks_this_process": {
+  "disk_mib": 0.1751995086669922,
+  "gpu_alloc_mib": 0.0,
+  "rss_mib": 34.0,
+  "wall_seconds": 0.02204376901499927
+ },
+ "resumed": false,
+ "sealed": {
+  "events": {
+   "complete": true,
+   "file": "events.jsonl",
+   "last_key": 9,
+   "row_count": 9,
+   "sha256": "82b457f0491a0989ceaa2517fad9e81eee1e35cac364007d03a95854a1f87bad"
+  },
+  "ledger": {
+   "complete": true,
+   "file": "ledger.jsonl",
+   "last_key": null,
+   "row_count": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "status": "FAIL_BUDGET",
+ "stop_reason": "budget exceeded: max_disk_mib",
+ "timing_ms_this_process": {
+  "commit_max": 11.58526900690049,
+  "commit_p50": 11.58526900690049,
+  "commit_p95": 11.58526900690049,
+  "step_max": null,
+  "step_mean": null,
+  "step_p50": null,
+  "step_p95": null,
+  "steps": 0
+ },
+ "verified_resimulated_commits": 0,
+ "wall_seconds_this_process": 0.0666779869934544
+}

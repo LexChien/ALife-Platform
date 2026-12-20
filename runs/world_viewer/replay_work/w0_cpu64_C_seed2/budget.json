@@ -1,0 +1,13 @@
+{
+ "author": "Grok Bot ALife Project - Andreeva",
+ "profile": "observer-replay",
+ "source": "OBSERVER REPLAY for the world viewer (not a gate run); limits are not a measurement",
+ "limits": {
+  "max_steps": 3650,
+  "max_wall_seconds": 3600,
+  "max_rss_mib": 65536,
+  "max_gpu_alloc_mib": 0,
+  "max_disk_mib": 4096
+ },
+ "frozen_sha256": "65514b02194452368b0bab9ff6dd2d9307967cf8091d805b6a82c6ffc56f84cd"
+}

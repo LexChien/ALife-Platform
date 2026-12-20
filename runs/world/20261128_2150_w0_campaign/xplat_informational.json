@@ -1,0 +1,21 @@
+{
+ "mac_cpu_vs_jetson_cpu_64": {
+  "state_hash_equal": true,
+  "event_chain_equal": true,
+  "ledger_chain_equal": true,
+  "max_abs_rel_field_diff": 0.0
+ },
+ "jetson_cpu_vs_cuda_64": {
+  "state_hash_equal": false,
+  "event_chain_equal": false,
+  "ledger_chain_equal": false,
+  "max_abs_rel_field_diff": 0.0
+ },
+ "jetson_cpu_vs_cuda_256": {
+  "state_hash_equal": false,
+  "event_chain_equal": false,
+  "ledger_chain_equal": false,
+  "max_abs_rel_field_diff": 0.0
+ },
+ "note": "Informational only (Plan 49 \u00a710.1: no cross-platform bitwise promise; no gate). Computed on the Mac by Grok Bot ALife Project - Andreeva."
+}

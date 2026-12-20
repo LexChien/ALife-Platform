@@ -1,0 +1,3990 @@
+{
+ "summary": {
+  "checked_at_taipei_start": "2026-11-28T21:40:22+08:00",
+  "checked_at_taipei_end": "2026-11-28T21:43:17+08:00",
+  "author": "Grok Bot ALife Project - Andreeva",
+  "catalog_rows": 181,
+  "catalog_rows_resolving": 181,
+  "catalog_rows_without_doi_or_arxiv": 0,
+  "intext_citation_keys": 179,
+  "intext_keys_unmapped_to_catalog": [],
+  "pdfs_checked": 45,
+  "pdfs_passing": 45,
+  "W0_G2_verdict": "PASS",
+  "W0_G3_verdict": "PASS"
+ },
+ "citations": [
+  {
+   "world_id": "W001",
+   "key": "Gompertz 1825",
+   "status": "downloaded",
+   "doi": "10.1098/rstl.1825.0026",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rstl.1825.0026",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W002",
+   "key": "Kermack 1927",
+   "status": "no_oa",
+   "doi": "10.1098/rspa.1927.0118",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rspa.1927.0118",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W003",
+   "key": "Kimura 1962",
+   "status": "oa_blocked",
+   "doi": "10.1093/genetics/47.6.713",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1093/genetics/47.6.713",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W004",
+   "key": "Price 1970",
+   "status": "no_oa",
+   "doi": "10.1038/227520a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/227520a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W005",
+   "key": "Cox 1972",
+   "status": "no_oa",
+   "doi": "10.1111/j.2517-6161.1972.tb00899.x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1111/j.2517-6161.1972.tb00899.x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W006",
+   "key": "Gillespie 1977",
+   "status": "no_oa",
+   "doi": "10.1021/j100540a008",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1021/j100540a008",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W007",
+   "key": "Gillespie 2000",
+   "status": "no_oa",
+   "doi": "10.1063/1.481811",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1063/1.481811",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W008",
+   "key": "Hethcote 2000",
+   "status": "no_oa",
+   "doi": "10.1137/s0036144500371907",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1137/s0036144500371907",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W009",
+   "key": "Gillespie 2001",
+   "status": "no_oa",
+   "doi": "10.1063/1.1378322",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1063/1.1378322",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W010",
+   "key": "Kevrekidis 2003",
+   "status": "no_oa",
+   "doi": "10.4310/cms.2003.v1.n4.a5",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.4310/cms.2003.v1.n4.a5",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W011",
+   "key": "Givon 2004",
+   "status": "oa_blocked",
+   "doi": "10.1088/0951-7715/17/6/r01",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1088/0951-7715/17/6/r01",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W012",
+   "key": "Budyko 1969",
+   "status": "downloaded",
+   "doi": "10.3402/tellusa.v21i5.10109",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.3402/tellusa.v21i5.10109",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W013",
+   "key": "North 1975",
+   "status": "oa_blocked",
+   "doi": "10.1175/1520-0469(1975)032<2033:toebcm>2.0.co;2",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1175/1520-0469(1975)032<2033:toebcm>2.0.co;2",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W014",
+   "key": "Watson 1983",
+   "status": "oa_blocked",
+   "doi": "10.3402/tellusb.v35i4.14616",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.3402/tellusb.v35i4.14616",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W015",
+   "key": "Helbing 1995",
+   "status": "downloaded",
+   "doi": "10.1103/physreve.51.4282",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1103/physreve.51.4282",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W016",
+   "key": "West 1997",
+   "status": "no_oa",
+   "doi": "10.1126/science.276.5309.122",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.276.5309.122",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W017",
+   "key": "Viswanathan 1999",
+   "status": "no_oa",
+   "doi": "10.1038/44831",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/44831",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W018",
+   "key": "Gillooly 2001",
+   "status": "no_oa",
+   "doi": "10.1126/science.1061967",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1061967",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W019",
+   "key": "West 2001",
+   "status": "no_oa",
+   "doi": "10.1038/35098076",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/35098076",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W020",
+   "key": "Gillooly 2002",
+   "status": "oa_blocked",
+   "doi": "10.1038/417070a",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/417070a",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W021",
+   "key": "Brown 2004",
+   "status": "no_oa",
+   "doi": "10.1890/03-9000",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1890/03-9000",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W022",
+   "key": "Sousa 2008",
+   "status": "oa_blocked",
+   "doi": "10.1098/rstb.2007.2230",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rstb.2007.2230",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W023",
+   "key": "England 2013",
+   "status": "in_library",
+   "doi": "10.1063/1.4818538",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1063/1.4818538",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W024",
+   "key": "Miller 1953",
+   "status": "no_oa",
+   "doi": "10.1126/science.117.3046.528",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.117.3046.528",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W025",
+   "key": "Eigen 1971",
+   "status": "no_oa",
+   "doi": "10.1007/bf00623322",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/bf00623322",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W026",
+   "key": "Kauffman 1986",
+   "status": "no_oa",
+   "doi": "10.1016/s0022-5193(86)80047-9",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/s0022-5193(86)80047-9",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W027",
+   "key": "Szathmary 1987",
+   "status": "no_oa",
+   "doi": "10.1016/s0022-5193(87)80191-1",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/s0022-5193(87)80191-1",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W028",
+   "key": "Segre 2000",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.97.8.4112",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.97.8.4112",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W029",
+   "key": "Hordijk 2004",
+   "status": "no_oa",
+   "doi": "10.1016/j.jtbi.2003.11.020",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.jtbi.2003.11.020",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W030",
+   "key": "Powner 2009",
+   "status": "no_oa",
+   "doi": "10.1038/nature08013",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature08013",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W031",
+   "key": "Orth 2010",
+   "status": "oa_blocked",
+   "doi": "10.1038/nbt.1614",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nbt.1614",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W032",
+   "key": "Johnson 2011",
+   "status": "oa_blocked",
+   "doi": "10.1021/bi201284u",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1021/bi201284u",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W033",
+   "key": "Xavier 2020",
+   "status": "in_library",
+   "doi": "10.1098/rspb.2019.2377",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rspb.2019.2377",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W034",
+   "key": "Turing 1952",
+   "status": "no_oa",
+   "doi": "10.1098/rstb.1952.0012",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rstb.1952.0012",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W035",
+   "key": "Wolpert 1969",
+   "status": "no_oa",
+   "doi": "10.1016/s0022-5193(69)80016-0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/s0022-5193(69)80016-0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W036",
+   "key": "Gilbert 1986",
+   "status": "no_oa",
+   "doi": "10.1038/319618a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/319618a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W037",
+   "key": "Graner 1992",
+   "status": "no_oa",
+   "doi": "10.1103/physrevlett.69.2013",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1103/physrevlett.69.2013",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W038",
+   "key": "Szathmary 1995",
+   "status": "no_oa",
+   "doi": "10.1038/374227a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/374227a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W039",
+   "key": "Szostak 2001",
+   "status": "no_oa",
+   "doi": "10.1038/35053176",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/35053176",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W040",
+   "key": "Hanczyc 2003",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1089904",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1089904",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W041",
+   "key": "Chen 2004",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1100757",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1100757",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W042",
+   "key": "Rasmussen 2004",
+   "status": "no_oa",
+   "doi": "10.1126/science.1093669",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1093669",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W043",
+   "key": "Grosberg 2007",
+   "status": "no_oa",
+   "doi": "10.1146/annurev.ecolsys.36.102403.114735",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1146/annurev.ecolsys.36.102403.114735",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W044",
+   "key": "Lincoln 2009",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1167856",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1167856",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W045",
+   "key": "Ratcliff 2012",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.1115323109",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.1115323109",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W046",
+   "key": "Swat 2012",
+   "status": "oa_blocked",
+   "doi": "10.1016/b978-0-12-388403-9.00013-8",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/b978-0-12-388403-9.00013-8",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W047",
+   "key": "Taheri-Araghi 2015",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.cub.2014.12.009",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cub.2014.12.009",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W048",
+   "key": "Sender 2016",
+   "status": "downloaded",
+   "doi": "10.1371/journal.pbio.1002533",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1371/journal.pbio.1002533",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W049",
+   "key": "Weiss 2016",
+   "status": "no_oa",
+   "doi": "10.1038/nmicrobiol.2016.116",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nmicrobiol.2016.116",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W050",
+   "key": "Ghaffarizadeh 2018",
+   "status": "in_library",
+   "doi": "10.1371/journal.pcbi.1005991",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1371/journal.pcbi.1005991",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W051",
+   "key": "Sender 2021",
+   "status": "no_oa",
+   "doi": "10.1038/s41591-020-01182-9",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/s41591-020-01182-9",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W052",
+   "key": "Wright 1931",
+   "status": "oa_blocked",
+   "doi": "10.1093/genetics/16.2.97",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1093/genetics/16.2.97",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W053",
+   "key": "Moran 1958",
+   "status": "no_oa",
+   "doi": "10.1017/s0305004100033193",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1017/s0305004100033193",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W054",
+   "key": "Hill 1966",
+   "status": "downloaded",
+   "doi": "10.1017/s0016672300010156",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1017/s0016672300010156",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W055",
+   "key": "Ohta 1973",
+   "status": "no_oa",
+   "doi": "10.1038/246096a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/246096a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W056",
+   "key": "Drake 1991",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.88.16.7160",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.88.16.7160",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W057",
+   "key": "Lindahl 1993",
+   "status": "no_oa",
+   "doi": "10.1038/362709a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/362709a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W058",
+   "key": "Orr 1995",
+   "status": "oa_blocked",
+   "doi": "10.1093/genetics/139.4.1805",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1093/genetics/139.4.1805",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W059",
+   "key": "Rosenberg 2002",
+   "status": "no_oa",
+   "doi": "10.1126/science.1078311",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1078311",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W060",
+   "key": "Ciccia 2010",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.molcel.2010.09.019",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.molcel.2010.09.019",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W061",
+   "key": "Lynch 2010",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.tig.2010.05.003",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.tig.2010.05.003",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W062",
+   "key": "Agrawal 2012",
+   "status": "no_oa",
+   "doi": "10.1146/annurev-ecolsys-110411-160257",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1146/annurev-ecolsys-110411-160257",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W063",
+   "key": "Jinek 2012",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1225829",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1225829",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W064",
+   "key": "Kong 2012",
+   "status": "downloaded",
+   "doi": "10.1038/nature11396",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature11396",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W065",
+   "key": "Horvath 2013",
+   "status": "in_library",
+   "doi": "10.1186/gb-2013-14-10-r115",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1186/gb-2013-14-10-r115",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W066",
+   "key": "von Bertalanffy 1957",
+   "status": "no_oa",
+   "doi": "10.1086/401873",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1086/401873",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W067",
+   "key": "Hayflick 1965",
+   "status": "no_oa",
+   "doi": "10.1016/0014-4827(65)90211-9",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/0014-4827(65)90211-9",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W068",
+   "key": "Hamilton 1966",
+   "status": "no_oa",
+   "doi": "10.1016/0022-5193(66)90184-6",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/0022-5193(66)90184-6",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W069",
+   "key": "Guyton 1972",
+   "status": "no_oa",
+   "doi": "10.1146/annurev.ph.34.030172.000305",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1146/annurev.ph.34.030172.000305",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W070",
+   "key": "Kirkwood 1977",
+   "status": "no_oa",
+   "doi": "10.1038/270301a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/270301a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W071",
+   "key": "Bergman 1979",
+   "status": "no_oa",
+   "doi": "10.1152/ajpendo.1979.236.6.e667",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1152/ajpendo.1979.236.6.e667",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W072",
+   "key": "Kenyon 1993",
+   "status": "no_oa",
+   "doi": "10.1038/366461a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/366461a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W073",
+   "key": "Vaupel 1998",
+   "status": "no_oa",
+   "doi": "10.1126/science.280.5365.855",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.280.5365.855",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W074",
+   "key": "Franceschi 2000",
+   "status": "no_oa",
+   "doi": "10.1111/j.1749-6632.2000.tb06651.x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1111/j.1749-6632.2000.tb06651.x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W075",
+   "key": "Topp 2000",
+   "status": "no_oa",
+   "doi": "10.1006/jtbi.2000.2150",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1006/jtbi.2000.2150",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W076",
+   "key": "Gavrilov 2001",
+   "status": "no_oa",
+   "doi": "10.1006/jtbi.2001.2430",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1006/jtbi.2001.2430",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W077",
+   "key": "Mitnitski 2001",
+   "status": "downloaded",
+   "doi": "10.1100/tsw.2001.58",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1100/tsw.2001.58",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W078",
+   "key": "Fontana 2010",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1172539",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1172539",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W079",
+   "key": "Hall 2011",
+   "status": "oa_blocked",
+   "doi": "10.1016/s0140-6736(11)60812-x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/s0140-6736(11)60812-x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W080",
+   "key": "Hester 2011",
+   "status": "downloaded",
+   "doi": "10.3389/fphys.2011.00012",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.3389/fphys.2011.00012",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W081",
+   "key": "Lopez-Otin 2013",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.cell.2013.05.039",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cell.2013.05.039",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W082",
+   "key": "Barbi 2018",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.aat3119",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.aat3119",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W083",
+   "key": "Karin 2019",
+   "status": "downloaded",
+   "doi": "10.1038/s41467-019-13192-4",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/s41467-019-13192-4",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W084",
+   "key": "Lopez-Otin 2023",
+   "status": "downloaded",
+   "doi": "10.1016/j.cell.2022.11.001",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cell.2022.11.001",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W085",
+   "key": "Armitage 1954",
+   "status": "downloaded",
+   "doi": "10.1038/bjc.1954.1",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/bjc.1954.1",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W086",
+   "key": "Knudson 1971",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.68.4.820",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.68.4.820",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W087",
+   "key": "Holford 1981",
+   "status": "no_oa",
+   "doi": "10.2165/00003088-198106060-00002",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.2165/00003088-198106060-00002",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W088",
+   "key": "Dayneka 1993",
+   "status": "oa_blocked",
+   "doi": "10.1007/bf01061691",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/bf01061691",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W089",
+   "key": "Kuznetsov 1994",
+   "status": "no_oa",
+   "doi": "10.1007/bf02460644",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/bf02460644",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W090",
+   "key": "Perelson 1996",
+   "status": "no_oa",
+   "doi": "10.1126/science.271.5255.1582",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.271.5255.1582",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W091",
+   "key": "Bonhoeffer 1997",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.94.13.6971",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.94.13.6971",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W092",
+   "key": "Perelson 1997",
+   "status": "no_oa",
+   "doi": "10.1103/revmodphys.69.1219",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1103/revmodphys.69.1219",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W093",
+   "key": "Antia 1998",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.95.25.14926",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.95.25.14926",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W094",
+   "key": "Perelson 2002",
+   "status": "no_oa",
+   "doi": "10.1038/nri700",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nri700",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W095",
+   "key": "de Pillis 2005",
+   "status": "no_oa",
+   "doi": "10.1158/0008-5472.can-05-0564",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1158/0008-5472.can-05-0564",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W096",
+   "key": "Baccam 2006",
+   "status": "oa_blocked",
+   "doi": "10.1128/jvi.01623-05",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1128/jvi.01623-05",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W097",
+   "key": "Harrison 2009",
+   "status": "downloaded",
+   "doi": "10.1038/nature08221",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature08221",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W098",
+   "key": "Jack 2010",
+   "status": "oa_blocked",
+   "doi": "10.1016/s1474-4422(09)70299-6",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/s1474-4422(09)70299-6",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W099",
+   "key": "Mould 2012",
+   "status": "downloaded",
+   "doi": "10.1038/psp.2012.4",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/psp.2012.4",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W100",
+   "key": "De Boer 2013",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.jtbi.2012.12.025",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.jtbi.2012.12.025",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W101",
+   "key": "Benzekry 2014",
+   "status": "downloaded",
+   "doi": "10.1371/journal.pcbi.1003800",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1371/journal.pcbi.1003800",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W102",
+   "key": "Tomasetti 2015",
+   "status": "oa_blocked",
+   "doi": "10.1126/science.1260825",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1260825",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W103",
+   "key": "Baker 2016",
+   "status": "downloaded",
+   "doi": "10.1038/nature16932",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature16932",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W104",
+   "key": "Barzilai 2016",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.cmet.2016.05.011",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cmet.2016.05.011",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W105",
+   "key": "Ocampo 2016",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.cell.2016.11.052",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cell.2016.11.052",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W106",
+   "key": "Volterra 1926",
+   "status": "no_oa",
+   "doi": "10.1038/118558a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/118558a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W107",
+   "key": "Monod 1949",
+   "status": "no_oa",
+   "doi": "10.1146/annurev.mi.03.100149.002103",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1146/annurev.mi.03.100149.002103",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W108",
+   "key": "Holling 1959",
+   "status": "no_oa",
+   "doi": "10.4039/ent91385-7",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.4039/ent91385-7",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W109",
+   "key": "Hamilton 1964",
+   "status": "no_oa",
+   "doi": "10.1016/0022-5193(64)90038-4",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/0022-5193(64)90038-4",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W110",
+   "key": "MacArthur 1970",
+   "status": "no_oa",
+   "doi": "10.1016/0040-5809(70)90039-0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/0040-5809(70)90039-0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W111",
+   "key": "Anderson 1979",
+   "status": "no_oa",
+   "doi": "10.1038/280361a0",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/280361a0",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W112",
+   "key": "Higgs 1992",
+   "status": "no_oa",
+   "doi": "10.1007/bf00171824",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/bf00171824",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W113",
+   "key": "Lenski 1994",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.91.15.6808",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.91.15.6808",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W114",
+   "key": "Dieckmann 1999",
+   "status": "downloaded",
+   "doi": "10.1038/22521",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/22521",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W115",
+   "key": "Gavrilets 2003",
+   "status": "no_oa",
+   "doi": "10.1111/j.0014-3820.2003.tb00233.x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1111/j.0014-3820.2003.tb00233.x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W116",
+   "key": "Lenski 2003",
+   "status": "no_oa",
+   "doi": "10.1038/nature01568",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature01568",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W117",
+   "key": "Keeling 2005",
+   "status": "oa_blocked",
+   "doi": "10.1098/rsif.2005.0051",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1098/rsif.2005.0051",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W118",
+   "key": "Wiser 2013",
+   "status": "no_oa",
+   "doi": "10.1126/science.1243357",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1243357",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W119",
+   "key": "Maslow 1943",
+   "status": "no_oa",
+   "doi": "10.1037/h0054346",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1037/h0054346",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W120",
+   "key": "Kahneman 1979",
+   "status": "no_oa",
+   "doi": "10.2307/1914185",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.2307/1914185",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W121",
+   "key": "Russell 1980",
+   "status": "no_oa",
+   "doi": "10.1037/h0077714",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1037/h0077714",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W122",
+   "key": "Dunbar 1992",
+   "status": "no_oa",
+   "doi": "10.1016/0047-2484(92)90081-j",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/0047-2484(92)90081-j",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W123",
+   "key": "McCrae 1992",
+   "status": "no_oa",
+   "doi": "10.1111/j.1467-6494.1992.tb00970.x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1111/j.1467-6494.1992.tb00970.x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W124",
+   "key": "Schultz 1997",
+   "status": "no_oa",
+   "doi": "10.1126/science.275.5306.1593",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.275.5306.1593",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W125",
+   "key": "McEwen 1998",
+   "status": "no_oa",
+   "doi": "10.1056/nejm199801153380307",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1056/nejm199801153380307",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W126",
+   "key": "Sapolsky 2005",
+   "status": "no_oa",
+   "doi": "10.1126/science.1106477",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1106477",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W127",
+   "key": "Marsella 2009",
+   "status": "no_oa",
+   "doi": "10.1016/j.cogsys.2008.03.005",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cogsys.2008.03.005",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W128",
+   "key": "Friston 2010",
+   "status": "no_oa",
+   "doi": "10.1038/nrn2787",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nrn2787",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W129",
+   "key": "Holt-Lunstad 2010",
+   "status": "downloaded",
+   "doi": "10.1371/journal.pmed.1000316",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1371/journal.pmed.1000316",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W130",
+   "key": "Keramati 2014",
+   "status": "downloaded",
+   "doi": "10.7554/elife.04811",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.7554/elife.04811",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W131",
+   "key": "Park 2023",
+   "status": "in_library",
+   "doi": "",
+   "arxiv": "2304.03442",
+   "checks": [
+    {
+     "resolver": "arxiv",
+     "http": 200,
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W132",
+   "key": "Schelling 1971",
+   "status": "no_oa",
+   "doi": "10.1080/0022250x.1971.9989794",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1080/0022250x.1971.9989794",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W133",
+   "key": "Axelrod 1981",
+   "status": "no_oa",
+   "doi": "10.1126/science.7466396",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.7466396",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W134",
+   "key": "Kremer 1993",
+   "status": "no_oa",
+   "doi": "10.2307/2118405",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.2307/2118405",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W135",
+   "key": "Axelrod 1997",
+   "status": "no_oa",
+   "doi": "10.1177/0022002797041002001",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1177/0022002797041002001",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W136",
+   "key": "Deffuant 2000",
+   "status": "downloaded",
+   "doi": "10.1142/s0219525900000078",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1142/s0219525900000078",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W137",
+   "key": "Henrich 2004",
+   "status": "no_oa",
+   "doi": "10.2307/4128416",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.2307/4128416",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W138",
+   "key": "Nowak 2005",
+   "status": "downloaded",
+   "doi": "10.1038/nature04131",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature04131",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W139",
+   "key": "Bettencourt 2007",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.0610172104",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.0610172104",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W140",
+   "key": "Kirby 2008",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.0707835105",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.0707835105",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W141",
+   "key": "Castellano 2009",
+   "status": "downloaded",
+   "doi": "10.1103/revmodphys.81.591",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1103/revmodphys.81.591",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W142",
+   "key": "Powell 2009",
+   "status": "no_oa",
+   "doi": "10.1126/science.1170165",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1170165",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W143",
+   "key": "Turchin 2013",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.1308825110",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.1308825110",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W144",
+   "key": "Kohler 2017",
+   "status": "downloaded",
+   "doi": "10.1038/nature24646",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature24646",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W145",
+   "key": "Turchin 2018",
+   "status": "downloaded",
+   "doi": "10.1073/pnas.1708800115",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.1708800115",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W146",
+   "key": "Smith 1962",
+   "status": "no_oa",
+   "doi": "10.1086/258609",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1086/258609",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W147",
+   "key": "Hardin 1968",
+   "status": "no_oa",
+   "doi": "10.1126/science.162.3859.1243",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.162.3859.1243",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W148",
+   "key": "Gode 1993",
+   "status": "no_oa",
+   "doi": "10.1086/261868",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1086/261868",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W149",
+   "key": "Chakraborti 2000",
+   "status": "downloaded",
+   "doi": "10.1007/s100510070173",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/s100510070173",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W150",
+   "key": "Dragulescu 2000",
+   "status": "downloaded",
+   "doi": "10.1007/s100510070114",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1007/s100510070114",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W151",
+   "key": "Fehr 2002",
+   "status": "downloaded",
+   "doi": "10.1038/415137a",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/415137a",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W152",
+   "key": "Tesfatsion 2002",
+   "status": "no_oa",
+   "doi": "10.1162/106454602753694765",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1162/106454602753694765",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W153",
+   "key": "Gintis 2007",
+   "status": "no_oa",
+   "doi": "10.1111/j.1468-0297.2007.02083.x",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1111/j.1468-0297.2007.02083.x",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W154",
+   "key": "Farmer 2009",
+   "status": "no_oa",
+   "doi": "10.1038/460685a",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/460685a",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W155",
+   "key": "Ostrom 2009",
+   "status": "no_oa",
+   "doi": "10.1126/science.1172133",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1172133",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W156",
+   "key": "Dosi 2010",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.jedc.2010.06.018",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.jedc.2010.06.018",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W157",
+   "key": "Lengnick 2013",
+   "status": "downloaded",
+   "doi": "10.1016/j.jebo.2012.12.021",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.jebo.2012.12.021",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W158",
+   "key": "Axtell 2025",
+   "status": "downloaded",
+   "doi": "10.1257/jel.20221319",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1257/jel.20221319",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W159",
+   "key": "Carneiro 1970",
+   "status": "no_oa",
+   "doi": "10.1126/science.169.3947.733",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.169.3947.733",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W160",
+   "key": "Olson 1993",
+   "status": "no_oa",
+   "doi": "10.2307/2938736",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.2307/2938736",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W161",
+   "key": "Cederman 2003",
+   "status": "no_oa",
+   "doi": "10.1017/s0003055403000571",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1017/s0003055403000571",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W162",
+   "key": "Choi 2007",
+   "status": "no_oa",
+   "doi": "10.1126/science.1144237",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1144237",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W163",
+   "key": "Bowles 2009",
+   "status": "no_oa",
+   "doi": "10.1126/science.1168112",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1168112",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W164",
+   "key": "Boyd 2010",
+   "status": "no_oa",
+   "doi": "10.1126/science.1183665",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1183665",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W165",
+   "key": "Gavrilets 2010",
+   "status": "oa_blocked",
+   "doi": "10.21237/c7clio11193",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.21237/c7clio11193",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W166",
+   "key": "Sigmund 2010",
+   "status": "downloaded",
+   "doi": "10.1038/nature09203",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nature09203",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W167",
+   "key": "Spencer 2010",
+   "status": "oa_blocked",
+   "doi": "10.1073/pnas.1002470107",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1073/pnas.1002470107",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W168",
+   "key": "Clauset 2018",
+   "status": "downloaded",
+   "doi": "10.1126/sciadv.aao3580",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/sciadv.aao3580",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W169",
+   "key": "Reynolds 1987",
+   "status": "no_oa",
+   "doi": "10.1145/37402.37406",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1145/37402.37406",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W170",
+   "key": "Bedau 2000",
+   "status": "in_library",
+   "doi": "10.1162/106454600300103683",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1162/106454600300103683",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W171",
+   "key": "Noble 2002",
+   "status": "no_oa",
+   "doi": "10.1126/science.1069881",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1069881",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W172",
+   "key": "Hunter 2003",
+   "status": "no_oa",
+   "doi": "10.1038/nrm1054",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1038/nrm1054",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W173",
+   "key": "Grimm 2005",
+   "status": "no_oa",
+   "doi": "10.1126/science.1116681",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1126/science.1116681",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W174",
+   "key": "Grimm 2006",
+   "status": "no_oa",
+   "doi": "10.1016/j.ecolmodel.2006.04.023",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.ecolmodel.2006.04.023",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W175",
+   "key": "Southern 2008",
+   "status": "downloaded",
+   "doi": "10.1016/j.pbiomolbio.2007.07.019",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.pbiomolbio.2007.07.019",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W176",
+   "key": "Milo 2010",
+   "status": "downloaded",
+   "doi": "10.1093/nar/gkp889",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1093/nar/gkp889",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W177",
+   "key": "Karr 2012",
+   "status": "oa_blocked",
+   "doi": "10.1016/j.cell.2012.05.044",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cell.2012.05.044",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W178",
+   "key": "Packard 2019",
+   "status": "in_library",
+   "doi": "10.1162/artl_a_00291",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1162/artl_a_00291",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W179",
+   "key": "Grimm 2020",
+   "status": "downloaded",
+   "doi": "10.18564/jasss.4259",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.18564/jasss.4259",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W180",
+   "key": "Thornburg 2022",
+   "status": "in_library",
+   "doi": "10.1016/j.cell.2021.12.025",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1016/j.cell.2021.12.025",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  },
+  {
+   "world_id": "W181",
+   "key": "Richmond 2023",
+   "status": "downloaded",
+   "doi": "10.1002/spe.3207",
+   "arxiv": "",
+   "checks": [
+    {
+     "resolver": "crossref",
+     "http": 200,
+     "returned_doi": "10.1002/spe.3207",
+     "resolves": true
+    }
+   ],
+   "resolves": true,
+   "reason": null
+  }
+ ],
+ "unresolved": [],
+ "intext": {
+  "Agrawal 2012": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Anderson 1979": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Antia 1998": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Armitage 1954": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Axelrod 1981": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Axelrod 1997": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Axtell 2025": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Baccam 2006": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Baker 2016": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Barbi 2018": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Barzilai 2016": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Bedau 2000": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Benzekry 2014": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Bergman 1979": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Bettencourt 2007": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Bonhoeffer 1997": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Bowles 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Boyd 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Brown 2004": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Budyko 1969": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Carneiro 1970": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Castellano 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Cederman 2003": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Chakraborti 2000": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Chen 2004": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Choi 2007": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Ciccia 2010": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Clauset 2018": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Cox 1972": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Dayneka 1993": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "De Boer 2013": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Deffuant 2000": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Dieckmann 1999": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Dosi 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Dragulescu 2000": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Drake 1991": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Dunbar 1992": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Eigen 1971": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "England 2013": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Farmer 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Fehr 2002": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Fontana 2010": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Franceschi 2000": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Friston 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Gavrilets 2003": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Gavrilets 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Gavrilov 2001": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Ghaffarizadeh 2018": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gilbert 1986": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gillespie 1977": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gillespie 2000": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Gillespie 2001": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gillooly 2001": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gillooly 2002": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Gintis 2007": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Givon 2004": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Gode 1993": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Gompertz 1825": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Graner 1992": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Grimm 2005": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Grimm 2006": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Grimm 2020": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Grosberg 2007": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Guyton 1972": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hall 2011": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hamilton 1964": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Hamilton 1966": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hanczyc 2003": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hardin 1968": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Harrison 2009": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hayflick 1965": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Helbing 1995": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Henrich 2004": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Hester 2011": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hethcote 2000": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Higgs 1992": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Hill 1966": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Holford 1981": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Holling 1959": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Holt-Lunstad 2010": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Hordijk 2004": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Horvath 2013": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Hunter 2003": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Jack 2010": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Jinek 2012": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Johnson 2011": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kahneman 1979": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Karin 2019": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Karr 2012": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kauffman 1986": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Keeling 2005": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kenyon 1993": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Keramati 2014": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Kermack 1927": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kevrekidis 2003": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Kimura 1962": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kirby 2008": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Kirkwood 1977": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Knudson 1971": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kohler 2017": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Kong 2012": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Kremer 1993": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Kuznetsov 1994": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lengnick 2013": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Lenski 1994": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lenski 2003": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Lincoln 2009": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lindahl 1993": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lopez-Otin 2013": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lopez-Otin 2023": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Lynch 2010": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "MacArthur 1970": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Marsella 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Maslow 1943": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "McCrae 1992": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "McEwen 1998": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Miller 1953": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Milo 2010": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Mitnitski 2001": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Monod 1949": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Moran 1958": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Mould 2012": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Noble 2002": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "North 1975": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Nowak 2005": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Ocampo 2016": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Ohta 1973": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Olson 1993": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Orr 1995": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Orth 2010": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Ostrom 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Packard 2019": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Park 2023": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Perelson 1996": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Perelson 1997": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Perelson 2002": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Powell 2009": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Powner 2009": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Price 1970": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Rasmussen 2004": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Ratcliff 2012": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Reynolds 1987": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Richmond 2023": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Rosenberg 2002": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Russell 1980": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Sapolsky 2005": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Schelling 1971": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Schultz 1997": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Segre 2000": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Sender 2016": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Sender 2021": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Sigmund 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Smith 1962": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Sousa 2008": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Southern 2008": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Spencer 2010": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Swat 2012": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Szathmary 1987": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Szathmary 1995": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Szostak 2001": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Taheri-Araghi 2015": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Tesfatsion 2002": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Thornburg 2022": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Tomasetti 2015": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Topp 2000": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Turchin 2013": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Turchin 2018": [
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Turing 1952": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Vaupel 1998": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Viswanathan 1999": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Volterra 1926": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Watson 1983": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md"
+  ],
+  "Weiss 2016": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "West 1997": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "West 2001": [
+   "46_ALIFE_WORLD_SPEC_OVERVIEW_ARCHITECTURE.md",
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Wiser 2013": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Wolpert 1969": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ],
+  "Wright 1931": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md",
+   "48_ALIFE_WORLD_SPEC_LATE_PHASE_MIND_SOCIETY.md"
+  ],
+  "Xavier 2020": [
+   "47_ALIFE_WORLD_SPEC_EARLY_PHASE_LIFE_MEDICINE.md"
+  ]
+ },
+ "pdfs": [
+  {
+   "path": "docs/PDF/Document/agent_based_tissue_models/2018_A_PhysiCell_open_source_physics_based_cell.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 31,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/alife_foundations/2000_MA_Open_problems_artificial_life.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 14,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/artificial_chemistry/2020_JC_Autocatalytic_chemical_networks_origin_metabolism.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 10,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/open_endedness/2019_N_Overview_Open_Ended_Evolution_Editorial_Introduction.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 11,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/self_replication/2012_England_Statistical_Physics_Self_Replication.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 5,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/speech_emotion_voice/2023_Park_Generative_Agents_Interactive_Simulacra_Human_Behavior.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 22,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/stem_cells_differentiation/2013_Horvath_DNA_methylation_age_human_tissues_cell.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 20,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/Document/whole_cell_models/2022_ZR_Fundamental_behaviors_emerge_simulations_living_minimal.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 68,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/01_math/1825_Gompertz_XXIV_nature_function_expressive_law_human.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 73,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/02_physics/1969_Budyko_effect_solar_radiation_variations_climate_Earth.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 9,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/02_physics/1995_Helbing_Social_force_model_pedestrian_dynamics.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 18,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/04_biology_cell/2016_Sender_Revised_Estimates_Number_Human_Bacteria_Cells.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 14,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/05_genetics_dna/1966_Hill_effect_linkage_limits_artificial_selection.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 26,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/05_genetics_dna/2012_Kong_Rate_de_novo_mutations_importance_fathers.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 15,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/06_physiology_aging/2001_Mitnitski_Accumulation_Deficits_Proxy_Measure_Aging.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 14,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/06_physiology_aging/2011_Hester_HumMod_Modeling_Environment_Simulation_Integrative_Human.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 12,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/06_physiology_aging/2019_Karin_Senescent_cell_turnover_slows_age_providing.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 9,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/06_physiology_aging/2023_Lopez-Otin_Hallmarks_aging_expanding_universe.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 78,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/07_medicine_treatment/1954_Armitage_Age_Distribution_Cancer_Multi_stage_Theory.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 12,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/07_medicine_treatment/2009_Harrison_Rapamycin_fed_late_life_extends_lifespan.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 11,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/07_medicine_treatment/2012_Mould_Basic_Concepts_Population_Modeling_Simulation_ModelBased.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 14,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/07_medicine_treatment/2014_Benzekry_Classical_Mathematical_Models_Description_Prediction_Experimental.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 19,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/07_medicine_treatment/2016_Baker_Naturally_occurring_p16Ink4a_positive_cells_shorten.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 30,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/08_ecology_evolution/1999_Dieckmann_origin_species_sympatric_speciation.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 19,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/09_psychology/2010_Holt-Lunstad_Social_Relationships_Mortality_Risk_Meta_analytic.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 20,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/09_psychology/2014_Keramati_Homeostatic_reinforcement_learning_integrating_reward_collection.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 26,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/10_sociology_civilization/2000_Deffuant_Mixing_beliefs_among_interacting_agents.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 13,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/10_sociology_civilization/2005_Nowak_Evolution_indirect_reciprocity.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 28,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/10_sociology_civilization/2009_Castellano_Statistical_physics_social_dynamics.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 58,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/10_sociology_civilization/2017_Kohler_Greater_post_Neolithic_wealth_disparities_Eurasia.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 13,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/10_sociology_civilization/2018_Turchin_Quantitative_historical_analysis_uncovers_single_dimension.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 8,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/11_economics/2000_Chakraborti_Statistical_mechanics_money_how_saving_propensity.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 14,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/11_economics/2000_Dragulescu_Statistical_mechanics_money.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 7,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/11_economics/2002_Fehr_Altruistic_punishment_humans.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 4,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/11_economics/2013_Lengnick_Agent_based_macroeconomics_baseline_model.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 31,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/11_economics/2025_Axtell_Agent_Based_Modeling_Economics_Finance_Past.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 95,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/12_political_nations/2010_Sigmund_Social_learning_promotes_institutions_governing_commons.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 20,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/12_political_nations/2018_Clauset_Trends_fluctuations_severity_interstate_wars.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 9,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/2008_Southern_Multi_scale_computational_modelling_biology_physiology.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 31,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/2010_Milo_BioNumbersthe_database_key_numbers_molecular_cell.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 4,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/2020_Grimm_ODD_Protocol_Describing_Agent_Based_Other.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 20,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/2023_Richmond_FLAME_GPU_2_framework_flexible_performant.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 23,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/20261125_codex_plan49/MIASE_2011.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 4,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/20261125_codex_plan49/ODD_2020.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 20,
+   "pass": true
+  },
+  {
+   "path": "docs/PDF/World/13_alife_simulation_methods/20261125_codex_plan49/Random123_2011.pdf",
+   "exists": true,
+   "magic_ok": true,
+   "pages": 12,
+   "pass": true
+  }
+ ]
+}

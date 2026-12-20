@@ -1,0 +1,280 @@
+{
+ "backend": "cuda-torch-fp64",
+ "branch_id": "main",
+ "checkpoint_interval": 500,
+ "clock": {
+  "calendar": "sim-day ticks, 365-day sim year, independent of host date",
+  "max_ticks": 1000000,
+  "tick_seconds": "86400"
+ },
+ "commands": [
+  {
+   "action": "set_source_rate",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1000,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1010,
+   "idempotency_key": "k-001",
+   "late_policy": "reject",
+   "reason": "valid: double C supply",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "rate": [
+     0.004,
+     "mol/day"
+    ],
+    "species": "C"
+   }
+  },
+  {
+   "action": "add_pulse",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1500,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1510,
+   "idempotency_key": "k-002",
+   "late_policy": "reject",
+   "reason": "valid: one N pulse",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "amount": [
+     2.0,
+     "mol"
+    ],
+    "cell": [
+     10,
+     20
+    ],
+    "species": "N"
+   }
+  },
+  {
+   "action": "add_pulse",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1600,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1610,
+   "idempotency_key": "k-003",
+   "late_policy": "reject",
+   "reason": "invalid unit, must be rejected",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "amount": [
+     2.0,
+     "degC"
+    ],
+    "cell": [
+     1,
+     1
+    ],
+    "species": "N"
+   }
+  },
+  {
+   "action": "add_pulse",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1700,
+   "branch_id": "main",
+   "expected_revision": "r0",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1710,
+   "idempotency_key": "k-004",
+   "late_policy": "reject",
+   "reason": "stale revision, must be rejected",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "amount": [
+     1.0,
+     "mol"
+    ],
+    "cell": [
+     1,
+     1
+    ],
+    "species": "P"
+   }
+  },
+  {
+   "action": "set_source_rate",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1000,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1010,
+   "idempotency_key": "k-001",
+   "late_policy": "reject",
+   "reason": "valid: double C supply",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "rate": [
+     0.004,
+     "mol/day"
+    ],
+    "species": "C"
+   }
+  },
+  {
+   "action": "set_source_rate",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1000,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1010,
+   "idempotency_key": "k-001",
+   "late_policy": "reject",
+   "reason": "key reuse, different payload",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "rate": [
+     0.009,
+     "mol/day"
+    ],
+    "species": "C"
+   }
+  },
+  {
+   "action": "add_pulse",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 1800,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 1810,
+   "idempotency_key": "k-005",
+   "late_policy": "reject",
+   "reason": "unknown species, must be rejected",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "amount": [
+     1.0,
+     "mol"
+    ],
+    "cell": [
+     1,
+     1
+    ],
+    "species": "Fe"
+   }
+  },
+  {
+   "action": "add_pulse",
+   "actor_ref": "config-script:Andreeva",
+   "apply_at_tick": 2000,
+   "branch_id": "main",
+   "expected_revision": "r1",
+   "experiment_id": "W0-D0-command-contract",
+   "expires_at_tick": 2010,
+   "idempotency_key": "k-006",
+   "late_policy": "reject",
+   "reason": "outside grid, must be rejected",
+   "schema_version": "world.contracts/0.1.0",
+   "target_ids": [],
+   "values_with_units": {
+    "amount": [
+     1.0,
+     "mol"
+    ],
+    "cell": [
+     99999,
+     1
+    ],
+    "species": "P"
+   }
+  }
+ ],
+ "commit_interval": 10,
+ "config_revision": "r1",
+ "grid": {
+  "boundary": "bounded, zero-flux (U04 provisional default)",
+  "dx_m": 10.0,
+  "nx": 64,
+  "ny": 64
+ },
+ "profile_id": "d0-env-64-cuda",
+ "profile_note": "D0 infrastructure-only environment profile (Plan 49 \u00a713 ladder step 1). No organisms. All parameter values are ASSUMED engineering values with no literature source and no biological claim.",
+ "pulses": {
+  "amount_mean": [
+   5.0,
+   "mol"
+  ],
+  "prob_per_tick": 0.05,
+  "source_label": "ASSUMED"
+ },
+ "recovery_mode": "certified_resimulation (claimed for this profile only if V04/V05 gates PASS; otherwise state_delta required)",
+ "seed": 20261128,
+ "species": {
+  "C": {
+   "D": [
+    0.00023148148148148146,
+    "m2/s"
+   ],
+   "init_mean": [
+    10.0,
+    "mol"
+   ],
+   "lambda": [
+    1.1574074074074074e-08,
+    "1/s"
+   ],
+   "source_label": "ASSUMED",
+   "source_per_cell": [
+    0.002,
+    "mol/day"
+   ]
+  },
+  "N": {
+   "D": [
+    0.00011574074074074073,
+    "m2/s"
+   ],
+   "init_mean": [
+    1.0,
+    "mol"
+   ],
+   "lambda": [
+    2.3148148148148148e-08,
+    "1/s"
+   ],
+   "source_label": "ASSUMED",
+   "source_per_cell": [
+    0.0002,
+    "mol/day"
+   ]
+  },
+  "P": {
+   "D": [
+    5.787037037037037e-05,
+    "m2/s"
+   ],
+   "init_mean": [
+    0.1,
+    "mol"
+   ],
+   "lambda": [
+    5.787037037037037e-09,
+    "1/s"
+   ],
+   "source_label": "ASSUMED",
+   "source_per_cell": [
+    2e-05,
+    "mol/day"
+   ]
+  }
+ },
+ "steps": 3650
+}

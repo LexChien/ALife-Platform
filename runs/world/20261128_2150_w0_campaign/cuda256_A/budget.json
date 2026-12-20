@@ -1,0 +1,20 @@
+{
+ "author": "Grok Bot ALife Project - Andreeva",
+ "calibration_peaks": {
+  "disk_mib": 22.55752944946289,
+  "gpu_alloc_mib": 3.68359375,
+  "rss_mib": 592.48828125,
+  "wall_seconds": 41.45912271802081
+ },
+ "frozen_at_taipei": "2026-11-28T22:37:42+08:00",
+ "frozen_sha256": "0bc745533fdb34465e03a8676a7e0450957e21ef5ae43622d5437bbea056e38c",
+ "limits": {
+  "max_disk_mib": 34,
+  "max_gpu_alloc_mib": 6,
+  "max_rss_mib": 889,
+  "max_steps": 3650,
+  "max_wall_seconds": 63
+ },
+ "profile": "cuda256",
+ "source": "CALIBRATION run 20261128_2150_w0_campaign/cal_cuda256 (status COMPLETE); rule limit=ceil(1.5 x peak), fixed in the gate register before the run"
+}

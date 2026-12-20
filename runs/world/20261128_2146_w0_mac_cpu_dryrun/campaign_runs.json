@@ -1,0 +1,57 @@
+{
+ "campaign_dir": "/tmp/w0_dry",
+ "formal_budgets": {
+  "cpu256": {
+   "path": "../../../../../tmp/w0_dry/budgets/formal_cpu256.json",
+   "sha256": "45edb7b51d54caa618ab52820fc87c43ee57e8f2719dd38be2164f696c56f5aa"
+  },
+  "cpu64": {
+   "path": "../../../../../tmp/w0_dry/budgets/formal_cpu64.json",
+   "sha256": "3217214965d11eb57f52d7a29c5063fefb38eae49aa5e6d70db9c60f935cb22d"
+  }
+ },
+ "gate_register_sha256": "ad45ddfd3225305eb3f8ffdffd3a2bf6695f6d26684aa1fceb657a09d05ba551",
+ "runs": {
+  "cpu256_A": {
+   "dir": "/tmp/w0_dry/cpu256_A",
+   "rc": 0
+  },
+  "cpu256_B": {
+   "dir": "/tmp/w0_dry/cpu256_B",
+   "rc": 0
+  },
+  "cpu64_A": {
+   "dir": "/tmp/w0_dry/cpu64_A",
+   "rc": 0
+  },
+  "cpu64_B": {
+   "dir": "/tmp/w0_dry/cpu64_B",
+   "rc": 0
+  },
+  "cpu64_C": {
+   "dir": "/tmp/w0_dry/cpu64_C_seed2",
+   "rc": 0
+  },
+  "cpu64_D": {
+   "dir": "/tmp/w0_dry/cpu64_D_crash_after_step",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "cpu64_E": {
+   "dir": "/tmp/w0_dry/cpu64_E_crash_after_ckpt_write",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "edited": {
+   "rc": 4
+  },
+  "tiny": {
+   "dir": "/tmp/w0_dry/cpu64_T_tiny_budget",
+   "rc": 3
+  },
+  "wrongsha": {
+   "rc": 4
+  }
+ },
+ "started_taipei": "2026-11-28T21:46:31+08:00"
+}

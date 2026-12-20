@@ -1,0 +1,13 @@
+{"wall_time_taipei": "2026-11-28T21:46:59.927+08:00", "kind": "admission", "checked": false, "reason": "non-Linux host: /proc/meminfo unavailable", "admitted": true}
+{"wall_time_taipei": "2026-11-28T21:46:59.953+08:00", "kind": "start", "pid": 83954, "steps": 3650, "backend": "cpu-numpy-fp64"}
+{"wall_time_taipei": "2026-11-28T21:46:59.961+08:00", "kind": "command_ack", "key": "k-001", "logical_id": "cmd_6fb218f7cd144c5688b78965", "status": "scheduled"}
+{"wall_time_taipei": "2026-11-28T21:46:59.961+08:00", "kind": "command_ack", "key": "k-002", "logical_id": "cmd_8e736c154f833c4cd20b599d", "status": "scheduled"}
+{"wall_time_taipei": "2026-11-28T21:46:59.961+08:00", "kind": "command_ack", "key": "k-003", "logical_id": "cmd_9e99de10b7b16b9ea62a58cc", "status": "rejected"}
+{"wall_time_taipei": "2026-11-28T21:46:59.961+08:00", "kind": "command_ack", "key": "k-004", "logical_id": "cmd_2bd83341be168b9c3b16616d", "status": "rejected"}
+{"wall_time_taipei": "2026-11-28T21:46:59.962+08:00", "kind": "command_duplicate_same_payload", "key": "k-001", "logical_id": "cmd_6fb218f7cd144c5688b78965"}
+{"wall_time_taipei": "2026-11-28T21:46:59.962+08:00", "kind": "command_rejected_key_reuse", "key": "k-001"}
+{"wall_time_taipei": "2026-11-28T21:46:59.962+08:00", "kind": "command_ack", "key": "k-005", "logical_id": "cmd_fb05883c29a043af3507cedf", "status": "rejected"}
+{"wall_time_taipei": "2026-11-28T21:46:59.962+08:00", "kind": "command_ack", "key": "k-006", "logical_id": "cmd_ce548bc0d0674611a55a1895", "status": "rejected"}
+{"wall_time_taipei": "2026-11-28T21:46:59.967+08:00", "kind": "commit", "tick": 0, "checkpoint": "ckpt_000000000000"}
+{"wall_time_taipei": "2026-11-28T21:46:59.967+08:00", "kind": "stopped", "reason": "budget exceeded: max_disk_mib", "status": "FAIL_BUDGET"}
+{"wall_time_taipei": "2026-11-28T21:46:59.973+08:00", "kind": "finish", "status": "FAIL_BUDGET", "result_file": "run_result.json"}

@@ -1,0 +1,68 @@
+{
+ "admission": {
+  "MemAvailable_mib": 4057.30078125,
+  "MemTotal_mib": 7619.859375,
+  "admitted": true,
+  "checked": true,
+  "need_mib": 882.0,
+  "reserve_mib": 1523.9718750000002
+ },
+ "backend": {
+  "backend": "cuda-torch-fp64",
+  "cuda": "12.6",
+  "device": "Orin",
+  "numpy": "1.26.4",
+  "torch": "2.8.0"
+ },
+ "event_chain": "fcae0b048b526d947a45ac396d39a1c318c1c744fc4c470076079b6cde153575",
+ "final_committed_tick": 3650,
+ "final_state_hash": "89d4dfe995f08d8970d5c77b3accdd562e78525e2099694ec1fced784df801d5",
+ "final_tick": 3650,
+ "finished_at_taipei": "2026-11-28T22:39:47.948+08:00",
+ "last_seq": 555,
+ "ledger": {
+  "atol": 0.0,
+  "max_cum_rel_residual": 1.2532648383007692e-13,
+  "max_step_rel_residual": 6.496098444502067e-16,
+  "rtol": 1e-09,
+  "violations": 0
+ },
+ "ledger_chain": "614d036ef756624af8f5f0cc006c1bff72fe537b7fef97f051f83249d19d366f",
+ "peaks_this_process": {
+  "disk_mib": 11.307537078857422,
+  "gpu_alloc_mib": 0.2294921875,
+  "rss_mib": 586.59765625,
+  "wall_seconds": 28.975371551001444
+ },
+ "resumed": false,
+ "sealed": {
+  "events": {
+   "complete": true,
+   "file": "events.jsonl",
+   "last_key": 555,
+   "row_count": 555,
+   "sha256": "2cba0834547b51e2034397840219c4f5131c7adc389d492ca929c21153d29f0d"
+  },
+  "ledger": {
+   "complete": true,
+   "file": "ledger.jsonl",
+   "last_key": 3650,
+   "row_count": 3650,
+   "sha256": "e15692abe1ae4b89a121880eb622083d41e97f52d505f49d05b628a2c1672380"
+  }
+ },
+ "status": "COMPLETE",
+ "stop_reason": null,
+ "timing_ms_this_process": {
+  "commit_max": 19.52514104777947,
+  "commit_p50": 4.981288482667878,
+  "commit_p95": 8.43430875102058,
+  "step_max": 74.55730496440083,
+  "step_mean": 7.317143523753047,
+  "step_p50": 6.175952992634848,
+  "step_p95": 12.80508305353578,
+  "steps": 3650
+ },
+ "verified_resimulated_commits": 0,
+ "wall_seconds_this_process": 31.421762372017838
+}

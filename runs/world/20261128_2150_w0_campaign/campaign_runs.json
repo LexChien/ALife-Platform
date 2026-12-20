@@ -1,0 +1,95 @@
+{
+ "campaign_dir": "runs/world/20261128_2150_w0_campaign",
+ "formal_budgets": {
+  "cpu256": {
+   "path": "runs/world/20261128_2150_w0_campaign/budgets/formal_cpu256.json",
+   "sha256": "7bf8b2c8ddd0770ae9c5349ada75c649092f548814c76f4fcc544f9ce6d3b105"
+  },
+  "cpu64": {
+   "path": "runs/world/20261128_2150_w0_campaign/budgets/formal_cpu64.json",
+   "sha256": "72d0840ec186cfa4d36972a5cf70b24470ed0569ebb5685420b670beb83c950c"
+  },
+  "cuda256": {
+   "path": "runs/world/20261128_2150_w0_campaign/budgets/formal_cuda256.json",
+   "sha256": "0bc745533fdb34465e03a8676a7e0450957e21ef5ae43622d5437bbea056e38c"
+  },
+  "cuda64": {
+   "path": "runs/world/20261128_2150_w0_campaign/budgets/formal_cuda64.json",
+   "sha256": "502a6cc18dd73dbc9558df6cfdc93ee6268e2d4dfef695a2b46d65aee98b39a5"
+  }
+ },
+ "gate_register_sha256": "ad45ddfd3225305eb3f8ffdffd3a2bf6695f6d26684aa1fceb657a09d05ba551",
+ "runs": {
+  "cpu256_A": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu256_A",
+   "rc": 0
+  },
+  "cpu256_B": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu256_B",
+   "rc": 0
+  },
+  "cpu64_A": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_A",
+   "rc": 0
+  },
+  "cpu64_B": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_B",
+   "rc": 0
+  },
+  "cpu64_C": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_C_seed2",
+   "rc": 0
+  },
+  "cpu64_D": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_D_crash_after_step",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "cpu64_E": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_E_crash_after_ckpt_write",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "cuda256_A": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda256_A",
+   "rc": 0
+  },
+  "cuda256_B": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda256_B",
+   "rc": 0
+  },
+  "cuda64_A": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda64_A",
+   "rc": 0
+  },
+  "cuda64_B": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda64_B",
+   "rc": 0
+  },
+  "cuda64_C": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda64_C_seed2",
+   "rc": 0
+  },
+  "cuda64_D": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda64_D_crash_after_step",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "cuda64_E": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cuda64_E_crash_after_ckpt_write",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "edited": {
+   "rc": 4
+  },
+  "tiny": {
+   "dir": "runs/world/20261128_2150_w0_campaign/cpu64_T_tiny_budget",
+   "rc": 3
+  },
+  "wrongsha": {
+   "rc": 4
+  }
+ },
+ "started_taipei": "2026-11-28T22:35:31+08:00"
+}

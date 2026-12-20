@@ -1,0 +1,360 @@
+{
+ "campaign_dir": "/tmp/w0_dry",
+ "finished_taipei": "2026-11-28T21:47:09+08:00",
+ "formal_budgets": {
+  "cpu256": {
+   "path": "../../../../../tmp/w0_dry/budgets/formal_cpu256.json",
+   "sha256": "45edb7b51d54caa618ab52820fc87c43ee57e8f2719dd38be2164f696c56f5aa"
+  },
+  "cpu64": {
+   "path": "../../../../../tmp/w0_dry/budgets/formal_cpu64.json",
+   "sha256": "3217214965d11eb57f52d7a29c5063fefb38eae49aa5e6d70db9c60f935cb22d"
+  }
+ },
+ "gate_register_sha256": "ad45ddfd3225305eb3f8ffdffd3a2bf6695f6d26684aa1fceb657a09d05ba551",
+ "gates": {
+  "D0-V02a": {
+   "evidence": {
+    "cpu256_A": 5.242806240951353e-16,
+    "cpu256_B": 5.242806240951353e-16,
+    "cpu64_A": 5.648116952501835e-16,
+    "cpu64_B": 5.648116952501835e-16,
+    "cpu64_C": 5.591232156091865e-16,
+    "cpu64_D": 5.648116952501835e-16,
+    "cpu64_E": 5.648116952501835e-16
+   },
+   "verdict": "PASS"
+  },
+  "D0-V02b": {
+   "evidence": {
+    "cpu256_A": 1.232369446117549e-13,
+    "cpu256_B": 1.232369446117549e-13,
+    "cpu64_A": 1.2968968287917167e-13,
+    "cpu64_B": 1.2968968287917167e-13,
+    "cpu64_C": 1.2532849303779007e-13,
+    "cpu64_D": 1.2968968287917167e-13,
+    "cpu64_E": 1.2968968287917167e-13
+   },
+   "verdict": "PASS"
+  },
+  "D0-V02c": {
+   "evidence": {
+    "cpu256_A": 0,
+    "cpu256_B": 0,
+    "cpu64_A": 0,
+    "cpu64_B": 0,
+    "cpu64_C": 0,
+    "cpu64_D": 0,
+    "cpu64_E": 0
+   },
+   "verdict": "PASS"
+  },
+  "D0-V03a": {
+   "evidence": {
+    "cpu-numpy-fp64/diffusion_1d_mode": 4.015437014063589e-05,
+    "cpu-numpy-fp64/diffusion_1d_mode_256": 6.274717107507057e-07,
+    "cpu-numpy-fp64/diffusion_2d_mode": 0.00028133709755024874
+   },
+   "verdict": "PASS"
+  },
+  "D0-V03b": {
+   "evidence": {
+    "cpu-numpy-fp64": 0.0002653270312607122
+   },
+   "verdict": "PASS"
+  },
+  "D0-V03c": {
+   "evidence": {
+    "cpu-numpy-fp64": 0.04348106425695702
+   },
+   "verdict": "FAIL"
+  },
+  "D0-V03d": {
+   "evidence": {
+    "cpu-numpy-fp64": 0.0007813303304980762
+   },
+   "verdict": "PASS"
+  },
+  "D0-V04a": {
+   "evidence": {
+    "cpu256": {
+     "event_chain": true,
+     "events_sha256": true,
+     "final_state_hash": true,
+     "final_tick": true,
+     "last_seq": true,
+     "ledger_chain": true,
+     "ledger_sha256": true
+    },
+    "cpu64": {
+     "event_chain": true,
+     "events_sha256": true,
+     "final_state_hash": true,
+     "final_tick": true,
+     "last_seq": true,
+     "ledger_chain": true,
+     "ledger_sha256": true
+    }
+   },
+   "verdict": "PASS"
+  },
+  "D0-V04b": {
+   "evidence": {
+    "cpu64": true
+   },
+   "verdict": "PASS"
+  },
+  "D0-V04c": {
+   "evidence": {
+    "cpu64_D": {
+     "crash_rc": -9,
+     "equal_to_uninterrupted": true,
+     "resume_info": {
+      "from_checkpoint_tick": 1500,
+      "last_committed_tick": 1770,
+      "orphan_files_ignored": []
+     },
+     "verified_resimulated_commits": 27
+    },
+    "cpu64_E": {
+     "crash_rc": -9,
+     "equal_to_uninterrupted": true,
+     "resume_info": {
+      "from_checkpoint_tick": 1500,
+      "last_committed_tick": 1990,
+      "orphan_files_ignored": [
+       "ckpt_000000002000.json",
+       "ckpt_000000002000.npz",
+       "ckpt_000000009999.npz.tmp"
+      ]
+     },
+     "verified_resimulated_commits": 49
+    }
+   },
+   "verdict": "PASS"
+  },
+  "D0-V05a": {
+   "evidence": {
+    "cpu64_D": true,
+    "cpu64_E": true
+   },
+   "verdict": "PASS"
+  },
+  "D0-V05b": {
+   "evidence": {
+    "cpu64_E": {
+     "from_checkpoint_tick": 1500,
+     "orphans_ignored": [
+      "ckpt_000000002000.json",
+      "ckpt_000000002000.npz",
+      "ckpt_000000009999.npz.tmp"
+     ]
+    }
+   },
+   "verdict": "PASS"
+  },
+  "D0-V05c": {
+   "evidence": {
+    "cpu64": {
+     "applied": 2,
+     "dup_same_payload_audited": true,
+     "journal_status": {
+      "k-001": "applied",
+      "k-002": "applied",
+      "k-003": "rejected",
+      "k-004": "rejected",
+      "k-005": "rejected",
+      "k-006": "rejected"
+     },
+     "key_reuse_rejected_audited": true,
+     "rejected": 4,
+     "scheduled": 2
+    }
+   },
+   "verdict": "PASS"
+  },
+  "D0-V11a": {
+   "evidence": {
+    "edited_budget_rc": 4,
+    "wrong_sha_rc": 4
+   },
+   "verdict": "PASS"
+  },
+  "D0-V11b": {
+   "evidence": {
+    "final_committed_tick": 0,
+    "rc": 3,
+    "status": "FAIL_BUDGET",
+    "stop_reason": "budget exceeded: max_disk_mib"
+   },
+   "verdict": "PASS"
+  },
+  "D0-V11c": {
+   "evidence": {
+    "cpu256_A": {
+     "commit_ms_p95": 2.6403017109259963,
+     "disk_mib": 21.03697395324707,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 32,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 97,
+      "max_steps": 3650,
+      "max_wall_seconds": 8
+     },
+     "rss_mib": 63.21875,
+     "status": "COMPLETE",
+     "step_ms_p50": 1.1162080336362123,
+     "step_ms_p95": 1.6276626731269057,
+     "wall_s": 5.3417119999649
+    },
+    "cpu256_B": {
+     "commit_ms_p95": 1.950854028109461,
+     "disk_mib": 21.03697395324707,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 32,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 97,
+      "max_steps": 3650,
+      "max_wall_seconds": 8
+     },
+     "rss_mib": 65.25,
+     "status": "COMPLETE",
+     "step_ms_p50": 1.086167001631111,
+     "step_ms_p95": 1.6291332780383527,
+     "wall_s": 4.979978834046051
+    },
+    "cpu64_A": {
+     "commit_ms_p95": 0.7381352770607919,
+     "disk_mib": 11.197181701660156,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 17,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 62,
+      "max_steps": 3650,
+      "max_wall_seconds": 3
+     },
+     "rss_mib": 41.546875,
+     "status": "COMPLETE",
+     "step_ms_p50": 0.2996040275320411,
+     "step_ms_p95": 0.43498114100657403,
+     "wall_s": 1.4767463749740273
+    },
+    "cpu64_B": {
+     "commit_ms_p95": 1.3082397927064449,
+     "disk_mib": 11.197181701660156,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 17,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 62,
+      "max_steps": 3650,
+      "max_wall_seconds": 3
+     },
+     "rss_mib": 40.359375,
+     "status": "COMPLETE",
+     "step_ms_p50": 0.29737502336502075,
+     "step_ms_p95": 0.43756872182711953,
+     "wall_s": 1.533593124942854
+    },
+    "cpu64_C": {
+     "commit_ms_p95": 0.8916247461456805,
+     "disk_mib": 11.189359664916992,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 17,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 62,
+      "max_steps": 3650,
+      "max_wall_seconds": 3
+     },
+     "rss_mib": 44.796875,
+     "status": "COMPLETE",
+     "step_ms_p50": 0.2983749145641923,
+     "step_ms_p95": 0.4476711736060679,
+     "wall_s": 1.5250793329905719
+    },
+    "cpu64_D": {
+     "commit_ms_p95": 1.6565545753110207,
+     "disk_mib": 11.197930335998535,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 17,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 62,
+      "max_steps": 3650,
+      "max_wall_seconds": 3
+     },
+     "rss_mib": 41.984375,
+     "status": "COMPLETE",
+     "step_ms_p50": 0.29656244441866875,
+     "step_ms_p95": 0.4330313880927861,
+     "wall_s": 0.8497743749758229
+    },
+    "cpu64_E": {
+     "commit_ms_p95": 1.454073004424572,
+     "disk_mib": 11.198134422302246,
+     "gpu_alloc_mib": 0.0,
+     "limits": {
+      "max_disk_mib": 17,
+      "max_gpu_alloc_mib": 0,
+      "max_rss_mib": 62,
+      "max_steps": 3650,
+      "max_wall_seconds": 3
+     },
+     "rss_mib": 41.359375,
+     "status": "COMPLETE",
+     "step_ms_p50": 0.29660400468856096,
+     "step_ms_p95": 0.4434475093148648,
+     "wall_s": 0.8488333749119192
+    }
+   },
+   "verdict": "PASS"
+  }
+ },
+ "runs": {
+  "cpu256_A": {
+   "dir": "/tmp/w0_dry/cpu256_A",
+   "rc": 0
+  },
+  "cpu256_B": {
+   "dir": "/tmp/w0_dry/cpu256_B",
+   "rc": 0
+  },
+  "cpu64_A": {
+   "dir": "/tmp/w0_dry/cpu64_A",
+   "rc": 0
+  },
+  "cpu64_B": {
+   "dir": "/tmp/w0_dry/cpu64_B",
+   "rc": 0
+  },
+  "cpu64_C": {
+   "dir": "/tmp/w0_dry/cpu64_C_seed2",
+   "rc": 0
+  },
+  "cpu64_D": {
+   "dir": "/tmp/w0_dry/cpu64_D_crash_after_step",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "cpu64_E": {
+   "dir": "/tmp/w0_dry/cpu64_E_crash_after_ckpt_write",
+   "rc": 0,
+   "rc_crash": -9
+  },
+  "edited": {
+   "rc": 4
+  },
+  "tiny": {
+   "dir": "/tmp/w0_dry/cpu64_T_tiny_budget",
+   "rc": 3
+  },
+  "wrongsha": {
+   "rc": 4
+  }
+ },
+ "started_taipei": "2026-11-28T21:46:31+08:00"
+}

@@ -1,0 +1,14 @@
+{
+ "author": "Grok Bot ALife Project - Andreeva",
+ "frozen_at_taipei": "2026-11-28 21:50",
+ "frozen_sha256": "42645d81c4668892d2e9d4ae7a7a9df7f71b66d00cb5a4897a3ffdf9ec0a3a8b",
+ "limits": {
+  "max_disk_mib": 1024,
+  "max_gpu_alloc_mib": 512,
+  "max_rss_mib": 1024,
+  "max_steps": 3650,
+  "max_wall_seconds": 1800
+ },
+ "profile": "d0-env-64/256 (cpu + cuda) CALIBRATION runs",
+ "source": "HARDWARE LIMIT: Jetson Orin Nano Super 7,619 MiB shared RAM; GPU allocation failed at 576-1,200 MiB cumulative (log/2026-11-28/alife_world_jetson_feasibility.md). Used only for CALIBRATION runs; formal budgets are derived by rule limit=ceil(1.5 x calibration peak) and frozen before the formal runs."
+}
