@@ -1,0 +1,19 @@
+{
+  "arm_id": "B0_off",
+  "arm_label": "Run 10-S1 B0_off (seed 20261219, coupling disabled, Gate 0)",
+  "case_id": "RUN10-STAGE1-20261220-02",
+  "coupling_active_expected": false,
+  "coupling_enable": false,
+  "coupling_trace_csv": "coupling_trace.csv",
+  "coupling_trace_csv_sha256": "b4116033f51328087ba045d07d2d93e556a1c0154036d056f757ac0b11a392e5",
+  "coupling_use_ctp": false,
+  "f_ctp_all_finite": null,
+  "f_ctp_max": null,
+  "f_ctp_min": null,
+  "n_trace_rows": 0,
+  "sa_csv_columns_modified": false,
+  "signer": "GrokBot ALife (Andreeva)",
+  "trigger": "filesaving.mergeChunks",
+  "updateSA_calls": 7200,
+  "written_at_taipei": "2026-12-20T23:20:33+08:00"
+}

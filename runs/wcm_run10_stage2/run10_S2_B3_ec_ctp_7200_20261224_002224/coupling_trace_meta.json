@@ -1,0 +1,43 @@
+{
+  "all_factors_finite": true,
+  "arm_id": "B3_ec_ctp",
+  "arm_label": "Run 10-S2 B3_ec_ctp (seed 20261219, CTPS2 Substrate/Product catalytic rate constant rows x0.615, EC+CTP combined gating)",
+  "case_id": "RUN10-STAGE2-20261221-01",
+  "coupling_active_expected": true,
+  "coupling_enable": true,
+  "coupling_trace_csv": "coupling_trace.csv",
+  "coupling_trace_csv_sha256": "ba9c35e47e5c484b3deef70ea283fde4ad0985c8a9bb4b27fa34bf818fa5c7a7",
+  "coupling_use_ctp": true,
+  "coupling_use_ec": true,
+  "coupling_use_pi": false,
+  "f_ctp_max": 0.9733164832659623,
+  "f_ctp_min": 0.8299843669744396,
+  "f_ec_max": 1.0,
+  "f_ec_min": 0.7986217520141042,
+  "f_total_max": 0.9733164832659623,
+  "f_total_min": 0.6824918552882844,
+  "n_trace_rows": 7200,
+  "sa_csv_columns_modified": false,
+  "signer": "GrokBot ALife (Andreeva)",
+  "stability_f_ctp": {
+    "late_std_6000_7200": 0.01517,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 1,
+    "total_variation": 1.030871
+  },
+  "stability_f_ec": {
+    "late_std_6000_7200": 0.014304,
+    "max_abs_df": 0.00571086,
+    "sign_flips_gt_1e3": 155,
+    "total_variation": 4.563446
+  },
+  "stability_f_total": {
+    "late_std_6000_7200": 0.017686,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 132,
+    "total_variation": 4.545031
+  },
+  "trigger": "filesaving.mergeChunks",
+  "updateSA_calls": 7200,
+  "written_at_taipei": "2026-12-24T04:14:37+08:00"
+}

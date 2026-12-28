@@ -1,0 +1,17 @@
+{
+  "arm_id": "B0_off",
+  "baseline_communicate_run8C_sha256": "59abfe4a38ce4869c1f034b5e3ba122dff10a801bf5955a3493241e175532126",
+  "case_id": "RUN10-STAGE1-20261220-02",
+  "communicate": "communicate_run10_stage1.py",
+  "communicate_sha256": "aefd1a4f71397b07b0a368fbe7779da4ade9edc8d46aeabc5ea6c26cec5dbfe3",
+  "enable": false,
+  "group": "B",
+  "intervention": "none",
+  "label": "Run 10-S1 B0_off (seed 20261219, coupling disabled, Gate 0)",
+  "paired": "Run 9-B0 (disabled zero-regression reference)",
+  "prefix": "run10_S1_B0_off_7200",
+  "seed": 20261219,
+  "signer": "GrokBot ALife (Andreeva)",
+  "sim_time_s": 7200,
+  "use_ctp": false
+}

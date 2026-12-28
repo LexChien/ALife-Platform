@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "prep_ops/run10_stage2_cal_runner.py", line 1297, in <module>
+    sys.exit(main())
+  File "prep_ops/run10_stage2_cal_runner.py", line 1263, in main
+    res = run_single_arm(arm_id, core_info, parent_audit)
+  File "prep_ops/run10_stage2_cal_runner.py", line 1015, in run_single_arm
+    n_input_present = verify_input_data_files_present(arm_dir)
+  File "prep_ops/run10_stage2_cal_runner.py", line 897, in verify_input_data_files_present
+    raise RuntimeError("expected _cwd/input_data files missing: %s" % ", ".join(missing))
+RuntimeError: expected _cwd/input_data files missing: Syn3A_updated.xml, complex_formation.xlsx, initial_concentrations.xlsx, kinetic_params.xlsx, oneParamMulder-local_min.json, syn3A.gb

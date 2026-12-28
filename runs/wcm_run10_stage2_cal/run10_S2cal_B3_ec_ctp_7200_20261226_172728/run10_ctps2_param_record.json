@@ -1,0 +1,39 @@
+{
+  "arm_id": "B3_ec_ctp",
+  "case_id": "RUN10-STAGE2-CAL-20261224-01",
+  "changed_cells": [
+    [
+      266,
+      "Value"
+    ],
+    [
+      267,
+      "Value"
+    ]
+  ],
+  "n_changed_cells": 2,
+  "n_rows": 328,
+  "note": "Run 10 Stage 1 B3_on: only the two CTPS2 Value cells change in memory; input files untouched",
+  "only_expected_two_cells_changed": true,
+  "post": {
+    "Product Catalytic Rate Constant": "0.017034805084745655",
+    "Substrate Catalytic Rate Constant": "1.353"
+  },
+  "pre": {
+    "Product Catalytic Rate Constant": "0.027698870056497",
+    "Substrate Catalytic Rate Constant": "2.2"
+  },
+  "ratio": {
+    "Product Catalytic Rate Constant": 0.615,
+    "Substrate Catalytic Rate Constant": 0.615
+  },
+  "reaction": "CTPS2",
+  "rows": {
+    "Product Catalytic Rate Constant": 267,
+    "Substrate Catalytic Rate Constant": 266
+  },
+  "scale": 0.615,
+  "sheet": "Nucleotide",
+  "signer": "GrokBot ALife (Andreeva)",
+  "xlsx_sha256": "b6da236c070b2fb6a1fffdb63a446b387627c2bb60d2d2e49c0f1d759f6e2821"
+}

@@ -1,0 +1,22 @@
+{
+  "arm_id": "B3_ec_ctp",
+  "baseline_communicate_run8C_sha256": "59abfe4a38ce4869c1f034b5e3ba122dff10a801bf5955a3493241e175532126",
+  "cal_tag": "C1_k052_n6",
+  "case_id": "RUN10-STAGE2-CAL-20261224-01",
+  "communicate": "communicate_run10_stage2_cal.py",
+  "communicate_sha256": "63f14ffd39bd00ec0766215d538ea00370024ad5b660e5a945555728c3b3c1b6",
+  "ec_ref": 0.75,
+  "enable": true,
+  "group": "B",
+  "intervention": "ctps2_kcat",
+  "k_ec": 0.52,
+  "label": "Run 10-S2-CAL B3_ec_ctp (CTPS2 x0.615 + EC+CTP, winning K_EC/n)",
+  "n_ec": 6.0,
+  "paired": "Run 10-S1 B3_on & Run 9-B3",
+  "prefix": "run10_S2cal_B3_ec_ctp_7200",
+  "seed": 20261219,
+  "signer": "GrokBot ALife (Andreeva)",
+  "sim_time_s": 7200,
+  "use_ctp": true,
+  "use_ec": true
+}

@@ -1,0 +1,18 @@
+{
+  "arm_id": "B3_ec_ctp",
+  "baseline_communicate_run8C_sha256": "59abfe4a38ce4869c1f034b5e3ba122dff10a801bf5955a3493241e175532126",
+  "case_id": "RUN10-STAGE2-20261221-01",
+  "communicate": "communicate_run10_stage2.py",
+  "communicate_sha256": "f5844e482d3a9ecdc7cbb4f012e58c04da0c4c320679e73c0f5d8c1a375a2e0b",
+  "enable": true,
+  "group": "B",
+  "intervention": "ctps2_kcat",
+  "label": "Run 10-S2 B3_ec_ctp (seed 20261219, CTPS2 Substrate/Product catalytic rate constant rows x0.615, EC+CTP combined gating)",
+  "paired": "Run 10-S1 B3_on (CTP-only) & Run 9-B3 (closed reference)",
+  "prefix": "run10_S2_B3_ec_ctp_7200",
+  "seed": 20261219,
+  "signer": "GrokBot ALife (Andreeva)",
+  "sim_time_s": 7200,
+  "use_ctp": true,
+  "use_ec": true
+}

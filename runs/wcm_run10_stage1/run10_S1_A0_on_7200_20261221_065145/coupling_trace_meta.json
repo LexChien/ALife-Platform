@@ -1,0 +1,19 @@
+{
+  "arm_id": "A0_on",
+  "arm_label": "Run 10-S1 A0_on (seed 20261207, CTP gating on)",
+  "case_id": "RUN10-STAGE1-20261220-02",
+  "coupling_active_expected": true,
+  "coupling_enable": true,
+  "coupling_trace_csv": "coupling_trace.csv",
+  "coupling_trace_csv_sha256": "721e27d2297a2a38a30778c631b9e71b88dd01d7212ef7b6d1b68efe69f26b75",
+  "coupling_use_ctp": true,
+  "f_ctp_all_finite": true,
+  "f_ctp_max": 1.0,
+  "f_ctp_min": 0.8312749549988848,
+  "n_trace_rows": 7200,
+  "sa_csv_columns_modified": false,
+  "signer": "GrokBot ALife (Andreeva)",
+  "trigger": "filesaving.mergeChunks",
+  "updateSA_calls": 7200,
+  "written_at_taipei": "2026-12-21T10:40:10+08:00"
+}
