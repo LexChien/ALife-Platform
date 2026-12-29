@@ -388,3 +388,87 @@ This repository currently demonstrates an early artificial-life AI shell:
 
 The prototype is usable as a local research console, but it must not be
 described as a completed human avatar or finished artificial-life system.
+
+
+<!-- lex-log-v2-20261229 -->
+## 開工必讀｜全專案紀錄 V2
+
+依 Lex 2026-12-29 的[長期記憶與提示詞](~/Documents/GrokBot/AIWorkFramework/doc/長期記憶提示詞_V2_Log_SHA256_Logbook.md)辦理。主責與子智慧體開工、接手或續作前，先讀本案 README.md、AGENTS.md、長期記憶、最近的 Logbook.md 與 Log.md，按 C 編號核對 SHA256.md。既有授權與停點維持，資料留在本案。按日分檔，跨日接續編號。
+
+- **Log.md** 即時逐筆追加操作與智慧體派工、執行、回報、失敗及重試紀錄。
+- **SHA256.md** 同步保留完整指令與多行腳本。按 C 編號可回查 Log.md 的原始字串、時間、執行者、工作目錄、退出碼與 SHA-256。
+- **Logbook.md** 在結束、暫停或交接前寫明開發經過、問題、決策依據、修正、驗測結果和未解事項。引用 C 編號，三檔逐筆核對。
+<!-- /lex-log-v2-20261229 -->
+
+## 全專案長期記憶提示詞 V2｜Log.md、SHA256.md、Logbook.md（2026-12-29 起生效）
+
+署名 / Author：GrokBot ALife (Andreeva)｜日期 / Date：2026-12-29 Asia/Taipei
+
+本規則自 2026-12-29 起適用於 ALife-Platform 的主責智慧體與所有子智慧體，須主動執行，不等待提醒。日誌根目錄為 `log/`，時區 Asia/Taipei。每天在 `log/YYYY-MM-DD/` 分開保存 `Log.md`、`SHA256.md`、`Logbook.md`；檔名大小寫固定，舊稱 `LOG.md` 指同一份 `Log.md`。C 編號在專案內唯一且連續，從 C001 開始，跨日、換人或重啟均接續。三檔依 `.git/info/exclude` 只留本地，不上傳，不推送，也不得使用 `git add -f`。禁止在任何一份紀錄中保存金鑰、密碼、權杖及其他機密值。
+
+This rule applies to the owner agent and all subagents from 2026-12-29. Store the three separate daily files in `log/YYYY-MM-DD/` (Asia/Taipei), linked by project-wide continuous identifiers starting at C001. These logs remain local under `.git/info/exclude` and must never be uploaded or force-added. Never store secrets in them.
+
+### 一、開工前必讀 / Read before starting
+
+1. 確認專案根目錄、工作目錄、分支及版本，先讀專案 README.md、AGENTS.md、長期記憶及現行計畫。
+2. 開發、除錯、接手、重啟或中斷續作前，先閱讀最近的 **Logbook.md** 與 **Log.md**，再按相關 C 編號核對 **SHA256.md**。跨日或任務未結時，回查上次工作日與相關歷史。
+3. 確認使用者最新要求、完成進度、已知問題、最後成功步驟、授權、停止點及待辦。先查中斷前的操作是否生效，避免重複執行。缺資料要註明，不得假裝已讀。
+4. 在 Log.md 留下開工紀錄，寫明時間、已讀文件及版本、任務範圍、主責、分工與驗收標準。既有停點與權限保持不變。
+
+Before starting or resuming work, check the repository and version, read the project documents, memory, current plan, latest Logbook.md and Log.md, verify related entries in SHA256.md, and record the start of work in Log.md.
+
+### 二、三檔分工 / Responsibilities of the three files
+
+| 固定檔名 / File | 用途 / Purpose | 更新時機 / When to update |
+|---|---|---|
+| `Log.md` | 逐筆操作及智慧體執行紀錄 / Individual operations and agent activity | 每次操作、派工、回報及驗收時即時追加 / Append at each operation, assignment, report and review |
+| `SHA256.md` | 指令原文閱讀版，完整保留指令與多行腳本，附 C 編號及 SHA-256 / Full commands and their hashes | 與每筆指令同步更新 / Synchronously with each command |
+| `Logbook.md` | 開發日誌，整理開發經過、問題、決策依據、修正及驗測結果 / Development journal | 完成、暫停、中斷或交接前更新 / Before completion, pause or handoff, and after interruption |
+
+舊有紀錄保留原文與查閱路徑，必要時加索引。 / Preserve existing records and their access paths; add an index when needed.
+
+### 三、Log.md｜逐筆操作及智慧體執行紀錄 / Operation and agent log
+
+- 由主責者負責整合，所有智慧體在執行過程中自動、即時、依時序追加。只准追加，不覆寫或刪除歷史。更正、補登及重試各自留痕，註明原編號、原時間與補登時間。
+- 每個指令批次使用專案內唯一且連續的 C 編號，例如 C001、C002。跨日、換人、重啟均接續編號。多人同時寫入時使用檔案鎖或單一寫入者，避免重號與漏記。
+- 執行前記錄開始時間及時區、執行者、目的、工作目錄、分支與版本、完整指令原始字串及 SHA-256。結束後按原編號追加結束時間、退出碼、實際結果、錯誤、異動檔案及證據。背景工作記錄程序識別及最後結果。
+- 智慧體紀錄須含名稱、派工內容、實際操作、工具及參數、公開回報、產物位置、採納或退件依據與驗收結果。明確區分已派工、已執行、已回報、已驗收。子智慧體無法寫入時，主責者須依可核實的紀錄代登。
+- 保存使用者需求及授權原文。工具操作沒有 Shell 指令時，記錄真實工具名稱、輸入與結果，不虛構指令。失敗、取消、逾時、中斷及回滾一律保留。缺少退出碼則標記「未查到」，不得當作成功。
+- 指令用可逆編碼保存。若採單行 JSON，須能還原空格、縮排、引號、管線與換行。另記重要產物的 SHA-256，清楚標明雜湊對象。
+
+Append operations and agent activity in real time, recording commands before execution and results afterward. Preserve corrections, backfills, retries and failures, and use locks or a single writer.
+
+### 四、SHA256.md｜指令原文閱讀版 / Readable command records
+
+每筆指令都要以同一個 C 編號建立獨立段落，附執行者、時間、工作目錄、退出碼、SHA-256 及回查 Log.md 的位置。用完整程式碼區塊呈現原始指令、多行腳本、環境設定、引號、縮排、換行、管線、重導向及 here-document。不可只存摘要、第一行、截圖或雜湊值。
+
+**按 C 編號回查 Log.md（舊稱 LOG.md），必須能取得原始字串、時間、工作目錄、退出碼與 SHA-256。** 未完成或未知欄位須明示。跨日完成時，標明起始與結束紀錄的日期。
+
+雜湊以實際保存的指令原文 UTF-8 位元組計算，不含 Markdown 圍欄與標題。保留原始換行及尾端空白。若為排版補上結尾換行，須另註明原文位元組數，以便精確還原。敏感值先遮蔽，再把相同的遮蔽版寫入兩檔並計算雜湊，註明遮蔽範圍。禁止保存金鑰、密碼、權杖及其他機密值。
+
+例如某輪有 358 筆指令批次，兩檔就須逐一對應全部 358 筆。每輪以實際數量為準，重試另編號，不湊數、不合併、不漏記。歷史指令僅供追溯，不得未核對授權就整批重跑。
+
+Store every complete command under the same identifier in a fenced code block. Hash the UTF-8 bytes of the stored command, excluding Markdown fences. Redact sensitive values before saving identical copies in both files.
+
+### 五、Logbook.md｜開發日誌 / Development journal
+
+每次工作完成、暫停或交接前，由主責智慧體整理下列內容。非預期中斷時，在恢復後優先補登。 / Write these eight sections before finishing, pausing or handing off; after an unexpected interruption, backfill them first.
+
+1. **目標與起點 / Goals and starting point**　需求、原始版本、授權範圍與驗收條件。
+2. **開發經過 / Development history**　重要步驟、智慧體分工、實際貢獻及時間順序。
+3. **遇到的問題 / Problems**　症狀、重現條件、影響、已確認原因及待驗假設。
+4. **決策依據 / Decisions**　可查證的證據、方案取捨、選擇理由及改變決定的原因。
+5. **修正方式 / Changes**　修改檔案、行為差異、備份、回滾方法及對應 C 編號。
+6. **驗測結果 / Verification**　環境、修正前後數據、通過、失敗、跳過、未測項目。分列自測、獨立複驗與現場結果。
+7. **版本與交付 / Versions and delivery**　Git 提交、推送、部署、重啟、停止點、交付檔案及證據位置。未執行的項目須明示。
+8. **未解事項 / Open items**　已知限制、資料缺口、風險、負責人及下一步。
+
+用 C 編號引用證據，避免複製完整指令清單。讓下一位接手者能理解問題、選擇及結果，也能回查每個操作。 / Cite C identifiers as evidence.
+
+### 六、收尾驗收 / Final verification
+
+對照三檔、各智慧體回報、實際檔案與版本，檢查編號、筆數、原文、退出碼及摘要。逐筆重算指令 SHA-256，確認 Log.md 與 SHA256.md 一致。Logbook.md 的結論必須有相符的執行紀錄或證據。
+
+發現漏記立即補登，保留失敗與更正經過。交付時提供三檔位置、實際指令批次數、驗測結論及未解事項。紀錄未齊或結果未核實，不得宣稱全部完成。規則寫入、智慧體實際讀取、工具自動執行及驗收結果須分開說明。
+
+Compare all three files with actual reports, files and versions, and recompute every command hash. Do not declare completion unless all records are complete and consistent.
