@@ -1,0 +1,61 @@
+{
+  "all_factors_finite": true,
+  "arm_id": "B0_pi",
+  "arm_label": "Run 10-S3 B0_pi (control, Pi-only gating)",
+  "cal_tag": "A1_k044_n6",
+  "case_id": "RUN10-STAGE3-20261228-01",
+  "coupling_active_expected": true,
+  "coupling_enable": true,
+  "coupling_trace_csv": "coupling_trace.csv",
+  "coupling_trace_csv_sha256": "cfcc695eea7aac1a44c428c1b1edc2946b35d6952ddf2f36753f746c4b33704e",
+  "coupling_use_ctp": false,
+  "coupling_use_ec": false,
+  "coupling_use_pi": true,
+  "ec_ref": 0.75,
+  "f_ctp_max": 1.0,
+  "f_ctp_min": 1.0,
+  "f_ec_max": 1.0,
+  "f_ec_min": 1.0,
+  "f_pi_max": 0.9802851146278386,
+  "f_pi_min": 0.01904821506629419,
+  "f_total_max": 0.9802851146278386,
+  "f_total_min": 0.01904821506629419,
+  "k_ec": 0.44,
+  "k_pi_high": 5.0,
+  "k_pi_low": 0.02,
+  "m_pi": 4.0,
+  "n_ec": 6.0,
+  "n_trace_rows": 7200,
+  "pi_clamp_applied": null,
+  "pi_clamp_installed": false,
+  "pi_tag": "P1_kl002_kh50_m4",
+  "sa_csv_columns_modified": false,
+  "signer": "GrokBot ALife (Andreeva)",
+  "stability_f_ctp": {
+    "late_std_6000_7200": 0.0,
+    "max_abs_df": 0.0,
+    "sign_flips_gt_1e3": 0,
+    "total_variation": 0.0
+  },
+  "stability_f_ec": {
+    "late_std_6000_7200": 0.0,
+    "max_abs_df": 0.0,
+    "sign_flips_gt_1e3": 0,
+    "total_variation": 0.0
+  },
+  "stability_f_pi": {
+    "late_std_6000_7200": 0.002697,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 1,
+    "total_variation": 1.721909
+  },
+  "stability_f_total": {
+    "late_std_6000_7200": 0.002697,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 1,
+    "total_variation": 1.721909
+  },
+  "trigger": "filesaving.mergeChunks",
+  "updateSA_calls": 7200,
+  "written_at_taipei": "2026-12-29T08:56:47+08:00"
+}

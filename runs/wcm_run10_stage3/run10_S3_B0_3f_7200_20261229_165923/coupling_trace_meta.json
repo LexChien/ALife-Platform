@@ -1,0 +1,61 @@
+{
+  "all_factors_finite": true,
+  "arm_id": "B0_3f",
+  "arm_label": "Run 10-S3 B0_3f (control, three-factor CTP+EC+Pi)",
+  "cal_tag": "A1_k044_n6",
+  "case_id": "RUN10-STAGE3-20261228-01",
+  "coupling_active_expected": true,
+  "coupling_enable": true,
+  "coupling_trace_csv": "coupling_trace.csv",
+  "coupling_trace_csv_sha256": "4a9306ccd99b98c640873155f1cf2d430651debccc6193cee80d0d50b05817c3",
+  "coupling_use_ctp": true,
+  "coupling_use_ec": true,
+  "coupling_use_pi": true,
+  "ec_ref": 0.75,
+  "f_ctp_max": 1.0,
+  "f_ctp_min": 0.830005620737528,
+  "f_ec_max": 1.0,
+  "f_ec_min": 0.9391553383276634,
+  "f_pi_max": 0.9802798870263311,
+  "f_pi_min": 0.01904821506629419,
+  "f_total_max": 0.9474652517338281,
+  "f_total_min": 0.015810125570041442,
+  "k_ec": 0.44,
+  "k_pi_high": 5.0,
+  "k_pi_low": 0.02,
+  "m_pi": 4.0,
+  "n_ec": 6.0,
+  "n_trace_rows": 7200,
+  "pi_clamp_applied": null,
+  "pi_clamp_installed": false,
+  "pi_tag": "P1_kl002_kh50_m4",
+  "sa_csv_columns_modified": false,
+  "signer": "GrokBot ALife (Andreeva)",
+  "stability_f_ctp": {
+    "late_std_6000_7200": 0.008545,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 0,
+    "total_variation": 0.534647
+  },
+  "stability_f_ec": {
+    "late_std_6000_7200": 0.005543,
+    "max_abs_df": 0.00117067,
+    "sign_flips_gt_1e3": 0,
+    "total_variation": 0.943498
+  },
+  "stability_f_pi": {
+    "late_std_6000_7200": 0.001169,
+    "max_abs_df": 0.02,
+    "sign_flips_gt_1e3": 1,
+    "total_variation": 1.75563
+  },
+  "stability_f_total": {
+    "late_std_6000_7200": 0.013647,
+    "max_abs_df": 0.01941437,
+    "sign_flips_gt_1e3": 8,
+    "total_variation": 2.349289
+  },
+  "trigger": "filesaving.mergeChunks",
+  "updateSA_calls": 7200,
+  "written_at_taipei": "2026-12-29T20:50:31+08:00"
+}
